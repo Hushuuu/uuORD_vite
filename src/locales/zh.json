@@ -31,7 +31,7 @@
     },
     "home": {
       "page_title": "ORD 航海王隨機防禦｜角色查詢與隊伍工具",
-      "brand_subtitle": "角色資料・合成規劃・隊伍工具",
+      "brand_subtitle": "角色資料・合成規劃・通關攻略",
       "hero_title": "合成推薦助手，自動找出下一步。",
       "hero_desc": "可依現有角色自動推薦合成方向，顯示最接近完成的目標角色。",
       "data_version": "角色資料版本 2.330[R]・更新於 2026/11/05",
@@ -41,19 +41,19 @@
       "start_lookup_desc": "在總覽表搜尋名稱或材料",
       "start_recommend_title": "想知道手上的角色能做什麼",
       "start_recommend_desc": "輸入擁有角色，取得自動合成推薦",
-      "start_comp_title": "想規劃一整隊角色",
-      "start_comp_desc": "選取目標角色，彙整所需材料",
+      "start_clear_histories_title": "想參考其他玩家的通關陣容",
+      "start_clear_histories_desc": "依難度瀏覽通關紀錄",
       "features_label": "功能導覽",
       "features_title": "找到你需要的工具",
-      "features_desc": "從單一角色到完整隊伍，依照需求選擇入口。",
+      "features_desc": "查詢角色合成、參考通關陣容，或查找遊戲攻略。",
       "lookup_desc": "依稀有度與關鍵字查詢角色，快速查看合成材料、金鑰與備註，也能直接開啟合成樹。",
       "lookup_action": "查詢角色總覽",
       "recommend_desc": "根據現有角色自動推薦合成方向，依目標稀有度與技能類型篩選，查看完成度與缺少材料。",
       "recommend_action": "進入合成推薦",
-      "comp_desc": "篩選並挑選目標角色，建立不同隊伍，彙整整隊需要的基礎材料，提前規劃陣容。",
-      "comp_action": "開始組隊",
-      "comp_tree_desc": "查看已建立的隊伍與角色合成樹，分析隊伍組成，或透過隊伍代碼載入角色。",
-      "comp_tree_action": "查看我的隊伍",
+      "clear_histories_desc": "依難度瀏覽通關陣容，查看每筆紀錄的五老星、航法節點與剩餘單位數。",
+      "clear_histories_action": "查看通關紀錄",
+      "tips_desc": "掌握各回合的推進節奏，查找中期故事推薦角色、支線任務、特性點數取得方式與累積通關獎勵。",
+      "tips_action": "閱讀攻略指南",
       "tree_desc": "從角色向下展開所需材料，也能往上查看可合成的角色，釐清每一步合成關係。",
       "tree_action": "探索合成樹",
       "patch_notes_desc": "瀏覽遊戲版本更新公告，追蹤角色調整與改版內容，配隊時掌握版本變化。",
@@ -852,8 +852,8 @@
     "thirdPartyTutorial_manualSteps": "手動開啟權限步驟",
     "seo": {
       "home": {
-        "title": "ORD 航海王隨機防禦工具｜合成推薦、隊伍規劃與合成樹",
-        "description": "ORD 海賊王（航海王）隨機防禦工具站。用合成推薦助手決定下一步、規劃自訂隊伍、分析隊伍需求，並透過合成樹查看合成路徑。"
+        "title": "ORD 航海王隨機防禦工具｜合成推薦、通關參考與攻略",
+        "description": "ORD 海賊王（航海王）隨機防禦工具站。查詢角色合成路徑、取得合成推薦，並依難度瀏覽通關陣容，查找回合建議、支線任務與通關獎勵。"
       },
       "lookup": {
         "title": "ORD 合成表查詢工具｜搜尋與篩選角色",

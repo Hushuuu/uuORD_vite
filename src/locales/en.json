@@ -31,7 +31,7 @@
     },
     "home": {
       "page_title": "ORD One Piece Random Defense | Character & Team Tools",
-      "brand_subtitle": "Character data · Craft planning · Team tools",
+      "brand_subtitle": "Character data · Craft planning · Game guides",
       "hero_title": "Your crafting assistant. Discover what to craft next.",
       "hero_desc": "Enter the characters you own and get automatic craft recommendations based on your target rarity and skill types. Compare progress and missing materials to choose your next character.",
       "data_version": "Character data 2.330[R] · Updated Nov 5, 2026",
@@ -41,19 +41,19 @@
       "start_lookup_desc": "Search the lookup by name or material",
       "start_recommend_title": "See what you can craft next",
       "start_recommend_desc": "Enter owned characters for automatic craft recommendations",
-      "start_comp_title": "Plan a full team",
-      "start_comp_desc": "Pick target characters and review materials",
+      "start_clear_histories_title": "See which teams other players cleared with",
+      "start_clear_histories_desc": "Browse clear records by difficulty",
       "features_label": "EXPLORE THE TOOLS",
       "features_title": "Find the tool you need",
-      "features_desc": "From a single character to a full team, choose where to start.",
+      "features_desc": "Look up crafting recipes, browse clear teams, or find gameplay tips.",
       "lookup_desc": "Search characters by rarity or keyword. Check recipes, key codes, and notes, or open a character's craft tree.",
       "lookup_action": "Look up characters",
       "recommend_desc": "Get automatic craft recommendations based on your owned characters. Filter by rarity or skill type, review progress and missing materials, and pin your targets.",
       "recommend_action": "Open crafting assistant",
-      "comp_desc": "Filter and select target characters, build different teams, and review the basic materials needed for each lineup.",
-      "comp_action": "Build a team",
-      "comp_tree_desc": "Review saved teams, explore each character's craft tree, analyze your lineup, or load characters using a team code.",
-      "comp_tree_action": "View my teams",
+      "clear_histories_desc": "Browse clear teams by difficulty and see each run's elder, navigation node, and remaining unit count.",
+      "clear_histories_action": "View clear records",
+      "tips_desc": "See round progression advice, recommended characters for the midgame story, side quests, ways to earn trait points, and cumulative clear rewards.",
+      "tips_action": "Read the gameplay guide",
       "tree_desc": "Expand a character's required materials or look upward to see what it can become. Follow each step of the crafting path.",
       "tree_action": "Explore craft trees",
       "patch_notes_desc": "Browse game patch notes and keep track of character adjustments and version changes while planning your team.",
@@ -853,8 +853,8 @@
     "thirdPartyTutorial_manualSteps": "Manual steps to enable permission",
     "seo": {
       "home": {
-        "title": "ORD Tools | Craft Recommendations, Team Builder & Craft Trees",
-        "description": "Plan your next craft, build teams, analyze team requirements and explore craft paths with One Piece Random Defense tools."
+        "title": "ORD Tools | Craft Recommendations, Clear Examples & Guides",
+        "description": "Explore craft paths and get recommendations for One Piece Random Defense. Browse clear teams by difficulty and find round advice, side quests, and clear rewards."
       },
       "lookup": {
         "title": "ORD Lookup Tool | Search & Filter Characters",

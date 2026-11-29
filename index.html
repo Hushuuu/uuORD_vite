@@ -4,14 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="seo.home.title">ORD 航海王隨機防禦工具｜合成推薦、隊伍規劃與合成樹</title>
-  <meta name="description" data-i18n-content="seo.home.description" content="ORD 海賊王（航海王）隨機防禦工具站。用合成推薦助手決定下一步、規劃自訂隊伍、分析隊伍需求，並透過合成樹查看合成路徑。">
+  <title data-i18n="seo.home.title">ORD 航海王隨機防禦工具｜合成推薦、通關參考與攻略</title>
+  <meta name="description" data-i18n-content="seo.home.description" content="ORD 海賊王（航海王）隨機防禦工具站。查詢角色合成路徑、取得合成推薦，並依難度瀏覽通關陣容，查找回合建議、支線任務與通關獎勵。">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://uuord.nijidakku.cc/">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:type" content="website">
-  <meta property="og:title" data-i18n-content="seo.home.title" content="ORD 航海王隨機防禦工具｜合成推薦、隊伍規劃與合成樹">
-  <meta property="og:description" data-i18n-content="seo.home.description" content="ORD 海賊王（航海王）隨機防禦工具站。用合成推薦助手決定下一步、規劃自訂隊伍、分析隊伍需求，並透過合成樹查看合成路徑。">
+  <meta property="og:title" data-i18n-content="seo.home.title" content="ORD 航海王隨機防禦工具｜合成推薦、通關參考與攻略">
+  <meta property="og:description" data-i18n-content="seo.home.description" content="ORD 海賊王（航海王）隨機防禦工具站。查詢角色合成路徑、取得合成推薦，並依難度瀏覽通關陣容，查找回合建議、支線任務與通關獎勵。">
   <meta property="og:url" content="https://uuord.nijidakku.cc/">
   <meta name="twitter:card" content="summary">
   <link rel="manifest" href="/manifest.json">
@@ -33,7 +33,7 @@
     <header class="topbar">
       <div class="brand">
         <div class="brand-title" data-i18n="brand.title">ORD 航海王隨機防禦合成表</div>
-        <div class="brand-subtitle" data-i18n="home.brand_subtitle">角色資料・合成規劃・隊伍工具</div>
+        <div class="brand-subtitle" data-i18n="home.brand_subtitle">角色資料・合成規劃・通關攻略</div>
       </div>
       <my-navbar></my-navbar>
     </header>
@@ -47,9 +47,8 @@
         <symbol id="home-spark" viewBox="0 0 24 24">
           <path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z" />
         </symbol>
-        <symbol id="home-team" viewBox="0 0 24 24">
-          <circle cx="9" cy="7" r="3" />
-          <path d="M3 21v-3a6 6 0 0 1 12 0v3M17 4a3 3 0 0 1 0 6m2 11v-3a6 6 0 0 0-2-4.5" />
+        <symbol id="home-book" viewBox="0 0 24 24">
+          <path d="M12 7a4 4 0 0 0-4-4H3v16h5a4 4 0 0 1 4 2 4 4 0 0 1 4-2h5V3h-5a4 4 0 0 0-4 4Zm0 0v14" />
         </symbol>
         <symbol id="home-list" viewBox="0 0 24 24">
           <rect x="4" y="3" width="16" height="18" rx="2" />
@@ -94,9 +93,9 @@
                 data-i18n="home.start_recommend_title">想知道手上的角色能做什麼</strong><small
                 data-i18n="home.start_recommend_desc">輸入擁有角色，取得自動合成推薦</small></span><span class="home-arrow"
               aria-hidden="true">→</span></a>
-          <a href="comp.html" class="home-start-link"><span class="home-step">03</span><span><strong
-                data-i18n="home.start_comp_title">想規劃一整隊角色</strong><small
-                data-i18n="home.start_comp_desc">選取目標角色，彙整所需材料</small></span><span class="home-arrow"
+          <a href="clear-histories.html" class="home-start-link"><span class="home-step">03</span><span><strong
+                data-i18n="home.start_clear_histories_title">想參考其他玩家的通關陣容</strong><small
+                data-i18n="home.start_clear_histories_desc">依難度瀏覽通關紀錄</small></span><span class="home-arrow"
               aria-hidden="true">→</span></a>
         </aside>
       </section>
@@ -106,7 +105,7 @@
           <div><span class="home-eyebrow" data-i18n="home.features_label">功能導覽</span>
             <h2 id="homeFeaturesTitle" data-i18n="home.features_title">找到你需要的工具</h2>
           </div>
-          <p data-i18n="home.features_desc">從單一角色到完整隊伍，依照需求選擇入口。</p>
+          <p data-i18n="home.features_desc">查詢角色合成、參考通關陣容，或查找遊戲攻略。</p>
         </div>
         <div class="home-feature-grid">
           <a class="home-feature-card" href="lookup.html">
@@ -127,22 +126,22 @@
             <span class="home-card-action"><span data-i18n="home.recommend_action">開啟合成推薦助手</span><span
                 aria-hidden="true">→</span></span>
           </a>
-          <a class="home-feature-card home-feature-blue" href="comp.html">
-            <span class="home-feature-icon"><svg aria-hidden="true">
-                <use href="#home-team" />
-              </svg></span>
-            <h3 data-i18n="nav.comp">隊伍組成</h3>
-            <p data-i18n="home.comp_desc">篩選並挑選目標角色，建立不同隊伍，彙整整隊需要的基礎材料，提前規劃陣容。</p>
-            <span class="home-card-action"><span data-i18n="home.comp_action">開始組隊</span><span
-                aria-hidden="true">→</span></span>
-          </a>
-          <a class="home-feature-card home-feature-blue" href="comp_tree.html">
+          <a class="home-feature-card home-feature-blue" href="clear-histories.html">
             <span class="home-feature-icon"><svg aria-hidden="true">
                 <use href="#home-list" />
               </svg></span>
-            <h3 data-i18n="nav.comp_tree">我的隊伍</h3>
-            <p data-i18n="home.comp_tree_desc">查看已建立的隊伍與角色合成樹，分析隊伍組成，或透過隊伍代碼載入角色。</p>
-            <span class="home-card-action"><span data-i18n="home.comp_tree_action">查看我的隊伍</span><span
+            <h3 data-i18n="nav.clear_histories">通關參考</h3>
+            <p data-i18n="home.clear_histories_desc">依難度瀏覽通關陣容，查看每筆紀錄的五老星、航法節點與剩餘單位數。</p>
+            <span class="home-card-action"><span data-i18n="home.clear_histories_action">查看通關紀錄</span><span
+                aria-hidden="true">→</span></span>
+          </a>
+          <a class="home-feature-card home-feature-blue" href="tips.html">
+            <span class="home-feature-icon"><svg aria-hidden="true">
+                <use href="#home-book" />
+              </svg></span>
+            <h3 data-i18n="nav.tips">資訊與技巧</h3>
+            <p data-i18n="home.tips_desc">掌握各回合的推進節奏，查找中期故事推薦角色、支線任務、特性點數取得方式與累積通關獎勵。</p>
+            <span class="home-card-action"><span data-i18n="home.tips_action">閱讀攻略指南</span><span
                 aria-hidden="true">→</span></span>
           </a>
           <a class="home-feature-card home-feature-teal" href="tree.html">
