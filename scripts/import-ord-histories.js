@@ -9,6 +9,7 @@ node scripts/import-ord-histories.js --ranking 20-30
 const defaultUser = '해루기';
 const rankingApi = 'https://tmo.gg/_api/ranks/ordr2';
 const rankingCategories = ['god', 'nightmare'];
+const importedDifficulties = new Set(['신', '악몽']);
 const usage = `用法：node scripts/import-ord-histories.js [選項]
   --user <使用者名稱>
   --from-file <JSON 路徑>
@@ -16,6 +17,7 @@ const usage = `用法：node scripts/import-ord-histories.js [選項]
   --ranking [god|nightmare|both] <N|N-M> [--season <current|YYYY-MM|all>]
   --help
 
+只保留 GOD 和 Nightmare 通關紀錄。
 預設讀取本月神和惡夢兩個榜單。N 表示前 N 名，N-M 表示第 N 名至第 M 名（含兩端）。
 用 --season YYYY-MM 指定月份，或用 --season all 查總榜。`;
 const dataDirectory = fileURLToPath(new URL('../src/data/', import.meta.url));
@@ -46,6 +48,7 @@ function normalizeHistory(history) {
 
   const stats = history.statisticDatas ?? {};
   const difficulty = history.difficulty || stats.difficulty;
+  if (difficulty && !importedDifficulties.has(difficulty)) return null;
   if (!history.id || !difficulty || !Number.isFinite(Date.parse(history.createdAt))) {
     throw new Error('TMO 通關紀錄缺少有效的 ID、難度或時間。');
   }
@@ -215,7 +218,9 @@ async function saveHistories(histories, pruneBefore = null) {
     ]));
     const previousCount = byId.size;
     for (const [id, history] of byId) {
-      if (Date.parse(history.createdAt) < cutoff) byId.delete(id);
+      if (!importedDifficulties.has(history.difficulty) || Date.parse(history.createdAt) < cutoff) {
+        byId.delete(id);
+      }
     }
     const savedCount = byId.size;
     for (const history of histories) {

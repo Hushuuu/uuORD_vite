@@ -171,17 +171,20 @@ function renderDifficultyPanel(panel, runs, characters, dateFormatter) {
   });
 }
 
-function renderFilterSelect(histories, field, getOptionLabel) {
+function renderFilterOptions(histories, field, getOptionLabel) {
   const values = new Set(histories.map((history) => history[field]).filter(Boolean));
   const options = [...values].map((value) => (
     `<option value="${escapeHtml(value)}">${escapeHtml(getOptionLabel(value))}</option>`
   ));
+  return `<option value="">${escapeHtml(translate('filters.all'))}</option>${options.join('')}`;
+}
+
+function renderFilterSelect(histories, field, getOptionLabel) {
   return `
     <label class="clear-filter-field">
       <span>${escapeHtml(translate(field))}</span>
       <select name="${field}">
-        <option value="">${escapeHtml(translate('filters.all'))}</option>
-        ${options.join('')}
+        ${renderFilterOptions(histories, field, getOptionLabel)}
       </select>
     </label>
   `;
@@ -245,6 +248,7 @@ function renderGroups(container, histories, characters) {
     return [history, ids];
   }));
   const selectedCharacters = new Set();
+  const getNodeLabel = (value) => getNavigationLabel(nodes, value);
 
   const tablist = document.createElement('div');
   tablist.className = 'clear-difficulty-tabs';
@@ -258,6 +262,7 @@ function renderGroups(container, histories, characters) {
     <div class="clear-filter-controls">
       ${renderFilterSelect(histories, 'elder', (value) => getHistoryLabel('elders', value))}
       ${renderFilterSelect(histories, 'navigation', (value) => getNavigationLabel(routes, value))}
+      ${renderFilterSelect(histories, 'node', getNodeLabel)}
       <button type="button" class="clear-reset-filters">${escapeHtml(translate('filters.reset'))}</button>
     </div>
     <details class="clear-character-stats" open>
@@ -270,6 +275,7 @@ function renderGroups(container, histories, characters) {
   container.append(filters);
   const elderFilter = filters.querySelector('[name="elder"]');
   const navigationFilter = filters.querySelector('[name="navigation"]');
+  const nodeFilter = filters.querySelector('[name="node"]');
   const reset = filters.querySelector('.clear-reset-filters');
   const stats = filters.querySelector('.clear-stat-groups');
   const resultCount = filters.querySelector('.clear-result-count');
@@ -315,17 +321,36 @@ function renderGroups(container, histories, characters) {
     metadataMatches = tabs[activeIndex].runs.filter((history) => (
       (!elderFilter.value || history.elder === elderFilter.value)
       && (!navigationFilter.value || history.navigation === navigationFilter.value)
+      && (!nodeFilter.value || history.node === nodeFilter.value)
     ));
     renderCharacterStats(stats, metadataMatches, runCharacters, characters, selectedCharacters, locale);
     updateResults();
   }
 
+  function updateNodeOptions() {
+    const selectedNode = nodeFilter.value;
+    const navigation = navigationFilter.value;
+    const nodeHistories = navigation
+      ? histories.filter((history) => history.navigation === navigation)
+      : histories;
+    nodeFilter.innerHTML = renderFilterOptions(nodeHistories, 'node', getNodeLabel);
+    if ([...nodeFilter.options].some((option) => option.value === selectedNode)) {
+      nodeFilter.value = selectedNode;
+    }
+  }
+
   elderFilter.addEventListener('change', updateMetadataMatches);
-  navigationFilter.addEventListener('change', updateMetadataMatches);
+  nodeFilter.addEventListener('change', updateMetadataMatches);
+  navigationFilter.addEventListener('change', () => {
+    updateNodeOptions();
+    updateMetadataMatches();
+  });
   reset.addEventListener('click', () => {
     elderFilter.value = '';
     navigationFilter.value = '';
+    nodeFilter.value = '';
     selectedCharacters.clear();
+    updateNodeOptions();
     updateMetadataMatches();
   });
   stats.addEventListener('click', (event) => {
