@@ -185,11 +185,48 @@ button.recommend-filter-toggle {
   color: var(--muted-color);
 }
 
+.recommend-owned-dialog-content {
+  display: grid;
+  gap: 12px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
 .recommend-owned-upward-list {
   display: grid;
   gap: 4px;
-  overflow: auto;
-  overscroll-behavior: contain;
+}
+
+.recommend-owned-upward-list:empty {
+  display: none;
+}
+
+#recommendOwnedHistoryTitle {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.recommend-owned-history-content {
+  display: grid;
+  gap: 8px;
+  padding: 0 10px 10px;
+}
+
+.recommend-owned-history-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+.recommend-owned-history-toolbar button {
+  min-height: 34px;
+  padding: 4px 10px;
+}
+
+.recommend-owned-history-toolbar button[aria-disabled="true"] {
+  cursor: wait;
+  opacity: 0.55;
 }
 
 .recommend-owned-upward-list details {

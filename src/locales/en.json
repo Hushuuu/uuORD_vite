@@ -677,11 +677,17 @@
       "remove_pinned_character": "Unpin {name}",
       "owned_upward": {
         "title": "View owned characters",
-        "hint": "Expand an owned character of Rare rarity or higher to view and pin its upgrades.",
+        "hint": "Expand an owned character to view its upgrades or clear histories.",
         "progress": "Crafting progress",
         "empty": "No owned characters at Rare or above.",
         "cancel": "Cancel",
         "apply": "Apply and pin"
+      },
+      "owned_history": {
+        "title": "Clear histories",
+        "refresh": "Draw again",
+        "showing": "Showing {count} of {total} matching clears.",
+        "empty": "No clear histories include this character yet."
       }
     },
     "tmo": {

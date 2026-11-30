@@ -76,6 +76,7 @@
     }
   </style>
   <link rel="stylesheet" href="/src/css/recommend.css">
+  <link rel="stylesheet" href="/src/css/clear-histories.css">
 </head>
 
 <body data-page="recommend">
@@ -269,9 +270,15 @@
     <form method="dialog">
       <header>
         <h2 id="recommendOwnedUpwardTitle" class="dialog-title" data-i18n="recommend.owned_upward.title">查看擁有角色</h2>
-        <p id="recommendOwnedUpwardHint" data-i18n="recommend.owned_upward.hint">已擁有之稀有以上角色，點開可查看上層角色與釘選</p>
+        <p id="recommendOwnedUpwardHint" data-i18n="recommend.owned_upward.hint">展開角色可查看上層合成或通關紀錄。</p>
       </header>
-      <div id="recommendOwnedUpwardList" class="recommend-owned-upward-list"></div>
+      <div class="recommend-owned-dialog-content">
+        <div id="recommendOwnedUpwardList" class="recommend-owned-upward-list"></div>
+        <section id="recommendOwnedHistorySection" aria-labelledby="recommendOwnedHistoryTitle" hidden>
+          <h3 id="recommendOwnedHistoryTitle" data-i18n="recommend.owned_history.title">通關紀錄</h3>
+          <div class="recommend-owned-upward-list" data-owned-history-list></div>
+        </section>
+      </div>
       <footer class="recommend-owned-upward-actions">
         <button type="submit" value="cancel" class="secondary" autofocus
           data-i18n="recommend.owned_upward.cancel">取消</button>

@@ -2,6 +2,7 @@ import appShared from './../shared/app-shared.js';
 import { ORDI18n } from './../i18n.js';
 import { createSkillDialog } from '../shared/skill-description.js';
 import { createSkillTypeFilter } from '../shared/skill-type-filter.js';
+import { trackedHistoryLevels } from '../shared/clear-history.js';
 import {
   formatSkillLabelsWithValues as formatSkillLabelsWithValuesUtil,
   buildTargetLevelOptions as buildTargetLevelOptionsUtil,
@@ -29,6 +30,7 @@ import {
   removePinnedCharacter,
 } from './recommend-storage.js';
 import { createTmoPoller } from './recommend-tmo.js';
+import { initOwnedHistorySection } from './recommend-owned-histories.js';
 import { encodeTeamCharacterIds } from './../shared/team-codec.js';
 
 const {
@@ -828,17 +830,23 @@ function initRecommendPage(records) {
     const ownedUpwardDialog = document.getElementById('recommendOwnedUpwardDialog');
     const ownedUpwardList = document.getElementById('recommendOwnedUpwardList');
     const applyOwnedUpwardButton = document.getElementById('recommendApplyOwnedUpwardBtn');
+    const renderOwnedHistorySection = initOwnedHistorySection(
+      document.getElementById('recommendOwnedHistorySection'),
+      indices.byCharacterId,
+      openSkills,
+    );
 
     document.getElementById('recommendOwnedUpwardBtn').addEventListener('click', () => {
-      ownedUpwardList.innerHTML = renderOwnedUpwardList(
-        indices.records,
-        createCurrentInventory(),
-        indices,
-        getLevelLabel,
-        getDisplayName,
-        escapeHtml,
-        t
-      );
+      const inventory = createCurrentInventory();
+      const ownedRecords = indices.records.filter((record) => (
+        record.level >= 4 && inventory.get(record.character_id) > 0
+      ));
+      const historyRecords = ownedRecords.filter((record) => trackedHistoryLevels.includes(record.level));
+      const upwardRecords = ownedRecords.filter((record) => !trackedHistoryLevels.includes(record.level));
+      ownedUpwardList.innerHTML = ownedRecords.length === 0
+        ? `<p class="empty-state">${escapeHtml(t('recommend.owned_upward.empty'))}</p>`
+        : renderOwnedUpwardList(upwardRecords, indices, getLevelLabel, getDisplayName, escapeHtml, t);
+      renderOwnedHistorySection(historyRecords);
       applyOwnedUpwardButton.disabled = true;
       ownedUpwardDialog.showModal();
     });

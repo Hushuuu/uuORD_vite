@@ -62,12 +62,7 @@ function renderPinnedCharacters(characterIds, byCharacterId, getDisplayName, esc
     : `<p>${escapeHtml(translate('recommend.no_pinned_characters'))}</p>`;
 }
 
-function renderOwnedUpwardList(records, inventory, indices, getLevelLabel, getDisplayName, escapeHtml, translate) {
-  const ownedRecords = records.filter((record) => record.level >= 4 && inventory.get(record.character_id) > 0);
-  if (ownedRecords.length === 0) {
-    return `<p class="empty-state">${escapeHtml(translate('recommend.owned_upward.empty'))}</p>`;
-  }
-
+function renderOwnedUpwardList(ownedRecords, indices, getLevelLabel, getDisplayName, escapeHtml, translate) {
   const progressLabel = escapeHtml(translate('recommend.owned_upward.progress'));
   return ownedRecords.map((record) => {
     const parents = getParentRecords(record, indices);
