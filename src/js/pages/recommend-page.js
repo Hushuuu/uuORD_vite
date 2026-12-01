@@ -591,13 +591,28 @@ function initRecommendPage(records) {
       collapseFilterButton.title = t(labelKey);
     }
 
+    function resetTargetLevels() {
+      targetState.selectedTargetLevels.clear();
+      renderTargetLevelCheckboxes();
+    }
+
+    document.getElementById('recommendResetRarityBtn').addEventListener('click', () => {
+      resetTargetLevels();
+      scheduleRecommendationsRender();
+    });
+
+    document.getElementById('recommendResetSkillsBtn').addEventListener('click', () => {
+      skillTypeFilter.reset();
+      scheduleRecommendationsRender();
+    });
+
     resetButton.addEventListener('click', () => {
       dismissedCharacterIds = new Set();
       recommendationSearchQuery = '';
       if (recommendSearchInput) {
         recommendSearchInput.value = '';
       }
-      targetState.selectedTargetLevels = new Set();
+      resetTargetLevels();
       skillTypeFilter.reset();
       targetState.activeOwnedLevel = 1;
       ownedCountState[1].clear();
@@ -609,7 +624,6 @@ function initRecommendPage(records) {
           option.selected = false;
         });
       }
-      renderTargetLevelCheckboxes();
       scheduleRecommendationsRender({ renderOwnedControls: true });
       setFiltersExpanded(true);
     });
@@ -849,7 +863,9 @@ function initRecommendPage(records) {
         })
         .filter(({ completionRatio }) => completionRatio >= 0.4)
         .sort((left, right) => (
-          right.completionRatio - left.completionRatio || compareRecords(left.record, right.record)
+          left.record.level - right.record.level
+          || right.completionRatio - left.completionRatio
+          || compareRecords(left.record, right.record)
         ));
 
       const skillLabels = [...targetState.checkedSkillTypes].map(getSkillTypeLabel);

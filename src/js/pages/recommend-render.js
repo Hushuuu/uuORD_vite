@@ -93,24 +93,33 @@ function renderFilterOverviewList(candidates, getLevelLabel, getDisplayName, get
   }
 
   const progressLabel = escapeHtml(translate('recommend.owned_upward.progress'));
-  const rows = candidates.map(({ record, completionRatio }) => {
+  const rowsByLevel = new Map();
+  candidates.forEach(({ record, completionRatio }) => {
+    const { level } = record;
+    const rows = rowsByLevel.get(level) || [];
     const percent = Math.min(100, Math.round(completionRatio * 100));
-    return `
+    rows.push(`
       <li>
         <label>
           <input type="checkbox" name="overviewTarget" value="${escapeHtml(record.character_id)}">
           <span>
             ${escapeHtml(getDisplayName(record))}
-            <span class="recommend-owned-upward-rarity">${escapeHtml(getLevelLabel(record.level))}</span>
+            <span class="recommend-owned-upward-rarity">${escapeHtml(getLevelLabel(level))}</span>
           </span>
         </label>
         ${renderRecommendationMeta(record, getSkillTypeLabel, escapeHtml)}
         ${renderSelectionProgress(progressLabel, percent)}
       </li>
-    `;
-  }).join('');
+    `);
+    rowsByLevel.set(level, rows);
+  });
 
-  return `<ul class="recommend-filter-overview-list">${rows}</ul>`;
+  return [...rowsByLevel].map(([level, rows]) => `
+    <details class="recommend-filter-overview-group" open>
+      <summary>${escapeHtml(getLevelLabel(level))}</summary>
+      <ul class="recommend-filter-overview-list">${rows.join('')}</ul>
+    </details>
+  `).join('');
 }
 
 function renderOwnedUpwardList(ownedRecords, indices, getLevelLabel, getDisplayName, escapeHtml, translate) {

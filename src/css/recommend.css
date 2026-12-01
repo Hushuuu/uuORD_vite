@@ -71,6 +71,12 @@ button.recommend-compact-button {
   font-size: 0.875rem;
 }
 
+.recommend-filter-field-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .recommend-filter-actions {
   gap: 6px;
 }
@@ -201,9 +207,30 @@ button.recommend-filter-toggle {
   font-size: 0.875rem;
 }
 
+.recommend-filter-overview-group {
+  min-width: 0;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.recommend-filter-overview-group > summary {
+  padding: 6px 8px;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.recommend-filter-overview-group > summary:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: -2px;
+}
+
 .recommend-filter-overview-list {
   margin: 0;
   padding: 0;
+  border-top: 1px solid var(--border-color);
   list-style: none;
 }
 

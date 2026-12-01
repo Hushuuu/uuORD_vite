@@ -651,6 +651,8 @@
       "action": {
         "refresh": "重新推薦",
         "reset": "重置",
+        "reset_rarity": "重置目標稀有度",
+        "reset_skill_type": "重置技能類型",
         "view_owned": "擁有角色",
         "pins": "釘選"
       },
@@ -677,7 +679,7 @@
       "remove_pinned_character": "取消釘選「{name}」",
       "filter_overview": {
         "title": "篩選總覽",
-        "hint": "列出各稀有度合成完成度達 40% 的角色。",
+        "hint": "列出完成度達40%",
         "skills": "目前篩選的技能：{skills}",
         "all_skills": "不限技能類型",
         "empty": "目前沒有符合條件且合成完成度達 40% 的角色。"

@@ -651,6 +651,8 @@
       "action": {
         "refresh": "Refresh",
         "reset": "Reset",
+        "reset_rarity": "Reset target rarity",
+        "reset_skill_type": "Reset skill types",
         "view_owned": "Owned Characters",
         "pins": "Pins"
       },
@@ -677,7 +679,7 @@
       "remove_pinned_character": "Unpin {name}",
       "filter_overview": {
         "title": "Filter Overview",
-        "hint": "Shows characters across all rarities with at least 40% crafting progress.",
+        "hint": "Shows characters with at least 40% progress",
         "skills": "Current skill filters: {skills}",
         "all_skills": "Any skill type",
         "empty": "No matching characters have reached 40% crafting progress."
