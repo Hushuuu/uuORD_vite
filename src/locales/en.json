@@ -675,6 +675,13 @@
       "no_high_level_characters": "No legend characters are currently owned.",
       "no_pinned_characters": "No characters are pinned.",
       "remove_pinned_character": "Unpin {name}",
+      "filter_overview": {
+        "title": "Filter Overview",
+        "hint": "Shows characters across all rarities with at least 40% crafting progress.",
+        "skills": "Current skill filters: {skills}",
+        "all_skills": "Any skill type",
+        "empty": "No matching characters have reached 40% crafting progress."
+      },
       "owned_upward": {
         "title": "View owned characters",
         "hint": "Expand an owned character to view its upgrades or clear histories.",

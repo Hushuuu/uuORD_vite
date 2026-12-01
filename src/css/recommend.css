@@ -102,7 +102,7 @@ button.recommend-filter-toggle {
 }
 
 .recommend-pins-popover,
-.recommend-owned-upward-dialog {
+.recommend-selection-dialog {
   box-sizing: border-box;
   padding: 16px;
   border: 1px solid var(--border-color);
@@ -163,33 +163,77 @@ button.recommend-filter-toggle {
   }
 }
 
-.recommend-owned-upward-dialog {
+.recommend-selection-dialog {
   width: min(42rem, calc(100% - 24px));
   max-height: 85dvh;
   overflow: hidden;
 }
 
-.recommend-owned-upward-dialog::backdrop {
+.recommend-selection-dialog::backdrop {
   background: rgb(0 0 0 / 0.65);
 }
 
-.recommend-owned-upward-dialog form {
+.recommend-selection-dialog form {
   display: flex;
   flex-direction: column;
   gap: 12px;
   max-height: calc(85dvh - 34px);
 }
 
-.recommend-owned-upward-dialog p {
+.recommend-selection-dialog p {
   margin: 0;
   color: var(--muted-color);
 }
 
-.recommend-owned-dialog-content {
+.recommend-selection-content {
   display: grid;
   gap: 12px;
   overflow: auto;
   overscroll-behavior: contain;
+}
+
+.recommend-selection-dialog .recommend-filter-overview-skills {
+  max-height: 20dvh;
+  margin-top: 6px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  color: var(--text-color);
+  font-size: 0.875rem;
+}
+
+.recommend-filter-overview-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recommend-filter-overview-list li + li {
+  border-top: 1px solid var(--border-color);
+}
+
+.recommend-filter-overview-list li {
+  padding: 8px;
+}
+
+.recommend-filter-overview-list label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.recommend-filter-overview-list input {
+  flex-shrink: 0;
+  margin: 0;
+  accent-color: var(--primary-color);
+}
+
+.recommend-filter-overview-list .recommend-card-meta {
+  margin: 0 0 4px;
+  margin-inline-start: 19px;
+  font-size: 0.8125rem;
 }
 
 .recommend-owned-upward-list {
@@ -304,20 +348,20 @@ button.recommend-filter-toggle {
   text-align: end;
 }
 
-.recommend-owned-upward-actions {
+.recommend-selection-actions {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 8px;
 }
 
-.recommend-owned-upward-actions button,
+.recommend-selection-actions button,
 .recommend-pins-popover button {
   min-height: 34px;
   padding: 4px 10px;
 }
 
-.recommend-owned-upward-actions button:disabled {
+.recommend-selection-actions button:disabled {
   opacity: 0.45;
   transform: none;
   cursor: default;

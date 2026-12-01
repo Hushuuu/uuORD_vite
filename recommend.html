@@ -185,6 +185,13 @@
             <div class="field-group" style="grid-column: span 4;">
               <span class="field-label" data-i18n="field.actions">操作</span>
               <div class="controls-actions recommend-filter-actions">
+                <button id="recommendFilterOverviewBtn" type="button" class="secondary recommend-compact-button"
+                  aria-haspopup="dialog" aria-controls="recommendFilterOverviewDialog">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 5h16l-6 7v5l-4 2v-7z" />
+                  </svg>
+                  <span data-i18n="recommend.filter_overview.title">篩選總覽</span>
+                </button>
                 <button id="recommendRefreshBtn" type="button" class="recommend-compact-button"
                   data-manual-only style="display: none;">
                   <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -265,21 +272,41 @@
     </section>
   </div>
   <my-footer></my-footer>
-  <dialog id="recommendOwnedUpwardDialog" class="recommend-owned-upward-dialog"
+  <dialog id="recommendFilterOverviewDialog" class="recommend-selection-dialog"
+    aria-labelledby="recommendFilterOverviewTitle"
+    aria-describedby="recommendFilterOverviewHint recommendFilterOverviewSkills">
+    <form method="dialog">
+      <header>
+        <h2 id="recommendFilterOverviewTitle" class="dialog-title" data-i18n="recommend.filter_overview.title">篩選總覽</h2>
+        <p id="recommendFilterOverviewHint" data-i18n="recommend.filter_overview.hint">
+          列出各稀有度合成完成度達 40% 的角色。
+        </p>
+        <p id="recommendFilterOverviewSkills" class="recommend-filter-overview-skills"></p>
+      </header>
+      <div id="recommendFilterOverviewResults" class="recommend-selection-content"></div>
+      <footer class="recommend-selection-actions">
+        <button type="submit" value="cancel" class="secondary" autofocus
+          data-i18n="recommend.owned_upward.cancel">取消</button>
+        <button id="recommendApplyFilterOverviewBtn" type="submit" value="apply" disabled
+          data-i18n="recommend.owned_upward.apply">套用並釘選</button>
+      </footer>
+    </form>
+  </dialog>
+  <dialog id="recommendOwnedUpwardDialog" class="recommend-selection-dialog"
     aria-labelledby="recommendOwnedUpwardTitle" aria-describedby="recommendOwnedUpwardHint">
     <form method="dialog">
       <header>
         <h2 id="recommendOwnedUpwardTitle" class="dialog-title" data-i18n="recommend.owned_upward.title">查看擁有角色</h2>
         <p id="recommendOwnedUpwardHint" data-i18n="recommend.owned_upward.hint">展開角色可查看上層合成或通關紀錄。</p>
       </header>
-      <div class="recommend-owned-dialog-content">
+      <div class="recommend-selection-content">
         <div id="recommendOwnedUpwardList" class="recommend-owned-upward-list"></div>
         <section id="recommendOwnedHistorySection" aria-labelledby="recommendOwnedHistoryTitle" hidden>
           <h3 id="recommendOwnedHistoryTitle" data-i18n="recommend.owned_history.title">通關紀錄</h3>
           <div class="recommend-owned-upward-list" data-owned-history-list></div>
         </section>
       </div>
-      <footer class="recommend-owned-upward-actions">
+      <footer class="recommend-selection-actions">
         <button type="submit" value="cancel" class="secondary" autofocus
           data-i18n="recommend.owned_upward.cancel">取消</button>
         <button id="recommendApplyOwnedUpwardBtn" type="submit" value="apply" disabled

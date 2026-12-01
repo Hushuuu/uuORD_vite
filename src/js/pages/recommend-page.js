@@ -4,7 +4,6 @@ import { createSkillDialog } from '../shared/skill-description.js';
 import { createSkillTypeFilter } from '../shared/skill-type-filter.js';
 import { trackedHistoryLevels } from '../shared/clear-history.js';
 import {
-  formatSkillLabelsWithValues as formatSkillLabelsWithValuesUtil,
   buildTargetLevelOptions as buildTargetLevelOptionsUtil,
   countMapTotal as countMapTotalUtil,
   normalizeOwnedValues as normalizeOwnedValuesUtil,
@@ -17,7 +16,9 @@ import {
 import {
   renderMaterialPreview as renderMaterialPreviewUtil,
   renderRecommendationActions,
+  renderRecommendationMeta,
   renderPinnedCharacters,
+  renderFilterOverviewList,
   renderOwnedUpwardList,
   renderMaterialTree as renderMaterialTreeUtil,
   renderOwnedCountCard as renderOwnedCountCardUtil,
@@ -127,6 +128,11 @@ function initRecommendPage(records) {
         record.key_code,
       ].join(' '));
       return searchableText.includes(recommendationSearchQuery);
+    }
+
+    function matchesTargetSkillTypes(record) {
+      const skillTypes = targetState.checkedSkillTypes;
+      return skillTypes.size === 0 || record.skill_types?.some((skillType) => skillTypes.has(skillType));
     }
 
     const ownedSelector = hasTomSelect
@@ -298,7 +304,7 @@ function initRecommendPage(records) {
             .filter((record) => record.level === targetLevel 
             && (pinnedCharacterIds.has(record.character_id) || !defaultDismissedIds.includes(record.character_id))
             && matchesRecommendationSearch(record)
-            && (selectedTargetSkillTypes.length === 0 || record.skill_types?.some((skillType) => selectedTargetSkillTypes.includes(skillType))))
+            && matchesTargetSkillTypes(record))
             .map((record) => {
               // 整併計算缺口與完成度分數
               const analyzeResult = analyzeRecipe(record.character_id, new Map(inventory), indices);
@@ -392,12 +398,6 @@ function initRecommendPage(records) {
                 ${group.candidates
                   .map(({ record, requiredCounts, requiredText, excessCounts, excessText, completionRatio, isPinned }) => {
                     const completion = Number(completionRatio) || 0;
-                    const skillLabels = formatSkillLabelsWithValuesUtil(
-                      record.skill_types,
-                      record.skill_values,
-                      getSkillTypeLabel
-                    );
-                    const remark = String(record.remark ?? '').trim();
                     return `
                       <article class="recommend-card ${isPinned ? 'card-pinned' : ''}">
                         <div class="card-top-progress-container" aria-hidden="true">
@@ -410,12 +410,7 @@ function initRecommendPage(records) {
                           </div>
                           ${renderRecommendationActions(record, indices, getDisplayName, escapeHtml, t, isPinned, DEFAULT_SHOW_AMOUNT !== 100)}
                         </div>
-                        ${skillLabels.length || remark ? `
-                          <div class="recommend-card-meta">
-                            ${skillLabels.length ? `<span class="badge-skill-type">${skillLabels.map(escapeHtml).join(' / ')}</span>` : ''}
-                            ${remark ? `<span>${escapeHtml(remark)}</span>` : ''}
-                          </div>
-                        ` : ''}
+                        ${renderRecommendationMeta(record, getSkillTypeLabel, escapeHtml)}
                         <details class="branch-details recommend-material-details" data-tree-key="${record.character_id}" data-character-id="${escapeHtml(record.character_id)}">
                           <summary class="branch-summary recommend-material-summary">
                             <div class="recommend-material-summary-head">
@@ -827,6 +822,74 @@ function initRecommendPage(records) {
       });
     });
 
+    function pinAndShowRecommendations(selectedRecords) {
+      addPinnedCharacters(selectedRecords.map((record) => record.character_id));
+      selectedRecords.forEach((record) => {
+        targetState.selectedTargetLevels.add(record.level);
+        dismissedCharacterIds.delete(record.character_id);
+      });
+      activeResultLevel = selectedRecords[0].level;
+      renderTargetLevelCheckboxes();
+      scheduleRecommendationsRender();
+    }
+
+    const filterOverviewDialog = document.getElementById('recommendFilterOverviewDialog');
+    const filterOverviewSkills = document.getElementById('recommendFilterOverviewSkills');
+    const filterOverviewResults = document.getElementById('recommendFilterOverviewResults');
+    const applyFilterOverviewButton = document.getElementById('recommendApplyFilterOverviewBtn');
+
+    document.getElementById('recommendFilterOverviewBtn').addEventListener('click', () => {
+      const inventory = createCurrentInventory();
+      const availableTargetLevels = new Set(targetOptions.map((option) => option.value));
+      const candidates = records
+        .filter((record) => availableTargetLevels.has(record.level) && matchesTargetSkillTypes(record))
+        .map((record) => {
+          const { status } = analyzeRecipe(record.character_id, inventory);
+          return { record, completionRatio: getCompletionRatio(status) };
+        })
+        .filter(({ completionRatio }) => completionRatio >= 0.4)
+        .sort((left, right) => (
+          right.completionRatio - left.completionRatio || compareRecords(left.record, right.record)
+        ));
+
+      const skillLabels = [...targetState.checkedSkillTypes].map(getSkillTypeLabel);
+      filterOverviewSkills.textContent = t('recommend.filter_overview.skills', {
+        skills: skillLabels.length ? skillLabels.join(' / ') : t('recommend.filter_overview.all_skills'),
+      });
+      filterOverviewSkills.scrollTop = 0;
+      filterOverviewResults.innerHTML = renderFilterOverviewList(
+        candidates,
+        getLevelLabel,
+        getDisplayName,
+        getSkillTypeLabel,
+        escapeHtml,
+        t
+      );
+      filterOverviewResults.scrollTop = 0;
+      applyFilterOverviewButton.disabled = true;
+      filterOverviewDialog.showModal();
+    });
+
+    filterOverviewResults.addEventListener('change', () => {
+      applyFilterOverviewButton.disabled = !filterOverviewResults.querySelector('input:checked');
+    });
+
+    filterOverviewDialog.querySelector('form').addEventListener('submit', (event) => {
+      if (event.submitter !== applyFilterOverviewButton) {
+        return;
+      }
+
+      const selectedIds = new FormData(event.currentTarget).getAll('overviewTarget');
+      const selectedRecords = selectedIds.map((id) => indices.byCharacterId.get(id));
+      if (selectedRecords.length === 0) {
+        event.preventDefault();
+        return;
+      }
+
+      targetState.selectedTargetLevels.clear();
+      pinAndShowRecommendations(selectedRecords);
+    });
+
     const ownedUpwardDialog = document.getElementById('recommendOwnedUpwardDialog');
     const ownedUpwardList = document.getElementById('recommendOwnedUpwardList');
     const applyOwnedUpwardButton = document.getElementById('recommendApplyOwnedUpwardBtn');
@@ -889,14 +952,7 @@ function initRecommendPage(records) {
         return;
       }
 
-      addPinnedCharacters(selectedIds);
-      selectedRecords.forEach((record) => {
-        targetState.selectedTargetLevels.add(record.level);
-        dismissedCharacterIds.delete(record.character_id);
-      });
-      activeResultLevel = selectedRecords[0].level;
-      renderTargetLevelCheckboxes();
-      scheduleRecommendationsRender();
+      pinAndShowRecommendations(selectedRecords);
     });
 
     function getOwnedHighLevelRecords() {
