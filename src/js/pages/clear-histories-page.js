@@ -6,7 +6,8 @@ import {
   createHistoryDateFormatter,
   getHistoryLabel,
   getNavigationLabel,
-  loadClearHistories,
+  loadClearHistoryDetails,
+  loadClearHistoryIndex,
   nodes,
   renderHistory,
   routes,
@@ -25,28 +26,49 @@ function renderDifficultyPanel(panel, runs, characters, dateFormatter) {
 
   panel.innerHTML = `
     <div class="clear-history-list"></div>
+    <p class="clear-muted" role="status" hidden></p>
     <button type="button" class="clear-load-more">${escapeHtml(translate('more'))}</button>
   `;
   const list = panel.querySelector('.clear-history-list');
+  const status = panel.querySelector('[role="status"]');
   const button = panel.querySelector('.clear-load-more');
   let nextIndex = 0;
 
-  function appendRuns() {
-    const batch = runs.slice(nextIndex, nextIndex + pageSize);
-    const markup = batch.map((history, index) => (
-      renderHistory(history, characters, dateFormatter, `${panel.id}-run-${nextIndex + index}`)
-    ));
-    list.insertAdjacentHTML('beforeend', markup.join(''));
-    nextIndex += batch.length;
-    button.hidden = nextIndex >= runs.length;
+  async function appendRuns(focusNewHistory = false) {
+    if (button.getAttribute('aria-disabled') === 'true') return;
+
+    button.setAttribute('aria-disabled', 'true');
+    status.textContent = translate('loading');
+    status.hidden = false;
+
+    try {
+      const batch = await loadClearHistoryDetails(runs.slice(nextIndex, nextIndex + pageSize));
+      if (list.parentElement !== panel) return;
+
+      const previousRun = list.lastElementChild;
+      const markup = batch.map((history, index) => (
+        renderHistory(history, characters, dateFormatter, `${panel.id}-run-${nextIndex + index}`)
+      ));
+      list.insertAdjacentHTML('beforeend', markup.join(''));
+      nextIndex += batch.length;
+      status.hidden = true;
+      button.textContent = translate('more');
+      button.hidden = nextIndex >= runs.length;
+      if (focusNewHistory && !panel.hidden) {
+        const firstAdded = previousRun ? previousRun.nextElementSibling : list.firstElementChild;
+        firstAdded?.querySelector('.clear-history-heading').focus();
+      }
+    } catch (error) {
+      status.textContent = translate('batch_load_error');
+      button.textContent = translate('retry');
+      console.error('Failed to load clear history details:', error);
+    } finally {
+      button.removeAttribute('aria-disabled');
+    }
   }
 
+  button.addEventListener('click', () => appendRuns(true));
   appendRuns();
-  button.addEventListener('click', () => {
-    const previousRun = list.lastElementChild;
-    appendRuns();
-    previousRun.nextElementSibling?.querySelector('.clear-history-heading').focus();
-  });
 }
 
 function renderFilterOptions(histories, field, getOptionLabel) {
@@ -107,7 +129,6 @@ function renderGroups(container, histories, characters) {
   const locale = ORDI18n.getLang() === 'zh' ? 'zh-TW' : 'en';
   const dateFormatter = createHistoryDateFormatter(locale);
   const groups = new Map();
-  histories.sort((left, right) => Date.parse(right.createdAt) - Date.parse(left.createdAt));
   for (const history of histories) {
     if (!groups.has(history.difficulty)) groups.set(history.difficulty, []);
     groups.get(history.difficulty).push(history);
@@ -115,7 +136,7 @@ function renderGroups(container, histories, characters) {
 
   const runCharacters = new Map(histories.map((history) => {
     const ids = new Set();
-    for (const { code } of history.units) {
+    for (const code of history.unitCodes) {
       const id = TMO_TRANSFER_DATA.get(code);
       if (trackedHistoryLevels.includes(characters.get(id)?.level)) ids.add(id);
     }
@@ -281,7 +302,7 @@ export default async function initClearHistoriesPage(records) {
   bindClearHistoryActions(container, characters, openSkills);
 
   try {
-    const histories = await loadClearHistories();
+    const histories = await loadClearHistoryIndex();
 
     if (histories.length) {
       renderGroups(container, histories, characters);

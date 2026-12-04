@@ -3,7 +3,8 @@ import appShared from '../shared/app-shared.js';
 import {
   bindClearHistoryActions,
   createHistoryDateFormatter,
-  loadClearHistories,
+  loadClearHistoryDetails,
+  loadClearHistoryIndex,
   renderHistory,
   trackedHistoryLevels,
   translate as translateClearHistory,
@@ -19,7 +20,7 @@ function translate(field, values) {
 function indexHistories(histories, characters) {
   const byCharacter = new Map();
   for (const history of histories) {
-    const ids = new Set(history.units.map(({ code }) => TMO_TRANSFER_DATA.get(code)));
+    const ids = new Set(history.unitCodes.map((code) => TMO_TRANSFER_DATA.get(code)));
     for (const id of ids) {
       if (!trackedHistoryLevels.includes(characters.get(id)?.level)) continue;
       if (!byCharacter.has(id)) byCharacter.set(id, []);
@@ -52,7 +53,7 @@ export function initOwnedHistorySection(section, characters, openSkills) {
   let historyIndexPromise;
 
   function getHistoryIndex() {
-    historyIndexPromise ??= loadClearHistories()
+    historyIndexPromise ??= loadClearHistoryIndex()
       .then((histories) => indexHistories(histories, characters))
       .catch((error) => {
         historyIndexPromise = undefined;
@@ -77,7 +78,10 @@ export function initOwnedHistorySection(section, characters, openSkills) {
 
       const histories = index.get(characterId) ?? [];
       const sample = sampleHistories(histories, previousSamples.get(group));
-      results.innerHTML = sample.map((history, sampleIndex) => renderHistory(
+      const details = await loadClearHistoryDetails(sample);
+      if (!group.isConnected) return;
+
+      results.innerHTML = details.map((history, sampleIndex) => renderHistory(
         history,
         characters,
         dateFormatter,

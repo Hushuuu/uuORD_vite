@@ -41,12 +41,12 @@ async function main() {
   const assetsDir = join(DIST_DIR, 'assets');
   const assetFiles = await collectFiles(assetsDir, 'assets');
 
-  // 排除 source map 與 Vite manifest，這些不需要被 PWA 快取
+  // 通關紀錄由 Service Worker 在首次讀取後快取。
   const cacheableAssets = assetFiles.filter((path) => {
-    return !path.endsWith('.map') && 
-    !path.includes('/manifest-') &&
-    !path.includes('sw.js')
-    ;
+    return !path.startsWith('/assets/ord-clear-histories-')
+      && !path.endsWith('.map')
+      && !path.includes('/manifest-')
+      && !path.includes('sw.js');
   });
 
   let swContent = await readFile(SW_FILE, 'utf-8');

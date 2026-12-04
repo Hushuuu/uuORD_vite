@@ -123,9 +123,9 @@ self.addEventListener('fetch', event => {
           return response;
         }
         const responseToCache = response.clone();
-        caches.open(CACHE_NAME).then(cache => {
-          cache.put(event.request, responseToCache);
-        });
+        event.waitUntil(caches.open(CACHE_NAME)
+          .then(cache => cache.put(event.request, responseToCache))
+          .catch(err => console.error('無法快取資源:', event.request.url, err)));
         return response;
       });
     })

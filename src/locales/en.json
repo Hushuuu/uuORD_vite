@@ -68,6 +68,8 @@
         "description": "Browse ORDR clear teams by difficulty and expand each run to see its elder, navigation node, and remaining unit count.",
         "loading": "Loading clear datas…",
         "load_error": "Could not load clear datas. Refresh the page to try again.",
+        "batch_load_error": "Could not load this batch of clear histories.",
+        "retry": "Try again",
         "empty": "No clears recorded yet.",
         "no_units": "No unit data",
         "more": "Show more",

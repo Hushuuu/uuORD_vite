@@ -1,7 +1,7 @@
 import { ORDI18n } from '../i18n.js';
 import appShared from './app-shared.js';
 import { SKILL_ICON } from './skill-description.js';
-import historiesUrl from '../../data/ord-clear-histories.json?url';
+import historyIndexUrl from 'virtual:clear-history-index';
 
 const { TMO_TRANSFER_DATA, escapeHtml, getDisplayName, getLevelLabel } = appShared;
 export const trackedHistoryLevels = [10, 11, 12, 9, 18];
@@ -32,17 +32,64 @@ const gamblingMetrics = {
   lumber: ['attempts', 'successes'],
   other_world: ['attempts', 'successes'],
 };
+const batchRequests = new Map();
+let indexRequest;
 
 export function translate(field, values) {
   return ORDI18n.t(`page.clear_histories.${field}`, values);
 }
 
-export async function loadClearHistories() {
-  const response = await fetch(historiesUrl);
+async function fetchHistoryData(url) {
+  const response = await fetch(url);
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const histories = await response.json();
-  if (!Array.isArray(histories)) throw new Error('Expected an array of clear histories.');
-  return histories;
+  return response.json();
+}
+
+export function loadClearHistoryIndex() {
+  indexRequest ??= fetchHistoryData(historyIndexUrl)
+    .then(({ batchFiles, rows }) => {
+      const indexUrl = new URL(historyIndexUrl, document.baseURI);
+      const batchUrls = batchFiles.map((file) => new URL(file, indexUrl).href);
+      return rows.map(([batch, offset, difficulty, elder, navigation, node, unitCodes]) => ({
+        batchUrl: batchUrls[batch],
+        offset,
+        difficulty,
+        elder,
+        navigation,
+        node,
+        unitCodes,
+      }));
+    })
+    .catch((error) => {
+      indexRequest = undefined;
+      throw error;
+    });
+  return indexRequest;
+}
+
+function loadHistoryBatch(url) {
+  if (!batchRequests.has(url)) {
+    const request = fetchHistoryData(url)
+      .then((histories) => {
+        if (!Array.isArray(histories)) throw new Error('Expected an array of clear histories.');
+        return histories;
+      })
+      .catch((error) => {
+        batchRequests.delete(url);
+        throw error;
+      });
+    batchRequests.set(url, request);
+  }
+  return batchRequests.get(url);
+}
+
+export function loadClearHistoryDetails(entries) {
+  return Promise.all(entries.map(async ({ batchUrl, offset }) => {
+    const histories = await loadHistoryBatch(batchUrl);
+    const history = histories[offset];
+    if (!history) throw new Error('Clear history is missing from its batch.');
+    return history;
+  }));
 }
 
 export function createHistoryDateFormatter(locale = ORDI18n.getLang() === 'zh' ? 'zh-TW' : 'en') {
