@@ -57,7 +57,7 @@ function initRecommendPage(records) {
     const indices = createIndices(records);
     const openSkills = createSkillDialog();
     const analyzeRecipe = createRecipeAnalyzer(indices);
-    const materialCompletionCache = new Map();
+    const materialPlans = new Map();
     const targetLevelGrid = document.getElementById('recommendTargetLevelGrid');
     const targetSkillGrid = document.getElementById('recommendTargetSkillGrid');
     const ownedSelect = document.getElementById('recommendOwnedSelect');
@@ -160,11 +160,12 @@ function initRecommendPage(records) {
 
       const record = indices.byCharacterId.get(details.dataset.characterId);
       const container = details.querySelector('[data-material-tree-container]');
-      if (!record || !container) {
+      const rootDetails = details.closest('.recommend-material-details');
+      const materialPlan = materialPlans.get(rootDetails?.dataset.characterId);
+      if (!record || !container || !materialPlan) {
         return;
       }
 
-      const inventory = createCurrentInventory();
       // 從目前 DOM 路徑取得祖先，避免循環配方無限展開。
       const trail = new Set();
       let ancestor = details;
@@ -172,16 +173,9 @@ function initRecommendPage(records) {
         trail.add(ancestor.dataset.characterId);
         ancestor = ancestor.parentElement?.closest('details[data-character-id]');
       }
-      const getMaterialCompletion = (characterId) => {
-        if (!materialCompletionCache.has(characterId)) {
-          const { status } = analyzeRecipe(characterId, inventory);
-          materialCompletionCache.set(characterId, Math.max(0, Math.min(1, getCompletionRatio(status))));
-        }
-        return materialCompletionCache.get(characterId);
-      };
       container.innerHTML = `
         <ul class="recommend-material-tree">
-          ${renderMaterialTreeUtil(record, inventory, indices, getLevelLabel, getDisplayName, escapeHtml, trail, details.dataset.treeKey, getMaterialCompletion)}
+          ${renderMaterialTreeUtil(record, materialPlan, indices, getLevelLabel, getDisplayName, escapeHtml, trail, details.dataset.treeKey)}
         </ul>
       `;
       details.dataset.treeLoaded = 'true';
@@ -282,7 +276,6 @@ function initRecommendPage(records) {
 
       if (selectedTargetLevels.length === 0) {
         return {
-          inventory,
           resultGroups: [],
           selectedTargetLevels,
           selectedTargetSkillTypes,
@@ -299,7 +292,7 @@ function initRecommendPage(records) {
             && (selectedTargetSkillTypes.length === 0 || record.skill_types?.some((skillType) => selectedTargetSkillTypes.includes(skillType))))
             .map((record) => {
               // 整併計算缺口與完成度分數
-              const analyzeResult = analyzeRecipe(record.character_id, new Map(inventory), indices);
+              const analyzeResult = analyzeRecipe(record.character_id, inventory);
               const completionRatio = getCompletionRatio(analyzeResult.status).toFixed(7);
               return {
                 record,
@@ -308,6 +301,7 @@ function initRecommendPage(records) {
                 excessCounts: analyzeResult.excessCounts,
                 excessText: formatExcessMaterialsFromCountsUtil(analyzeResult.excessCounts, indices, getPrimaryRecord, getDisplayName),
                 missingTierCounts: analyzeResult.missingTierCounts,
+                materialPlan: analyzeResult.materialPlan,
                 completionRatio,
                 isPinned: pinnedCharacterIds.has(record.character_id),
               };
@@ -340,7 +334,6 @@ function initRecommendPage(records) {
         .filter((group) => group.candidates.length > 0);
 
       return {
-        inventory,
         resultGroups,
         selectedTargetLevels,
         selectedTargetSkillTypes,
@@ -348,10 +341,8 @@ function initRecommendPage(records) {
     }
 
     function renderRecommendationResults(recommendations) {
-      // 本輪展開的卡片共用材料進度；持有資料更新後不沿用舊結果。
-      materialCompletionCache.clear();
+      materialPlans.clear();
       const {
-        inventory,
         resultGroups,
         selectedTargetLevels,
         selectedTargetSkillTypes,
@@ -388,7 +379,8 @@ function initRecommendPage(records) {
               </div>
               <div class="recommend-result-group-body">
                 ${group.candidates
-                  .map(({ record, requiredCounts, requiredText, excessCounts, excessText, completionRatio, isPinned }) => {
+                  .map(({ record, requiredCounts, requiredText, excessCounts, excessText, completionRatio, isPinned, materialPlan }) => {
+                    materialPlans.set(record.character_id, materialPlan);
                     const completion = Number(completionRatio) || 0;
                     const skillLabels = formatSkillLabelsWithValuesUtil(
                       record.skill_types,
@@ -423,7 +415,7 @@ function initRecommendPage(records) {
                               </span>
                             </div>
                             <div class="recommend-material-preview">
-                              ${renderMaterialPreviewUtil(record, inventory, indices, getDisplayName, escapeHtml)}
+                              ${renderMaterialPreviewUtil(record, materialPlan, indices, getDisplayName, escapeHtml)}
                             </div>
                           </summary>
                           <div class="recommend-material-body" data-material-tree-container></div>

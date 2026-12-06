@@ -96,6 +96,10 @@ function formatExcessMaterialsFromCounts(counts, indices, getPrimaryRecord, getD
   return formatMaterialCounts(counts, indices, getPrimaryRecord, getDisplayName, '無', true);
 }
 
+function getMaterialPath(parentPath, materialId, index) {
+  return `${parentPath}/${materialId}_${index}`;
+}
+
 // 建立合成分析器，並重用已快取的材料權重。
 function createRecipeAnalyzer(indices) {
   const realWeightCache = new Map();
@@ -136,6 +140,7 @@ function createRecipeAnalyzer(indices) {
         missingBaseCounts: new Map(),
         missingTierCounts: new Map(),
         excessCounts: new Map(),
+        materialPlan: new Map(),
       };
     }
 
@@ -144,6 +149,7 @@ function createRecipeAnalyzer(indices) {
       missingBaseCounts: new Map(),
       missingTierCounts: new Map(),
       excessCounts: new Map(),
+      materialPlan: new Map(),
     };
     const visited = new Set();
     const requiredMaterialIds = new Set();
@@ -160,7 +166,7 @@ function createRecipeAnalyzer(indices) {
       trail.delete(record.character_id);
     }
 
-    function traverse(record, isFirstCall = false) {
+    function traverse(record, path, isFirstCall = false) {
       if (!record || visited.has(record.character_id)) return;
       visited.add(record.character_id);
 
@@ -169,6 +175,7 @@ function createRecipeAnalyzer(indices) {
       if (available > 0 && !isFirstCall) {
         inv.set(record.character_id, available - 1);
         result.status.scoreOwned += weight;
+        result.materialPlan.set(path, { owned: true, completion: 1 });
         visited.delete(record.character_id);
         return;
       }
@@ -180,6 +187,7 @@ function createRecipeAnalyzer(indices) {
         );
       }
 
+      const scoreBefore = result.status.scoreOwned;
       const materials = record.materials || [];
       if (materials.length === 0 || record.level === 1) {
         result.missingBaseCounts.set(
@@ -187,10 +195,10 @@ function createRecipeAnalyzer(indices) {
           (result.missingBaseCounts.get(record.character_id) || 0) + 1
         );
       } else {
-        materials.forEach((material) => {
+        materials.forEach((material, index) => {
           const childRecord = indices.byCharacterId.get(material.material_id);
           if (childRecord) {
-            traverse(childRecord);
+            traverse(childRecord, getMaterialPath(path, material.material_id, index));
           } else {
             result.missingBaseCounts.set(
               material.material_id,
@@ -199,11 +207,15 @@ function createRecipeAnalyzer(indices) {
           }
         });
       }
+      if (!isFirstCall) {
+        const completion = Math.min(1, (result.status.scoreOwned - scoreBefore) / weight);
+        result.materialPlan.set(path, { owned: false, completion });
+      }
       visited.delete(record.character_id);
     }
 
     collectMaterialIds(rootRecord);
-    traverse(rootRecord, true);
+    traverse(rootRecord, rootRecord.character_id, true);
     requiredMaterialIds.forEach((materialId) => {
       const excessCount = inv.get(materialId) || 0;
       const materialRecord = indices.byCharacterId.get(materialId);
@@ -235,6 +247,7 @@ export {
   formatMaterialCounts,
   formatRequiredBaseMaterialsFromCounts,
   formatExcessMaterialsFromCounts,
+  getMaterialPath,
   createRecipeAnalyzer,
   compareMissingTierCounts,
 };
