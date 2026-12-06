@@ -1,10 +1,14 @@
 import { resolve } from 'path';
 import { defineConfig } from 'vite';
+import { clearHistoryAssets } from './scripts/clear-history-assets.js';
 import { renderSeoHtml } from './scripts/seo-html.js';
 
 export default defineConfig({
   base: '/',
-  plugins: [{ name: 'static-seo-content', transformIndexHtml: renderSeoHtml }],
+  plugins: [
+    clearHistoryAssets(),
+    { name: 'static-seo-content', transformIndexHtml: renderSeoHtml },
+  ],
   build: {
     outDir: 'dist',
     emptyOutDir: true,

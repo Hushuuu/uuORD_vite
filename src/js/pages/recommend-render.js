@@ -1,4 +1,5 @@
 import { getSkills, SKILL_ICON } from '../shared/skill-description.js';
+import { formatSkillLabelsWithValues } from './recommend-algorithm.js';
 
 const actionIcon = (paths) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${paths}</svg>`;
 const ACTION_ICONS = {
@@ -62,12 +63,66 @@ function renderPinnedCharacters(characterIds, byCharacterId, getDisplayName, esc
     : `<p>${escapeHtml(translate('recommend.no_pinned_characters'))}</p>`;
 }
 
-function renderOwnedUpwardList(records, inventory, indices, getLevelLabel, getDisplayName, escapeHtml, translate) {
-  const ownedRecords = records.filter((record) => record.level >= 4 && inventory.get(record.character_id) > 0);
-  if (ownedRecords.length === 0) {
-    return `<p class="empty-state">${escapeHtml(translate('recommend.owned_upward.empty'))}</p>`;
+function renderRecommendationMeta(record, getSkillTypeLabel, escapeHtml) {
+  const skillLabels = formatSkillLabelsWithValues(record.skill_types, record.skill_values, getSkillTypeLabel);
+  const remark = String(record.remark ?? '').trim();
+  if (skillLabels.length === 0 && !remark) {
+    return '';
   }
 
+  return `
+    <div class="recommend-card-meta">
+      ${skillLabels.length ? `<span class="badge-skill-type">${skillLabels.map(escapeHtml).join(' / ')}</span>` : ''}
+      ${remark ? `<span>${escapeHtml(remark)}</span>` : ''}
+    </div>
+  `;
+}
+
+function renderSelectionProgress(progressLabel, percent) {
+  return `
+    <div class="recommend-owned-upward-progress">
+      <progress max="100" ${percent === undefined ? '' : `value="${percent}"`} aria-label="${progressLabel}"></progress>
+      <span aria-hidden="true">${percent === undefined ? '' : `${percent}%`}</span>
+    </div>
+  `;
+}
+
+function renderFilterOverviewList(candidates, getLevelLabel, getDisplayName, getSkillTypeLabel, escapeHtml, translate) {
+  if (candidates.length === 0) {
+    return `<p class="empty-state">${escapeHtml(translate('recommend.filter_overview.empty'))}</p>`;
+  }
+
+  const progressLabel = escapeHtml(translate('recommend.owned_upward.progress'));
+  const rowsByLevel = new Map();
+  candidates.forEach(({ record, completionRatio }) => {
+    const { level } = record;
+    const rows = rowsByLevel.get(level) || [];
+    const percent = Math.min(100, Math.round(completionRatio * 100));
+    rows.push(`
+      <li>
+        <label>
+          <input type="checkbox" name="overviewTarget" value="${escapeHtml(record.character_id)}">
+          <span>
+            ${escapeHtml(getDisplayName(record))}
+            <span class="recommend-owned-upward-rarity">${escapeHtml(getLevelLabel(level))}</span>
+          </span>
+        </label>
+        ${renderRecommendationMeta(record, getSkillTypeLabel, escapeHtml)}
+        ${renderSelectionProgress(progressLabel, percent)}
+      </li>
+    `);
+    rowsByLevel.set(level, rows);
+  });
+
+  return [...rowsByLevel].map(([level, rows]) => `
+    <details class="recommend-filter-overview-group" open>
+      <summary>${escapeHtml(getLevelLabel(level))}</summary>
+      <ul class="recommend-filter-overview-list">${rows.join('')}</ul>
+    </details>
+  `).join('');
+}
+
+function renderOwnedUpwardList(ownedRecords, indices, getLevelLabel, getDisplayName, escapeHtml, translate) {
   const progressLabel = escapeHtml(translate('recommend.owned_upward.progress'));
   return ownedRecords.map((record) => {
     const parents = getParentRecords(record, indices);
@@ -80,10 +135,7 @@ function renderOwnedUpwardList(records, inventory, indices, getLevelLabel, getDi
             <span class="recommend-owned-upward-rarity">${escapeHtml(getLevelLabel(parent.level))}</span>
           </span>
         </label>
-        <div class="recommend-owned-upward-progress">
-          <progress max="100" aria-label="${progressLabel}"></progress>
-          <span aria-hidden="true"></span>
-        </div>
+        ${renderSelectionProgress(progressLabel)}
       </li>
     `).join('');
 
@@ -231,8 +283,10 @@ function renderOwnedCountCard(record, count, level, getDisplayName, escapeHtml) 
 
 export {
   renderRecommendationActions,
+  renderRecommendationMeta,
   renderMaterialPreview,
   renderPinnedCharacters,
+  renderFilterOverviewList,
   renderOwnedUpwardList,
   renderUpwardCharacterAction,
   renderMaterialTree,

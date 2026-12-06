@@ -1,30 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
   <url>
-    <loc>https://uuord.nijidakku.cc/</loc>
+       <loc>https://uuord.nijidakku.cc/</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>1.0000</priority>
   </url>
   <url>
-    <loc>https://uuord.nijidakku.cc/lookup.html</loc>
+       <loc>https://uuord.nijidakku.cc/lookup.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://uuord.nijidakku.cc/tree.html</loc>
+       <loc>https://uuord.nijidakku.cc/tree.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://uuord.nijidakku.cc/comp.html</loc>
+       <loc>https://uuord.nijidakku.cc/comp.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://uuord.nijidakku.cc/comp_tree.html</loc>
+       <loc>https://uuord.nijidakku.cc/comp_tree.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://uuord.nijidakku.cc/recommend.html</loc>
+       <loc>https://uuord.nijidakku.cc/clear-histories.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://uuord.nijidakku.cc/patch-notes.html</loc>
+       <loc>https://uuord.nijidakku.cc/recommend.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://uuord.nijidakku.cc/about.html</loc>
+       <loc>https://uuord.nijidakku.cc/tips.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://uuord.nijidakku.cc/navigation.html</loc>
+       <loc>https://uuord.nijidakku.cc/navigation.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://uuord.nijidakku.cc/patch-notes.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://uuord.nijidakku.cc/about.html</loc>
+       <lastmod>2026-11-29T12:42:54+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
 </urlset>

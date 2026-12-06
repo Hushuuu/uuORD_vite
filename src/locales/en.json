@@ -68,6 +68,8 @@
         "description": "Browse ORDR clear teams by difficulty and expand each run to see its elder, navigation node, and remaining unit count.",
         "loading": "Loading clear datas…",
         "load_error": "Could not load clear datas. Refresh the page to try again.",
+        "batch_load_error": "Could not load this batch of clear histories.",
+        "retry": "Try again",
         "empty": "No clears recorded yet.",
         "no_units": "No unit data",
         "more": "Show more",
@@ -82,7 +84,7 @@
           "all": "All",
           "reset": "Clear filters",
           "character_stats": "Character appearances",
-          "character_help": "Counts follow the current difficulty, elder, and navigation filters. Each character counts once per clear. Select multiple characters to find clears that include them all.",
+          "character_help": "Counts follow the current difficulty, elder, navigation, and node filters. Each character counts once per clear. Select multiple characters to find clears that include them all.",
           "character_count": "{name}, clears: {count}",
           "result_count": "Matching clears: {count} · Selected characters: {selected}",
           "no_characters": "No Transcendent, Immortal, Eternal, Limited, or Mystery characters in these clears.",
@@ -651,6 +653,8 @@
       "action": {
         "refresh": "Refresh",
         "reset": "Reset",
+        "reset_rarity": "Reset target rarity",
+        "reset_skill_type": "Reset skill types",
         "view_owned": "Owned Characters",
         "pins": "Pins"
       },
@@ -675,13 +679,26 @@
       "no_high_level_characters": "No legend characters are currently owned.",
       "no_pinned_characters": "No characters are pinned.",
       "remove_pinned_character": "Unpin {name}",
+      "filter_overview": {
+        "title": "Filter Overview",
+        "hint": "Shows characters with at least 40% progress",
+        "skills": "Current skill filters: {skills}",
+        "all_skills": "Any skill type",
+        "empty": "No matching characters have reached 40% crafting progress."
+      },
       "owned_upward": {
         "title": "View owned characters",
-        "hint": "Expand an owned character of Rare rarity or higher to view and pin its upgrades.",
+        "hint": "Expand an owned character to view its upgrades or clear histories.",
         "progress": "Crafting progress",
         "empty": "No owned characters at Rare or above.",
         "cancel": "Cancel",
         "apply": "Apply and pin"
+      },
+      "owned_history": {
+        "title": "Clear histories",
+        "refresh": "Draw again",
+        "showing": "Showing {count} of {total} matching clears.",
+        "empty": "No clear histories include this character yet."
       }
     },
     "tmo": {

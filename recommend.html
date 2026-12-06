@@ -76,6 +76,7 @@
     }
   </style>
   <link rel="stylesheet" href="/src/css/recommend.css">
+  <link rel="stylesheet" href="/src/css/clear-histories.css">
 </head>
 
 <body data-page="recommend">
@@ -159,9 +160,8 @@
             <h2 data-i18n="field.searchConditions">搜尋條件</h2>
             <button id="collapseFilterBtn" type="button"
               class="secondary recommend-compact-button recommend-filter-toggle"
-              aria-controls="recommendRarityFilter recommendSkillFilter" aria-expanded="true"
-              aria-label="收合條件" title="收合條件"
-              data-i18n-aria-label="recommend.collapseFilters" data-i18n-title="recommend.collapseFilters">
+              aria-controls="recommendRarityFilter recommendSkillFilter" aria-expanded="true" aria-label="收合條件"
+              title="收合條件" data-i18n-aria-label="recommend.collapseFilters" data-i18n-title="recommend.collapseFilters">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="m6 15 6-6 6 6" />
               </svg>
@@ -169,11 +169,21 @@
           </div>
           <div class="controls-grid">
             <div id="recommendRarityFilter" class="field-group" style="grid-column: span 4;">
-              <span class="field-label" data-i18n="recommend.target_rarity">目標稀有度</span>
+              <div class="recommend-filter-field-heading">
+                <span class="field-label" data-i18n="recommend.target_rarity">目標稀有度</span>
+                <button id="recommendResetRarityBtn" type="button" class="secondary recommend-compact-button"
+                  aria-label="重置目標稀有度" data-i18n-aria-label="recommend.action.reset_rarity"
+                  data-i18n="recommend.action.reset">重置</button>
+              </div>
               <div id="recommendTargetLevelGrid" class="checkbox-badge-grid recommend-target-grid"></div>
             </div>
             <div id="recommendSkillFilter" class="field-group" style="grid-column: span 4;">
-              <span class="field-label" data-i18n="recommend.target_skill_type">技能類型</span>
+              <div class="recommend-filter-field-heading">
+                <span class="field-label" data-i18n="recommend.target_skill_type">技能類型</span>
+                <button id="recommendResetSkillsBtn" type="button" class="secondary recommend-compact-button"
+                  aria-label="重置技能類型" data-i18n-aria-label="recommend.action.reset_skill_type"
+                  data-i18n="recommend.action.reset">重置</button>
+              </div>
               <div id="recommendTargetSkillGrid" class="skill-filter" data-skill-filter-popover></div>
             </div>
             <div class="field-group" data-manual-only style="grid-column: span 4;">
@@ -184,8 +194,8 @@
             <div class="field-group" style="grid-column: span 4;">
               <span class="field-label" data-i18n="field.actions">操作</span>
               <div class="controls-actions recommend-filter-actions">
-                <button id="recommendRefreshBtn" type="button" class="recommend-compact-button"
-                  data-manual-only style="display: none;">
+                <button id="recommendRefreshBtn" type="button" class="recommend-compact-button" data-manual-only
+                  style="display: none;">
                   <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M20 10a8 8 0 0 0-13.7-4.6L4 8m0-5v5h5M4 14a8 8 0 0 0 13.7 4.6L20 16m0 5v-5h-5" />
                   </svg>
@@ -206,6 +216,13 @@
                     <path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 4a3 3 0 0 1 0 6m5 10v-2a4 4 0 0 0-3-3.9" />
                   </svg>
                   <span data-i18n="recommend.action.view_owned">擁有角色</span>
+                </button>
+                <button id="recommendFilterOverviewBtn" type="button" class="secondary recommend-compact-button"
+                  aria-haspopup="dialog" aria-controls="recommendFilterOverviewDialog">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 5h16l-6 7v5l-4 2v-7z" />
+                  </svg>
+                  <span data-i18n="recommend.filter_overview.title">篩選總覽</span>
                 </button>
               </div>
             </div>
@@ -264,15 +281,39 @@
     </section>
   </div>
   <my-footer></my-footer>
-  <dialog id="recommendOwnedUpwardDialog" class="recommend-owned-upward-dialog"
-    aria-labelledby="recommendOwnedUpwardTitle" aria-describedby="recommendOwnedUpwardHint">
+  <dialog id="recommendFilterOverviewDialog" class="recommend-selection-dialog"
+    aria-labelledby="recommendFilterOverviewTitle"
+    aria-describedby="recommendFilterOverviewHint recommendFilterOverviewSkills">
+    <form method="dialog">
+      <header>
+        <h2 id="recommendFilterOverviewTitle" class="dialog-title" data-i18n="recommend.filter_overview.title">篩選總覽</h2>
+        <p id="recommendFilterOverviewHint" data-i18n="recommend.filter_overview.hint">列出完成度達40%</p>
+        <p id="recommendFilterOverviewSkills" class="recommend-filter-overview-skills"></p>
+      </header>
+      <div id="recommendFilterOverviewResults" class="recommend-selection-content"></div>
+      <footer class="recommend-selection-actions">
+        <button type="submit" value="cancel" class="secondary" autofocus
+          data-i18n="recommend.owned_upward.cancel">取消</button>
+        <button id="recommendApplyFilterOverviewBtn" type="submit" value="apply" disabled
+          data-i18n="recommend.owned_upward.apply">套用並釘選</button>
+      </footer>
+    </form>
+  </dialog>
+  <dialog id="recommendOwnedUpwardDialog" class="recommend-selection-dialog" aria-labelledby="recommendOwnedUpwardTitle"
+    aria-describedby="recommendOwnedUpwardHint">
     <form method="dialog">
       <header>
         <h2 id="recommendOwnedUpwardTitle" class="dialog-title" data-i18n="recommend.owned_upward.title">查看擁有角色</h2>
-        <p id="recommendOwnedUpwardHint" data-i18n="recommend.owned_upward.hint">已擁有之稀有以上角色，點開可查看上層角色與釘選</p>
+        <p id="recommendOwnedUpwardHint" data-i18n="recommend.owned_upward.hint">展開角色可查看上層合成或通關紀錄。</p>
       </header>
-      <div id="recommendOwnedUpwardList" class="recommend-owned-upward-list"></div>
-      <footer class="recommend-owned-upward-actions">
+      <div class="recommend-selection-content">
+        <div id="recommendOwnedUpwardList" class="recommend-owned-upward-list"></div>
+        <section id="recommendOwnedHistorySection" aria-labelledby="recommendOwnedHistoryTitle" hidden>
+          <h3 id="recommendOwnedHistoryTitle" data-i18n="recommend.owned_history.title">通關紀錄</h3>
+          <div class="recommend-owned-upward-list" data-owned-history-list></div>
+        </section>
+      </div>
+      <footer class="recommend-selection-actions">
         <button type="submit" value="cancel" class="secondary" autofocus
           data-i18n="recommend.owned_upward.cancel">取消</button>
         <button id="recommendApplyOwnedUpwardBtn" type="submit" value="apply" disabled

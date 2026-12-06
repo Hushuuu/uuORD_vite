@@ -658,7 +658,7 @@ const ORD_DATA = [
   {
     "character_id": "3-8",
     "level": 3,
-    "name": "吉貝爾 甚平 七武海",
+    "name": "吉貝爾(甚平) 七武海",
     "kr_name": "징베 칠무해",
     "en_name": "Jinbe",
     "materials": [
@@ -3322,7 +3322,7 @@ const ORD_DATA = [
   {
     "character_id": "5-7",
     "level": 5,
-    "name": "吉貝爾 甚平 魚人領袖",
+    "name": "吉貝爾(甚平) 魚人領袖",
     "kr_name": "징베 전 칠무해 어인족 수장",
     "en_name": "Jinbe",
     "materials": [
@@ -4453,7 +4453,7 @@ const ORD_DATA = [
   {
     "character_id": "5-25",
     "level": 5,
-    "name": "捷風 (Z) 澤法",
+    "name": "捷風 (澤法) ",
     "kr_name": "제파 전 해군 대장 '흑완'",
     "en_name": "Zepha",
     "materials": [
@@ -5847,7 +5847,7 @@ const ORD_DATA = [
   {
     "character_id": "6-4",
     "level": 6,
-    "name": "絲媞希 斯圖西 CP0",
+    "name": "絲媞希(斯圖西) CP0",
     "kr_name": "스튜시 Cp.0.환락가의 여왕",
     "en_name": "Stussy",
     "materials": [
@@ -7049,7 +7049,7 @@ const ORD_DATA = [
   {
     "character_id": "7-1",
     "level": 7,
-    "name": "可亞拉 克爾拉 革命軍",
+    "name": "可亞拉(克爾拉) 革命軍",
     "kr_name": "코알라 혁명군 - 어인공수도대리사범",
     "en_name": "Koala",
     "materials": [
@@ -10910,7 +10910,7 @@ const ORD_DATA = [
   {
     "character_id": "10-28",
     "level": 10,
-    "name": "吉貝爾 甚平 海俠",
+    "name": "吉貝爾(甚平) 海俠",
     "kr_name": "징베 어인협객",
     "en_name": "Jinbe",
     "materials": [
@@ -12129,7 +12129,7 @@ const ORD_DATA = [
   {
     "character_id": "11-5",
     "level": 11,
-    "name": "捷風 (Z) 澤法 鐵腕",
+    "name": "捷風 (澤法) 鐵腕",
     "kr_name": "제트 해군 스승 \"흑완의 Z",
     "en_name": "Zepha",
     "materials": [

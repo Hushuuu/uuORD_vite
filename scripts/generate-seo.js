@@ -2,7 +2,23 @@ import assert from 'node:assert/strict';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 
 const origin = 'https://uuord.nijidakku.cc';
-const urls = [];
+
+// Update these dates when the page's main content or data changes.
+const lastModifiedByPage = new Map([
+  ['about.html', '2026-07-31'],
+  ['clear-histories.html', '2026-11-30'],
+  ['comp.html', '2026-11-30'],
+  ['comp_tree.html', '2026-11-30'],
+  ['index.html', '2026-11-29'],
+  ['lookup.html', '2026-11-30'],
+  ['navigation.html', '2026-11-10'],
+  ['patch-notes.html', '2026-11-10'],
+  ['recommend.html', '2026-11-30'],
+  ['tips.html', '2026-11-30'],
+  ['tree.html', '2026-11-30'],
+]);
+
+const pages = [];
 const titles = new Set();
 const descriptions = new Set();
 for (const file of (await readdir('dist')).filter((name) => name.endsWith('.html')).sort()) {
@@ -20,14 +36,31 @@ for (const file of (await readdir('dist')).filter((name) => name.endsWith('.html
   titles.add(title);
   descriptions.add(description);
   assert(html.includes('class="static-nav"'), `${file}: missing static navigation`);
-  urls.push(expected);
+  pages.push({ file, url: canonical });
 }
-assert(urls.includes(`${origin}/`), 'Missing homepage');
-assert(!urls.includes(`${origin}/maintenance.html`), 'Maintenance must stay noindex');
+assert(pages.some(({ url }) => url === `${origin}/`), 'Missing homepage');
+assert(!pages.some(({ url }) => url === `${origin}/maintenance.html`), 'Maintenance must stay noindex');
 const robots = await readFile('dist/robots.txt', 'utf8');
 assert(robots.includes(`Sitemap: ${origin}/sitemap.xml`), 'Incorrect robots sitemap URL');
 assert(!/^Disallow:\s*\/\s*$/m.test(robots), 'robots.txt blocks the site');
-// Omit lastmod until meaningful content modification dates can be determined reliably.
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((url) => `  <url><loc>${url}</loc></url>`).join('\n')}\n</urlset>\n`;
+const sitemapEntries = pages.map(({ file, url }) => {
+  const lastModified = lastModifiedByPage.get(file);
+  const lines = ['  <url>', `    <loc>${url}</loc>`];
+
+  if (lastModified) {
+    lines.push(`    <lastmod>${lastModified}</lastmod>`);
+  }
+
+  lines.push('  </url>');
+  return lines.join('\n');
+});
+
+const sitemap = [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...sitemapEntries,
+  '</urlset>',
+  '',
+].join('\n');
 await writeFile('dist/sitemap.xml', sitemap);
-console.log(`SEO verified: ${urls.length} canonical pages; sitemap generated.`);
+console.log(`SEO verified: ${pages.length} canonical pages; sitemap generated.`);
