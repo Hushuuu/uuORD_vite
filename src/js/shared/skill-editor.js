@@ -11,6 +11,7 @@ export function createSkillEditor(host) {
         <button type="button" class="danger" data-skill-action="remove">刪除技能</button>
       </div>
       <label class="field-group">技能名稱<input class="field-input" data-skill-field="name" value="${esc(skill.name)}"></label>
+      <label class="field-group">英文技能名稱（可留空）<input class="field-input" lang="en" data-skill-field="name_en" value="${esc(skill.name_en)}"></label>
       <label class="field-group">發動方式<select class="field-select" data-skill-field="type">
         ${[['', '未分類'], ['active', '主動'], ['passive', '被動']].map(([value, label]) => `<option value="${value}" ${skill.type === value ? 'selected' : ''}>${label}</option>`).join('')}
       </select></label>
@@ -18,6 +19,7 @@ export function createSkillEditor(host) {
       <p class="muted">先選取技能說明中的文字，再按下標色按鈕。</p>
       <div class="inline-actions">${Object.entries(SKILL_MARKS).map(([key, label]) => `<button type="button" class="secondary" data-skill-mark="${key}"><span class="skill-mark-${key}">${label}</span></button>`).join('')}</div>
       <div class="skill-live-preview" aria-label="技能即時預覽">${renderSkills([skill])}</div>
+      <label class="field-group">英文技能說明（可留空）<textarea class="field-textarea" lang="en" data-skill-field="description_en">${esc(skill.description_en)}</textarea></label>
     </section>`).join('') || '<p class="muted">尚未新增技能。</p>';
   }
   host.addEventListener('input', (event) => {

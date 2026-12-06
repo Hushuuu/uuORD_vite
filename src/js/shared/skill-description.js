@@ -34,10 +34,16 @@ export function getSkills(record) {
 export function renderSkills(skills, english = false) {
   if (!skills.length) return `<p class="muted">${english ? 'Skill descriptions have not been added yet.' : '尚未補上技能說明。'}</p>`;
   const types = english ? { active: 'Active', passive: 'Passive' } : { active: '主動', passive: '被動' };
-  return skills.map((skill) => `<article class="skill-card">
-    <h3>${escapeSkillText(skill.name || (english ? 'Unnamed skill' : '未命名技能'))}${types[skill.type] ? ` <small class="muted">${types[skill.type]}</small>` : ''}</h3>
-    ${skill.description || skill.summary ? `<div class="skill-rich-text">${renderSkillText(skill.description || skill.summary)}</div>` : ''}
-  </article>`).join('');
+  return skills.map((skill) => {
+    const translatedName = english && typeof skill.name_en === 'string' && skill.name_en.trim();
+    const name = translatedName || skill.name;
+    const translated = english && typeof skill.description_en === 'string' && skill.description_en.trim();
+    const description = translated || skill.description || skill.summary;
+    return `<article class="skill-card">
+      <h3>${name ? `<span lang="${translatedName ? 'en' : 'zh-TW'}">${escapeSkillText(name)}</span>` : (english ? 'Unnamed skill' : '未命名技能')}${types[skill.type] ? ` <small class="muted">${types[skill.type]}</small>` : ''}</h3>
+      ${description ? `<div class="skill-rich-text" lang="${translated ? 'en' : 'zh-TW'}">${renderSkillText(description)}</div>` : ''}
+    </article>`;
+  }).join('');
 }
 
 export function createSkillDialog() {
