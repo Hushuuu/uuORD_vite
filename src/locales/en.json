@@ -428,14 +428,19 @@
             ],
             [
               "11 o’clock",
-              "Final quest beacon",
-              "Complete the prerequisite quests, then send in a Legendary unit."
+              "Decipher the Poneglyph",
+              "After completing the prerequisite quests, send a character to stay beside the Poneglyph and decipher it."
             ],
             [
               "Below the story area",
               "Neutral monsters",
               "Units with special movement abilities"
             ]
+          ],
+          "poneglyph": [
+            "Deciphering takes 150 seconds by default.",
+            "If a character who can read ancient writing is on the field (such as Robin, Kozuki Oden, Gol D. Roger, or Vegapunk), deciphering takes 50 seconds.",
+            "Once deciphering is complete, hidden treasure locations across the map are marked so players can collect the rewards."
           ]
         },
         "traits": {
