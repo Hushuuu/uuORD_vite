@@ -1,5 +1,4 @@
 import { getSkills, SKILL_ICON } from '../shared/skill-description.js';
-import { getMaterialPath } from './recommend-algorithm.js';
 
 const actionIcon = (paths) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${paths}</svg>`;
 const ACTION_ICONS = {
@@ -19,16 +18,15 @@ function renderRecommendationActions(record, indices, getDisplayName, escapeHtml
 }
 
 // 顯示推薦角色的直接材料，並標示已擁有的材料。
-function renderMaterialPreview(record, materialPlan, indices, getDisplayName, escapeHtml) {
+function renderMaterialPreview(record, inventory, indices, getDisplayName, escapeHtml) {
   const materials = record.materials || [];
   if (!materials.length) return '<span class="muted">無</span>';
 
-  return materials.map((material, index) => {
+  return materials.map((material) => {
     const childRecord = indices.byCharacterId.get(material.material_id);
     const label = childRecord ? getDisplayName(childRecord) : material.material_id;
     const levelClass = childRecord ? `badge-${childRecord.level}` : 'badge-0';
-    const path = getMaterialPath(record.character_id, material.material_id, index);
-    const owned = materialPlan.get(path)?.owned;
+    const owned = childRecord && (inventory.get(childRecord.character_id) || 0) > 0;
     return `
       <span class="recommend-material-chip badge ${levelClass}">
         <span class="recommend-material-chip-label">${escapeHtml(label)}</span>
@@ -145,19 +143,21 @@ function renderUpwardCharacterAction(record, indices, getDisplayName, escapeHtml
 // 只產生下一層材料；更深的分支由展開事件載入。
 function renderMaterialTree(
   record,
-  materialPlan,
+  inventory,
   indices,
   getLevelLabel,
   getDisplayName,
   escapeHtml,
-  trail,
-  parentPath
+  trail = new Set(),
+  parentPath = '',
+  getMaterialCompletion = null
 ) {
   const materials = record.materials || [];
   if (!materials.length) return '';
 
   return materials.map((material, index) => {
-    const treeKey = getMaterialPath(parentPath, material.material_id, index);
+    const currentSegment = `${material.material_id}_${index}`;
+    const treeKey = parentPath ? `${parentPath}/${currentSegment}` : currentSegment;
     const childRecord = indices.byCharacterId.get(material.material_id);
     if (!childRecord) {
       return `
@@ -170,12 +170,13 @@ function renderMaterialTree(
       `;
     }
 
-    const allocation = materialPlan.get(treeKey);
-    const progressClass = allocation ? ' recommend-material-row--progress' : '';
-    const progressStyle = allocation
-      ? ` style="--material-completion: ${(allocation.completion * 100).toFixed(2)}%;"`
+    const owned = (inventory.get(childRecord.character_id) || 0) > 0;
+    // 每列獨立計算進度，回呼共用本輪推薦的快取。
+    const progressClass = getMaterialCompletion ? ' recommend-material-row--progress' : '';
+    const progressStyle = getMaterialCompletion
+      ? ` style="--material-completion: ${((owned ? 1 : getMaterialCompletion(childRecord.character_id)) * 100).toFixed(2)}%;"`
       : '';
-    const ownedMark = allocation?.owned ? '<span class="recommend-owned-mark" aria-label="已擁有">✓</span>' : '';
+    const ownedMark = owned ? '<span class="recommend-owned-mark" aria-label="已擁有">✓</span>' : '';
     const summaryContent = `
       <span class="recommend-material-chip badge badge-${childRecord.level}">${escapeHtml(getLevelLabel(childRecord.level))}</span>
       <strong class="recommend-material-name">

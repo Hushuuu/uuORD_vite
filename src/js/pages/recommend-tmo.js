@@ -83,11 +83,18 @@ function createTmoPoller({
         }
         let effectCount = 0;
         let ownedCountsChanged = false;
+        const countsByCharacter = new Map();
 
+        // 同一角色可能有多個 TMO 代碼，先合併數量再同步庫存。
         for (const [tmoId, characterId] of TMO_TRANSFER_DATA.entries()) {
+          const count = Number(units[tmoId]);
+          const validCount = Number.isSafeInteger(count) && count > 0 ? count : 0;
+          countsByCharacter.set(characterId, (countsByCharacter.get(characterId) || 0) + validCount);
+        }
+
+        for (const [characterId, tmoCount] of countsByCharacter) {
           const characterRecord = indices.byCharacterId.get(characterId);
           if (!characterRecord) continue;
-          const tmoCount = units[tmoId] || 0;
           if (characterRecord.level === 1 || characterRecord.level === 2) {
             const current = ownedCountState[characterRecord.level].get(characterId) || 0;
             if (current === tmoCount) continue;
