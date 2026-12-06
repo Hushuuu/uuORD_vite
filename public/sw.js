@@ -76,6 +76,7 @@ self.addEventListener('fetch', event => {
           cache: 'no-store',
           redirect: event.request.redirect,
           referrer: event.request.referrer,
+          signal: event.request.signal,
           targetAddressSpace: 'private' // 強制補回私人網路宣告
         };
 
@@ -86,6 +87,9 @@ self.addEventListener('fetch', event => {
         return fetch(event.request.url, requestInit);
       })()
     );
+    return;
+  }
+  if (event.request.cache === 'no-store') {
     return;
   }
   const isHtmlRequest = event.request.mode === 'navigate' || 

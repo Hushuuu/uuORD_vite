@@ -50,8 +50,9 @@ function createTmoPoller({
 
     const session = pollSession;
     const tmoProxyIpInput = document.getElementById('tmoProxyIpInput');
-    activeFetchController = new AbortController();
-    const timeoutId = setTimeout(() => activeFetchController?.abort(), TMO_CONFIG.requestTimeout);
+    const controller = new AbortController();
+    activeFetchController = controller;
+    const timeoutId = setTimeout(() => controller.abort(), TMO_CONFIG.requestTimeout);
     try {
       let tmoEndpoint = __TMO_API_ENDPOINT__;
       let targetAddressSpace = 'loopback';
@@ -62,23 +63,27 @@ function createTmoPoller({
 
       const response = await fetch(tmoEndpoint, {
         method: 'GET',
+        cache: 'no-store',
         targetAddressSpace,
-        signal: activeFetchController.signal,
+        signal: controller.signal,
       });
-      clearTimeout(timeoutId);
       if (session !== pollSession) return;
 
       if (response.ok) {
         const data = await response.json();
         if (session !== pollSession) return;
+        const units = data?.units;
+        if (!units || typeof units !== 'object' || Array.isArray(units)) {
+          throw new Error('Invalid TMOGG inventory response');
+        }
         tmoFailedCount = 0;
         setStatus('tmo.connect_success', 'connected');
-        const units = data.units || {};
-        if(Object.keys(units).length === 0) {
+        const unitKeys = Object.keys(units);
+        if (unitKeys.length === 0) {
           return;
         }
         if (['FOOD', 'GOLD', 'LUMBER'].every(key => units[key] === 0)
-          && Object.keys(units).length === 3) {
+          && unitKeys.length === 3) {
           return; // 試試看最後輸掉不要清空
         }
         let effectCount = 0;
