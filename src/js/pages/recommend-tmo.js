@@ -72,12 +72,13 @@ function createTmoPoller({
       if (response.ok) {
         const data = await response.json();
         if (session !== pollSession) return;
-        const units = data?.units;
-        if (!units || typeof units !== 'object' || Array.isArray(units)) {
-          throw new Error('Invalid TMOGG inventory response');
-        }
         tmoFailedCount = 0;
         setStatus('tmo.connect_success', 'connected');
+        const units = data?.units;
+        // 開局前可能尚未提供庫存，保留現有資料並繼續輪詢。
+        if (!units || typeof units !== 'object' || Array.isArray(units)) {
+          return;
+        }
         const unitKeys = Object.keys(units);
         if (unitKeys.length === 0) {
           return;
