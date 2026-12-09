@@ -153,6 +153,7 @@
   gap: 12px;
   min-height: 65px;
   padding: 14px var(--tips-gutter);
+  scroll-margin-top: 16px;
   cursor: pointer;
   list-style: none;
 }
@@ -235,14 +236,26 @@
   font-weight: 700;
 }
 
-.tips-table ol {
-  margin: 8px 0 0;
-  padding-inline-start: 1.25em;
-}
-
 .tips-quest-table td:last-child {
   width: 26%;
   color: #f3d49f;
+}
+
+.tips-fixed-quest-table td:last-child {
+  width: 37%;
+}
+
+.tips-fixed-quest-table ul {
+  margin: 0;
+  padding-inline-start: 1.15em;
+}
+
+.tips-fixed-quest-table span + ul {
+  margin-top: .4em;
+}
+
+.tips-fixed-quest-table li + li {
+  margin-top: .4em;
 }
 
 .tips-secondary .tips-table th[scope="row"] {
@@ -329,7 +342,7 @@
     padding-block: 10px;
   }
 
-  .tips-quest-table td:last-child {
+  .tips-quest-table:not(.tips-fixed-quest-table) td:last-child {
     width: 27%;
   }
 }

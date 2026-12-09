@@ -12,13 +12,15 @@ export default function initTipsPage(records) {
   const links = document.querySelectorAll('.tips-nav a');
 
   function selectSection(hash) {
-    const section = document.getElementById(hash.slice(1));
-    if (section?.matches('details.tips-section')) {
+    const target = document.getElementById(hash.slice(1));
+    const section = target?.closest('details.tips-section');
+    const selectedHash = section ? `#${section.id}` : hash || '#rounds';
+    if (section) {
       section.open = true;
     }
 
     links.forEach(link => {
-      if (link.hash === (hash || '#rounds')) {
+      if (link.hash === selectedHash) {
         link.setAttribute('aria-current', 'location');
       } else {
         link.removeAttribute('aria-current');

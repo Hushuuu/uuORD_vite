@@ -52,7 +52,7 @@
       "recommend_action": "Open crafting assistant",
       "clear_histories_desc": "Browse clear teams by difficulty and see each run's elder, navigation node, and remaining unit count.",
       "clear_histories_action": "View clear records",
-      "tips_desc": "Find round priorities, midgame character recommendations, side quests, item uses, personal quest objectives and rewards, trait points, and clear rewards.",
+      "tips_desc": "Find round priorities, midgame character recommendations, item uses, fixed missions, random personal quests, trait points, and clear rewards.",
       "tips_action": "Read the gameplay guide",
       "tree_desc": "Expand a character's required materials or look upward to see what it can become. Follow each step of the crafting path.",
       "tree_action": "Explore craft trees",
@@ -293,8 +293,8 @@
       "tips": {
         "title": "Information & Tips | ORDR Guide",
         "heading": "Information & Tips",
-        "description": "ORDR round priorities, side quests, item uses, personal quest objectives and rewards, trait points, and clear rewards.",
-        "intro": "Find round priorities, side quest entrances, item uses, and personal quest objectives and rewards.",
+        "description": "ORDR round priorities, item uses, objectives and rewards for fixed and random personal missions, trait points, and clear rewards.",
+        "intro": "Find round priorities, item uses, fixed missions, and random personal quests.",
         "quick_nav": "On this page",
         "story": {
           "title": "Midgame Story Progression Character Recommendations",
@@ -340,6 +340,10 @@
         "rounds": {
           "title": "Round-by-round priorities",
           "nav_title": "Round priorities",
+          "alabasta": [
+            "8",
+            "Destroy Alabasta before Round 9 to complete Rapid Demolition."
+          ],
           "headers": [
             "Round",
             "Recommended tasks"
@@ -347,7 +351,7 @@
           "rows": [
             [
               "1–7",
-              "Prepare your first Rare unit and send it to the story area."
+              "Combine at least one Rare unit before Round 8 to complete Fast Unique, then send it to the story area."
             ],
             [
               "10",
@@ -375,7 +379,7 @@
             ],
             [
               "Before 30",
-              "Try to complete the Burgess quest."
+              "Destroy Dressrosa before Round 30 to complete Destroyer King. Watch for the Burgess quest to open."
             ],
             [
               "Before 36",
@@ -399,54 +403,8 @@
             ]
           ]
         },
-        "quests": {
-          "title": "Side quests",
-          "headers": [
-            "Location",
-            "Side quest",
-            "How to enter"
-          ],
-          "rows": [
-            [
-              "1 o’clock",
-              "Soul",
-              "Teleportation, terrain bypass"
-            ],
-            [
-              "3 o’clock",
-              "Gates of Justice",
-              "Flight, water movement"
-            ],
-            [
-              "7 o’clock",
-              "Shandora Golden Bell",
-              "Flight, water movement"
-            ],
-            [
-              "9 o’clock",
-              "Sea Kings",
-              "Flight, water movement"
-            ],
-            [
-              "11 o’clock",
-              "Decipher the Poneglyph",
-              "After completing the prerequisite quests, send a character to stay beside the Poneglyph and decipher it."
-            ],
-            [
-              "Below the story area",
-              "Neutral monsters",
-              "Units with special movement abilities"
-            ]
-          ],
-          "poneglyph": [
-            "Deciphering takes 150 seconds by default.",
-            "If a character who can read ancient writing is on the field (such as Robin, Kozuki Oden, Gol D. Roger, or Vegapunk), deciphering takes 50 seconds.",
-            "Once deciphering is complete, hidden treasure locations across the map are marked so players can collect the rewards."
-          ]
-        },
         "items": {
           "title": "Items and uses",
-          "note": "Based on item and excavation data from English map 2.331[R].",
           "headers": [
             "Item",
             "Use"
@@ -644,6 +602,85 @@
               "Unit Combination (Mystery)",
               "Combine at least 1 Mystery unit. Available in Otherworld Mode only.",
               "5 Wood"
+            ]
+          ]
+        },
+        "fixed_quests": {
+          "title": "Fixed missions",
+          "note": "Personal objectives are tracked individually. Each player receives their own reward for a team objective.",
+          "headers": [
+            "Mission",
+            "Objective",
+            "Main rewards"
+          ],
+          "groups": [
+            "Personal objectives",
+            "Team objectives",
+            "Hidden mission"
+          ],
+          "poneglyph_timing": [
+            "Standard decoding takes 150 seconds.",
+            "Decoding takes 50 seconds if a character who can read ancient writing is on the field, such as Robin, Kozuki Oden, Gol D. Roger, or Vegapunk."
+          ],
+          "rows": [
+            [
+              "Fast Unique",
+              "Combine at least 1 Rare unit before Round 8 starts.",
+              "1 Common Selection Wisp"
+            ],
+            [
+              "Kill Creep",
+              "Send a unit with a special movement ability below the story zone, then defeat the Stage 1, 2, and 3 creeps in order.",
+              [
+                "Stage 1 grants each player 1,000 Gold and 1 Wood.",
+                "Stage 2 grants the player who kills the creep either a Pirate Ship and 2 Wood or 7 Wood at random.",
+                "Stage 3 grants the player who kills the creep 5,000 Gold, 1 Wood, and 1 Item Excavation."
+              ]
+            ],
+            [
+              "Rapid Demolition",
+              "Destroy Alabasta, the second story objective, before Round 9 starts.",
+              "1 Random Wisp"
+            ],
+            [
+              "Destroyer King",
+              "Destroy Dressrosa, the eleventh story objective, before Round 30 starts.",
+              "2 Wood and 1 Item Excavation"
+            ],
+            [
+              "Treasure Hunter",
+              "Use Search to find the required number of treasures as a team. The target is shown in-game.",
+              "2 Wood"
+            ],
+            [
+              "Soul Liberation",
+              "Teleport or use terrain-ignoring movement to reach the 1 o’clock area and free the Rumbar Pirates’ souls.",
+              "3,000 Gold, 1 Wood, and 1 Item Excavation"
+            ],
+            [
+              "Ring the Golden Bell",
+              "Fly or move across water to the 7 o’clock area and destroy Shandora’s Golden Bell.",
+              "1 Random Wisp, 3,000 Gold, and 1 Item Excavation"
+            ],
+            [
+              "Defeat the Sea King",
+              "Fly or move across water to the 9 o’clock area and defeat the Sea King.",
+              "1 Common Selection Wisp, 3,000 Gold, and 1 Item Excavation"
+            ],
+            [
+              "Destroy the Gate of Justice",
+              "Fly or move across water to the 3 o’clock area and destroy the Gate of Justice.",
+              "2 Common Selection Wisps, 20,000 Gold, and 1 Item Excavation"
+            ],
+            [
+              "Stop the Admiral",
+              "Defeat the Admiral who appears after you destroy the Gate of Justice.",
+              "1 Trait Point, 1 Wood, and a buff based on the Admiral defeated."
+            ],
+            [
+              "Deciphering Poneglyphs",
+              "Complete all 8 fixed team missions to unlock. Leave a character beside the Poneglyph in the 11 o’clock area until decoding finishes.",
+              "Reveals the locations of remaining treasures."
             ]
           ]
         },
