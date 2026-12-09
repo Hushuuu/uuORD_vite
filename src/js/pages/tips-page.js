@@ -9,16 +9,30 @@ export default function initTipsPage(records) {
     }
   });
 
-  function openSection(hash) {
+  const links = document.querySelectorAll('.tips-nav a');
+
+  function selectSection(hash) {
     const section = document.getElementById(hash.slice(1));
     if (section?.matches('details.tips-section')) {
       section.open = true;
     }
+
+    links.forEach(link => {
+      if (link.hash === (hash || '#rounds')) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
   }
 
-  document.querySelectorAll('.tips-nav a').forEach(link => {
-    link.addEventListener('click', () => openSection(link.hash));
+  links.forEach(link => {
+    link.addEventListener('click', event => {
+      if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+        selectSection(link.hash);
+      }
+    });
   });
-  window.addEventListener('hashchange', () => openSection(window.location.hash));
-  openSection(window.location.hash);
+  window.addEventListener('hashchange', () => selectSection(window.location.hash));
+  selectSection(window.location.hash);
 }

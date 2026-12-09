@@ -14,7 +14,7 @@ const lastModifiedByPage = new Map([
   ['navigation.html', '2026-11-10'],
   ['patch-notes.html', '2026-11-10'],
   ['recommend.html', '2026-11-30'],
-  ['tips.html', '2026-11-30'],
+  ['tips.html', '2026-12-09'],
   ['tree.html', '2026-11-30'],
 ]);
 

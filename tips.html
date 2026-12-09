@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-i18n="page.tips.title">資訊與技巧｜ORDR 攻略指南</title>
   <meta name="description" data-i18n-content="page.tips.description"
-    content="整理 ORDR 各回合建議完成事項、支線任務位置與進入方式、特性點數來源及累積通關解鎖獎勵。">
+    content="整理 ORDR 回合建議、支線任務、物品用途、個人任務條件與獎勵，以及特性點數和通關獎勵。">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://uuord.nijidakku.cc/tips.html">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:type" content="website">
   <meta property="og:title" data-i18n-content="page.tips.title" content="資訊與技巧｜ORDR 攻略指南">
   <meta property="og:description" data-i18n-content="page.tips.description"
-    content="整理 ORDR 各回合建議完成事項、支線任務位置與進入方式、特性點數來源及累積通關解鎖獎勵。">
+    content="整理 ORDR 回合建議、支線任務、物品用途、個人任務條件與獎勵，以及特性點數和通關獎勵。">
   <meta property="og:url" content="https://uuord.nijidakku.cc/tips.html">
   <meta name="twitter:card" content="summary">
   <link rel="manifest" href="/manifest.json">
@@ -32,597 +32,827 @@
     <div class="app-loading-spinner"></div>
   </div>
   <div class="app-shell">
-    <header class="topbar">
-      <div class="brand">
-        <div data-i18n="page.tips.heading" class="brand-title">資訊與技巧</div>
-        <div data-i18n="page.tips.subtitle" class="brand-subtitle">回合規劃・支線任務・成長獎勵</div>
-      </div>
+    <header class="topbar tips-topbar">
+      <a class="brand" href="/">
+        <span class="brand-title">ORDR</span>
+      </a>
       <my-navbar></my-navbar>
     </header>
     <main class="tips-content">
-      <div class="tips-intro">
+      <div class="tips-hero">
         <h1 data-i18n="page.tips.heading">資訊與技巧</h1>
-        <p data-i18n="page.tips.intro">掌握各回合的推進節奏，快速查找支線入口與通關獎勵。</p>
-        <nav class="tips-nav" aria-label="攻略快速跳轉" data-i18n-aria-label="page.tips.quick_nav">
-          <a data-i18n="page.tips.rounds.title" href="#rounds">回合進度建議</a>
-          <a data-i18n="page.tips.story.title" href="#story-characters">中期故事推進角色推薦</a>
+        <p data-i18n="page.tips.intro">查找回合建議、支線入口、物品用途、個人任務條件與獎勵。</p>
+      </div>
+      <div class="tips-layout">
+        <nav class="tips-nav" aria-labelledby="tips-nav-title">
+          <h2 id="tips-nav-title" data-i18n="page.tips.quick_nav">攻略目錄</h2>
+          <a data-i18n="page.tips.rounds.nav_title" href="#rounds" aria-current="location">回合進度建議</a>
+          <a data-i18n="page.tips.story.nav_title" href="#story-characters">中期角色推薦</a>
           <a data-i18n="page.tips.quests.title" href="#quests">支線任務</a>
+          <a data-i18n="page.tips.items.title" href="#items">物品用途</a>
+          <a data-i18n="page.tips.personal_quests.title" href="#personal-quests">個人任務</a>
           <a data-i18n="page.tips.traits.title" href="#traits">特性點數取得</a>
-          <a data-i18n="page.tips.rewards.title" href="#rewards">累積通關獎勵</a>
+          <a data-i18n="page.tips.rewards.nav_title" href="#rewards">累積通關獎勵</a>
           <a data-i18n="page.tips.elders.title" href="#elders">五老星介紹</a>
         </nav>
+        <div class="tips-sections">
+          <details id="rounds" class="tips-section" aria-labelledby="rounds-title" open>
+            <summary class="tips-section-header">
+              <h2 id="rounds-title" data-i18n="page.tips.rounds.title">回合進度建議</h2>
+            </summary>
+            <table class="tips-table" aria-labelledby="rounds-title">
+              <thead>
+                <tr>
+                  <th data-i18n="page.tips.rounds.headers.0" scope="col">回合</th>
+                  <th data-i18n="page.tips.rounds.headers.1" scope="col">建議完成事項</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.0.0" scope="row">1～7</th>
+                  <td data-i18n="page.tips.rounds.rows.0.1">準備第一隻稀有級角色，投入劇情區</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.1.0" scope="row">10</th>
+                  <td data-i18n="page.tips.rounds.rows.1.1">擊殺 Boss、開始寶物探索、進行金幣賭博</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.2.0" scope="row">15</th>
+                  <td data-i18n="page.tips.rounds.rows.2.1">擊殺鬼人阿金，啟動任務冷卻</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.3.0" scope="row">15～20</th>
+                  <td data-i18n="page.tips.rounds.rows.3.1">準備第一隻傳說級戰力，加速劇情</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.4.0" scope="row">20</th>
+                  <td data-i18n="page.tips.rounds.rows.4.1">擊殺 Boss、克利克、瓦波爾</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.5.0" scope="row">21</th>
+                  <td data-i18n="page.tips.rounds.rows.5.1">選擇航法，決定資源分配方向</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.6.0" scope="row">21～30</th>
+                  <td data-i18n="page.tips.rounds.rows.6.1">決定物理或魔法輸出路線，持續推進劇情</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.7.0" scope="row">30 前</th>
+                  <td data-i18n="page.tips.rounds.rows.7.1">嘗試完成巴吉斯任務</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.8.0" scope="row">36 前</th>
+                  <td data-i18n="page.tips.rounds.rows.8.1">完成難度要求的主線劇情</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.9.0" scope="row">36～40</th>
+                  <td data-i18n="page.tips.rounds.rows.9.1">開始補足防守能力</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.10.0" scope="row">41 之後</th>
+                  <td data-i18n="page.tips.rounds.rows.10.1">處理琵卡任務、地圖支線、特性強化</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.11.0" scope="row">中後期</th>
+                  <td data-i18n="page.tips.rounds.rows.11.1">確保減速、暈眩、Boss 擊殺能力</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.rounds.rows.12.0" scope="row">最終階段</th>
+                  <td data-i18n="page.tips.rounds.rows.12.1">輔助所使用技能消怪減輕壓力</td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+          <details id="story-characters" class="tips-section" aria-labelledby="story-characters-title">
+            <summary class="tips-section-header">
+              <h2 id="story-characters-title" data-i18n="page.tips.story.title">中期故事推進角色推薦</h2>
+            </summary>
+            <table class="tips-table tips-story-table" aria-labelledby="story-characters-title">
+              <thead>
+                <tr>
+                  <th data-i18n="page.tips.story.rank" scope="col">排名</th>
+                  <th data-i18n="page.tips.story.character" scope="col">角色</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><del>1</del></th>
+                  <td>
+                    <del data-i18n="page.tips.story.removed_carrot">加洛特</del>
+                    <span class="badge badge-8"><del data-i18n="page.tips.story.rarities.changed">變化</del></span>
+                    <span class="tips-story-status" data-i18n="page.tips.story.removed">已移除</span>
+                  </td>
+                </tr>
+                <!-- <tr>
+                  <th scope="row">1</th>
+                  <td>
+                    <span data-character-id="6-3">加洛特</span>
+                    <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
+                  </td>
+                </tr> -->
+                <tr>
+                  <th scope="row">2</th>
+                  <td>
+                    <span data-character-id="7-4">巴吉斯</span>
+                    <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>
+                    <span data-character-id="3-34">斧手蒙卡</span>
+                    <span class="badge badge-3" data-i18n="page.tips.story.rarities.special">特殊</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">4</th>
+                  <td>
+                    <span data-character-id="7-1">可亞拉 (克爾拉) 革命軍</span>
+                    <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">5</th>
+                  <td>
+                    <span data-character-id="5-33">魯夫 夢魘</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">6</th>
+                  <td>
+                    <span data-character-id="6-13">費雪·泰格 奴隸解放者</span>
+                    <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">7</th>
+                  <td>
+                    <span data-character-id="5-24">馬歇爾·D·汀奇 黑鬍子海賊團</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">8</th>
+                  <td>
+                    <span data-character-id="7-2">奎因 三災</span>
+                    <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">9</th>
+                  <td>
+                    <span data-character-id="5-22">索隆 獅子歌歌</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">10</th>
+                  <td>
+                    <span data-character-id="5-36">羅布·路基 豹人</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">11</th>
+                  <td>
+                    <span data-character-id="6-9">紅色勢力號 香克斯船</span>
+                    <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">12</th>
+                  <td>
+                    <span data-character-id="6-15">荒牧 綠牛</span>
+                    <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">13</th>
+                  <td>
+                    <span data-character-id="5-38">鯨魚拉布</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">14</th>
+                  <td>
+                    <span data-character-id="7-3">黑瑪利亞 蜘蛛果實</span>
+                    <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">15</th>
+                  <td>
+                    <span data-character-id="6-21">薩卡斯基 赤犬 冥狗</span>
+                    <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">16</th>
+                  <td>
+                    <span data-character-id="5-21">烏爾堤 飛六胞</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">17</th>
+                  <td>
+                    <span data-character-id="5-7">吉貝爾 (甚平) 魚人領袖</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">18</th>
+                  <td>
+                    <span data-character-id="3-35">艾斯巴古</span>
+                    <span class="badge badge-3" data-i18n="page.tips.story.rarities.special">特殊</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">19</th>
+                  <td>
+                    <span data-character-id="5-40">砂糖 玩具支配者</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">20</th>
+                  <td>
+                    <span data-character-id="5-6">卡爾加拉 香狄亞的大戰士</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">21</th>
+                  <td>
+                    <span data-character-id="5-29">雲雀</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">22</th>
+                  <td>
+                    <span data-character-id="6-8">雨之希留 黑鬍子海賊團</span>
+                    <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">23</th>
+                  <td>
+                    <span data-character-id="5-12">忍</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">24</th>
+                  <td>
+                    <span data-character-id="5-30">黑瑪麗亞</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">25</th>
+                  <td>
+                    <span data-character-id="7-6">培羅娜 幽靈公主</span>
+                    <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">26</th>
+                  <td>
+                    <span data-character-id="5-16">香吉士 西裝</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">27</th>
+                  <td>
+                    <span data-character-id="5-35">貓腹蛇</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">28</th>
+                  <td>
+                    <span data-character-id="5-15">燼 (KING)</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">29</th>
+                  <td>
+                    <span data-character-id="5-25">捷風 (澤法) </span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">30</th>
+                  <td>
+                    <span data-character-id="6-19">薩波 龍爪拳</span>
+                    <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">31</th>
+                  <td>
+                    <span data-character-id="5-13">波雅·漢考克 九蛇海賊團</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">32</th>
+                  <td>
+                    <span data-character-id="5-28">斯摩格 執念的中將</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">33</th>
+                  <td>
+                    <span data-character-id="6-16">維爾戈 鬼竹</span>
+                    <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">34</th>
+                  <td>
+                    <span data-character-id="5-39">紅髮 香克斯 四皇</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">35</th>
+                  <td>
+                    <span data-character-id="5-5">月光·摩利亞 恐怖三桅帆船</span>
+                    <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+          <details id="quests" class="tips-section" aria-labelledby="quests-title">
+            <summary class="tips-section-header">
+              <h2 id="quests-title" data-i18n="page.tips.quests.title">支線任務</h2>
+            </summary>
+            <table class="tips-table" aria-labelledby="quests-title">
+              <thead>
+                <tr>
+                  <th data-i18n="page.tips.quests.headers.0" scope="col">位置</th>
+                  <th data-i18n="page.tips.quests.headers.1" scope="col">支線任務</th>
+                  <th data-i18n="page.tips.quests.headers.2" scope="col">進入方式</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th data-i18n="page.tips.quests.rows.0.0" scope="row">1 點鐘</th>
+                  <td data-i18n="page.tips.quests.rows.0.1">靈魂</td>
+                  <td data-i18n="page.tips.quests.rows.0.2">瞬移、無視地形</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.quests.rows.1.0" scope="row">3 點鐘</th>
+                  <td data-i18n="page.tips.quests.rows.1.1">正義之門</td>
+                  <td data-i18n="page.tips.quests.rows.1.2">飛行、水上移動</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.quests.rows.2.0" scope="row">7 點鐘</th>
+                  <td data-i18n="page.tips.quests.rows.2.1">香多拉黃金鐘</td>
+                  <td data-i18n="page.tips.quests.rows.2.2">飛行、水上移動</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.quests.rows.3.0" scope="row">9 點鐘</th>
+                  <td data-i18n="page.tips.quests.rows.3.1">海王類</td>
+                  <td data-i18n="page.tips.quests.rows.3.2">飛行、水上移動</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.quests.rows.4.0" scope="row">11 點鐘</th>
+                  <td data-i18n="page.tips.quests.rows.4.1">解讀歷史本文</td>
+                  <td>
+                    <span data-i18n="page.tips.quests.rows.4.2">完成前置任務後派出角色停留在歷史本文旁解讀。</span>
+                    <ol>
+                      <li data-i18n="page.tips.quests.poneglyph.0">預設需等待 150 秒才能完成解讀。</li>
+                      <li data-i18n="page.tips.quests.poneglyph.1">加速解讀：若場上有具備「解讀古代文字」能力的角色（如羅賓、光月御田、哥爾·D·羅傑、貝加龐克），解讀時間可縮短至 50 秒。</li>
+                      <li data-i18n="page.tips.quests.poneglyph.2">領取任務獎勵：解讀完成後，地圖會標示全圖的隱藏寶物位置，供玩家前往領取。</li>
+                    </ol>
+                  </td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.quests.rows.5.0" scope="row">劇情區下方</th>
+                  <td data-i18n="page.tips.quests.rows.5.1">野怪</td>
+                  <td data-i18n="page.tips.quests.rows.5.2">具有特殊移動能力的單位</td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+          <details id="items" class="tips-section" aria-labelledby="items-title">
+            <summary class="tips-section-header">
+              <h2 data-i18n="page.tips.items.title" id="items-title">物品用途</h2>
+            </summary>
+            <p class="tips-section-note" data-i18n="page.tips.items.note" id="items-note">
+              依英文地圖 2.331[R] 的物品與探索道具資料整理。
+            </p>
+            <table class="tips-table" aria-labelledby="items-title" aria-describedby="items-note">
+              <thead>
+                <tr>
+                  <th data-i18n="page.tips.items.headers.0" scope="col">物品</th>
+                  <th data-i18n="page.tips.items.headers.1" scope="col">物品用途</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="tips-effect-group">
+                  <th data-i18n="page.tips.items.groups.0" scope="rowgroup" colspan="2">合成與強化物品</th>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.0.0" scope="row">名刀秋水</th>
+                  <td data-i18n="page.tips.items.rows.0.1">
+                    玩家區域內的敵人防禦降低 6。對已完成特性強化的超越索隆使用，可變成炎王索隆。對永恆龍馬使用可強化斬擊技能。
+                  </td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.1.0" scope="row">鳳凰羽毛</th>
+                  <td data-i18n="page.tips.items.rows.1.1">每秒生命回復 +0.5，可用於合成限制馬可。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.2.0" scope="row">UTA的耳機</th>
+                  <td data-i18n="page.tips.items.rows.2.1">攻擊速度 +10%，可用於合成永恆 UTA。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.3.0" scope="row">太陽神的痕跡</th>
+                  <td data-i18n="page.tips.items.rows.3.1">攻擊力 +14%，可用於合成永恆尼卡。</td>
+                </tr>
+              </tbody>
+              <tbody>
+                <tr class="tips-effect-group">
+                  <th data-i18n="page.tips.items.groups.1" scope="rowgroup" colspan="2">探索物品</th>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.4.0" scope="row">緩速法杖</th>
+                  <td data-i18n="page.tips.items.rows.4.1">敵人移動速度降低 7%。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.5.0" scope="row">巨人的酒杯</th>
+                  <td data-i18n="page.tips.items.rows.5.1">每秒魔力回復 +0.5。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.6.0" scope="row">藥酒</th>
+                  <td data-i18n="page.tips.items.rows.6.1">每秒生命回復 +0.3。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.7.0" scope="row">空島戰士的長槍</th>
+                  <td data-i18n="page.tips.items.rows.7.1">攻擊力 +7%。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.8.0" scope="row">皮手套</th>
+                  <td data-i18n="page.tips.items.rows.8.1">攻擊速度 +4%。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.9.0" scope="row">戰斧</th>
+                  <td data-i18n="page.tips.items.rows.9.1">攻擊力 +5,000。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.10.0" scope="row">探索工具</th>
+                  <td data-i18n="page.tips.items.rows.10.1">航海嚮導的探索技能冷卻縮短 20%。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.11.0" scope="row">精靈組合包</th>
+                  <td data-i18n="page.tips.items.rows.11.1">使用後隨機獲得 3 個精靈，種類為常見、自選或不凡。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.12.0" scope="row">木工工具</th>
+                  <td data-i18n="page.tips.items.rows.12.1">使用後獲得 2～4 木材。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.13.0" scope="row">懸賞單</th>
+                  <td data-i18n="page.tips.items.rows.13.1">擊殺回合怪獲得的金幣增加 100%，並使木材購買庫存 +2。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.14.0" scope="row">刻印標記</th>
+                  <td data-i18n="page.tips.items.rows.14.1">敵人防禦降低 3。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.15.0" scope="row">初級工程工具</th>
+                  <td data-i18n="page.tips.items.rows.15.1">輔助單位每秒魔力回復 +0.2。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.16.0" scope="row">廢棄船隻</th>
+                  <td data-i18n="page.tips.items.rows.16.1">使用後獲得海賊船與古代船。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.17.0" scope="row">精靈召喚卷軸</th>
+                  <td data-i18n="page.tips.items.rows.17.1">使用後隨機獲得 3 個精靈，種類為自選、不凡、特別或稀有，且至少 1 個為特別精靈。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.18.0" scope="row">高級工程工具</th>
+                  <td data-i18n="page.tips.items.rows.18.1">輔助單位每秒魔力回復 +0.5。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.19.0" scope="row">弱點區域</th>
+                  <td data-i18n="page.tips.items.rows.19.1">玩家路線怪物的魔法防禦降低 5%。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.20.0" scope="row">海樓石手銬</th>
+                  <td data-i18n="page.tips.items.rows.20.1">玩家路線區域的爆發型傷害 +5%。</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.items.rows.21.0" scope="row">屠魔令指令</th>
+                  <td data-i18n="page.tips.items.rows.21.1">使用後召喚可施放基礎版屠魔令的軍艦。</td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+          <details id="personal-quests" class="tips-section" aria-labelledby="personal-quests-title">
+            <summary class="tips-section-header">
+              <h2 data-i18n="page.tips.personal_quests.title" id="personal-quests-title">個人任務</h2>
+            </summary>
+            <p class="tips-section-note" data-i18n="page.tips.personal_quests.note" id="personal-quests-note">
+              每位玩家隨機分配 3 項任務。第 10 回合開始前可更換 1 項尚未完成的任務。通關時完成全部 3 項可額外獲得 1 貝里。
+            </p>
+            <table class="tips-table tips-quest-table" aria-labelledby="personal-quests-title" aria-describedby="personal-quests-note">
+              <thead>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.headers.0" scope="col">個人任務</th>
+                  <th data-i18n="page.tips.personal_quests.headers.1" scope="col">完成條件</th>
+                  <th data-i18n="page.tips.personal_quests.headers.2" scope="col">獎勵</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.0.0" scope="row">考古學家</th>
+                  <td data-i18n="page.tips.personal_quests.rows.0.1">取得至少 2 件獨特物品。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.0.2">常見自選精靈 ×2、隨機精靈 ×1</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.1.0" scope="row">只活今天</th>
+                  <td data-i18n="page.tips.personal_quests.rows.1.1">第 15 回合開始前，使用自選精靈至少 11 次。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.1.2">常見自選精靈 ×3</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.2.0" scope="row">收集木材</th>
+                  <td data-i18n="page.tips.personal_quests.rows.2.1">木材賭博至少 9 次，於回合結束後判定。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.2.2">木材 ×3</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.3.0" scope="row">賭博成癮</th>
+                  <td data-i18n="page.tips.personal_quests.rows.3.1">初級、中級及高級賭博各至少進行 4 次。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.3.2">常見自選精靈 ×2</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.4.0" scope="row">賭博失敗（初級）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.4.1">初級賭博失敗至少 4 次。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.4.2">不凡精靈 ×1</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.5.0" scope="row">賭博失敗（中級）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.5.1">中級賭博失敗至少 4 次。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.5.2">紀錄指南［萬用卡］×1</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.6.0" scope="row">賭博失敗（高級）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.6.1">高級賭博失敗至少 4 次。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.6.2">稀有精靈 ×1</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.7.0" scope="row">MVP 選拔</th>
+                  <td data-i18n="page.tips.personal_quests.rows.7.1">劇情貢獻排名第 1 至少 4 次。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.7.2">常見自選精靈 ×1</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.8.0" scope="row">合成單位（超越）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.8.1">合成至少 1 名超越英雄。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.8.2">常見自選精靈 ×2</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.9.0" scope="row">合成單位（不朽）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.9.1">合成至少 1 名不朽單位。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.9.2">常見自選精靈 ×2</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.10.0" scope="row">合成單位（永恆）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.10.1">合成至少 1 名永恆單位。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.10.2">常見自選精靈 ×2</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.11.0" scope="row">合成單位（限制）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.11.1">合成至少 1 名限制單位。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.11.2">常見自選精靈 ×1</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.12.0" scope="row">合成單位（扭曲）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.12.1">合成至少 1 名扭曲單位。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.12.2">常見自選精靈 ×1</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.13.0" scope="row">合成單位（物品）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.13.1">合成 UTA（永恆）、馬可（限制）或尼卡（永恆）其中 1 名。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.13.2">常見自選精靈 ×3</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.14.0" scope="row">四重奏（Quattro）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.14.1">
+                    合成至少 4 名最上位單位。適用超越英雄、不朽、永恆、限制與神秘，尼卡與薇薇除外。
+                  </td>
+                  <td data-i18n="page.tips.personal_quests.rows.14.2">紀錄指南［Royal Loader］×2</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.15.0" scope="row">三重奏（Triple）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.15.1">
+                    合成至少 3 名最上位單位。適用超越英雄、不朽、永恆、限制與神秘，尼卡與薇薇除外。
+                  </td>
+                  <td data-i18n="page.tips.personal_quests.rows.15.2">特性點數 ×1</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.16.0" scope="row">資源回收</th>
+                  <td data-i18n="page.tips.personal_quests.rows.16.1">出售至少 9 名常見單位，於回合結束後判定。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.16.2">常見自選精靈 ×2</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.personal_quests.rows.17.0" scope="row">合成單位（神秘）</th>
+                  <td data-i18n="page.tips.personal_quests.rows.17.1">合成至少 1 名神秘單位。此任務只在異世界模式出現。</td>
+                  <td data-i18n="page.tips.personal_quests.rows.17.2">木材 ×5</td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+          <div class="tips-secondary">
+            <details id="traits" class="tips-section" aria-labelledby="traits-title">
+              <summary class="tips-section-header">
+                <h2 id="traits-title" data-i18n="page.tips.traits.title">特性點數取得</h2>
+              </summary>
+              <table class="tips-table" aria-labelledby="traits-title">
+                <thead>
+                  <tr>
+                    <th data-i18n="page.tips.traits.headers.0" scope="col">來源</th>
+                    <th data-i18n="page.tips.traits.headers.1" scope="col">數量</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th data-i18n="page.tips.traits.rows.0.0" scope="row">劇情與琵卡任務</th>
+                    <td data-i18n="page.tips.traits.rows.0.1">2 點</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.traits.rows.1.0" scope="row">正義之門</th>
+                    <td data-i18n="page.tips.traits.rows.1.1">1 點</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.traits.rows.2.0" scope="row">商店購買</th>
+                    <td data-i18n="page.tips.traits.rows.2.1">1 點</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.traits.rows.3.0" scope="row">累積通關 5、15、25 次</th>
+                    <td data-i18n="page.tips.traits.rows.3.1">3 點</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th data-i18n="page.tips.traits.total.0" scope="row">上述合計</th>
+                    <td data-i18n="page.tips.traits.total.1">7 點</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </details>
+            <details id="rewards" class="tips-section" aria-labelledby="rewards-title">
+              <summary class="tips-section-header">
+                <h2 id="rewards-title" data-i18n="page.tips.rewards.title">累積通關獎勵</h2>
+              </summary>
+              <table class="tips-table" aria-labelledby="rewards-title">
+                <thead>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.headers.0" scope="col">累積通關次數</th>
+                    <th data-i18n="page.tips.rewards.headers.1" scope="col">解鎖獎勵</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.rows.0.0" scope="row">5 次</th>
+                    <td data-i18n="page.tips.rewards.rows.0.1">特性點數 +1</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.rows.1.0" scope="row">10 次</th>
+                    <td data-i18n="page.tips.rewards.rows.1.1">隨機精靈 +1</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.rows.2.0" scope="row">15 次</th>
+                    <td data-i18n="page.tips.rewards.rows.2.1">特性點數 +1</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.rows.3.0" scope="row">20 次</th>
+                    <td data-i18n="page.tips.rewards.rows.3.1">木材 +1</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.rows.4.0" scope="row">25 次</th>
+                    <td data-i18n="page.tips.rewards.rows.4.1">特性點數 +1</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.rows.5.0" scope="row">30 次</th>
+                    <td data-i18n="page.tips.rewards.rows.5.1">隨機精靈 +1</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.rows.6.0" scope="row">35 次</th>
+                    <td data-i18n="page.tips.rewards.rows.6.1">隨機精靈 +1</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="page.tips.rewards.rows.7.0" scope="row">40 次</th>
+                    <td data-i18n="page.tips.rewards.rows.7.1">隨機精靈 +1</td>
+                  </tr>
+                </tbody>
+              </table>
+            </details>
+          </div>
+          <details id="elders" class="tips-section" aria-labelledby="elders-title">
+            <summary class="tips-section-header">
+              <h2 data-i18n="page.tips.elders.title" id="elders-title">五老星介紹</h2>
+            </summary>
+            <p class="tips-section-note" data-i18n="page.tips.elders.activation" id="elders-activation">
+              五老星效果於第 50 關之後生效。
+            </p>
+            <table class="tips-table tips-elders-table" aria-labelledby="elders-title" aria-describedby="elders-activation">
+              <thead>
+                <tr>
+                  <th data-i18n="page.tips.elders.effect" scope="col">效果</th>
+                  <th scope="col">GOD</th>
+                  <th scope="col">Nightmare</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="tips-effect-group">
+                  <th data-i18n="page.tips.elders.shared" scope="rowgroup" colspan="3">共用效果</th>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.enemy_hp" scope="row">所有敵人 HP 增加</th>
+                  <td>—</td>
+                  <td data-i18n="page.tips.elders.hp_5000000">+500 萬</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.enemy_regen" scope="row">所有敵人每秒 HP 回復增加</th>
+                  <td data-i18n="page.tips.elders.hp_150000">+15 萬</td>
+                  <td data-i18n="page.tips.elders.hp_300000">+30 萬</td>
+                </tr>
+              </tbody>
+              <tbody>
+                <tr class="tips-effect-group">
+                  <th data-i18n="page.tips.elders.nusjuro" scope="rowgroup" colspan="3">納斯壽郎</th>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.enemy_move_speed" scope="row">所有敵人移動速度增加</th>
+                  <td>+10%</td>
+                  <td>+15%</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.ally_attack_speed" scope="row">所有我方攻擊速度降低</th>
+                  <td>-10%</td>
+                  <td>-15%</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.mob_hp" scope="row">小怪 HP 增加</th>
+                  <td data-i18n="page.tips.elders.hp_10000000">+1,000 萬</td>
+                  <td data-i18n="page.tips.elders.hp_15000000">+1,500 萬</td>
+                </tr>
+              </tbody>
+              <tbody>
+                <tr class="tips-effect-group">
+                  <th data-i18n="page.tips.elders.warcury" scope="rowgroup" colspan="3">沃丘利</th>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.enemy_physical_defense" scope="row">所有敵人物理防禦增加</th>
+                  <td>+10</td>
+                  <td>+15</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.enemy_magic_defense" scope="row">所有敵人魔法防禦增加</th>
+                  <td>+10%</td>
+                  <td>+15%</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.boss_hp" scope="row">Boss HP 增加</th>
+                  <td data-i18n="page.tips.elders.hp_10000000">+1,000 萬</td>
+                  <td data-i18n="page.tips.elders.hp_15000000">+1,500 萬</td>
+                </tr>
+              </tbody>
+              <tbody>
+                <tr class="tips-effect-group">
+                  <th data-i18n="page.tips.elders.saturn" scope="rowgroup" colspan="3">薩坦</th>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.ally_attack" scope="row">所有我方攻擊力降低</th>
+                  <td>-20%</td>
+                  <td>-30%</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.burst_damage" scope="row">爆發型傷害降低</th>
+                  <td>-7%</td>
+                  <td>-10%</td>
+                </tr>
+                <tr>
+                  <th data-i18n="page.tips.elders.enemy_regen" scope="row">所有敵人每秒 HP 回復增加</th>
+                  <td data-i18n="page.tips.elders.hp_225000">+22.5 萬</td>
+                  <td data-i18n="page.tips.elders.hp_350000">+35 萬</td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+        </div>
       </div>
-      <details id="rounds" class="panel tips-section" aria-labelledby="rounds-title" open>
-        <summary class="panel-header">
-          <h2 id="rounds-title"><span class="tips-section-number" aria-hidden="true">01</span><span
-              data-i18n="page.tips.rounds.title">回合進度建議</span></h2>
-        </summary>
-        <table class="tips-table" aria-labelledby="rounds-title">
-          <thead>
-            <tr>
-              <th data-i18n="page.tips.rounds.headers.0" scope="col">回合</th>
-              <th data-i18n="page.tips.rounds.headers.1" scope="col">建議完成事項</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.0.0" scope="row">1～7</th>
-              <td data-i18n="page.tips.rounds.rows.0.1">準備第一隻稀有級角色，投入劇情區</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.1.0" scope="row">10</th>
-              <td data-i18n="page.tips.rounds.rows.1.1">擊殺 Boss、開始寶物探索、進行金幣賭博</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.2.0" scope="row">15</th>
-              <td data-i18n="page.tips.rounds.rows.2.1">擊殺鬼人阿金，啟動任務冷卻</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.3.0" scope="row">15～20</th>
-              <td data-i18n="page.tips.rounds.rows.3.1">準備第一隻傳說級戰力，加速劇情</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.4.0" scope="row">20</th>
-              <td data-i18n="page.tips.rounds.rows.4.1">擊殺 Boss、克利克、瓦波爾</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.5.0" scope="row">21</th>
-              <td data-i18n="page.tips.rounds.rows.5.1">選擇航法，決定資源分配方向</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.6.0" scope="row">21～30</th>
-              <td data-i18n="page.tips.rounds.rows.6.1">決定物理或魔法輸出路線，持續推進劇情</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.7.0" scope="row">30 前</th>
-              <td data-i18n="page.tips.rounds.rows.7.1">嘗試完成巴吉斯任務</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.8.0" scope="row">36 前</th>
-              <td data-i18n="page.tips.rounds.rows.8.1">完成難度要求的主線劇情</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.9.0" scope="row">36～40</th>
-              <td data-i18n="page.tips.rounds.rows.9.1">開始補足防守能力</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.10.0" scope="row">41 之後</th>
-              <td data-i18n="page.tips.rounds.rows.10.1">處理琵卡任務、地圖支線、特性強化</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.11.0" scope="row">中後期</th>
-              <td data-i18n="page.tips.rounds.rows.11.1">確保減速、暈眩、Boss 擊殺能力</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.rounds.rows.12.0" scope="row">最終階段</th>
-              <td data-i18n="page.tips.rounds.rows.12.1">輔助所使用技能消怪減輕壓力</td>
-            </tr>
-          </tbody>
-        </table>
-      </details>
-      <details id="story-characters" class="panel tips-section" aria-labelledby="story-characters-title" open>
-        <summary class="panel-header">
-          <h2 id="story-characters-title"><span class="tips-section-number" aria-hidden="true">02</span><span
-              data-i18n="page.tips.story.title">中期故事推進角色推薦</span></h2>
-        </summary>
-        <table class="tips-table tips-story-table" aria-labelledby="story-characters-title">
-          <thead>
-            <tr>
-              <th data-i18n="page.tips.story.rank" scope="col">排名</th>
-              <th data-i18n="page.tips.story.character" scope="col">角色</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row"><del>1</del></th>
-              <td>
-                <del data-i18n="page.tips.story.removed_carrot">加洛特</del>
-                <span class="badge badge-8"><del data-i18n="page.tips.story.rarities.changed">變化</del></span>
-                <span class="tips-story-status" data-i18n="page.tips.story.removed">已移除</span>
-              </td>
-            </tr>
-            <!-- <tr>
-              <th scope="row">1</th>
-              <td>
-                <span data-character-id="6-3">加洛特</span>
-                <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
-              </td>
-            </tr> -->
-            <tr>
-              <th scope="row">2</th>
-              <td>
-                <span data-character-id="7-4">巴吉斯</span>
-                <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">3</th>
-              <td>
-                <span data-character-id="3-34">斧手蒙卡</span>
-                <span class="badge badge-3" data-i18n="page.tips.story.rarities.special">特殊</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">4</th>
-              <td>
-                <span data-character-id="7-1">可亞拉 (克爾拉) 革命軍</span>
-                <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">5</th>
-              <td>
-                <span data-character-id="5-33">魯夫 夢魘</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">6</th>
-              <td>
-                <span data-character-id="6-13">費雪·泰格 奴隸解放者</span>
-                <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">7</th>
-              <td>
-                <span data-character-id="5-24">馬歇爾·D·汀奇 黑鬍子海賊團</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">8</th>
-              <td>
-                <span data-character-id="7-2">奎因 三災</span>
-                <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">9</th>
-              <td>
-                <span data-character-id="5-22">索隆 獅子歌歌</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">10</th>
-              <td>
-                <span data-character-id="5-36">羅布·路基 豹人</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">11</th>
-              <td>
-                <span data-character-id="6-9">紅色勢力號 香克斯船</span>
-                <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">12</th>
-              <td>
-                <span data-character-id="6-15">荒牧 綠牛</span>
-                <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">13</th>
-              <td>
-                <span data-character-id="5-38">鯨魚拉布</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">14</th>
-              <td>
-                <span data-character-id="7-3">黑瑪利亞 蜘蛛果實</span>
-                <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">15</th>
-              <td>
-                <span data-character-id="6-21">薩卡斯基 赤犬 冥狗</span>
-                <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">16</th>
-              <td>
-                <span data-character-id="5-21">烏爾堤 飛六胞</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">17</th>
-              <td>
-                <span data-character-id="5-7">吉貝爾 (甚平) 魚人領袖</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">18</th>
-              <td>
-                <span data-character-id="3-35">艾斯巴古</span>
-                <span class="badge badge-3" data-i18n="page.tips.story.rarities.special">特殊</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">19</th>
-              <td>
-                <span data-character-id="5-40">砂糖 玩具支配者</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">20</th>
-              <td>
-                <span data-character-id="5-6">卡爾加拉 香狄亞的大戰士</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">21</th>
-              <td>
-                <span data-character-id="5-29">雲雀</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">22</th>
-              <td>
-                <span data-character-id="6-8">雨之希留 黑鬍子海賊團</span>
-                <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">23</th>
-              <td>
-                <span data-character-id="5-12">忍</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">24</th>
-              <td>
-                <span data-character-id="5-30">黑瑪麗亞</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">25</th>
-              <td>
-                <span data-character-id="7-6">培羅娜 幽靈公主</span>
-                <span class="badge badge-7" data-i18n="page.tips.story.rarities.twisted">扭曲</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">26</th>
-              <td>
-                <span data-character-id="5-16">香吉士 西裝</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">27</th>
-              <td>
-                <span data-character-id="5-35">貓腹蛇</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">28</th>
-              <td>
-                <span data-character-id="5-15">燼 (KING)</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">29</th>
-              <td>
-                <span data-character-id="5-25">捷風 (澤法) </span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">30</th>
-              <td>
-                <span data-character-id="6-19">薩波 龍爪拳</span>
-                <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">31</th>
-              <td>
-                <span data-character-id="5-13">波雅·漢考克 九蛇海賊團</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">32</th>
-              <td>
-                <span data-character-id="5-28">斯摩格 執念的中將</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">33</th>
-              <td>
-                <span data-character-id="6-16">維爾戈 鬼竹</span>
-                <span class="badge badge-6" data-i18n="page.tips.story.rarities.hidden">隱藏</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">34</th>
-              <td>
-                <span data-character-id="5-39">紅髮 香克斯 四皇</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">35</th>
-              <td>
-                <span data-character-id="5-5">月光·摩利亞 恐怖三桅帆船</span>
-                <span class="badge badge-5" data-i18n="page.tips.story.rarities.legend">傳說</span>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </details>
-      <details id="quests" class="panel tips-section" aria-labelledby="quests-title" open>
-        <summary class="panel-header">
-          <h2 id="quests-title"><span class="tips-section-number" aria-hidden="true">03</span><span
-              data-i18n="page.tips.quests.title">支線任務</span></h2>
-        </summary>
-        <table class="tips-table" aria-labelledby="quests-title">
-          <thead>
-            <tr>
-              <th data-i18n="page.tips.quests.headers.0" scope="col">位置</th>
-              <th data-i18n="page.tips.quests.headers.1" scope="col">支線任務</th>
-              <th data-i18n="page.tips.quests.headers.2" scope="col">進入方式</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th data-i18n="page.tips.quests.rows.0.0" scope="row">1 點鐘</th>
-              <td data-i18n="page.tips.quests.rows.0.1">靈魂</td>
-              <td data-i18n="page.tips.quests.rows.0.2">瞬移、無視地形</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.quests.rows.1.0" scope="row">3 點鐘</th>
-              <td data-i18n="page.tips.quests.rows.1.1">正義之門</td>
-              <td data-i18n="page.tips.quests.rows.1.2">飛行、水上移動</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.quests.rows.2.0" scope="row">7 點鐘</th>
-              <td data-i18n="page.tips.quests.rows.2.1">香多拉黃金鐘</td>
-              <td data-i18n="page.tips.quests.rows.2.2">飛行、水上移動</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.quests.rows.3.0" scope="row">9 點鐘</th>
-              <td data-i18n="page.tips.quests.rows.3.1">海王類</td>
-              <td data-i18n="page.tips.quests.rows.3.2">飛行、水上移動</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.quests.rows.4.0" scope="row">11 點鐘</th>
-              <td data-i18n="page.tips.quests.rows.4.1">解讀歷史本文</td>
-              <td>
-                <span data-i18n="page.tips.quests.rows.4.2">完成前置任務後派出角色停留在歷史本文旁解讀。</span>
-                <ol>
-                  <li data-i18n="page.tips.quests.poneglyph.0">預設需等待 150 秒才能完成解讀。</li>
-                  <li data-i18n="page.tips.quests.poneglyph.1">加速解讀：若場上有具備「解讀古代文字」能力的角色（如羅賓、光月御田、哥爾·D·羅傑、貝加龐克），解讀時間可縮短至 50 秒。</li>
-                  <li data-i18n="page.tips.quests.poneglyph.2">領取任務獎勵：解讀完成後，地圖會標示全圖的隱藏寶物位置，供玩家前往領取。</li>
-                </ol>
-              </td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.quests.rows.5.0" scope="row">劇情區下方</th>
-              <td data-i18n="page.tips.quests.rows.5.1">野怪</td>
-              <td data-i18n="page.tips.quests.rows.5.2">具有特殊移動能力的單位</td>
-            </tr>
-          </tbody>
-        </table>
-      </details>
-      <div class="tips-secondary">
-        <details id="traits" class="panel tips-section" aria-labelledby="traits-title" open>
-          <summary class="panel-header">
-            <h2 id="traits-title"><span class="tips-section-number" aria-hidden="true">04</span><span
-                data-i18n="page.tips.traits.title">特性點數取得</span></h2>
-          </summary>
-          <table class="tips-table" aria-labelledby="traits-title">
-            <thead>
-              <tr>
-                <th data-i18n="page.tips.traits.headers.0" scope="col">來源</th>
-                <th data-i18n="page.tips.traits.headers.1" scope="col">數量</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th data-i18n="page.tips.traits.rows.0.0" scope="row">劇情與琵卡任務</th>
-                <td data-i18n="page.tips.traits.rows.0.1">2 點</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.traits.rows.1.0" scope="row">正義之門</th>
-                <td data-i18n="page.tips.traits.rows.1.1">1 點</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.traits.rows.2.0" scope="row">商店購買</th>
-                <td data-i18n="page.tips.traits.rows.2.1">1 點</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.traits.rows.3.0" scope="row">累積通關 5、15、25 次</th>
-                <td data-i18n="page.tips.traits.rows.3.1">3 點</td>
-              </tr>
-            </tbody>
-            <tfoot>
-              <tr>
-                <th data-i18n="page.tips.traits.total.0" scope="row">上述合計</th>
-                <td data-i18n="page.tips.traits.total.1">7 點</td>
-              </tr>
-            </tfoot>
-          </table>
-        </details>
-        <details id="rewards" class="panel tips-section" aria-labelledby="rewards-title" open>
-          <summary class="panel-header">
-            <h2 id="rewards-title"><span class="tips-section-number" aria-hidden="true">05</span><span
-                data-i18n="page.tips.rewards.title">累積通關獎勵</span></h2>
-          </summary>
-          <table class="tips-table" aria-labelledby="rewards-title">
-            <thead>
-              <tr>
-                <th data-i18n="page.tips.rewards.headers.0" scope="col">累積通關次數</th>
-                <th data-i18n="page.tips.rewards.headers.1" scope="col">解鎖獎勵</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th data-i18n="page.tips.rewards.rows.0.0" scope="row">5 次</th>
-                <td data-i18n="page.tips.rewards.rows.0.1">特性點數 +1</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.rewards.rows.1.0" scope="row">10 次</th>
-                <td data-i18n="page.tips.rewards.rows.1.1">隨機精靈 +1</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.rewards.rows.2.0" scope="row">15 次</th>
-                <td data-i18n="page.tips.rewards.rows.2.1">特性點數 +1</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.rewards.rows.3.0" scope="row">20 次</th>
-                <td data-i18n="page.tips.rewards.rows.3.1">木材 +1</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.rewards.rows.4.0" scope="row">25 次</th>
-                <td data-i18n="page.tips.rewards.rows.4.1">特性點數 +1</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.rewards.rows.5.0" scope="row">30 次</th>
-                <td data-i18n="page.tips.rewards.rows.5.1">隨機精靈 +1</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.rewards.rows.6.0" scope="row">35 次</th>
-                <td data-i18n="page.tips.rewards.rows.6.1">隨機精靈 +1</td>
-              </tr>
-              <tr>
-                <th data-i18n="page.tips.rewards.rows.7.0" scope="row">40 次</th>
-                <td data-i18n="page.tips.rewards.rows.7.1">隨機精靈 +1</td>
-              </tr>
-            </tbody>
-          </table>
-        </details>
-      </div>
-      <details id="elders" class="panel tips-section" aria-labelledby="elders-title" open>
-        <summary class="panel-header">
-          <h2 data-i18n="page.tips.elders.title" id="elders-title">五老星介紹</h2>
-        </summary>
-        <p class="tips-section-note" data-i18n="page.tips.elders.activation" id="elders-activation">
-          五老星效果於第 50 關之後生效。
-        </p>
-        <table class="tips-table tips-elders-table" aria-labelledby="elders-title" aria-describedby="elders-activation">
-          <thead>
-            <tr>
-              <th data-i18n="page.tips.elders.effect" scope="col">效果</th>
-              <th scope="col">GOD</th>
-              <th scope="col">Nightmare</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="tips-effect-group">
-              <th data-i18n="page.tips.elders.shared" scope="rowgroup" colspan="3">共用效果</th>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.enemy_hp" scope="row">所有敵人 HP 增加</th>
-              <td>—</td>
-              <td data-i18n="page.tips.elders.hp_5000000">+500 萬</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.enemy_regen" scope="row">所有敵人每秒 HP 回復增加</th>
-              <td data-i18n="page.tips.elders.hp_150000">+15 萬</td>
-              <td data-i18n="page.tips.elders.hp_300000">+30 萬</td>
-            </tr>
-          </tbody>
-          <tbody>
-            <tr class="tips-effect-group">
-              <th data-i18n="page.tips.elders.nusjuro" scope="rowgroup" colspan="3">納斯壽郎</th>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.enemy_move_speed" scope="row">所有敵人移動速度增加</th>
-              <td>+10%</td>
-              <td>+15%</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.ally_attack_speed" scope="row">所有我方攻擊速度降低</th>
-              <td>-10%</td>
-              <td>-15%</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.mob_hp" scope="row">小怪 HP 增加</th>
-              <td data-i18n="page.tips.elders.hp_10000000">+1,000 萬</td>
-              <td data-i18n="page.tips.elders.hp_15000000">+1,500 萬</td>
-            </tr>
-          </tbody>
-          <tbody>
-            <tr class="tips-effect-group">
-              <th data-i18n="page.tips.elders.warcury" scope="rowgroup" colspan="3">沃丘利</th>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.enemy_physical_defense" scope="row">所有敵人物理防禦增加</th>
-              <td>+10</td>
-              <td>+15</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.enemy_magic_defense" scope="row">所有敵人魔法防禦增加</th>
-              <td>+10%</td>
-              <td>+15%</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.boss_hp" scope="row">Boss HP 增加</th>
-              <td data-i18n="page.tips.elders.hp_10000000">+1,000 萬</td>
-              <td data-i18n="page.tips.elders.hp_15000000">+1,500 萬</td>
-            </tr>
-          </tbody>
-          <tbody>
-            <tr class="tips-effect-group">
-              <th data-i18n="page.tips.elders.saturn" scope="rowgroup" colspan="3">薩坦</th>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.ally_attack" scope="row">所有我方攻擊力降低</th>
-              <td>-20%</td>
-              <td>-30%</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.burst_damage" scope="row">爆發型傷害降低</th>
-              <td>-7%</td>
-              <td>-10%</td>
-            </tr>
-            <tr>
-              <th data-i18n="page.tips.elders.enemy_regen" scope="row">所有敵人每秒 HP 回復增加</th>
-              <td data-i18n="page.tips.elders.hp_225000">+22.5 萬</td>
-              <td data-i18n="page.tips.elders.hp_350000">+35 萬</td>
-            </tr>
-          </tbody>
-        </table>
-      </details>
     </main>
   </div>
   <my-footer></my-footer>

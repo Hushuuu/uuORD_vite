@@ -52,7 +52,7 @@
       "recommend_action": "Open crafting assistant",
       "clear_histories_desc": "Browse clear teams by difficulty and see each run's elder, navigation node, and remaining unit count.",
       "clear_histories_action": "View clear records",
-      "tips_desc": "See round progression advice, recommended characters for the midgame story, side quests, ways to earn trait points, and cumulative clear rewards.",
+      "tips_desc": "Find round priorities, midgame character recommendations, side quests, item uses, personal quest objectives and rewards, trait points, and clear rewards.",
       "tips_action": "Read the gameplay guide",
       "tree_desc": "Expand a character's required materials or look upward to see what it can become. Follow each step of the crafting path.",
       "tree_action": "Explore craft trees",
@@ -293,12 +293,12 @@
       "tips": {
         "title": "Information & Tips | ORDR Guide",
         "heading": "Information & Tips",
-        "subtitle": "Round planning · Side quests · Progress rewards",
-        "description": "ORDR round priorities, side quest locations and entry requirements, trait point sources, and rewards for total clears.",
-        "intro": "Plan your progress each round and quickly find side quest entrances and clear rewards.",
-        "quick_nav": "Guide quick navigation",
+        "description": "ORDR round priorities, side quests, item uses, personal quest objectives and rewards, trait points, and clear rewards.",
+        "intro": "Find round priorities, side quest entrances, item uses, and personal quest objectives and rewards.",
+        "quick_nav": "On this page",
         "story": {
           "title": "Midgame Story Progression Character Recommendations",
+          "nav_title": "Midgame characters",
           "rank": "Rank",
           "character": "Character",
           "removed_carrot": "Carrot",
@@ -339,6 +339,7 @@
         },
         "rounds": {
           "title": "Round-by-round priorities",
+          "nav_title": "Round priorities",
           "headers": [
             "Round",
             "Recommended tasks"
@@ -443,6 +444,209 @@
             "Once deciphering is complete, hidden treasure locations across the map are marked so players can collect the rewards."
           ]
         },
+        "items": {
+          "title": "Items and uses",
+          "note": "Based on item and excavation data from English map 2.331[R].",
+          "headers": [
+            "Item",
+            "Use"
+          ],
+          "groups": [
+            "Combination and upgrade items",
+            "Excavation items"
+          ],
+          "rows": [
+            [
+              "Black Sword Shusui",
+              "Reduces enemy defense in your lane by 6. Use on a trait-enhanced Transcendence Zoro to transform him into Flame King Zoro, or on Eternal Ryuma to upgrade his slash skill."
+            ],
+            [
+              "Phoenix Feather",
+              "Adds 0.5 health regeneration per second and is used to combine Restriction Marco."
+            ],
+            [
+              "Uta's Headset",
+              "Adds 10% attack speed and is used to combine Eternal Uta."
+            ],
+            [
+              "Traces of the Sun God",
+              "Adds 14% attack power and is used to combine Eternal Nika."
+            ],
+            [
+              "Staff of Slowing",
+              "Reduces enemy movement speed by 7%."
+            ],
+            [
+              "The Giant's Drinking Cup",
+              "Adds 0.5 mana regeneration per second."
+            ],
+            [
+              "Medicinal Liquor",
+              "Adds 0.3 health regeneration per second."
+            ],
+            [
+              "Sky Island Warrior's Spear",
+              "Adds 7% attack power."
+            ],
+            [
+              "Leather Gloves",
+              "Adds 4% attack speed."
+            ],
+            [
+              "Armed Axe",
+              "Adds 5,000 attack power."
+            ],
+            [
+              "Exploration Tools",
+              "Reduces the Log Guide's Search cooldown by 20%."
+            ],
+            [
+              "Wisp Bundle",
+              "Grants 3 random Wisps from the Common, Select, and Uncommon types when used."
+            ],
+            [
+              "Woodworking Tools",
+              "Grants 2–4 Wood when used."
+            ],
+            [
+              "Wanted Poster",
+              "Doubles gold earned from round enemies and adds 2 to Wood Purchase stock."
+            ],
+            [
+              "Engraving Marking",
+              "Reduces enemy defense by 3."
+            ],
+            [
+              "Beginner Engineering Tools",
+              "Adds 0.2 mana regeneration per second to the support unit."
+            ],
+            [
+              "Abandoned Line",
+              "Grants a Pirate Ship and an Ancient Ship when used."
+            ],
+            [
+              "Wisp Summoning Scroll",
+              "Grants 3 random Wisps from the Select, Uncommon, Special, and Rare types when used, with at least 1 Special Wisp."
+            ],
+            [
+              "Advanced Engineering Tools",
+              "Adds 0.5 mana regeneration per second to the support unit."
+            ],
+            [
+              "Vulnerable Zones",
+              "Reduces the magic defense of lane monsters by 5%."
+            ],
+            [
+              "Seastone Handcuffs",
+              "Adds 5% explosive damage in your lane."
+            ],
+            [
+              "Buster Call Order",
+              "Summons a warship that can use the base Buster Call when used."
+            ]
+          ]
+        },
+        "personal_quests": {
+          "title": "Personal quests",
+          "note": "Each player is assigned 3 random quests. You can replace one unfinished quest before Round 10 starts. Complete all 3 and clear the game to earn 1 extra Berry.",
+          "headers": [
+            "Personal quest",
+            "Objective",
+            "Reward"
+          ],
+          "rows": [
+            [
+              "Archaeologist",
+              "Obtain at least 2 unique items.",
+              "2 Common Selection Wisps and 1 Random Wisp"
+            ],
+            [
+              "Live Only for Today",
+              "Use a Selection Wisp at least 11 times before Round 15.",
+              "3 Common Selection Wisps"
+            ],
+            [
+              "Wood Collection",
+              "Gamble for Wood at least 9 times. Checked at the end of the round.",
+              "3 Wood"
+            ],
+            [
+              "Gambling Addiction",
+              "Attempt low-, mid-, and high-level gambling at least 4 times each.",
+              "2 Common Selection Wisps"
+            ],
+            [
+              "Gambling Failure (Low)",
+              "Fail low-level gambling at least 4 times.",
+              "1 Uncommon Wisp"
+            ],
+            [
+              "Gambling Failure (Intermediate)",
+              "Fail mid-level gambling at least 4 times.",
+              "1 Record Guidelines: Wildcard"
+            ],
+            [
+              "Gambling Failure (Advanced)",
+              "Fail high-level gambling at least 4 times.",
+              "1 Rare Wisp"
+            ],
+            [
+              "MVP Selection",
+              "Rank first in story contribution at least 4 times.",
+              "1 Common Selection Wisp"
+            ],
+            [
+              "Unit Combination (Transcendence)",
+              "Combine at least 1 Transcendence hero.",
+              "2 Common Selection Wisps"
+            ],
+            [
+              "Unit Combination (Immortal)",
+              "Combine at least 1 Immortal unit.",
+              "2 Common Selection Wisps"
+            ],
+            [
+              "Unit Combination (Eternal)",
+              "Combine at least 1 Eternal unit.",
+              "2 Common Selection Wisps"
+            ],
+            [
+              "Unit Combination (Restriction)",
+              "Combine at least 1 Restriction unit.",
+              "1 Common Selection Wisp"
+            ],
+            [
+              "Unit Combination (Distortion)",
+              "Combine at least 1 Distortion unit.",
+              "1 Common Selection Wisp"
+            ],
+            [
+              "Unit Combination (Item)",
+              "Combine Eternal Uta, Restriction Marco, or Eternal Nika.",
+              "3 Common Selection Wisps"
+            ],
+            [
+              "Quattro",
+              "Combine at least 4 top-tier units from Transcendence heroes, Immortal, Eternal, Restriction, or Mystery. Nika and Vivi are excluded.",
+              "2 Record Guidelines: Royal Loader"
+            ],
+            [
+              "Triple",
+              "Combine at least 3 top-tier units from Transcendence heroes, Immortal, Eternal, Restriction, or Mystery. Nika and Vivi are excluded.",
+              "1 Trait Point"
+            ],
+            [
+              "Recycle",
+              "Sell at least 9 Common units. Checked at the end of the round.",
+              "2 Common Selection Wisps"
+            ],
+            [
+              "Unit Combination (Mystery)",
+              "Combine at least 1 Mystery unit. Available in Otherworld Mode only.",
+              "5 Wood"
+            ]
+          ]
+        },
         "traits": {
           "title": "Trait point sources",
           "headers": [
@@ -474,6 +678,7 @@
         },
         "rewards": {
           "title": "Clear milestone rewards",
+          "nav_title": "Clear rewards",
           "headers": [
             "Total clears",
             "Unlocked reward"
