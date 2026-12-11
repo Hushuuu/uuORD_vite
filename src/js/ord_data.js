@@ -3248,16 +3248,16 @@ const ORD_DATA = [
         "name": "熊掌衝擊",
         "name_en": "Ursus Shock",
         "type": "",
-        "description": "魔力 115，600 範圍造成 245 萬＋敵人已損失生命 4% 的{magic|魔法傷害}，{control|暈眩 1.05 秒}。",
-        "description_en": "Costs 115 mana. Deals 2,450,000 plus 4% of the targets’ missing HP as {magic|magic damage} and {control|stuns for 1.05 seconds} in a radius of 600."
+        "description": "魔力 115，600 範圍造成 225 萬＋敵人已損失生命 1% 的{magic|魔法傷害}，{control|暈眩 1.05 秒}。",
+        "description_en": "Costs 115 mana. Deals 2,250,000 plus 1% of the targets’ missing HP as {magic|magic damage} and {control|stuns for 1.05 seconds} in a radius of 600."
       },
       {
         "id": "skill-5-3-6f03e01d64",
         "name": "肉球果實",
         "name_en": "Paw-Paw Fruit",
         "type": "",
-        "description": "{chance|攻擊 10%} 觸發，500 範圍 20 萬{magic|魔法傷害}，{control|暈眩 1.4 秒}。",
-        "description_en": "During an attack, there is a {chance|10% chance} of triggering this effect. Enemies within a radius of 500 units will suffer 200,000 {magic|magic damage}, resulting in a {control|stun for 1.4 seconds}."
+        "description": "{chance|攻擊時 12%}觸發壓力砲，對 500 範圍造成 12 萬{magic|魔法傷害}並{control|暈眩 2 秒}。",
+        "description_en": "Attacks have a {chance|12% chance} to trigger Pressure Cannon, dealing 120,000 {magic|magic damage} and stunning enemies for 2 seconds in a radius of 500."
       },
       {
         "id": "skill-5-3-2caa1df90d",
@@ -3406,32 +3406,32 @@ const ORD_DATA = [
         "name": "光環／常駐",
         "name_en": "Auras and Passive Effects",
         "type": "passive",
-        "description": "850 範圍內的敵人{control|移速降低 30%}。普攻對 375 範圍造成目前攻擊力 50% 的{explosive|爆發型傷害}。",
-        "description_en": "Reduces the movement speed of enemies within 850 range by 30%. Basic attacks deal {explosive|explosive damage} equal to 50% of current attack damage in a radius of 375."
+        "description": "摩利亞與殭屍將軍的基礎攻擊力均為 5 萬。850 範圍內的敵人{control|移速降低 30%}。普攻對 375 範圍造成目前攻擊力 60% 的{explosive|爆發型傷害}。",
+        "description_en": "Moria and the General Zombie each have 50,000 base attack damage. Reduces the movement speed of enemies within 850 range by 30%. Basic attacks deal {explosive|explosive damage} equal to 60% of current attack damage in a radius of 375."
       },
       {
         "id": "skill-5-5-2c8f13f28b",
         "name": "影子吸收",
         "name_en": "Shadow Absorption",
         "type": "",
-        "description": "普攻觸發。刪除路線目標並召喚殭屍將軍，其他目標受到 80 萬{magic|魔法傷害}。吸收後自身變大，{buff|攻速 +35%}，持續 3 秒。{important|絕對冷卻 9 秒}。",
-        "description_en": "Basic attack triggers. Route targets are removed, and a Zombie General is summoned. Other targets suffer 800,000 {magic|magic damage}. After absorption, the entity grows in size, with attack speed increased by 35%. This effect lasts for 3 seconds. {important|Absolute Cooldown: 9 seconds}."
+        "description": "普攻觸發。刪除路線目標並召喚殭屍將軍，其他目標受到 30 萬{magic|魔法傷害}。吸收後自身變大，{buff|攻速 +35%}，持續 3 秒。{important|絕對冷卻 9 秒}。",
+        "description_en": "Basic attack triggers. Route targets are removed, and a Zombie General is summoned. Other targets suffer 300,000 {magic|magic damage}. After absorption, the entity grows in size, with attack speed increased by 35%. This effect lasts for 3 seconds. {important|Absolute Cooldown: 9 seconds}."
       },
       {
         "id": "skill-5-5-b4d0657bbb",
         "name": "殭屍將軍召喚",
         "name_en": "Zombie General Summon",
         "type": "",
-        "description": "殭屍將軍持續 18 秒，攻擊力與攻速和摩利亞相同，也可獲得增益。普攻對 375 範圍造成自身目前攻擊力 50% 的{explosive|爆發型傷害}。",
-        "description_en": "The Zombie General remains active for 18 seconds. Its attack power, attack speed, and other abilities are similar to those of Moriya. It can also gain certain buffs. Its basic attacks deal {explosive|explosive damage} to targets within a range of 375 units, with the damage being 50% of its current attack power."
+        "description": "殭屍將軍持續 18 秒，攻擊力與攻速和摩利亞相同，也可獲得增益。普攻對 375 範圍造成自身目前攻擊力 60% 的{explosive|爆發型傷害}。",
+        "description_en": "The Zombie General remains active for 18 seconds. Its attack power, attack speed, and other abilities are similar to those of Moriya. It can also gain certain buffs. Its basic attacks deal {explosive|explosive damage} to targets within a range of 375 units, with the damage being 60% of its current attack power."
       },
       {
         "id": "skill-5-5-shadow-magic",
         "name": "範圍魔法",
         "name_en": "Area Magic Damage",
         "type": "passive",
-        "description": "{chance|攻擊時 10%}，400 範圍 25 萬{magic|魔法傷害}，單體另每秒受到 20 萬{magic|魔法傷害}，持續 2 秒。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 400 units will receive 250,000 {magic|magic damage}. Each individual enemy also suffers an additional 200,000 {magic|magic damage} per second, this effect lasts for 2 seconds."
+        "description": "{chance|攻擊時 10%}，400 範圍 15 萬{magic|魔法傷害}，單體另每秒受到 5 萬{magic|魔法傷害}，持續 2 秒。",
+        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 400 units will receive 150,000 {magic|magic damage}. One target also suffers an additional 50,000 {magic|magic damage} per second, this effect lasts for 2 seconds."
       }
     ]
   },
@@ -3658,8 +3658,8 @@ const ORD_DATA = [
         "name": "注射射擊",
         "name_en": "Injection Shot",
         "type": "",
-        "description": "{chance|攻擊時 12.5%}，400 範圍 17.5 萬{magic|魔法傷害}，另加目標目前生命 0.35% 的{important|固定傷害}。生命比例項對 Boss／故事分別按 50%／33% 計算。單體緩速 99% 共 2.5 秒，先僵直 1.25 秒，之後逐漸恢復移速。狂暴另受目前生命 15% 的魔法傷害。",
-        "description_en": "Attacks have a {chance|12.5% chance} to deal 175,000 {magic|magic damage} in a radius of 400, plus {important|fixed damage} equal to 0.35% of current HP. Bosses and Story enemies take 50% and 33% of the HP-based component, respectively. One target is slowed by 99% for 2.5 seconds, staggered for the first 1.25 seconds, and then gradually regains movement speed. Berserk enemies take additional {magic|magic damage} equal to 15% of current HP."
+        "description": "{chance|攻擊時 13%}，400 範圍 8 萬{magic|魔法傷害}，另加目標目前生命 0.4% 的{important|固定傷害}。劇情目標只承受生命比例傷害的 33%。單體緩速 99% 共 2.5 秒，先僵直 1.25 秒，之後逐漸恢復移速。狂暴另受目前生命 15% 的魔法傷害。",
+        "description_en": "Attacks have a {chance|13% chance} to deal 80,000 {magic|magic damage} in a radius of 400, plus {important|fixed damage} equal to 0.4% of current HP. Story enemies take 33% of the HP-based component. One target is slowed by 99% for 2.5 seconds, staggered for the first 1.25 seconds, and then gradually regains movement speed. Berserk enemies take additional {magic|magic damage} equal to 15% of current HP."
       },
       {
         "id": "skill-5-8-4b5d58c4c6",
@@ -4010,8 +4010,8 @@ const ORD_DATA = [
         "name": "落石",
         "name_en": "Falling Rocks",
         "type": "",
-        "description": "{chance|攻擊 5%} 召喚浮游物 1.05 秒，400 範圍每次 18.25 萬{physical|物理傷害}；單體另有 {chance|20% 機率}受 17.25 萬{physical|物理傷害}。受攻速光環影響；{control|破甲 2}。",
-        "description_en": "During attacks, there is a {chance|5% chance} to summon floating objects for 1.05 seconds. These objects deal 182,500 {physical|physical damage} per instance within a range of 400 units. Individual objects also have a {chance|20% chance} to deal 172,500 {physical|physical damage}. All objects are affected by the speed of attack-related effects; they have 2-level armor penetration."
+        "description": "{chance|攻擊時 10%}召喚浮游物 1.05 秒，對 400 範圍每擊造成 87,500{physical|物理傷害}並施加{control|破甲 1（上限 75）}。單體另有{chance|20% 機率}受到 172,500{physical|物理傷害}。浮游物受攻速光環影響。",
+        "description_en": "Attacks have a {chance|10% chance} to summon floating rocks for 1.05 seconds. Each hit deals 87,500 {physical|physical damage} and applies 1 {control|Armor Break} stack in a radius of 400 (up to 75 stacks). One target also has a {chance|20% chance} to take 172,500 {physical|physical damage}. The rocks are affected by attack speed auras."
       },
       {
         "id": "skill-5-14-3fceda3658",
@@ -4883,8 +4883,8 @@ const ORD_DATA = [
         "name": "瓦斯果實",
         "name_en": "Gas-Gas Fruit",
         "type": "",
-        "description": "對 1,000 範圍內的敵人每 0.4 秒造成 3,333 {magic|魔法傷害}。",
-        "description_en": "Causes 3,333 {magic|magic damage} per enemy within the range of 1,000 units every 0.4 seconds."
+        "description": "對 1,000 範圍內的敵人每 0.4 秒造成 33,333 {magic|魔法傷害}。",
+        "description_en": "Causes 33,333 {magic|magic damage} per enemy within the range of 1,000 units every 0.4 seconds."
       },
       {
         "id": "skill-5-26-f38282f5ed",
@@ -5350,28 +5350,23 @@ const ORD_DATA = [
       "stl-1-1",
       "stl-1-2",
       "stl-4-2",
-      "stl-5-2",
-      "stl-5-3"
+      "stl-5-2"
     ],
     "skill_values": {
       "stl-4-2": {
-        "value": 10,
-        "remark": ""
+        "value": 45,
+        "remark": "劇情"
       },
       "stl-5-2": {
-        "value": 2.75,
-        "remark": ""
-      },
-      "stl-5-3": {
-        "value": 10,
+        "value": 2.65,
         "remark": ""
       },
       "stl-1-1": {
-        "value": 25,
+        "value": 35,
         "remark": ""
       },
       "stl-1-2": {
-        "value": 5,
+        "value": 7,
         "remark": ""
       }
     },
@@ -5381,16 +5376,16 @@ const ORD_DATA = [
         "name": "光環／常駐",
         "name_en": "Auras and Passive Effects",
         "type": "passive",
-        "description": "防禦 -10、移速 -10%、友軍{buff|攻擊 +25%}、{buff|攻速 +5%}。",
-        "description_en": "Reduces defense by 10 units. Movement speed decreases by 10%. Friendly attacks increase by 25%, while attack speed increases by 5%."
+        "description": "800 範圍內的友軍{buff|攻擊 +35%、攻速 +7%}。",
+        "description_en": "Increases attack damage by 35% and attack speed by 7% for allies in a radius of 800."
       },
       {
         "id": "skill-5-32-6227d9429f",
         "name": "風風果實",
         "name_en": "Wind-Wind Fruit",
         "type": "",
-        "description": "{chance|攻擊 11%}，500 範圍 18 萬{magic|魔法傷害}、{control|暈眩 2.5 秒}。",
-        "description_en": "Attacks have a {chance|11% chance} to deal 180,000 {magic|magic damage} and {control|stun enemies for 2.5 seconds} in a radius of 500."
+        "description": "{chance|攻擊 11%}，525 範圍 18 萬{magic|魔法傷害}、{control|暈眩 2.65 秒}。",
+        "description_en": "Attacks have a {chance|11% chance} to deal 180,000 {magic|magic damage} and {control|stun enemies for 2.65 seconds} in a radius of 525."
       },
       {
         "id": "skill-5-32-f38282f5ed",
@@ -5856,12 +5851,17 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
+      "stl-1-4",
       "stl-2-2",
       "stl-5-1",
       "stl-5-2",
       "stl-6-5"
     ],
     "skill_values": {
+      "stl-1-4": {
+        "value": 8,
+        "remark": ""
+      },
       "stl-5-2": {
         "value": 2,
         "remark": ""
@@ -5881,8 +5881,8 @@ const ORD_DATA = [
         "name": "霸王色霸氣",
         "name_en": "Conqueror's Haki",
         "type": "",
-        "description": "1,050 範圍每 0.5 秒造成 31,250{magic|魔法傷害}；敵人進入範圍時，另受最大生命 3% {magic|魔法傷害}、{control|暈眩 0.64 秒}，每個體僅一次，不可重複。",
-        "description_en": "Deals 31,250 {magic|magic damage} every 0.5 seconds in a radius of 1,050. On entering the area, an enemy also takes {magic|magic damage} equal to 3% of max HP and is stunned for 0.64 seconds. This entry effect triggers once per enemy."
+        "description": "1,050 範圍每 0.5 秒造成 31,250{magic|魔法傷害}；敵人進入範圍時，另受最大生命 3% {magic|魔法傷害}、{control|暈眩 0.64 秒}，並使敵人承受的{magic|魔法傷害}增加 8%，每個體僅一次，不可重複。",
+        "description_en": "Deals 31,250 {magic|magic damage} every 0.5 seconds in a radius of 1,050. When an enemy enters the area, it takes {magic|magic damage} equal to 3% of max HP, is stunned for 0.64 seconds, and takes 8% more {magic|magic damage}. This entry effect triggers once per enemy."
       },
       {
         "id": "skill-5-39-9ded110c27",
@@ -5949,8 +5949,8 @@ const ORD_DATA = [
         "name": "玩具 No.31",
         "name_en": "Toy No. 31",
         "type": "",
-        "description": "消耗 120 生命，對 400 範圍造成 50 萬{magic|魔法傷害}，隨機刪除範圍內一名路線怪並召喚玩具 No.31。玩具會攻擊砂糖的攻擊目標。Boss／狂暴可各免條件觸發一次，與其他速攻互斥。",
-        "description_en": "Consumes 120 HP and deals 500,000 {magic|magic damage} in a radius of 400. Removes a random lane monster within that area and summons Toy No. 31, which attacks Sugar’s target. Against Bosses or Berserk enemies, this can trigger once each without the normal condition. Does not stack with other quick attack effects."
+        "description": "消耗 100 生命，對 400 範圍造成 50 萬{magic|魔法傷害}，隨機刪除範圍內一名路線怪並召喚玩具 No.31。玩具會攻擊砂糖的攻擊目標。Boss／狂暴可各免條件觸發一次，與其他速攻互斥。",
+        "description_en": "Consumes 100 HP and deals 500,000 {magic|magic damage} in a radius of 400. Removes a random lane monster within that area and summons Toy No. 31, which attacks Sugar’s target. Against Bosses or Berserk enemies, this can trigger once each without the normal condition. Does not stack with other quick attack effects."
       }
     ]
   },
@@ -6030,8 +6030,8 @@ const ORD_DATA = [
         "name": "箭轟擊",
         "name_en": "Arrow Bombardment",
         "type": "passive",
-        "description": "普通攻擊時發動，施法時間 1 秒，生成大量箭矢轟炸敵人所在位置。550 範圍內命中 10 次，每次造成 5 萬＋目標最大生命值 0.2% 的{explosive|爆炸傷害}，對劇情目標效果減半。{important|絕對冷卻 16 秒}。",
-        "description_en": "Triggers on a basic attack and takes 1 second to cast. A volley of arrows hits 10 times in a radius of 550 around the target’s position. Each hit deals 50,000 plus 0.2% of the target’s max HP as {explosive|explosive damage}. The effect is halved against Story targets. {important|Absolute cooldown: 16 seconds}."
+        "description": "普通攻擊時發動，施法時間 1 秒，生成大量箭矢轟炸敵人所在位置。550 範圍內命中 10 次，每次造成 5 萬＋目標最大生命值 0.175% 的{explosive|爆炸傷害}，對劇情目標效果減半。{important|絕對冷卻 16 秒}。",
+        "description_en": "Triggers on a basic attack and takes 1 second to cast. A volley of arrows hits 10 times in a radius of 550 around the target’s position. Each hit deals 50,000 plus 0.175% of the target’s max HP as {explosive|explosive damage}. The effect is halved against Story targets. {important|Absolute cooldown: 16 seconds}."
       },
       {
         "id": "skill-5-42-arrow-fruit",
@@ -6046,8 +6046,8 @@ const ORD_DATA = [
         "name": "必中之箭",
         "name_en": "Sure-Hit Arrow",
         "type": "passive",
-        "description": "{chance|攻擊時 15%}，385 範圍命中 3 次，每次造成 6 萬{important|固定傷害}。箭轟擊型態對範圍內隨機路線怪追加最大生命 4% 的{explosive|爆發型傷害}。蘆薈型態若攻擊目標為路線怪，改對該目標追加已損失生命 7.5% 的{magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|15% chance} to hit 3 times in a radius of 385 for 60,000 {important|fixed damage} per hit. In Arrow Bombardment form, a random lane monster in range takes additional {explosive|explosive damage} equal to 4% of max HP. In Aloe form, if the attack target is a lane monster, that target instead takes additional {magic|magic damage} equal to 7.5% of missing HP."
+        "description": "{chance|攻擊時 15%}，385 範圍命中 3 次，每次造成 6 萬{important|固定傷害}。箭轟擊型態對範圍內隨機路線怪追加最大生命 3.75% 的{explosive|爆發型傷害}。蘆薈型態若攻擊目標為路線怪，改對該目標追加已損失生命 7.5% 的{magic|魔法傷害}。",
+        "description_en": "Attacks have a {chance|15% chance} to hit 3 times in a radius of 385 for 60,000 {important|fixed damage} per hit. In Arrow Bombardment form, a random lane monster in range takes additional {explosive|explosive damage} equal to 3.75% of max HP. In Aloe form, if the attack target is a lane monster, that target instead takes additional {magic|magic damage} equal to 7.5% of missing HP."
       },
       {
         "id": "skill-5-42-aloe",
@@ -6218,6 +6218,12 @@ const ORD_DATA = [
         "material_id": "3-14"
       },
       {
+        "material_id": "3-14"
+      },
+      {
+        "material_id": "3-14"
+      },
+      {
         "material_id": "4-46"
       }
     ],
@@ -6297,8 +6303,8 @@ const ORD_DATA = [
         "name": "月獅形態・範圍追擊",
         "name_en": "Sulong Form: Area Follow-Up",
         "type": "passive",
-        "description": "兩個分支皆為{chance|攻擊時 18%}。其一對 425 範圍造成 22 萬{explosive|爆發型傷害}並提高{explosive|爆發型承傷} 1%，最高 25%。其二對 400 範圍造成 11 萬{explosive|爆發型傷害}，路線主目標另受目前生命 20% 的{explosive|爆發型傷害}。",
-        "description_en": "Both effects have an {chance|18% chance} to trigger on attack. One deals 220,000 {explosive|explosive damage} in a radius of 425 and increases {explosive|explosive damage} taken by 1%, up to 25%. The other deals 110,000 {explosive|explosive damage} in a radius of 400. If the primary target is a lane monster, it also takes {explosive|explosive damage} equal to 20% of current HP."
+        "description": "兩個分支皆為{chance|攻擊時 16%}。其一對 425 範圍造成 20 萬{explosive|爆發型傷害}並提高{explosive|爆發型承傷} 1%，最高 25%。其二對 400 範圍造成 10 萬{explosive|爆發型傷害}，路線主目標另受目前生命 20% 的{explosive|爆發型傷害}。",
+        "description_en": "Both effects have an {chance|16% chance} to trigger on attack. One deals 200,000 {explosive|explosive damage} in a radius of 425 and increases {explosive|explosive damage} taken by 1%, up to 25%. The other deals 100,000 {explosive|explosive damage} in a radius of 400. If the primary target is a lane monster, it also takes {explosive|explosive damage} equal to 20% of current HP."
       }
     ]
   },
@@ -7727,7 +7733,7 @@ const ORD_DATA = [
         "value": 1
       },
       "stl-5-2": {
-        "value": 0.95,
+        "value": 1.1,
         "remark": ""
       }
     },
@@ -7753,8 +7759,8 @@ const ORD_DATA = [
         "name": "冰鬼",
         "name_en": "Ice Oni",
         "type": "",
-        "description": "{chance|攻擊 15%}，500 範圍 50 萬{magic|魔法傷害}、{control|暈 0.95 秒}、{control|破甲 1}；兩種{control|破甲}上限皆列 75。",
-        "description_en": "During attacks, there is a {chance|15% chance} that enemies within a radius of 500 units will suffer 500,000 {magic|magic damage}. They will experience a {control|stun for 0.95 seconds}, and their armor will be reduced by 1 unit. Both types of armor reduction have a maximum value of 75."
+        "description": "{chance|攻擊時 15%}，對 550 範圍造成 50 萬{magic|魔法傷害}，{control|暈眩 1.1 秒並施加破甲 1（上限 75）}。",
+        "description_en": "Attacks have a {chance|15% chance} to deal 500,000 {magic|magic damage}, stun for 1.1 seconds, and apply 1 {control|Armor Break} stack in a radius of 550 (up to 75 stacks)."
       },
       {
         "id": "skill-7-2-regeneration",
@@ -7817,8 +7823,8 @@ const ORD_DATA = [
         "name": "常駐／普攻",
         "name_en": "Passive Effects and Basic Attacks",
         "type": "passive",
-        "description": "900 範圍內的敵人{control|防禦降低 15}。普攻對 485 範圍造成 15 萬＋已損失生命 0.75% 的{physical|物理傷害}。{chance|攻擊時 30%} 對 500 範圍造成 50 萬{magic|魔法傷害}，每第 13 擊另造成 50 萬＋普攻傷害 ×5＋最大生命 1% 的{important|固定傷害}。另有{chance|15%} 使單體{control|暈眩 2 秒}。",
-        "description_en": "The enemy defenses within the range of 900 are reduced by 15%. When attacking with basic attacks, 150,000 plus 0.75% of the missing HP is applied as {physical|physical damage} to targets within a range of 485. There is a {chance|30% chance} that each attack will cause 500,000 {magic|magic damage} to targets within a range of 500. Additionally, every 13th attack will inflict a {important|fixed damage} equal to 500,000 plus the damage from the basic attack ×5, plus 1% of the max HP. Furthermore, there is a {chance|15% chance} that the target will be knocked unconscious for 2 seconds."
+        "description": "900 範圍內的敵人{control|防禦降低 15}。普攻對 485 範圍造成 7.7 萬＋已損失生命 0.77% 的{physical|物理傷害}。{chance|攻擊時 30%} 對 500 範圍造成 50 萬{magic|魔法傷害}，每第 13 擊另造成 50 萬＋普攻傷害 ×5＋最大生命 1% 的{important|固定傷害}。另有{chance|15%} 使單體{control|暈眩 2 秒}。",
+        "description_en": "The enemy defenses within the range of 900 are reduced by 15%. When attacking with basic attacks, 77,000 plus 0.77% of the missing HP is applied as {physical|physical damage} to targets within a range of 485. There is a {chance|30% chance} that each attack will cause 500,000 {magic|magic damage} to targets within a range of 500. Additionally, every 13th attack will inflict a {important|fixed damage} equal to 500,000 plus the damage from the basic attack ×5, plus 1% of the max HP. Furthermore, there is a {chance|15% chance} that the target will be knocked unconscious for 2 seconds."
       },
       {
         "id": "skill-7-3-3a094c27cf",
@@ -8036,8 +8042,8 @@ const ORD_DATA = [
         "name": "消極幽靈",
         "name_en": "Negative Hollow",
         "type": "",
-        "description": "普攻觸發，對 450 範圍造成 30 萬{explosive|爆發型傷害}。刪除路線主目標，其他主目標另受 120 萬{explosive|爆發型傷害}。範圍敵人承受的{explosive|爆發型傷害}提高 2%，最高 25%。{important|絕對冷卻 7.5 秒}。",
-        "description_en": "Triggers on a basic attack and deals 300,000 {explosive|explosive damage} in a radius of 450. Removes the primary target if it is a lane monster. Other primary targets take 1,200,000 additional {explosive|explosive damage}. Increases the {explosive|explosive damage} taken by enemies in the area by 2%, up to 25%. {important|Absolute cooldown: 7.5 seconds}."
+        "description": "普攻觸發，對 450 範圍造成 30 萬{explosive|爆發型傷害}。刪除路線主目標，其他主目標另受 120 萬{explosive|爆發型傷害}。{important|絕對冷卻 7.5 秒}。",
+        "description_en": "Triggers on a basic attack and deals 300,000 {explosive|explosive damage} in a radius of 450. Removes the primary target if it is a lane monster. Other primary targets take 1,200,000 additional {explosive|explosive damage}. {important|Absolute cooldown: 7.5 seconds}."
       }
     ]
   },
@@ -8322,8 +8328,8 @@ const ORD_DATA = [
         "name": "常駐",
         "name_en": "Passive Effects",
         "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 30}。友軍{buff|每秒回復 2.85 生命}。",
-        "description_en": "Enemies within the range of 850 have their defense reduced by 30. Friendly units regain 2.85 health per second."
+        "description": "普攻類型為穿刺。850 範圍內的敵人{control|降防 30}。友軍{buff|每秒回復 2.85 生命}。",
+        "description_en": "Basic attacks use the Piercing attack type. Reduces enemy defense by 30 in a radius of 850. Allies recover 2.85 HP per second."
       },
       {
         "id": "skill-9-1-407274d061",
@@ -8354,8 +8360,8 @@ const ORD_DATA = [
         "name": "見聞色霸氣・天賦強化",
         "name_en": "Awakening: Observation Haki",
         "type": "passive",
-        "description": "對 Boss／狂暴／故事普攻時觸發 6.25 倍暴擊與暈眩 0.1 秒。投入 4 點天賦後，暴擊提高至 8 倍，接近霸氣機率提高至 100%，同時強化無雙甜甜圈。",
-        "description_en": "When attacking with the Boss/Furious/Story attacks, a 6.25 times increased damage is applied, along with a stun effect that lasts for 0.1 seconds. After investing 4 points in talent, the damage is increased to 8 times, effectively increasing the chances of achieving dominance to 100%. Additionally, the Unrivaled Donut is strengthened."
+        "description": "對 Boss、狂暴與劇情目標的普攻觸發 5.25 倍暴擊與暈眩 0.1 秒。投入 4 點天賦後，暴擊提高至 6.25 倍，接近霸氣機率提高至 100%，同時強化無雙甜甜圈。",
+        "description_en": "Basic attacks against Bosses, Berserk enemies, and Story targets deal 5.25× critical damage and stun for 0.1 seconds. With 4 Awakening Points, the critical multiplier rises to 6.25×, the proximity Haki always triggers, and Unrivaled Donut is enhanced."
       }
     ]
   },
@@ -8464,8 +8470,8 @@ const ORD_DATA = [
         "name": "落雷",
         "name_en": "Lightning Strike",
         "type": "",
-        "description": "敵人進入自身周圍 1,050 範圍時有 14.25% 機率觸發，對 425 範圍造成 85 萬{magic|魔法傷害}，單體另受 850 萬魔法傷害。Boss／狂暴／故事必定發動，單體傷害加倍並追加最大生命 10% 的魔法傷害。每個目標只觸發一次，與其他霸氣互斥。",
-        "description_en": "When an enemy comes within 1,050 range, has a {chance|14.25% chance} to deal 850,000 {magic|magic damage} in a radius of 425 and 8,500,000 additional {magic|magic damage} to one target. Always triggers against Bosses, Berserk enemies, and Story targets, doubling the single-target damage and dealing additional {magic|magic damage} equal to 10% of max HP. Can trigger once per target and does not stack with other Haki."
+        "description": "敵人進入自身周圍 1,050 範圍時有 14.25% 機率觸發，對 425 範圍造成 70 萬{magic|魔法傷害}，單體另受 700 萬魔法傷害。Boss／狂暴／故事必定發動，單體傷害加倍並追加最大生命 10% 的魔法傷害。每個目標只觸發一次，與其他霸氣互斥。",
+        "description_en": "When an enemy comes within 1,050 range, has a {chance|14.25% chance} to deal 700,000 {magic|magic damage} in a radius of 425 and 7,000,000 additional {magic|magic damage} to one target. Always triggers against Bosses, Berserk enemies, and Story targets, doubling the single-target damage and dealing additional {magic|magic damage} equal to 10% of max HP. Can trigger once per target and does not stack with other Haki."
       },
       {
         "id": "skill-9-2-4bfbe9a725",
@@ -9278,8 +9284,8 @@ const ORD_DATA = [
         "name": "不死鳥形態・追擊",
         "name_en": "Phoenix Form: Follow-Up",
         "type": "passive",
-        "description": "不死鳥形態攻擊時基礎{chance|3%} 機率消耗 15 生命，依生命值提高至最高 100%。對 500 範圍造成普攻傷害 400%＋50 萬{physical|物理傷害}，另對最多 8 個目標造成 75 萬{magic|魔法傷害}，單體另有 40% 固定傷害。此技能可受暴擊影響。",
-        "description_en": "When in the bird form, the attack has a base probability of 3% to consume 15 health points. This damage value increases up to 100% depending on the player’s health status. The skill causes a {physical|physical damage} of 400% + 500,000 to targets within a range of 500 units. Additionally, it inflicts 750,000 {magic|magic damage} on up to 8 targets. Each individual target also suffers a {important|fixed damage} of 40%. This skill is susceptible to damage from heavy attacks."
+        "description": "不死鳥形態攻擊時基礎{chance|3%} 機率消耗 10 生命，依生命值提高至最高 100%。對 500 範圍造成普攻傷害 400%＋50 萬{physical|物理傷害}，另對 8 個目標造成 75 萬{magic|魔法傷害}，單體另受 40% 固定傷害。此技能可受暴擊影響。",
+        "description_en": "In Phoenix form, attacks have a base {chance|3% chance} to spend 10 HP. The chance scales with HP, up to 100%. Deals 400% of basic attack damage plus 500,000 {physical|physical damage} in a radius of 500, 750,000 {magic|magic damage} to eight additional targets, and 40% additional {important|fixed damage} to the main target. This skill can benefit from critical hits."
       },
       {
         "id": "skill-9-10-regeneration",
@@ -9328,6 +9334,7 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
+      "stl-1-5",
       "stl-1-1",
       "stl-1-2",
       "stl-1-3",
@@ -9340,6 +9347,10 @@ const ORD_DATA = [
       "stl-8-3"
     ],
     "skill_values": {
+      "stl-1-5": {
+        "value": 50,
+        "remark": ""
+      },
       "stl-1-1": {
         "value": 40,
         "remark": ""
@@ -9407,8 +9418,8 @@ const ORD_DATA = [
         "name": "莉莉絲",
         "name_en": "Lilith",
         "type": "",
-        "description": "800 範圍{control|降防 40}。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
-        "description_en": "Reduces defense by 40 within 800 range. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
+        "description": "800 範圍{control|降防 40}，普攻對 375 範圍造成 50% 濺射傷害。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
+        "description_en": "Reduces defense by 40 within 800 range. Basic attacks deal 50% splash damage in a radius of 375. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
       },
       {
         "id": "skill-10-2-d96328b34a",
@@ -9453,6 +9464,7 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
+      "stl-1-5",
       "stl-1-1",
       "stl-1-2",
       "stl-1-3",
@@ -9465,6 +9477,10 @@ const ORD_DATA = [
       "stl-8-3"
     ],
     "skill_values": {
+      "stl-1-5": {
+        "value": 50,
+        "remark": ""
+      },
       "stl-1-1": {
         "value": 40,
         "remark": ""
@@ -9532,8 +9548,8 @@ const ORD_DATA = [
         "name": "莉莉絲",
         "name_en": "Lilith",
         "type": "",
-        "description": "800 範圍{control|降防 40}。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
-        "description_en": "Reduces defense by 40 within 800 range. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
+        "description": "800 範圍{control|降防 40}，普攻對 375 範圍造成 50% 濺射傷害。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
+        "description_en": "Reduces defense by 40 within 800 range. Basic attacks deal 50% splash damage in a radius of 375. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
       },
       {
         "id": "skill-10-3-d96328b34a",
@@ -9578,6 +9594,7 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
+      "stl-1-5",
       "stl-1-1",
       "stl-1-2",
       "stl-1-3",
@@ -9590,6 +9607,10 @@ const ORD_DATA = [
       "stl-8-3"
     ],
     "skill_values": {
+      "stl-1-5": {
+        "value": 50,
+        "remark": ""
+      },
       "stl-1-1": {
         "value": 40,
         "remark": ""
@@ -9657,8 +9678,8 @@ const ORD_DATA = [
         "name": "莉莉絲",
         "name_en": "Lilith",
         "type": "",
-        "description": "800 範圍{control|降防 40}。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
-        "description_en": "Reduces defense by 40 within 800 range. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
+        "description": "800 範圍{control|降防 40}，普攻對 375 範圍造成 50% 濺射傷害。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
+        "description_en": "Reduces defense by 40 within 800 range. Basic attacks deal 50% splash damage in a radius of 375. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
       },
       {
         "id": "skill-10-4-d96328b34a",
@@ -9703,6 +9724,7 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
+      "stl-1-5",
       "stl-1-1",
       "stl-1-2",
       "stl-1-3",
@@ -9715,6 +9737,10 @@ const ORD_DATA = [
       "stl-8-3"
     ],
     "skill_values": {
+      "stl-1-5": {
+        "value": 50,
+        "remark": ""
+      },
       "stl-1-1": {
         "value": 40,
         "remark": ""
@@ -9782,8 +9808,8 @@ const ORD_DATA = [
         "name": "莉莉絲",
         "name_en": "Lilith",
         "type": "",
-        "description": "800 範圍{control|降防 40}。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
-        "description_en": "Reduces defense by 40 within 800 range. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
+        "description": "800 範圍{control|降防 40}，普攻對 375 範圍造成 50% 濺射傷害。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
+        "description_en": "Reduces defense by 40 within 800 range. Basic attacks deal 50% splash damage in a radius of 375. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
       },
       {
         "id": "skill-10-6-d96328b34a",
@@ -9860,24 +9886,24 @@ const ORD_DATA = [
         "name": "尼卡般的未來",
         "name_en": "Nika-like Future",
         "type": "",
-        "description": "魔力 150 變身尼卡，提高基礎攻速與技能觸發率，魔力耗盡時復原。變身時對 600 範圍造成 300 萬魔法傷害，年齡操控達 40 層的敵人另受 200% 物理傷害。範圍敵人暈眩 3 秒，無視抗性。",
-        "description_en": "Consumes 150 points of mana. Transforms into Nica. Increases base attack speed and skill activation rate. Restores energy when mana is depleted. During transformation, causes 3,000,000 {magic|magic damage} to enemies within a range of 600 units. Enemies with a mastery level of 40 suffer an additional 200% {physical|physical damage}. Enraged enemies are rendered unconscious for 3 seconds; their resistance is ignored."
+        "description": "變身尼卡 7.5 秒，提高普攻速度並切換技能。「自由的未來」需 150 魔力，變身持續 8.5 秒。變身瞬間對 600 範圍造成 300 萬{magic|魔法傷害}＋目標年齡操控層數 ×25 萬{physical|物理傷害}，並{control|暈眩 1.5 秒}。「自由的未來」另在 2.5 秒內每 0.1 秒造成 10 萬魔法傷害並疊加 1 層年齡操控。",
+        "description_en": "Transforms into Nika for 7.5 seconds, increasing attack speed and switching skills. A Free Future costs 150 mana and lasts 8.5 seconds. On transforming, deals 3,000,000 {magic|magic damage} plus 250,000 {physical|physical damage} per Age Manipulation stack on the target in a radius of 600 and stuns for 1.5 seconds. A Free Future also deals 100,000 magic damage and applies 1 Age Manipulation stack every 0.1 seconds for 2.5 seconds."
       },
       {
         "id": "skill-10-7-312a6878f6",
         "name": "年齡操控",
         "name_en": "Age Manipulation",
         "type": "",
-        "description": "普攻 +10 層，每層{control|降防 1}，最多 40。滿層造成 50 萬＋目前生命 8% {magic|魔法}，路線怪縮小並{important|固定}；另有滿層路線怪目前生命 12% 追擊。",
-        "description_en": "Basic attacks apply 10 stacks, reducing defense by 1 per stack, up to 40 stacks. At full stacks, deals {magic|magic damage} equal to 500,000 plus 8% of current HP. Lane monsters shrink and are immobilized. Full stacks also trigger a follow-up against lane monsters equal to 12% of current HP."
+        "description": "命中敵人時疊加 10 層年齡操控，每層{control|降低防禦 1}，最多 40 層。滿層進入時間穿透狀態，造成 50 萬＋目標目前生命 8% 的{magic|魔法傷害}。路線怪另縮小 40% 並固定在原地。",
+        "description_en": "Hits apply 10 Age Manipulation stacks. Each stack reduces defense by 1, up to 40 stacks. At 40 stacks, the target enters the Time Pierce state and takes 500,000 plus 8% of its current HP as {magic|magic damage}. Lane monsters also shrink by 40% and are rooted."
       },
       {
         "id": "skill-10-7-a655c75553",
         "name": "油擊／瀕死體驗",
         "name_en": "Oil Shock and Near-Death Experience",
         "type": "",
-        "description": "通常形態下，油擊於攻擊時 15% 觸發、消耗 1 生命，320 範圍 40 萬魔法傷害。瀕死體驗於攻擊時 30% 觸發、消耗 4 生命，單體 75 萬物理傷害。兩招分別追加年齡操控 2／20 層。尼卡形態改消耗 2／4 魔力，天賦尼卡改消耗 3／6 魔力。",
-        "description_en": "In normal form, Oil Shock has a {chance|15% chance} to trigger on attack, costs 1 HP, and deals 400,000 {magic|magic damage} in a radius of 320. Near-Death Experience has a {chance|30% chance} to trigger on attack, costs 4 HP, and deals 750,000 {physical|physical damage} to one target. The skills apply 2 and 20 Age Manipulation stacks, respectively. Their mana costs in Nika form are 2 and 4, rising to 3 and 6 with the Nika Awakening enhancement."
+        "description": "通常形態的油擊有{chance|15% 機率}觸發，對 320 範圍造成 40 萬{magic|魔法傷害}並疊加 3 層年齡操控。瀕死體驗有{chance|30% 機率}觸發，對單體造成 75 萬{physical|物理傷害}並疊加 20 層。時間穿透目標另受目前生命 10% 魔法傷害。尼卡版油擊有 30% 機率消耗 2 魔力，維持 320 範圍 40 萬魔法傷害並疊加 2 層。時間穿透目標另受 150% 物理傷害，若為路線怪，再受最大生命 30% 物理傷害。尼卡版瀕死體驗有 50% 機率消耗 4 魔力，造成 75 萬單體物理傷害並疊加 20 層，時間穿透目標另受最大生命 10% 物理傷害。",
+        "description_en": "In normal form, Oil Shock has a {chance|15% chance} to deal 400,000 {magic|magic damage} in a radius of 320 and apply 3 Age Manipulation stacks. Near-Death Experience has a {chance|30% chance} to deal 750,000 {physical|physical damage} to one target and apply 20 stacks. If the target is in the Time Pierce state, it also takes 10% of its current HP as magic damage. The Nika version of Oil Shock has a 30% chance to spend 2 mana. It deals 400,000 magic damage in a radius of 320 and applies 2 stacks. Time Pierce targets take 150% additional physical damage, plus 30% of max HP if the target is a lane monster. The Nika version of Near-Death Experience has a 50% chance to spend 4 mana, deal 750,000 physical damage to one target, and apply 20 stacks. Time Pierce targets also take 10% of max HP as physical damage."
       },
       {
         "id": "skill-10-7-a2a1098881",
@@ -9892,8 +9918,24 @@ const ORD_DATA = [
         "name": "天賦強化",
         "name_en": "Awakening Enhancement",
         "type": "",
-        "description": "投入 4 點天賦後強化尼卡形態的油擊與瀕死體驗，發動率分別為 30%／50%。油擊對年齡操控滿層的敵人追加 300% {physical|物理傷害}，若主目標是滿層路線怪，再追加最大生命 70% 的{physical|物理傷害}。瀕死體驗對單體造成 150 萬{physical|物理傷害}，若目標是滿層路線怪，再追加最大生命 30% 的{physical|物理傷害}。",
-        "description_en": "Spend 4 Awakening Points to enhance Oil Shock and Near-Death Experience in Nika form, raising their trigger chances to 30% and 50%, respectively. Oil Shock deals 300% additional {physical|physical damage} to enemies at full Age Manipulation stacks. A primary lane monster at full stacks takes a further 70% of max HP as {physical|physical damage}. Near-Death Experience deals 1,500,000 {physical|physical damage} to one target. A lane monster at full stacks takes a further 30% of max HP as {physical|physical damage}."
+        "description": "投入 4 點天賦強化尼卡版油擊與瀕死體驗。油擊有{chance|30% 機率}消耗 3 魔力，對 320 範圍造成 40 萬{magic|魔法傷害}並疊加 2 層年齡操控。時間穿透目標另受 300% 物理傷害，若主目標為路線怪，再受最大生命 70% 物理傷害。瀕死體驗有{chance|50% 機率}消耗 6 魔力，對單體造成 150 萬{physical|物理傷害}並疊加 20 層。時間穿透的路線目標另受最大生命 30% 物理傷害。",
+        "description_en": "Spend 4 Awakening Points to enhance the Nika versions of Oil Shock and Near-Death Experience. Oil Shock has a {chance|30% chance} to spend 3 mana, deal 400,000 {magic|magic damage} in a radius of 320, and apply 2 Age Manipulation stacks. Time Pierce targets take 300% additional physical damage, plus 70% of max HP if the primary target is a lane monster. Near-Death Experience has a {chance|50% chance} to spend 6 mana, deal 1,500,000 {physical|physical damage} to one target, and apply 20 stacks. Lane monsters in the Time Pierce state take an additional 30% of max HP as physical damage."
+      },
+      {
+        "id": "skill-10-7-nika-punch",
+        "name": "尼卡拳／特大尼卡拳",
+        "name_en": "Nika Punch / Giant Nika Punch",
+        "type": "passive",
+        "description": "尼卡拳在普攻時對 320 範圍造成 40 萬{magic|魔法傷害}＋年齡操控層數 ×25,000{physical|物理傷害}。特大尼卡拳有{chance|30% 機率}觸發，對 450 範圍造成 75 萬物理傷害，並對攻擊目標疊加 20 層年齡操控。時間穿透目標另受最大生命 1% 物理傷害，若主目標也處於該狀態，另受目前生命 12% 魔法傷害。",
+        "description_en": "Nika Punch deals 400,000 {magic|magic damage} plus 25,000 {physical|physical damage} per Age Manipulation stack in a radius of 320 on basic attacks. Giant Nika Punch has a {chance|30% chance} to deal 750,000 physical damage in a radius of 450 and apply 20 stacks to the attack target. Time Pierce targets take 1% of max HP as additional physical damage. If the primary target is in that state, it also takes 12% of current HP as magic damage."
+      },
+      {
+        "id": "skill-10-7-pacifista-command",
+        "name": "和平主義者階級・第 0 位",
+        "name_en": "Pacifista Command: Rank 0",
+        "type": "passive",
+        "description": "普攻觸發，對 600 範圍造成 225 萬＋目標目前生命 1% 的{magic|魔法傷害}並{control|暈眩 1.5 秒}。{important|絕對冷卻 7.5 秒}。",
+        "description_en": "Triggers on a basic attack, dealing 2,250,000 plus 1% of the target’s current HP as {magic|magic damage} in a radius of 600 and stunning for 1.5 seconds. {important|Absolute cooldown: 7.5 seconds}."
       }
     ]
   },
@@ -10390,8 +10432,8 @@ const ORD_DATA = [
         "name": "基本輸出",
         "name_en": "Basic Damage",
         "type": "",
-        "description": "多重切割有 12.5% 機率對 525 範圍造成 75 萬{physical|物理傷害}，每點力量另加 10,000 傷害。另有 10% 機率對 400 範圍造成 20 萬{magic|魔法}，路線怪另受目前生命 0.6% {explosive|爆發}。",
-        "description_en": "Multiple Cuts has a {chance|12.5% chance} to deal 750,000 {physical|physical damage} in a radius of 525, plus 10,000 damage per point of Strength. A separate {chance|10% chance} deals 200,000 {magic|magic damage} in a radius of 400, with additional {explosive|explosive damage} equal to 0.6% of current HP against lane monsters."
+        "description": "多重切割有 12.5% 機率對 525 範圍造成 75 萬{physical|物理傷害}，每點力量另加 10,000 傷害。另有 10% 機率對 400 範圍造成 20 萬{magic|魔法}，另造成目前生命 0.7% 的{explosive|爆發型傷害}，Boss、劇情與狂暴化目標承受一半。",
+        "description_en": "Multiple Cuts has a {chance|12.5% chance} to deal 750,000 {physical|physical damage} in a radius of 525, plus 10,000 damage per point of Strength. A separate {chance|10% chance} deals 200,000 {magic|magic damage} in a radius of 400, plus {explosive|explosive damage} equal to 0.7% of current HP. Bosses, Story targets, and Berserk enemies take half of the explosive damage."
       },
       {
         "id": "skill-10-13-6e21a25fd9",
@@ -10564,7 +10606,7 @@ const ORD_DATA = [
         "remark": ""
       },
       "stl-5-1": {
-        "value": 3,
+        "value": 1.5,
         "remark": ""
       },
       "stl-5-3": {
@@ -10606,8 +10648,8 @@ const ORD_DATA = [
         "name": "暗水追擊",
         "name_en": "Dark Water Follow-Up",
         "type": "",
-        "description": "{chance|攻擊時 17.5%}，單體 200 萬{magic|魔法傷害}，魔法易傷及全傷易傷各 10%，拉近並暈眩 3 秒。狂暴另清除有益效果並追加 400 萬魔法傷害，故事承受 300 萬魔法傷害且不被拉動。Boss／狂暴可各無視條件發動一次，與其他速攻互斥。",
-        "description_en": "Attacks have a {chance|17.5% chance} to deal 2,000,000 {magic|magic damage} to one target, increase {magic|magic damage} and all damage taken by 10% each, pull it in, and stun it for 3 seconds. Berserk enemies also lose their buffs and take 4,000,000 additional {magic|magic damage}. Story enemies take 3,000,000 {magic|magic damage} and are immune to the pull. The skill can trigger once each against Bosses and Berserk enemies without meeting the usual condition. Does not stack with other quick attack effects."
+        "description": "{chance|攻擊時 17.5%}，單體 200 萬{magic|魔法傷害}，魔法易傷及全傷易傷各 10%，拉近並暈眩 1.5 秒（無視抗性）。狂暴另清除有益效果並追加 400 萬魔法傷害，故事承受 300 萬魔法傷害且不被拉動。Boss／狂暴可各無視條件發動一次，與其他速攻互斥。",
+        "description_en": "Attacks have a {chance|17.5% chance} to deal 2,000,000 {magic|magic damage} to one target, increase {magic|magic damage} and all damage taken by 10% each, pull it in, and stun it for 1.5 seconds, ignoring resistance. Berserk enemies also lose their buffs and take 4,000,000 additional {magic|magic damage}. Story enemies take 3,000,000 {magic|magic damage} and are immune to the pull. The skill can trigger once each against Bosses and Berserk enemies without meeting the usual condition. Does not stack with other quick attack effects."
       },
       {
         "id": "skill-10-15-quake-mastery",
@@ -11314,6 +11356,7 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
+      "stl-1-4",
       "stl-1-3",
       "stl-2-2",
       "stl-5-2",
@@ -11321,6 +11364,10 @@ const ORD_DATA = [
       "stl-8-2"
     ],
     "skill_values": {
+      "stl-1-4": {
+        "value": 10,
+        "remark": ""
+      },
       "stl-1-3": {
         "value": null,
         "remark": ""
@@ -11356,8 +11403,8 @@ const ORD_DATA = [
         "name": "接近觸發",
         "name_en": "Proximity Trigger",
         "type": "",
-        "description": "1,050 範圍，單體最大生命 3% {magic|魔法}、{control|暈 0.625 秒}。發動時另有 16% 機率追加最大生命 3%＋100 萬{magic|魔法傷害}，以及 7.25% 機率追加最大生命 6%＋100 萬{magic|魔法傷害}並{control|暈眩 3 秒}。每個目標僅觸發一次，Boss／狂暴無視條件全部發動。",
-        "description_en": "Within 1,050 range, deals {magic|magic damage} equal to 3% of max HP to one target and stuns it for 0.625 seconds. On activation, has a {chance|16% chance} to add 3% of max HP plus 1,000,000 {magic|magic damage}, and a {chance|7.25% chance} to add 6% of max HP plus 1,000,000 {magic|magic damage} and {control|stun for 3 seconds}. Can trigger once per target. All effects trigger against Bosses and Berserk enemies regardless of the usual conditions."
+        "description": "1,050 範圍，單體最大生命 3% {magic|魔法}、{control|暈 0.625 秒}，並使目標承受的{magic|魔法傷害}增加 10%。發動時另有 16% 機率追加最大生命 3%＋100 萬{magic|魔法傷害}，以及 7.25% 機率追加最大生命 6%＋100 萬{magic|魔法傷害}並{control|暈眩 3 秒}。每個目標僅觸發一次，Boss／狂暴無視條件全部發動。",
+        "description_en": "Within 1,050 range, deals {magic|magic damage} equal to 3% of max HP to one target and stuns it for 0.625 seconds and increases the {magic|magic damage} it takes by 10%. On activation, has a {chance|16% chance} to add 3% of max HP plus 1,000,000 {magic|magic damage}, and a {chance|7.25% chance} to add 6% of max HP plus 1,000,000 {magic|magic damage} and {control|stun for 3 seconds}. Can trigger once per target. All effects trigger against Bosses and Berserk enemies regardless of the usual conditions."
       },
       {
         "id": "skill-10-22-fa39a444bb",
@@ -11876,8 +11923,8 @@ const ORD_DATA = [
         "name": "狙擊",
         "name_en": "Snipe",
         "type": "",
-        "description": "{chance|攻擊時 14%}，400 範圍 25 萬{physical|物理傷害}。攻擊特殊目標時機率提高至 20% 並發動兩次。Boss 追加技能傷害 100%＋最大生命 4.25%，狂暴追加 200%＋最大生命 14.25%，故事追加技能傷害 140% 的{important|固定傷害}。",
-        "description_en": "Attacks have a {chance|14% chance} to deal 250,000 {physical|physical damage} in a radius of 400. Against special targets, the chance increases to 20% and the effect triggers twice. Bosses take additional {important|fixed damage} equal to 100% of skill damage plus 4.25% of max HP, Berserk enemies take 200% plus 14.25% of max HP, and Story enemies take 140% of skill damage."
+        "description": "{chance|攻擊時 14%}，400 範圍 25 萬{physical|物理傷害}。攻擊特殊目標時機率提高至 20% 並發動兩次。Boss 追加技能傷害 100%＋最大生命 3%，狂暴追加 200%＋最大生命 12%，故事追加技能傷害 140% 的{important|固定傷害}。",
+        "description_en": "Attacks have a {chance|14% chance} to deal 250,000 {physical|physical damage} in a radius of 400. Against special targets, the chance increases to 20% and the effect triggers twice. Bosses take additional {important|fixed damage} equal to 100% of skill damage plus 3% of max HP, Berserk enemies take 200% plus 12% of max HP, and Story enemies take 140% of skill damage."
       },
       {
         "id": "skill-10-27-c9f9ef910e",
@@ -11987,16 +12034,16 @@ const ORD_DATA = [
         "name": "魔力技能",
         "name_en": "Mana Skill",
         "type": "",
-        "description": "魔力 100，600 範圍 250 萬{physical|物理傷害}、{control|暈眩 2.4 秒、破甲 3}。範圍內已達破甲 10 的敵人另降防 25，只套用一次，與傳說甚平同類效果互斥。",
-        "description_en": "Costs 100 mana. Deals 2,500,000 {physical|physical damage}, {control|stuns for 2.4 seconds}, and applies 3 {control|Armor Break} stacks in a radius of 600. Enemies in the area with at least 10 {control|Armor Break} stacks lose 25 more defense. This effect applies once and does not stack with the corresponding Legend Jinbe effect."
+        "description": "魔力 90，600 範圍 250 萬{physical|物理傷害}、{control|暈眩 2.4 秒、破甲 3}。",
+        "description_en": "Costs 90 mana. Deals 2,500,000 {physical|physical damage}, {control|stuns for 2.4 seconds}, and applies 3 {control|Armor Break} stacks in a radius of 600."
       },
       {
         "id": "skill-10-28-1e92af841e",
         "name": "範圍追擊",
         "name_en": "Area Follow-Up",
         "type": "",
-        "description": "{chance|攻擊時 6.25%} 觸發海流過肩摔，625 範圍 45 萬魔法＋175 萬物理，對單體以 225% 固定傷害計算，另施加破甲 3、緩速 50% 共 3 秒。攻擊時另有 14.25% 觸發震腳，450 範圍 125 萬＋力量 ×17,500 物理傷害並施加破甲 1，破甲上限 75。",
-        "description_en": "Attacks have a {chance|6.25% chance} to trigger Ocean Current Shoulder Throw, dealing 450,000 {magic|magic damage} plus 1,750,000 {physical|physical damage} in a radius of 625. One target takes 225% as {important|fixed damage}. Applies 3 stacks of {control|Armor Break} and a 50% slow for 3 seconds. A separate {chance|14.25% chance} triggers a stomp that deals 1,250,000 plus 17,500 per point of Strength as {physical|physical damage} in a radius of 450 and applies 1 {control|Armor Break} stack. The {control|Armor Break} cap is 75."
+        "description": "{chance|攻擊時 7%} 觸發海流過肩摔，625 範圍 45 萬魔法＋180 萬物理，對單體追加 500 萬固定傷害，另施加破甲 3、緩速 50% 共 3 秒。攻擊時另有 14.25% 觸發震腳，450 範圍 125 萬＋力量 ×17,500 物理傷害並施加破甲 1，破甲上限 75。",
+        "description_en": "Attacks have a {chance|7% chance} to trigger Ocean Current Shoulder Throw, dealing 450,000 {magic|magic damage} plus 1,800,000 {physical|physical damage} in a radius of 625. One target takes 5,000,000 additional {important|fixed damage}. Applies 3 stacks of {control|Armor Break} and a 50% slow for 3 seconds. A separate {chance|14.25% chance} triggers a stomp that deals 1,250,000 plus 17,500 per point of Strength as {physical|physical damage} in a radius of 450 and applies 1 {control|Armor Break} stack. The {control|Armor Break} cap is 75."
       },
       {
         "id": "skill-10-28-8b79df27ba",
@@ -12091,8 +12138,8 @@ const ORD_DATA = [
         "name": "天賦強化",
         "name_en": "Awakening Enhancement",
         "type": "",
-        "description": "投入 4 點天賦後永久維持怪物形態，移除醫療用品並取得刻蹄掌。攻擊時 10% 觸發，施法 0.7 秒，對 800 範圍造成普攻傷害 175%＋175 萬物理傷害，單體另受技能傷害 175% 的固定傷害（故事 50%）。",
-        "description_en": "After investing 4 points in talent, the monster’s form will be maintained permanently. Medical supplies are removed, and Hoofed Palm is obtained. This ability has a {chance|10% chance} to activate during attacks. It takes effect for 0.7 seconds and causes a base damage of 175% + 1,750,000 {physical|physical damage} to targets within a range of 800 units. Additionally, individual targets suffer a {important|fixed damage} of 175% due to the skill’s effects (story: 50%)."
+        "description": "投入 4 點天賦後永久維持怪物形態，移除醫療用品並取得刻蹄掌。攻擊時 10% 觸發，施法 0.7 秒，對 800 範圍造成普攻傷害 165%＋165 萬物理傷害，單體另受技能傷害 165% 的固定傷害（故事 50%）。",
+        "description_en": "After investing 4 points in talent, the monster’s form will be maintained permanently. Medical supplies are removed, and Hoofed Palm is obtained. This ability has a {chance|10% chance} to activate during attacks. It takes effect for 0.7 seconds and causes a base damage of 165% + 1,650,000 {physical|physical damage} to targets within a range of 800 units. Additionally, individual targets suffer a {important|fixed damage} of 165% due to the skill’s effects (story: 50%)."
       }
     ]
   },
@@ -12180,8 +12227,8 @@ const ORD_DATA = [
         "name": "增益連動",
         "name_en": "Buff Interactions",
         "type": "passive",
-        "description": "每個自身增益使普攻對 325 範圍追加 1 萬{important|固定傷害}，六式傷害 +23%，分身觸發機率 +0.23%，誠實衝擊傷害 +2.3%。普攻使單體{control|暈眩 0.1 秒}，無視抗性。",
-        "description_en": "Each buff on this unit adds 10,000 {important|fixed damage} to basic attacks in a radius of 325, increases Six Powers damage by 23%, increases the clone trigger chance by 0.23%, and increases Honesty Impact damage by 2.3%. Basic attacks stun one target for 0.1 seconds, ignoring resistance."
+        "description": "每個自身增益使普攻對 325 範圍追加 1 萬{important|固定傷害}，六式傷害 +25%，分身觸發機率 +0.25%，誠實衝擊傷害 +2.5%。普攻使單體{control|暈眩 0.1 秒}，無視抗性。",
+        "description_en": "Each buff on this unit adds 10,000 {important|fixed damage} to basic attacks in a radius of 325, increases Six Powers damage by 25%, increases the clone trigger chance by 0.25%, and increases Honesty Impact damage by 2.5%. Basic attacks stun one target for 0.1 seconds, ignoring resistance."
       },
       {
         "id": "skill-10-30-21bcb658ed",
@@ -12822,8 +12869,8 @@ const ORD_DATA = [
         "name": "多重攻擊",
         "name_en": "Multi-Attack",
         "type": "",
-        "description": "同時攻擊 7 名，15% 對全部多重目標造成基礎攻擊力 2.5 倍{physical|物理傷害}。",
-        "description_en": "When attacking simultaneously against 7 targets, the base attack power is increased by 2.5 times, and {physical|physical damage} inflicted on all multiple targets amounts to 15%."
+        "description": "同時攻擊 12 名敵人，{chance|攻擊時 20%}對全部多重攻擊目標造成基礎攻擊力 2.5 倍的{physical|物理傷害}。",
+        "description_en": "Attacks hit up to 12 targets, with a {chance|20% chance} to deal 2.5 times base attack damage as {physical|physical damage} to all targets hit."
       },
       {
         "id": "skill-10-36-gigante",
@@ -12906,6 +12953,14 @@ const ORD_DATA = [
       }
     },
     "skills": [
+      {
+        "id": "skill-11-1-base-attack",
+        "name": "基礎攻擊力",
+        "name_en": "Base Attack Damage",
+        "type": "passive",
+        "description": "基礎攻擊力為 22 萬。",
+        "description_en": "Base attack damage is 220,000."
+      },
       {
         "id": "skill-11-1-a941083321",
         "name": "最強打擊",
@@ -13560,8 +13615,8 @@ const ORD_DATA = [
         "name": "魔力技能",
         "name_en": "Mana Skill",
         "type": "",
-        "description": "魔力 45，對單體造成最大生命比例的{important|固定傷害}。路線怪／狂暴 55%，Boss 15%，故事 10%。",
-        "description_en": "Costs 45 mana. Deals single-target {important|fixed damage} based on max HP: 55% against lane monsters or Berserk enemies, 15% against Bosses, and 10% against Story targets."
+        "description": "魔力 45，對單體造成最大生命比例的{important|固定傷害}。路線怪／狂暴 40%，Boss 15%，故事 10%。",
+        "description_en": "Costs 45 mana. Deals single-target {important|fixed damage} based on max HP: 40% against lane monsters or Berserk enemies, 15% against Bosses, and 10% against Story targets."
       },
       {
         "id": "skill-11-7-6379aa8d7b",
@@ -13592,8 +13647,8 @@ const ORD_DATA = [
         "name": "控制",
         "name_en": "Control",
         "type": "",
-        "description": "{chance|攻擊時 45%}，單體 100 萬 ×1～3 {physical|物理傷害}並{control|暈眩 3 秒}。此技每發動 30 次，額外發動一次魔力技能。",
-        "description_en": "Attacks have a {chance|45% chance} to deal 1,000,000 × 1–3 {physical|physical damage} and stun one target for 3 seconds. Every 30 activations also triggers the mana skill once."
+        "description": "{chance|攻擊時 45%}，單體 100 萬 ×1～3 {physical|物理傷害}並{control|暈眩 3 秒}。此技每發動 45 次，額外發動一次魔力技能。",
+        "description_en": "Attacks have a {chance|45% chance} to deal 1,000,000 × 1–3 {physical|physical damage} and stun one target for 3 seconds. Every 45 activations also triggers the mana skill once."
       }
     ]
   },
@@ -13682,8 +13737,8 @@ const ORD_DATA = [
         "name": "天賦強化・神避 Q",
         "name_en": "Awakening: Divine Departure (Q)",
         "type": "active",
-        "description": "投入 4 點天賦取得，限對 Boss／故事使用。施法 2.7 秒，指定點 800 範圍 400 萬 ×1～2 {physical|物理傷害}。Boss 另受目前生命 40%，故事另受最大生命 25% 的固定傷害。範圍暈眩 2 秒並無視 50% 抗性，緩速 99% 持續 3 秒。{important|冷卻 150 秒}。",
-        "description_en": "Invest 4 points of talent to use on a Boss or story. The spell lasts for 2.7 seconds, dealing 4,000,000 × 1–2 {physical|physical damage} to enemies within a radius of 800 units. The Boss also receives a {important|fixed damage} equal to 40% of its current HP, while the story character receives a {important|fixed damage} equal to 25% of their max HP. A stun aura lasts for 2 seconds, with 50% resistance ignored. The spell slows down movement by 99% and lasts for 3 seconds. Cooldown is 150 seconds."
+        "description": "投入 4 點天賦取得，限對 Boss／故事使用。施法 2.7 秒，指定點 800 範圍 400 萬 ×1～2 {physical|物理傷害}。Boss 另受目前生命 50%，故事另受最大生命 25% 的固定傷害。範圍暈眩 2 秒並無視 50% 抗性，緩速 99% 持續 3 秒。{important|冷卻 150 秒}。",
+        "description_en": "Invest 4 points of talent to use on a Boss or story. The spell lasts for 2.7 seconds, dealing 4,000,000 × 1–2 {physical|physical damage} to enemies within a radius of 800 units. The Boss also receives a {important|fixed damage} equal to 50% of its current HP, while the story character receives a {important|fixed damage} equal to 25% of their max HP. A stun aura lasts for 2 seconds, with 50% resistance ignored. The spell slows down movement by 99% and lasts for 3 seconds. Cooldown is 150 seconds."
       },
       {
         "id": "skill-11-8-periodic-magic",
@@ -13874,8 +13929,8 @@ const ORD_DATA = [
         "name": "能量技能",
         "name_en": "Energy Skill",
         "type": "",
-        "description": "生命能量 75，敵中心 450＋爆炸 300 範圍，1 秒持續傷害 200 萬＋爆炸 200 萬{magic|魔法}。",
-        "description_en": "Consumes 75 points of health energy. Affects enemies within a range of 450 units, with an additional damage of 300 units per explosion. The effect lasts for 1 second, causing total damage of 2,000,000 points, plus 2,000,000 points of {magic|magic damage} from explosions."
+        "description": "消耗 75 生命能量（基礎每秒回復 1，普攻 +1）。對 450 範圍造成 50 萬{magic|魔法傷害} ×4，另造成 200 萬＋目標目前生命 3% 的魔法傷害。",
+        "description_en": "Costs 75 HP energy (1 per second and 1 per basic attack). Deals four hits of 500,000 {magic|magic damage} in a radius of 450, plus 2,000,000 and 3% of the target’s current HP as magic damage."
       },
       {
         "id": "skill-11-11-db4956a6c7",
@@ -14957,8 +15012,8 @@ const ORD_DATA = [
         "name": "天賦強化・快速裝填",
         "name_en": "Awakening: Quick Reload",
         "type": "passive",
-        "description": "投入 4 點天賦可無視成功率提高阿拉巴斯坦槍一級。槍升級可解鎖四連射、移動射擊與爆頭附傷。移動射擊可瞬移 1,600 範圍並重置連射冷卻，對隨機兩名敵人造成六段固定傷害，冷卻依階段為 7.25／4.25 秒。",
-        "description_en": "Investing 4 points in skills allows for a higher success rate. Upgrading the gun enhances its capabilities, enabling four-shot firing, mobile shooting, and headshot damage. Mobile shooting allows for a quick move of 1,600 units, while also resetting the Cooldown between shots. This feature causes six fixed damages to two randomly selected enemies. The Cooldown is 7.25/4.25 seconds per stage."
+        "description": "投入 4 點天賦可無視成功率提高阿拉巴斯坦槍一級。槍升級可解鎖四連射、移動射擊與爆頭附傷。移動射擊於槍 5 級解鎖、10 級強化，可瞬移 1,600 範圍並重置連射冷卻，對隨機兩名敵人造成六段固定傷害，冷卻依階段為 7.25／4.25 秒。",
+        "description_en": "Spend 4 Awakening Points to raise the Alabasta Gun by one level without a success roll. Upgrading the gun unlocks Four Shots, Mobile Shot, and bonus Headshot damage. Mobile Shot unlocks at gun level 5 and upgrades at level 10. It blinks up to 1,600 range, resets the burst-fire cooldown, and deals six hits of fixed damage to two random enemies. Its cooldown is 7.25 seconds before the upgrade and 4.25 seconds afterward."
       },
       {
         "id": "skill-12-9-headshot",
@@ -15201,8 +15256,8 @@ const ORD_DATA = [
         "name": "奴隸之箭",
         "name_en": "Slave Arrow",
         "type": "passive",
-        "description": "攻擊時 7.5% 觸發，0.7 秒內每擊對直線範圍造成 40 萬魔法傷害，單體另受 30 萬 ×1～1.5 魔法傷害，期間自身攻速降低 15%。天賦後另對 450 範圍路線怪造成最大生命 0.1% 的{explosive|爆發型傷害}。",
-        "description_en": "Attacks have a {chance|7.5% chance} to trigger this effect. For 0.7 seconds, each hit deals 400,000 {magic|magic damage} along a line and 300,000 × 1–1.5 additional {magic|magic damage} to one target. Reduces this unit’s attack speed by 15% during the effect. The Awakening enhancement also deals {explosive|explosive damage} equal to 0.1% of max HP to lane monsters in a radius of 450."
+        "description": "攻擊時 7.5% 觸發，0.7 秒內每擊對直線範圍造成 40 萬魔法傷害，單體另受 30 萬 ×1～1.5 魔法傷害，期間自身攻速降低 15%。天賦後另對 450 範圍路線怪造成最大生命 0.09% 的{explosive|爆發型傷害}。",
+        "description_en": "Attacks have a {chance|7.5% chance} to trigger this effect. For 0.7 seconds, each hit deals 400,000 {magic|magic damage} along a line and 300,000 × 1–1.5 additional {magic|magic damage} to one target. Reduces this unit’s attack speed by 15% during the effect. The Awakening enhancement also deals {explosive|explosive damage} equal to 0.09% of max HP to lane monsters in a radius of 450."
       }
     ]
   },
@@ -15315,6 +15370,7 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
+      "stl-1-4",
       "stl-2-2",
       "stl-5-1",
       "stl-5-2",
@@ -15322,6 +15378,10 @@ const ORD_DATA = [
       "stl-8-2"
     ],
     "skill_values": {
+      "stl-1-4": {
+        "value": 4,
+        "remark": ""
+      },
       "stl-2-2": {
         "value": null,
         "remark": ""
@@ -15365,8 +15425,8 @@ const ORD_DATA = [
         "name": "火柱／火拳",
         "name_en": "Flame Pillar and Fire Fist",
         "type": "",
-        "description": "火柱於攻擊時 4% 觸發，500 範圍 100 萬 ×1～1.5 魔法傷害；火拳於攻擊時 10% 觸發，750 範圍 115 萬魔法傷害，絕對冷卻 4.25 秒。",
-        "description_en": "Attacks have a {chance|4% chance} to trigger Flame Pillar, dealing 1,000,000 × 1–1.5 {magic|magic damage} in a radius of 500. Attacks also have a {chance|10% chance} to trigger Fire Fist, dealing 1,150,000 {magic|magic damage} in a radius of 750. Fire Fist has a 4.25-second absolute cooldown."
+        "description": "火柱於攻擊時 4% 觸發，500 範圍 100 萬 ×1～1.5 魔法傷害；火拳於攻擊時 10% 觸發，750 範圍 115 萬魔法傷害，並使單體承受的魔法傷害增加 4%，絕對冷卻 4.25 秒。",
+        "description_en": "Attacks have a {chance|4% chance} to trigger Flame Pillar, dealing 1,000,000 × 1–1.5 {magic|magic damage} in a radius of 500. Attacks also have a {chance|10% chance} to trigger Fire Fist, dealing 1,150,000 {magic|magic damage} in a radius of 750. One enemy takes 4% more magic damage. Fire Fist has a 4.25-second absolute cooldown."
       },
       {
         "id": "skill-12-13-9d5ec9a4ee",
@@ -15378,11 +15438,11 @@ const ORD_DATA = [
       },
       {
         "id": "skill-12-13-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "name": "螢火・火達摩",
+        "name_en": "Firefly: Fiery Doll",
         "type": "",
-        "description": "{chance|攻擊時 12.5%}，以敵人為中心對 475 範圍造成 30 萬魔法傷害，單體另受 150 萬魔法傷害。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} to inflict 300,000 {magic|magic damage} on a target within a range of 475 units, with the enemy being the target. Additionally, each individual unit can inflict an additional 1,500,000 {magic|magic damage}."
+        "description": "{chance|攻擊時 10%}，對目標周圍 475 範圍打擊 2 次，每次造成 20 萬{magic|魔法傷害}，單體另受 80 萬魔法傷害。目標每有 5% 魔法承傷增幅，打擊次數增加 1 次。",
+        "description_en": "Attacks have a {chance|10% chance} to hit twice in a radius of 475 around the target. Each hit deals 200,000 {magic|magic damage}, plus 800,000 magic damage to one target. Each 5% of magic damage amplification on the target adds one hit."
       },
       {
         "id": "skill-12-13-instant-ignition",

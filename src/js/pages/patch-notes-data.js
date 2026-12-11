@@ -2,6 +2,196 @@
 // 段落順序由 ## > * > -# 
 export const PATCH_NOTES = [
   {
+    id: 'ordr-2-332',
+    version: '2.332',
+    releasedAt: '',
+    title: 'ORDR 2.332 更新公告',
+    summary: '新增懸賞與合成助手，調整劇情生命值、隱藏凱洛特的配方及多名角色的技能。',
+    content: `
+## 經典版本
+- 經典版 2.331 及更早版本僅能載入與存檔至 12 月 12 日 23:00。
+
+## Teemo.gg 正式地圖登錄
+- Teemo.gg 將登錄 2.332 版地圖。2.331 及更早版本僅會被辨識為正式地圖至 12 月 12 日 23:00。
+
+## 系統
+- 選取敵方單位即可查看破甲、魔法防禦、魔法傷害增幅和爆發型傷害增幅。
+- Boss 登場時顯示生命條，可在擴充功能（齒輪）中開關。
+- 表情選單新增關閉功能，並更新可用表情，共 9 種。
+- 製作已擁有造型的單位時，會跳出視窗詢問是否套用造型。
+- 收合畫面右側的計分板後，會顯示自己的資訊。
+- 微調劇情區域返回路線的傳送門大小與位置。前往正義之門的傳送門由 1 點鐘方向移至 9 點鐘方向。
+- 技能冷卻提醒新增安妮亞「間諜家家酒・全家福」、龍捲「協會津貼」、超越巴吉魯・霍金斯「占卜」、伊莉莎白「幸運代幣」、四葉「任性」。
+- 可用 -흔함판매、-commonsell、ㅎㅎㅍㅁ 或 ggva 查詢目前的普通單位販售點數。
+- 更換 VIP 稱號的輪替造型。
+- 個人任務「Quattro」的皇家道路增益獎勵由 2 個增加為 4 個。透過任務或節點取得的皇家道路現在計為增益效果。
+- 移除個人任務「合成單位（道具）」。
+- 新增「懸賞」系統，可在航路開拓（個人任務）中查看。開局隨機選出 3 個全體玩家共用的目標單位。每個目標的獎勵由最先合成該單位的玩家取得。
+- 個人任務「獲選 MVP」所需的貢獻度第一名次數由 4 次增為 5 次。依參與人數，獎勵為 1 個隨機幽光、1 個普通自選幽光、2 個普通自選幽光或 3 個普通自選幽光。
+- 個人任務「高級賭博失敗」所需的失敗次數由 4 次降為 3 次。
+
+## 合成配方與合成助手
+- 選取單位後，左側配方視窗會顯示製作該單位還缺哪些普通單位，也可查看上位單位的素材收集進度。
+
+## 劇情
+- 各難度的單人劇情敵方生命值係數為 60%、80%、100%、110%、120%、130%。
+- 每多 1 名玩家，增加單人基準生命值的 40%。
+- 修正玩家死亡或離開時，生命值下調幅度與增加幅度不一致的問題。
+
+## 工具面板（Utility Board）
+- 工具面板開關移到原本的表情按鈕位置。表情移至擴充功能（齒輪）。
+- 可查看大和、納斯壽郎、不朽卡普等單位帶來的能力值變動。
+- 面板改為自動更新，並修正部分單位的能力值未計入的問題。
+- 觸發型移速降低會分為「餘震」（範圍內減速數秒）與「暈眩減速」（受擊敵人減速數秒）顯示。
+
+## 兩儀式－神秘
+- 修正「直死魔眼」的暈眩每 8 秒才生效一次的問題。
+
+## 冰山－特殊
+- 調整「頂級船匠」的木材消耗。
+-# 巴拉蒂、莫比迪克號 10 → 6，方舟箴言、千陽號 15 → 10，雷德佛斯號 20 → 18。
+
+## 基德－超越
+- 修正使用消耗生命的技能時攻擊目標會改變的問題。
+
+## 波妮－超越
+- 全面重製技能組。
+
+## 騙人布－超越
+- 「狙擊王」對 Boss 的最大生命比例傷害由 4.25% 降為 3%，對狂暴化目標由 14.25% 降為 12%。
+
+## 喬巴－超越
+- 「刻蹄・椰子」傷害由普攻傷害的 175%＋175 萬物理傷害降為普攻傷害的 165%＋165 萬物理傷害。
+-# 對單體追加的固定傷害由技能傷害的 175% 降為 165%。
+
+## 吉貝爾－超越
+- 「武賴貫」移除對破甲達 10 的敵人降低防禦 25 的效果，魔力消耗由 100 降為 90。
+- 「海流過肩摔」發動機率由 6.25% 提高為 7%，傷害由 45 萬魔法＋175 萬物理提高為 45 萬魔法＋180 萬物理。
+-# 單體固定傷害由 225% 改為 500 萬。
+
+## 黑鬍子－超越
+- 「暗水」單體暈眩由 3 秒降為 1.5 秒，並無視抗性。
+
+## 克比－超越
+- 「英雄的繼承者」每層增益提供的加成調整如下。
+-# 「六式 Type. 克比」傷害 23% → 25%，「連攜攻擊」發動機率 0.23% → 0.25%，「誠實衝擊」傷害 2.3% → 2.5%。
+
+## 多弗朗明哥－超越
+- 「超擊絞鞭」由對路線怪物造成當前生命 0.6% 的爆發型傷害，改為造成當前生命 0.7% 的爆發型傷害。Boss、劇情及狂暴化目標承受一半傷害。
+
+## 羅賓－超越
+- 「花花果實」打擊目標數由 7 增為 12，暴擊機率由 15% 提高為 20%。
+
+## 莉莉絲（貝加龐克）－超越
+- 「情報處理」新增攻擊時對 375 範圍造成 50% 濺射傷害的效果。
+
+## 羅－超越
+- 修正對劇情目標使用「伽瑪刀」時，部分傷害被算入 1P 貢獻度的問題。
+
+## 香克斯－超越
+- 「霸王色霸氣」命中的敵人承受的魔法傷害增加 10%。
+
+## 羅傑－不朽
+- 「神避」對 Boss 的傷害由當前生命的 40% 提高為 50%。
+
+## 賈巴－不朽
+- 「不天樂」對路線怪物與狂暴化目標的傷害由最大生命的 55% 降為 40%。
+- 「山喰」追加觸發「不天樂」所需的發動次數由 30 次增為 45 次。
+- 更換「八千梟首」的特效。
+
+## 巴雷特－不朽
+- 基礎攻擊力由 25 萬降為 22 萬。
+
+## 獅鬼－不朽
+- 修正「獅子落」的暈眩未生效的問題。
+
+## 戰國－不朽
+- 依實際效果修正「衝擊波」的技能說明，並新增敵人當前生命 3% 的魔法傷害。
+
+## 御田－永恆
+- 修正「桃源十拳」的額外傷害對部分單位異常偏高的問題。
+
+## 漢考克－永恆
+- 「奴隸之箭」對路線怪物的爆發型傷害由最大生命的 0.1% 降為 0.09%，並同步修正技能說明。
+
+## 艾斯－永恆
+- 施放「火拳」時，單體敵人承受的魔法傷害增加 4%。
+- 「螢火・火達摩」發動機率由 12.5% 降為 10%。魔法傷害由 30 萬＋單體 150 萬，改為每次 20 萬＋單體 80 萬，基礎打擊 2 次。
+-# 攻擊目標每有 5% 魔法承傷增幅，打擊次數增加 1 次，最多打擊 5 次。
+
+## 薇薇－永恆
+- 修正「移動射擊」在 9 級提早強化的問題，正確等級為 10 級。
+
+## 蕾貝卡－限定
+- 修正基礎每秒生命恢復未生效的問題。
+
+## 卡塔庫栗－限定
+- 攻擊類型改為穿刺。
+- 「見聞色霸氣」對 Boss、劇情及狂暴化目標的暴擊倍率由 6.25 倍降為 5.25 倍，天賦強化後由 8 倍降為 6.25 倍。
+
+## 艾涅爾－限定
+- 「落雷」傷害由 85 萬降為 70 萬，單體傷害由 850 萬降為 700 萬。
+
+## 馬可（不死鳥）－限定
+- 「不死鳥之火」生命消耗由 15 降為 10。
+
+## 黑色瑪麗亞－扭曲
+- 「花魁鐵拳」傷害由 15 萬＋已損失生命的 0.75%，改為 7.7 萬＋已損失生命的 0.77%。
+
+## 培羅娜－扭曲
+- 「消極幽靈」移除爆發型傷害增幅效果。
+
+## 奎因－扭曲
+- 「冰鬼」暈眩時間由 0.95 秒增為 1.1 秒，範圍由 500 增為 550。
+
+## 獅鬼－傳說
+- 修正「落石」的浮空物件特效未顯示及每段範圍傷害未生效的問題。
+-# 發動機率 5% → 10%，破甲 2 → 1，每段傷害 185,000 → 87,500。
+
+## 凱薩・庫朗－傳說
+- 「瓦斯果實」每 0.4 秒的傷害由 3,333 提高為 33,333。
+
+## 香克斯－傳說
+- 「霸王色霸氣」命中的敵人承受的魔法傷害增加 8%。
+
+## 多拉格－傳說
+- 「風風果實」暈眩時間由 2.5 秒增為 2.65 秒，範圍由 500 增為 525。
+- 移除「朔風」。
+- 「革命家」的攻擊力加成由 25% 提高為 35%，攻速加成由 5% 提高為 7%，並移除降低移速與防禦的效果。
+
+## 軍子－傳說
+- 施放「蘆薈」時，以最靠近軍子的單位為第一個目標。
+- 「箭轟擊」的爆發型傷害由 5 萬＋目標最大生命的 0.2%，改為 5 萬＋目標最大生命的 0.175%。
+- 「必中之箭・敵」對路線怪物的爆發型傷害由最大生命的 4% 降為 3.75%。
+
+## 摩利亞－傳說
+- 修正按攻擊力計算的爆發型傷害異常偏高的問題。
+- 摩利亞與將軍殭屍的攻擊力由 56,000 降為 50,000。
+- 「影子集合地」的爆發型傷害由攻擊力的 50% 提高為 60%，將軍殭屍也適用。
+- 「影子吸收」對 Boss、劇情及狂暴化目標的魔法傷害由 80 萬降為 30 萬。
+- 「影影果實」的魔法傷害由 25 萬＋每秒 20 萬，改為 15 萬＋單體每秒 5 萬。
+
+## 熊－傳說
+- 「壓力砲」發動機率由 10% 提高為 12%，傷害由 20 萬降為 12 萬，暈眩由 1.4 秒增為 2 秒。
+- 「熊之衝擊」傷害由 245 萬＋目標已損失生命的 4%，改為 225 萬＋目標已損失生命的 1%。
+
+## 砂糖－傳說
+- 生命技能的需求生命由 120 降為 100。
+
+## 羅－傳說
+- 「注射射擊」移除對 Boss 的 50% 傷害減免，發動機率由 12.5% 提高為 13%。
+-# 傷害由 17.5 萬魔法傷害＋目標當前生命 0.35% 固定傷害，改為 8 萬魔法傷害＋目標當前生命 0.4% 固定傷害。
+
+## 凱洛特－隱藏
+- **變更合成配方。** 稀有喬巴（角強化）×1、稀有雷利 ×1、特殊神・艾涅爾 ×1，特殊阿布薩羅姆由 2 隻增為 4 隻。
+- 月獅形態「月步」的發動機率由 18% 降為 16%，傷害由 11 萬降為 10 萬。
+- 月獅形態「電氣月神」的發動機率由 18% 降為 16%，傷害由 22 萬降為 20 萬。
+
+## 黑鬍子－稀有
+- 修正「暗水」的魔法傷害增幅未生效的問題，並將傷害調整至符合技能說明。
+`
+  },
+  {
     id: 'ordr-2-330',
     version: '2.330',
     releasedAt: '',
@@ -955,6 +1145,195 @@ export const PATCH_NOTES = [
 
 // Keep translated title, summary, and content here by release ID; untranslated fields fall back to the source entry.
 export const PATCH_NOTE_TRANSLATIONS = {
+  'ordr-2-332': {
+    en: {
+      title: 'ORDR 2.332 Patch Notes',
+      summary: 'Adds Bounties and the Crafting Helper, and updates story HP, Hidden Carrot’s recipe, and character skills.',
+      content: `
+## Classic Version
+- Classic versions 2.331 and earlier can only be loaded and saved until December 12 at 23:00.
+
+## Official Map Registration on Teemo.gg
+- Teemo.gg will register the 2.332 map. Versions 2.331 and earlier will only be recognized as official maps until December 12 at 23:00.
+
+## System
+- Select an enemy unit to view its Armor Break, magic defense, magic damage amplification, and explosive damage amplification.
+- Bosses now display an HP bar when they appear. Toggle it under Extra Features (gear icon).
+- The emoji menu now has a close button and an updated selection of nine emojis.
+- Crafting a unit you own a skin for now prompts you to apply the skin.
+- Collapsing the scoreboard on the right now shows only your own information.
+- Slightly adjusted the size and position of the portal from the story area back to the lane. The Gate of Justice portal moved from the 1 o’clock position to 9 o’clock.
+- Added cooldown alerts for Anya’s Spy × Family: Family Photo, Tatsumaki’s Association Allowance, Transcend Basil Hawkins’s Divination, Elizabeth’s Lucky Token, and Yotsuba’s Tantrum.
+- Check your current Common-unit sell points with -흔함판매, -commonsell, ㅎㅎㅍㅁ, or ggva.
+- Updated the rotating skin for the VIP title.
+- The Quattro personal mission now awards four Royal Roader buffs, up from two. Royal Roader effects obtained through missions or nodes now count as buffs.
+- Removed the Craft Unit (Item) personal mission.
+- Added Bounties, accessible from Route Exploration (Personal Missions). At the start of the game, three random units are assigned as shared targets. For each target, the first player to craft that unit earns the reward.
+- The MVP personal mission now requires placing first in contribution five times, up from four. Depending on the number of participants, the reward is one random Wisp, one Common Selection Wisp, two Common Selection Wisps, or three Common Selection Wisps.
+- The Failed Advanced Gamble personal mission now requires three failures, down from four.
+
+## Recipes and Crafting Helper
+- When you select a unit, the recipe window on the left shows the Common units still needed to craft it. You can also check material collection progress for higher-tier units.
+
+## Story
+- Solo story enemy HP scales to 60%, 80%, 100%, 110%, 120%, or 130%, depending on difficulty.
+- Each additional player adds 40% of the solo HP for that difficulty.
+- Fixed an issue where the HP reduction when a player died or left did not match the increase per player.
+
+## Utility Board
+- The Utility Board toggle has moved to the former emoji button position. Emojis are now under Extra Features (gear icon).
+- The board now shows stat changes from units such as Yamato, Nusjuro, and Immortal Garp.
+- The board now refreshes automatically. Fixed an issue where some units’ stat effects were missing.
+- Triggered movement-speed reductions are shown as Aftershock (slows enemies in an area for a duration) or Dizzy (slows enemies hit for a duration).
+
+## Ryougi Shiki - Mystery
+- Fixed an issue where the Mystic Eyes of Death Perception stun only worked once every 8 seconds.
+
+## Iceburg - Special
+- Updated the Wood cost of Top-Tier Shipwright.
+-# Baratie and Moby Dick 10 → 6, Ark Maxim and Thousand Sunny 15 → 10, Red Force 20 → 18.
+
+## Kid - Transcend
+- Fixed an issue where using the HP-cost skill changed Kid’s attack target.
+
+## Bonney - Transcend
+- Reworked the entire skill set.
+
+## Usopp - Transcend
+- Sniper King’s max-HP damage to bosses decreased from 4.25% to 3%. Its max-HP damage to enraged targets decreased from 14.25% to 12%.
+
+## Chopper - Transcend
+- Cloven Hoof: Coconut damage decreased from 175% of basic attack damage plus 1,750,000 physical damage to 165% plus 1,650,000 physical damage.
+-# Bonus single-target fixed damage decreased from 175% of skill damage to 165%.
+
+## Jinbe - Transcend
+- Vagabond Drill no longer reduces defense by 25 against enemies with at least 10 Armor Break. Mana cost decreased from 100 to 90.
+- Ocean Current Shoulder Throw’s trigger chance increased from 6.25% to 7%. Damage increased from 450,000 magic plus 1,750,000 physical to 450,000 magic plus 1,800,000 physical.
+-# Single-target fixed damage changed from 225% to 5,000,000.
+
+## Blackbeard - Transcend
+- Black Vortex’s single-target stun decreased from 3 seconds to 1.5 seconds and now ignores resistance.
+
+## Koby - Transcend
+- Updated the bonuses granted per Hero’s Successor buff.
+-# Six Powers: Koby damage 23% → 25%, Coordinated Attack trigger chance 0.23% → 0.25%, Honesty Impact damage 2.3% → 2.5%.
+
+## Doflamingo - Transcend
+- Overheat previously dealt 0.6% of current HP as explosive damage to lane monsters. It now deals 0.7% of current HP as explosive damage, with half damage to boss, story, and enraged targets.
+
+## Robin - Transcend
+- Flower-Flower Fruit now hits 12 targets, up from 7. Critical chance increased from 15% to 20%.
+
+## Lilith (Vegapunk) - Transcend
+- Data Processing now causes attacks to deal 50% splash damage in a radius of 375.
+
+## Law - Transcend
+- Fixed an issue where some Gamma Knife damage dealt to story targets counted toward Player 1’s contribution.
+
+## Shanks - Transcend
+- Enemies hit by Conqueror’s Haki now take 10% more magic damage.
+
+## Roger - Immortal
+- Divine Departure’s damage to bosses increased from 40% to 50% of current HP.
+
+## Gaban - Immortal
+- Futenraku’s damage to lane monsters and enraged targets decreased from 55% to 40% of max HP.
+- Mountain Eater now triggers an extra Futenraku after 45 activations, up from 30.
+- Updated the visual effect for Eight Thousand Guillotines.
+
+## Bullet - Immortal
+- Base attack damage decreased from 250,000 to 220,000.
+
+## Shiki - Immortal
+- Fixed an issue where Lion Drop did not stun.
+
+## Sengoku - Immortal
+- Updated the Shockwave tooltip to match the values in effect and added magic damage equal to 3% of the enemy’s current HP.
+
+## Oden - Eternal
+- Fixed an issue where Paradise Totsuka’s bonus damage was too high against some units.
+
+## Hancock - Eternal
+- Slave Arrow’s explosive damage to lane monsters decreased from 0.1% to 0.09% of max HP. Updated the tooltip to match.
+
+## Ace - Eternal
+- Casting Fire Fist now makes a single enemy take 4% more magic damage.
+- Firefly: Fiery Doll’s trigger chance decreased from 12.5% to 10%. Its magic damage changed from 300,000 plus 1,500,000 to a single target to two hits, each dealing 200,000 plus 800,000 to a single target.
+-# The attack gains one hit for every 5% magic damage amplification on the target, up to five hits total.
+
+## Vivi - Eternal
+- Fixed Mobile Shot upgrading at level 9. It now upgrades at level 10.
+
+## Rebecca - Limited
+- Fixed an issue where base HP regeneration per second did not apply.
+
+## Katakuri - Limited
+- Attack type changed to Piercing.
+- Observation Haki’s critical multiplier against boss, story, and enraged targets decreased from 6.25× to 5.25×, or from 8× to 6.25× with the awakening upgrade.
+
+## Enel - Limited
+- Lightning Strike damage decreased from 850,000 to 700,000. Single-target damage decreased from 8,500,000 to 7,000,000.
+
+## Phoenix (Marco) - Limited
+- Phoenix Flames’ HP cost decreased from 15 to 10.
+
+## Black Maria - Twisted
+- Oiran Knuckle damage changed from 150,000 plus 0.75% of missing HP to 77,000 plus 0.77% of missing HP.
+
+## Perona - Twisted
+- Removed explosive damage amplification from Negative Hollow.
+
+## Queen - Twisted
+- Ice Oni’s stun duration increased from 0.95 to 1.1 seconds, and its stun radius increased from 500 to 550.
+
+## Shiki - Legendary
+- Fixed missing floating-rock effects and an issue where Falling Rocks did not apply its area damage on each hit.
+-# Trigger chance 5% → 10%, Armor Break 2 → 1, damage per hit 185,000 → 87,500.
+
+## Caesar Crown - Legendary
+- Gas-Gas Fruit damage increased from 3,333 to 33,333 every 0.4 seconds.
+
+## Shanks - Legendary
+- Enemies hit by Conqueror’s Haki now take 8% more magic damage.
+
+## Dragon - Legendary
+- Wind-Wind Fruit’s stun duration increased from 2.5 to 2.65 seconds, and its stun radius increased from 500 to 525.
+- Removed North Wind.
+- Revolutionary’s attack damage bonus increased from 25% to 35%, and its attack speed bonus from 5% to 7%. Removed its movement-speed and defense reduction effects.
+
+## Gunko - Legendary
+- Aloe now selects the unit closest to Gunko as its first target.
+- Arrow Bombardment’s explosive damage changed from 50,000 plus 0.2% of the target’s max HP to 50,000 plus 0.175%.
+- Sure-Hit Arrow: Enemy’s explosive damage to lane monsters decreased from 4% to 3.75% of max HP.
+
+## Moria - Legendary
+- Fixed an issue where attack-scaled explosive damage was too high.
+- Moria and General Zombie’s attack damage decreased from 56,000 to 50,000.
+- Shadow Asgard’s explosive damage increased from 50% to 60% of attack damage. This also applies to General Zombie.
+- Shadow Absorption’s magic damage against boss, story, and enraged targets decreased from 800,000 to 300,000.
+- Shadow-Shadow Fruit’s magic damage changed from 250,000 plus 200,000 per second to 150,000 plus 50,000 per second to a single target.
+
+## Kuma - Legendary
+- Pressure Cannon’s trigger chance increased from 10% to 12%, damage decreased from 200,000 to 120,000, and stun duration increased from 1.4 to 2 seconds.
+- Ursus Shock damage decreased from 2,450,000 plus 4% of the target’s missing HP to 2,250,000 plus 1%.
+
+## Sugar - Legendary
+- The HP skill’s required HP decreased from 120 to 100.
+
+## Law - Legendary
+- Injection Shot no longer has a 50% damage penalty against bosses. Trigger chance increased from 12.5% to 13%.
+-# Damage changed from 175,000 magic damage plus fixed damage equal to 0.35% of the target’s current HP to 80,000 magic damage plus 0.4% of current HP as fixed damage.
+
+## Carrot - Hidden
+- **Updated recipe.** Chopper (Horn Point, Rare) ×1, Rayleigh (Rare) ×1, God Enel (Special) ×1, and Absalom (Special) ×4, up from ×2.
+- In Sulong form, Moonlight Step’s trigger chance decreased from 18% to 16%, and damage decreased from 110,000 to 100,000.
+- In Sulong form, Electrical Luna’s trigger chance decreased from 18% to 16%, and damage decreased from 220,000 to 200,000.
+
+## Blackbeard - Rare
+- Fixed Black Vortex’s magic damage amplification and adjusted the damage to match the tooltip.
+`
+    }
+  },
   'ordr-2-330': {
     en: {
       title: 'ORDR 2.330 Patch Notes',
