@@ -95,7 +95,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "賭博",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0K9",
+        "name": "幸運代幣(Q)",
+        "name_en": "Lucky Token (Q)",
+        "type": "",
+        "description": "這是高級賭博失敗時可獲得的代幣。\n\n◎使用效果：集滿 3 枚代幣時，80% 機率給予 特殊小精靈，20% 機率給予 稀有小精靈",
+        "description_en": "Earned when a high-tier gamble fails. Use 3 tokens for an 80% chance to receive a Special Wisp and a 20% chance to receive a Rare Wisp."
+      }
+    ]
   },
   {
     "character_id": "0-32",
@@ -234,7 +244,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A07S",
+        "name": "人魚・Lv.1",
+        "name_en": "Fish-Man · Lv.1",
+        "type": "",
+        "description": "魚人的基本身體素質遠勝人類。\n\n◎觸發條件：攻擊時 20% 機率\n◎傷害：單體敵人 {physical|150 物理傷害} 並暈眩 0.1 秒",
+        "description_en": "Attacks have a 20% chance to deal 150 {physical|physical damage} to one enemy and stun it for 0.1 seconds."
+      }
+    ]
   },
   {
     "character_id": "2-2",
@@ -253,7 +273,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A07P",
+        "name": "睡眠之歌 Fram・Lv.1",
+        "name_en": "Song of Sleep: Fram · Lv.1",
+        "type": "",
+        "description": "沉睡之歌：以 Fram 攻擊時，有一定機率使敵人入睡。\n\n◎發動條件：攻擊時 10% 機率\n◎基本效果：單體敵人暈眩 0.3 秒",
+        "description_en": "Fram has a 10% chance on attack to put one enemy to sleep, stunning it for 0.3 seconds."
+      }
+    ]
   },
   {
     "character_id": "2-3",
@@ -291,7 +321,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A07M",
+        "name": "花花果實・Lv.1",
+        "name_en": "Flower-Flower Fruit · Lv.1",
+        "type": "",
+        "description": "以花花果實的力量攻擊多名敵人。\n\n◎基本效果 : 同時攻擊 3 名敵人",
+        "description_en": "Attacks 3 enemies simultaneously."
+      }
+    ]
   },
   {
     "character_id": "2-5",
@@ -310,7 +350,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A07R",
+        "name": "燒燒果實・Lv.1",
+        "name_en": "Flame-Flame Fruit · Lv.1",
+        "type": "",
+        "description": "使用燒燒果實之力在攻擊時釋放火焰。\n\n◎基本效果：攻擊時 10% 機率對單體敵人造成 {physical|200 物理傷害}",
+        "description_en": "Attacks have a 10% chance to deal 200 {physical|physical damage} to one enemy."
+      }
+    ]
   },
   {
     "character_id": "2-6",
@@ -424,7 +474,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A07Q",
+        "name": "時雨",
+        "name_en": "Shigure",
+        "type": "",
+        "description": "這是達斯琪使用的刀時雨。\n\n◎基本效果：攻擊時 20% 機率對單體敵人造成 {physical|200 物理傷害}\n◎額外效果：暈眩 0.7 秒",
+        "description_en": "Tashigi's blade has a 20% chance on attack to deal 200 {physical|physical damage} to one enemy and stun it for 0.7 seconds."
+      }
+    ]
   },
   {
     "character_id": "2-12",
@@ -455,7 +515,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A07I",
+        "name": "肉食・Lv.1",
+        "name_en": "Six Powers · Lv.1",
+        "type": "",
+        "description": "這是政府直屬暗殺集團 CP9 的武術。\n\n◎基本效果：攻擊時 15% 機率造成 1.5 倍暴擊傷害\n\n嵐腳\n◎觸發條件：攻擊時 10% 機率\n◎範圍：直線\n◎傷害：{magic|150 魔法傷害}",
+        "description_en": "CP9 martial arts grant a 15% chance to land a 1.5× critical hit.\n\nTempest Kick\nAttacks have a 10% chance to deal 150 {magic|magic damage} in a straight line."
+      }
+    ]
   },
   {
     "character_id": "2-14",
@@ -474,7 +544,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A07I",
+        "name": "肉食・Lv.1",
+        "name_en": "Six Powers · Lv.1",
+        "type": "",
+        "description": "這是政府直屬暗殺集團 CP9 的武術。\n\n◎基本效果：攻擊時 15% 機率造成 1.5 倍暴擊傷害\n\n嵐腳\n◎觸發條件：攻擊時 10% 機率\n◎範圍：直線\n◎傷害：{magic|150 魔法傷害}",
+        "description_en": "CP9 martial arts grant a 15% chance to land a 1.5× critical hit.\n\nTempest Kick\nAttacks have a 10% chance to deal 150 {magic|magic damage} in a straight line."
+      }
+    ]
   },
   {
     "character_id": "3-1",
@@ -499,12 +579,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-3-1-058b47306c",
-        "name": "緩速支援",
-        "name_en": "Slow Support",
-        "type": "passive",
-        "description": "{control|移速降低 5%}。",
-        "description_en": "Reduces enemy movement speed by 5%."
+        "id": "A08H",
+        "name": "磁磁果實・Lv.1",
+        "name_en": "Magnet-Magnet Fruit · Lv.1",
+        "type": "",
+        "description": "使用磁磁果實能力吸引附近單位，妨礙其移動。\n\n◎基本效果：800 範圍內敵人移動速度降低 5%",
+        "description_en": "Magnetic attraction slows enemies within 800 range by 5%."
       }
     ]
   },
@@ -540,12 +620,12 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-3-2-d6af0ac31b",
-        "name": "降防支援",
-        "name_en": "Defense Reduction",
-        "type": "passive",
-        "description": "{control|防禦降低 3}。",
-        "description_en": "Reduces enemy defense by 3."
+        "id": "A08N",
+        "name": "藁藁果實・Lv.1",
+        "name_en": "Straw-Straw Fruit · Lv.1",
+        "type": "",
+        "description": "使用巴吉魯·霍金斯的能力詛咒附近敵人使其弱化。\n\n◎基本效果：800 範圍內敵人防禦降低 3",
+        "description_en": "Hawkins curses enemies within 800 range, reducing their defense by 3."
       }
     ]
   },
@@ -569,7 +649,25 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EB",
+        "name": "咚鏘咚鏘緊急逃脫！(Q)",
+        "name_en": "Emergency Escape! (Q)",
+        "type": "",
+        "description": "使用巴其的惡魔果實能力「四分五裂果實」分解身體。\n\n◎使用效果：使用時 50% 機率分解為 2 或 3 個巴其",
+        "description_en": "Buggy uses the Chop-Chop Fruit. On use, he has a 50% chance to split into 2 or 3 Buggies."
+      },
+      {
+        "id": "A0EC",
+        "name": "特製巴其彈・Lv.1",
+        "name_en": "Special Buggy Ball · Lv.1",
+        "type": "",
+        "description": "以特殊魔法子彈進行使敵人暈眩的炸彈攻擊。\n\n◎發動條件：攻擊時 30% 機率\n◎傷害：單體敵人承受 {physical|800 物理傷害} 並暈眩 1 秒",
+        "description_en": "Attacks have a 30% chance to deal 800 {physical|physical damage} to one enemy and stun it for 1 second."
+      }
+    ]
   },
   {
     "character_id": "3-4",
@@ -591,7 +689,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0E9",
+        "name": "生物兵器 Px",
+        "name_en": "Living Weapon PX",
+        "type": "",
+        "description": "這是機械機器人和平主義者，並非熊本人。\n\n◎基本效果：每 0.2 秒發射飛彈 {magic|150 魔法傷害}",
+        "description_en": "This mechanical Pacifista fires a missile every 0.2 seconds for 150 {magic|magic damage}."
+      }
+    ]
   },
   {
     "character_id": "3-5",
@@ -613,7 +721,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A087",
+        "name": "影影果實・Lv.1",
+        "name_en": "Shadow-Shadow Fruit · Lv.1",
+        "type": "",
+        "description": "剪下影子，被奪走影子的敵人將會死亡。\n\n◎基本效果：被摩利亞擊殺的敵方單位會以殭屍復活",
+        "description_en": "Moria steals shadows. Enemies he kills rise again as zombies."
+      }
+    ]
   },
   {
     "character_id": "3-6",
@@ -635,7 +753,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EJ",
+        "name": "分裂(Q)",
+        "name_en": "Split (Q)",
+        "type": "",
+        "description": "全身由自身海賊團組成的卡彭可以分裂。\n\n◎使用效果 : 分裂為梟、巴其與海軍陸戰隊砲手\n◎施放時間 : 5 秒",
+        "description_en": "Capone splits into Fukuro, Buggy and a Naval Musketeer. Cast time is 5 seconds."
+      }
+    ]
   },
   {
     "character_id": "3-7",
@@ -657,7 +785,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EE",
+        "name": "態度",
+        "name_en": "Greatsword Swing",
+        "type": "",
+        "description": "揮舞巨劍。\n\n◎觸發條件：攻擊時 16% 機率\n◎範圍：450\n◎傷害：{magic|3000 魔法傷害}\n　▶ 故事中 {magic|5000 魔法傷害}",
+        "description_en": "Attacks have a 16% chance to deal 3,000 {magic|magic damage} within 450 range. Story targets take 5,000 {magic|magic damage}."
+      }
+    ]
   },
   {
     "character_id": "3-8",
@@ -679,7 +817,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EF",
+        "name": "人魚・Lv.2",
+        "name_en": "Fish-Man · Lv.2",
+        "type": "",
+        "description": "魚人的基本身體素質遠勝人類。\n\n◎觸發條件：攻擊時 20% 機率\n◎傷害：單體敵人 {physical|500 物理傷害} 並暈眩 0.25 秒",
+        "description_en": "Attacks have a 20% chance to deal 500 {physical|physical damage} to one enemy and stun it for 0.25 seconds."
+      }
+    ]
   },
   {
     "character_id": "3-9",
@@ -704,12 +852,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-3-9-448ab8f4c3",
-        "name": "指定加速",
-        "name_en": "Targeted Haste",
-        "type": "active",
-        "description": "選定單位{buff|攻速 +100%}，持續 7 秒、{important|冷卻 50 秒}，不與其他加速技能重複。",
-        "description_en": "Increases the selected unit’s attack speed by 100% for 7 seconds. Does not stack with other attack speed skills. {important|Cooldown: 50 seconds}."
+        "id": "A08B",
+        "name": "手術・Lv.1(W)",
+        "name_en": "Surgery · Lv.1 (W)",
+        "type": "",
+        "description": "進行手術，暫時提高單位的攻擊速度。\n\n◎加速：提高所選單位 100% 攻擊速度，持續 7 秒\n　▶ 無法與其他加速技能疊加\n◎冷卻時間：50 秒",
+        "description_en": "Increases the selected unit's attack speed by 100% for 7 seconds. Does not stack with other haste skills. Cooldown is 50 seconds."
       }
     ]
   },
@@ -736,12 +884,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-3-10-058b47306c",
-        "name": "緩速支援",
-        "name_en": "Slow Support",
-        "type": "passive",
-        "description": "{control|移速降低 5%}。",
-        "description_en": "Reduces enemy movement speed by 5%."
+        "id": "A08E",
+        "name": "沙沙果實・Lv.1",
+        "name_en": "Sand-Sand Fruit · Lv.1",
+        "type": "",
+        "description": "運用沙沙果實之力減緩附近敵人。\n\n◎基本效果：降低 850 範圍內敵人 5% 移動速度",
+        "description_en": "Slows enemies within 850 range by 5%."
       }
     ]
   },
@@ -765,7 +913,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EK",
+        "name": "魚叉",
+        "name_en": "Harpoon",
+        "type": "",
+        "description": "高速斬擊敵人。\n\n◎基本效果：非常快的攻擊速度",
+        "description_en": "Slashes enemies at very high attack speed."
+      }
+    ]
   },
   {
     "character_id": "3-12",
@@ -787,7 +945,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A08A",
+        "name": "花花果實・Lv.2",
+        "name_en": "Flower-Flower Fruit · Lv.2",
+        "type": "",
+        "description": "以花花果實的力量攻擊多名敵人。\n\n◎基本效果 : 同時攻擊 4 名敵人",
+        "description_en": "Attacks 4 enemies simultaneously."
+      }
+    ]
   },
   {
     "character_id": "3-13",
@@ -809,7 +977,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0ER",
+        "name": "燒燒果實・Lv.2",
+        "name_en": "Flame-Flame Fruit · Lv.2",
+        "type": "",
+        "description": "使用燒燒果實之力在攻擊時釋放火焰。\n\n◎觸發條件：攻擊時 14% 機率\n◎範圍：直線\n◎傷害：{magic|850 魔法傷害}",
+        "description_en": "Attacks have a 14% chance to release flames that deal 850 {magic|magic damage} in a straight line."
+      }
+    ]
   },
   {
     "character_id": "3-14",
@@ -856,7 +1034,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EI",
+        "name": "犬犬果實・胡狼",
+        "name_en": "Dog-Dog Fruit · Jackal",
+        "type": "",
+        "description": "我是犬犬果實胡狼型態能力者。\n\n◎發動條件：攻擊時 10% 機率\n◎傷害：{physical|3500 物理傷害}",
+        "description_en": "Attacks in jackal form have a 10% chance to deal 3,500 {physical|physical damage}."
+      }
+    ]
   },
   {
     "character_id": "3-16",
@@ -878,7 +1066,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0ED",
+        "name": "黑足",
+        "name_en": "Black Leg",
+        "type": "",
+        "description": "我是黑足廚師香吉士。\n\n◎發動條件：攻擊時 20% 機率\n◎傷害：{magic|500 魔法傷害}",
+        "description_en": "Sanji's attacks have a 20% chance to deal 500 {magic|magic damage}."
+      }
+    ]
   },
   {
     "character_id": "3-17",
@@ -900,7 +1098,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A088",
+        "name": "天候棒・Lv.1",
+        "name_en": "Clima-Tact · Lv.1",
+        "type": "",
+        "description": "使用以空島貝改造的天候棒。\n\n◎基本效果：攻擊時 10% 機率對 400 範圍造成 {magic|800 魔法傷害}\n◎餘震：受影響區域內移動速度降低 5%，持續 3 秒。",
+        "description_en": "Attacks have a 10% chance to deal 800 {magic|magic damage} within 400 range. The aftershock slows enemies in the area by 5% for 3 seconds."
+      }
+    ]
   },
   {
     "character_id": "3-18",
@@ -928,12 +1136,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-3-18-e56eeb225e",
-        "name": "單體控制技",
-        "name_en": "Single-Target Control",
+        "id": "A0EQ",
+        "name": "身為人類的恥辱(Q)",
+        "name_en": "A Disgrace to Humanity (Q)",
         "type": "",
-        "description": "使用技能造成單體 1 萬{magic|魔法}、{control|暈 2 秒}、{control|魔抗 -10%}；路線怪最大生命 15% {magic|魔法}，狂暴排除，{important|冷卻 25 秒}。追加或替代關係未確認。",
-        "description_en": "Deals 10,000 {magic|magic damage} to a single target, stuns it for 2 seconds and reduces its magic resistance by 10%. Deals 15% of max HP as {magic|magic damage} to lane monsters, excluding Berserk enemies. {important|Cooldown: 25 seconds}. It is unclear whether the percentage damage replaces or adds to the flat damage."
+        "description": "合體機器人海賊合體 5 號需要羅賓才能完成，但羅賓身為人類感到羞恥而拒絕參加。\n\n◎使用效果：單體敵人 {magic|10k 魔法傷害} 並暈眩 2 秒\n◎額外效果：魔法防禦降低 10%\n　▶ 若為線路小怪，{magic|總生命 15% 魔法傷害}（狂暴單位除外）\n　▶ 冷卻時間 25 秒",
+        "description_en": "Robin refuses to complete the Pirates Docking 5 robot.\n\nDeals 10,000 {magic|magic damage} to one enemy, stuns it for 2 seconds and reduces magic defense by 10%. Against lane monsters, deals {magic|magic damage} equal to 15% of maximum HP, excluding Berserk units. Cooldown is 25 seconds."
       }
     ]
   },
@@ -957,7 +1165,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A084",
+        "name": "響雷果實・Lv.1",
+        "name_en": "Rumble-Rumble Fruit · Lv.1",
+        "type": "",
+        "description": "這是據說為所有果實中最強的自然系響雷果實。\n\n◎觸發條件：攻擊時 10% 機率\n◎傷害：對 4 名敵人造成 {magic|1500 魔法傷害}",
+        "description_en": "Attacks have a 10% chance to strike 4 enemies with lightning for 1,500 {magic|magic damage}."
+      }
+    ]
   },
   {
     "character_id": "3-20",
@@ -979,7 +1197,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0E7",
+        "name": "鬼氣",
+        "name_en": "Demon Aura",
+        "type": "",
+        "description": "令人聯想到被詭異氣息填滿的試煉。\n\n◎發動條件：攻擊時 15% 機率\n◎範圍：450\n◎傷害：{magic|1000 魔法傷害}",
+        "description_en": "Attacks have a 15% chance to deal 1,000 {magic|magic damage} within 450 range."
+      }
+    ]
   },
   {
     "character_id": "3-21",
@@ -998,7 +1226,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EH",
+        "name": "剪剪果實",
+        "name_en": "Snip-Snip Fruit",
+        "type": "",
+        "description": "以剪刀剪開的能力。\n\n◎基本效果：攻擊時 70% 機率造成 1.5 倍暴擊",
+        "description_en": "Attacks have a 70% chance to land a 1.5× critical hit."
+      }
+    ]
   },
   {
     "character_id": "3-22",
@@ -1020,7 +1258,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A08M",
+        "name": "幻獸種 - 不死鳥果實・Lv.1",
+        "name_en": "Mythical Zoan · Phoenix Fruit Lv.1",
+        "type": "",
+        "description": "據說比自然系更稀有的幻獸種。\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 馬可周圍最多 7 人\n◎傷害 : {magic|1500 魔法傷害}",
+        "description_en": "Attacks have a 10% chance to deal 1,500 {magic|magic damage} to up to 7 enemies around Marco."
+      }
+    ]
   },
   {
     "character_id": "3-23",
@@ -1042,7 +1290,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EL",
+        "name": "殺戮・Lv.1",
+        "name_en": "Slaughter · Lv.1",
+        "type": "",
+        "description": "以兩把鐮刀交叉切斷敵人脖子。\n\n◎發動條件：攻擊時 10% 機率\n◎傷害：單體敵人雙倍暴擊 + {physical|2500 物理傷害} 並暈眩 0.25 秒",
+        "description_en": "Attacks have a 10% chance to land a double critical hit on one enemy, deal 2,500 {physical|physical damage} and stun it for 0.25 seconds."
+      }
+    ]
   },
   {
     "character_id": "3-24",
@@ -1067,12 +1325,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-3-24-97d343be08",
-        "name": "攻擊支援",
-        "name_en": "Attack Support",
-        "type": "passive",
-        "description": "{buff|攻擊增加 7%}。",
-        "description_en": "Increases attack damage by 7%."
+        "id": "A0EM",
+        "name": "可愛 Lv.1",
+        "name_en": "Cuteness · Lv.1",
+        "type": "",
+        "description": "裝可愛提升附近單位士氣。\n\n◎基本效果 : 使 850 範圍內友軍攻擊力提高 7%",
+        "description_en": "Raises morale, increasing allies' attack power by 7% within 850 range."
       }
     ]
   },
@@ -1108,12 +1366,12 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-3-25-d6af0ac31b",
-        "name": "降防支援",
-        "name_en": "Defense Reduction",
-        "type": "passive",
-        "description": "{control|防禦降低 3}。",
-        "description_en": "Reduces enemy defense by 3."
+        "id": "A0EO",
+        "name": "弱點分析",
+        "name_en": "Weakness Analysis",
+        "type": "",
+        "description": "分析敵人弱點，以發動更強力的攻擊。\n\n◎基本效果 : 使 800 範圍內敵人防禦降低 3",
+        "description_en": "Reduces the defense of enemies within 800 range by 3."
       }
     ]
   },
@@ -1137,7 +1395,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EF",
+        "name": "人魚・Lv.2",
+        "name_en": "Fish-Man · Lv.2",
+        "type": "",
+        "description": "魚人的基本身體素質遠勝人類。\n\n◎觸發條件：攻擊時 20% 機率\n◎傷害：單體敵人 {physical|500 物理傷害} 並暈眩 0.25 秒",
+        "description_en": "Attacks have a 20% chance to deal 500 {physical|physical damage} to one enemy and stun it for 0.25 seconds."
+      }
+    ]
   },
   {
     "character_id": "3-27",
@@ -1162,12 +1430,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-3-27-058b47306c",
-        "name": "緩速支援",
-        "name_en": "Slow Support",
-        "type": "passive",
-        "description": "{control|移速降低 5%}。",
-        "description_en": "Reduces enemy movement speed by 5%."
+        "id": "A08F",
+        "name": "煙霧果實・Lv.1",
+        "name_en": "Smoke-Smoke Fruit · Lv.1",
+        "type": "",
+        "description": "使用斯摩格的煙霧果實能力。\n\n◎基本效果：800 範圍內敵人移動速度降低 5%",
+        "description_en": "Smoker slows enemies within 800 range by 5%."
       }
     ]
   },
@@ -1191,7 +1459,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A08P",
+        "name": "轟炸天鵝",
+        "name_en": "Bombardier Swan",
+        "type": "",
+        "description": "馮克雷的絕招，腳上的天鵝發動攻擊。\n\n◎發動條件 : 攻擊時 12% 機率\n◎傷害 : 每 0.2 秒魔法傷害{magic|250}\n　▶ 持續 1 秒",
+        "description_en": "Bon Clay's attacks have a 12% chance to deal 250 {magic|magic damage} every 0.2 seconds for 1 second."
+      }
+    ]
   },
   {
     "character_id": "3-29",
@@ -1213,7 +1491,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0ET",
+        "name": "廓爾喀彎刀",
+        "name_en": "Kukri",
+        "type": "",
+        "description": "靈巧揮舞兩把廓爾喀刀。\n\n◎基本效果：每次攻擊造成 {physical|100 物理傷害}\n◎額外效果：攻擊速度增加 30%",
+        "description_en": "Dual kukris deal 100 {physical|physical damage} on each attack and increase attack speed by 30%."
+      }
+    ]
   },
   {
     "character_id": "3-30",
@@ -1235,7 +1523,25 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A08J",
+        "name": "橡膠果實・Lv.2",
+        "name_en": "Gum-Gum Fruit · Lv.2",
+        "type": "",
+        "description": "使用橡膠果實之力對敵人施展強力攻擊。\n\n◎觸發條件：攻擊時 25% 機率\n◎傷害：單體敵人 {physical|30 物理傷害} 並暈眩 0.25 秒",
+        "description_en": "Attacks have a 25% chance to deal 30 {physical|physical damage} to one enemy and stun it for 0.25 seconds."
+      },
+      {
+        "id": "A0QI",
+        "name": "二檔",
+        "name_en": "Gear Second",
+        "type": "",
+        "description": "將血液打入全身，進入二檔模式。\n\n◎發動條件：攻擊時 16% 機率\n◎基本效果：大幅提高攻擊速度，持續 1.75 秒",
+        "description_en": "Attacks have a 16% chance to greatly increase attack speed for 1.75 seconds."
+      }
+    ]
   },
   {
     "character_id": "3-31",
@@ -1257,7 +1563,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A08C",
+        "name": "肉食・Lv.2",
+        "name_en": "Six Powers · Lv.2",
+        "type": "",
+        "description": "這是政府直屬暗殺集團 CP9 的武術。\n\n◎基本效果：攻擊時 15% 機率雙倍暴擊\n\n嵐腳\n◎觸發條件：攻擊時 10% 機率\n◎範圍：直線\n◎傷害：{magic|600 魔法傷害}",
+        "description_en": "CP9 martial arts grant a 15% chance to land a double critical hit.\n\nTempest Kick\nAttacks have a 10% chance to deal 600 {magic|magic damage} in a straight line."
+      }
+    ]
   },
   {
     "character_id": "3-32",
@@ -1276,7 +1592,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0EG",
+        "name": "燃燒彈",
+        "name_en": "Incendiary Shot",
+        "type": "",
+        "description": "發射火球持續燃燒敵人。\n\n◎基本效果：攻擊時每秒造成 {magic|150 魔法傷害}\n◎持續時間：3 秒",
+        "description_en": "Shots burn enemies for 150 {magic|magic damage} per second for 3 seconds."
+      }
+    ]
   },
   {
     "character_id": "3-33",
@@ -1298,7 +1624,17 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A083",
+        "name": "X的槍劍術・Lv.1",
+        "name_en": "X Drake's Gun and Sword · Lv.1",
+        "type": "",
+        "description": "以德瑞克的槍術對敵人造成爆擊。\n\n◎發動條件：攻擊時 10% 機率\n◎傷害：對單一敵人造成雙倍爆擊傷害 + {physical|2200 物理傷害}",
+        "description_en": "Attacks have a 10% chance to land a double critical hit on one enemy and deal 2,200 {physical|physical damage}."
+      }
+    ]
   },
   {
     "character_id": "4-1",
@@ -1337,20 +1673,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-1-058b47306c",
-        "name": "緩速支援",
-        "name_en": "Slow Support",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|移速降低 15%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 15%."
+        "id": "A03U",
+        "name": "磁力手臂",
+        "name_en": "Magnetic Arm",
+        "type": "",
+        "description": "基德運用磁氣果實之力聚集空間中的物體，附著於手臂上攻擊。\n\n◎基本效果：自身攻擊力增加 2500，每次普通攻擊對目標以外的區域造成攻擊。\n◎範圍：215\n◎傷害：{magic|2500 魔法傷害}\n◎額外效果：攻擊時 40% 機率造成 {physical|6000 物理傷害} 並使單體敵人暈眩 0.5 秒",
+        "description_en": "Kid uses the power of the Magnet-Magnet Fruit to gather objects in space and attach them to his arm to attack.\n\n◎Basic Effect: Increases your Attack Power by 2500 and deals an area attack excluding the target with every basic attack.\n◎Range: 215\n◎Damage: 2500 {magic|Magic Damage}\n◎Additional Effect: 40% chance on attack to deal 6000 {physical|Physical damage} and stun a single enemy for 0.5 seconds"
       },
       {
-        "id": "skill-4-1-basic-attacks",
-        "name": "普攻追擊",
-        "name_en": "Basic Attack Follow-Up",
-        "type": "passive",
-        "description": "自身{buff|攻擊 +2,500}。每次普攻對主目標以外的敵人造成 215 範圍 2,500 {magic|魔法傷害}。{chance|攻擊時 40%} 對單體造成 6,000 {physical|物理傷害}並{control|暈眩 0.5 秒}。",
-        "description_en": "Increases this unit’s attack damage by 2,500. Each basic attack deals 2,500 {magic|magic damage} to enemies other than the primary target in a radius of 215. Attacks have a {chance|40% chance} to deal 6,000 {physical|physical damage} to one target and stun it for 0.5 seconds."
+        "id": "A03S",
+        "name": "磁磁果實・Lv.2",
+        "name_en": "Magnet Magnet Fruit · Lv.2",
+        "type": "",
+        "description": "使用磁磁果實之力吸引附近敵人，妨礙其移動。\n\n◎基本效果：800 範圍內敵人移動速度降低 15%",
+        "description_en": "Using the power of the Magnet-Magnet Fruit, pull nearby enemies in to hinder their movement.\n\n◎Basic Effect: Reduces enemy movement speed by 15% within an 800 range"
       }
     ]
   },
@@ -1380,20 +1716,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-3-splash",
-        "name": "普攻濺射",
-        "name_en": "Basic Attack Splash",
-        "type": "passive",
-        "description": "普攻具有 200 範圍濺射。",
-        "description_en": "Basic attacks deal splash damage in a radius of 200."
-      },
-      {
-        "id": "skill-4-3-area-stun",
-        "name": "範圍衝擊",
-        "name_en": "Area Impact",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，以目標為中心對 500 範圍造成 12,000 {magic|魔法傷害}，並{control|暈眩 0.9 秒}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 12,000 {magic|magic damage} and {control|stun enemies for 0.9 seconds} in a radius of 500 around the target."
+        "id": "A0FL",
+        "name": "超人力量",
+        "name_en": "Superhuman Strength",
+        "type": "",
+        "description": "巴吉斯擁有驚人力量，足以舉起並投擲建築物。\n\n◎基本效果 : 基本攻擊 200 範圍濺射傷害\n◎發動條件 : 攻擊時 10% 機率\n◎傷害 : 以敵人為中心 500 範圍{magic|12000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 0.9 秒",
+        "description_en": "Burgess possesses tremendous strength, enough to lift and throw buildings.\n\n◎Basic Effect: Basic attack splash damage with a range of 200\n◎Activation Condition: 10% chance on attack\n◎Damage: 500 range centered on enemy 12000 {magic|Magic Damage}\n◎Additional Effect: 0.9 second stun in the affected area"
       }
     ]
   },
@@ -1429,12 +1757,12 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-4-d6af0ac31b",
-        "name": "稻草果實 Lv.2",
-        "name_en": "Straw Straw Fruit Lv. 2",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|降防 10}。",
-        "description_en": "Reduces the defense of enemies within 800 range by 10."
+        "id": "A0FM",
+        "name": "藁藁果實・Lv.2",
+        "name_en": "Straw Straw Fruit · Lv.2",
+        "type": "",
+        "description": "使用巴吉魯·霍金斯的能力詛咒附近敵人使其弱化。\n\n◎基本效果：800 範圍內敵人防禦降低 10",
+        "description_en": "Use Basil Hawkins' ability to cast a curse on nearby enemies, weakening them.\n\n◎Basic Effect: Reduces enemy defense by 10 within an 800 range"
       }
     ]
   },
@@ -1464,20 +1792,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-5-barrier-punch",
+        "id": "A0FI",
         "name": "屏障拳",
         "name_en": "Barrier Fist",
-        "type": "passive",
-        "description": "{chance|攻擊時 17%}，對單體造成 6,000 {physical|物理傷害}並{control|暈眩 0.5 秒}。",
-        "description_en": "Attacks have a {chance|17% chance} to deal 6,000 {physical|physical damage} to a single target and stun it for 0.5 seconds."
+        "type": "",
+        "description": "以屏障包覆拳頭攻擊。\n\n◎發動條件 : 攻擊時 17% 機率\n◎傷害 : 單體敵人{physical|6000 物理傷害}\n◎追加效果 : 暈眩 0.5 秒",
+        "description_en": "Attacks by wrapping a fist around the barrier.\n\n◎Activation Condition: 17% chance on attack\n◎Damage: Single enemy 6000 {physical|Physical Damage}\n◎Additional Effect: 0.5 second stun"
       },
       {
-        "id": "skill-4-5-barrier-fruit",
-        "name": "屏障果實 Lv.1",
-        "name_en": "Barrier Barrier Fruit Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，500 範圍 6,000 ×1～2 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 6,000 × 1–2 {magic|magic damage} in a radius of 500."
+        "id": "A0FJ",
+        "name": "屏障果實・Lv.1",
+        "name_en": "Barrier Barrier Fruit · Lv.1",
+        "type": "",
+        "description": "使用屏障攻擊敵人。\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 500\n◎傷害 : {magic|6000(x1~2) 魔法傷害}",
+        "description_en": "Attacks enemies using a barrier.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 500\n◎Damage: 6000(x1~2) {magic|Magic Damage}"
       }
     ]
   },
@@ -1509,20 +1837,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-6-2676c0e06b",
-        "name": "拳擊",
-        "name_en": "Fist Strike",
+        "id": "A0F9",
+        "name": "勇氣之拳・Lv.1",
+        "name_en": "Fist of Valor · Lv.1",
         "type": "",
-        "description": "{chance|攻擊時 12.5%}，500 範圍 52,500 {physical|物理傷害}，單體追加 4 萬{magic|魔法傷害}與{control|暈眩 2.5 秒}。發動後另有 50% 機率對單體施加{control|破甲 1}，最多累積至 75。",
-        "description_en": "Attacks have a {chance|12.5% chance} to deal 52,500 {physical|physical damage} in a radius of 500. A single target also takes 40,000 {magic|magic damage} and is stunned for 2.5 seconds. On activation, there is a separate {chance|50% chance} to apply 1 stack of {control|Armor Break} to one target, up to 75 stacks."
+        "description": "將霸氣注入拳頭，對敵人發動強力攻擊。\n\n◎基本效果：普通攻擊 200 範圍濺射傷害\n◎發動條件：攻擊時 20% 機率\n◎範圍：200\n◎傷害：{physical|20,000 物理傷害}",
+        "description_en": "Infuse your fist with Haki to deliver a powerful attack to the enemy.\n\n◎Basic Effect: Basic attack splash damage with a range of 200\n◎Activation Condition: 20% chance on attack\n◎Range: 200\n◎Damage: 20,000 {physical|Physical Damage}"
       },
       {
-        "id": "skill-4-6-splash",
-        "name": "普攻濺射",
-        "name_en": "Basic Attack Splash",
-        "type": "passive",
-        "description": "普攻具有 200 範圍濺射。{chance|攻擊時 20%} 對 200 範圍造成 20,000 {physical|物理傷害}。",
-        "description_en": "Basic attacks deal splash damage in a radius of 200. Attacks have a {chance|20% chance} to deal 20,000 {physical|physical damage} in that area."
+        "id": "A0FA",
+        "name": "徒手鉛球",
+        "name_en": "Barehand Shot Put",
+        "type": "",
+        "description": "徒手擲出炮彈。\n\n◎觸發條件：攻擊時 12.5% 機率\n◎範圍：500\n◎傷害：{physical|52500 物理傷害}\n　▶ 暈眩單體敵人 2.5 秒並造成 {magic|40,000 魔法傷害}\n◎額外效果：50% 機率破壞單體敵人 1 護甲（最高疊加至 75）",
+        "description_en": "Throws a cannonball with bare hands.\n\n◎Activation Condition: 12.5% chance on attack\n◎Range: 500\n◎Damage: 52500 {physical|Physical Damage}\n　▶ Stuns a single enemy for 2.5 seconds and deals 40,000 {magic|magic damage}\n◎Additional Effect: 50% chance to break a single enemy's 1 Armor (stags up to 75)"
       }
     ]
   },
@@ -1536,7 +1864,25 @@ const ORD_DATA = [
     "key_code": "",
     "remark": "故事第7間獎勵(唯一素材)",
     "major": "",
-    "suitable_partners": []
+    "suitable_partners": [],
+    "skills": [
+      {
+        "id": "A0KB",
+        "name": "製造海賊船",
+        "name_en": "Pirate Ship Creation",
+        "type": "",
+        "description": "支付木材購買海賊船。\n\n◎使用效果：獲得 海賊船\n◎消耗：8 木材",
+        "description_en": "Pay Wood to buy a pirate ship.\n\n◎Usage Effect: Pirate Ship Acquire\n◎Cost: 8 Wood"
+      },
+      {
+        "id": "A0KC",
+        "name": "雷利賭博",
+        "name_en": "Rayleigh Gambling",
+        "type": "",
+        "description": "支付木材賭博取得雷利單位。\n\n◎使用效果：27% 機率獲得席爾巴斯・雷利 - 稀有\n◎消耗：7 木材",
+        "description_en": "Pay Wood and gamble for a Rayleigh unit.\n\n◎Use Effect: 27% chance to obtainSilvers Rayleigh - Rare\n◎Cost: 7 Wood"
+      }
+    ]
   },
   {
     "character_id": "4-8",
@@ -1565,20 +1911,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-8-a5ca42445e",
-        "name": "攻速支援",
-        "name_en": "Attack Speed Support",
-        "type": "passive",
-        "description": "900 範圍內的友軍{buff|攻速增加 10%}。",
-        "description_en": "Increases the attack speed of allies within 900 range by 10%."
+        "id": "A0FT",
+        "name": "哼唱",
+        "name_en": "Humming",
+        "type": "",
+        "description": "以哼唱旋律提升附近友軍單位士氣。\n\n◎基本效果 : 使 900 範圍內友軍單位攻擊速度提高 10%",
+        "description_en": "Boosts the morale of nearby friendly units with a humming tune.\n\n◎Basic Effect: Increases attack speed of allied units within a 900 range by 10%"
       },
       {
-        "id": "skill-4-8-single-hit",
-        "name": "單體追擊",
-        "name_en": "Single-Target Follow-Up",
-        "type": "passive",
-        "description": "{chance|攻擊時 14.5%} 對單體造成 4,500 {physical|物理傷害}並{control|暈眩 0.4 秒}。",
-        "description_en": "Attacks have a {chance|14.5% chance} to deal 4,500 {physical|physical damage} to a single target and stun it for 0.4 seconds."
+        "id": "A0FS",
+        "name": "睡眠之歌 Fram・Lv.2",
+        "name_en": "Song of Sleep Fram · Lv.2",
+        "type": "",
+        "description": "沉睡之歌：以 Fram 攻擊時，有一定機率使敵人入睡。\n\n◎發動條件：攻擊時 14.5% 機率\n◎基本效果：單體敵人承受 {physical|4500 物理傷害} 並暈眩 0.4 秒",
+        "description_en": "Song of Sleep: When attacking with Fram, there is a certain probability of putting the enemy to sleep.\n\n◎Activation Condition: 14.5% chance on attack\n◎Basic Effect: Single enemy 4500 {physical|Physical Damage} and 0.4 second stun"
       }
     ]
   },
@@ -1614,20 +1960,12 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-9-d10b29cb00",
-        "name": "荷爾蒙果實 Q",
-        "name_en": "Hormones Hormones Fruit (Q)",
-        "type": "active",
-        "description": "指定友軍{buff|攻擊 +35%}，持續 25 秒。{important|冷卻 50 秒}。",
-        "description_en": "Increases the selected ally’s attack damage by 35% for 25 seconds. {important|Cooldown: 50 seconds}."
-      },
-      {
-        "id": "skill-4-9-374fcc5e00",
-        "name": "範圍衝擊",
-        "name_en": "Area Impact",
+        "id": "A03I",
+        "name": "荷爾蒙果實・Lv.1 (Q)",
+        "name_en": "Hormones Hormones Fruit · Lv.1 (Q)",
         "type": "",
-        "description": "{chance|攻擊 7%}，500 範圍 13,000 {magic|魔法}、{control|暈 1.4 秒}。",
-        "description_en": "Attacks have a {chance|7% chance} to deal 13,000 {magic|magic damage} and {control|stun enemies for 1.4 seconds} in a radius of 500."
+        "description": "為友方單位注入荷爾蒙，強化其戰鬥能力。\n\n◎鬥志：目標單位攻擊力提高 35%\n◎持續時間：25 秒\n　▶ 不能與其他鬥志技能疊加\n◎冷卻時間：50 秒\n\n死亡媚眼\n◎基本效果：攻擊時 7% 機率造成 500 範圍 {magic|13,000 魔法傷害}\n◎額外效果：暈眩 1.4 秒",
+        "description_en": "Injects hormones into friendly units to enhance their combat abilities.\n\n◎Fighting Spirit: Increases target unit's attack power by 35%\n◎Duration: 25 seconds\n　▶ Cannot stack with other Fighting Spirit skills\n◎Cooldown: 50 seconds\n\nDeath Wink\n◎Basic Effect: 7% chance on attack to deal 500 range 13,000 {magic|magic damage}\n◎Additional Effect: 1.4 second stun"
       }
     ]
   },
@@ -1657,28 +1995,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-10-448ab8f4c3",
-        "name": "指定加速",
-        "name_en": "Targeted Haste",
-        "type": "active",
-        "description": "選定單位{buff|攻速 +120%}，8 秒，{important|冷卻 50 秒}，不與其他加速技能重複。",
-        "description_en": "Increases the selected unit’s attack speed by 120% for 8 seconds. Does not stack with other attack speed skills. {important|Cooldown: 50 seconds}."
+        "id": "A05A",
+        "name": "手術・Lv.2(W)",
+        "name_en": "Surgery · Lv.2(W)",
+        "type": "",
+        "description": "進行手術，暫時提高單位的攻擊速度。\n\n◎加速：提高所選單位 120% 攻擊速度，持續 8 秒\n　▶ 無法與其他加速技能疊加\n◎冷卻時間：50 秒",
+        "description_en": "Perform surgery to momentarily increase the unit's attack speed.\n\n◎Acceleration: Increases the selected unit's attack speed by 120% for 8 seconds\n　▶ Cannot stack with other acceleration skills\n◎Cooldown: 50 seconds"
       },
       {
-        "id": "skill-4-10-area-magic",
-        "name": "範圍攻擊",
-        "name_en": "Area Attack",
-        "type": "passive",
-        "description": "{chance|攻擊時 7%}，400 範圍 10,000 ×0.5～2 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|7% chance} to deal 10,000 × 0.5–2 {magic|magic damage} in a radius of 400."
+        "id": "A05B",
+        "name": "反擊衝擊・Lv.1",
+        "name_en": "Counter Shock · Lv.1",
+        "type": "",
+        "description": "衝擊敵人。\n\n◎發動條件：攻擊時 7% 機率\n◎範圍：400\n◎傷害：{magic|10k(x0.5~2) 魔法傷害}",
+        "description_en": "Shocks the enemy.\n\n◎Activation Condition: 7% chance on attack\n◎Range: 400\n◎Damage: 10k(x0.5~2) {magic|Magic Damage}"
       },
       {
-        "id": "skill-4-10-blink",
-        "name": "瞬間移動",
-        "name_en": "Teleport",
-        "type": "active",
-        "description": "可在 1,500 範圍內瞬移，{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 1,500 units. {important|Cooldown: 5 seconds}."
+        "id": "A05C",
+        "name": "手術果實「傳送」(Q)",
+        "name_en": "Surgery Surgery Fruit 'Warp'(Q)",
+        "type": "",
+        "description": "利用手術果實的力量進行短距離瞬移。\n\n◎基本效果：瞬移至 1500 範圍內\n◎冷卻時間：5 秒",
+        "description_en": "You can teleport short distances using the power of the Ope Ope no Mi.\n\n◎Basic Effect: Teleport within a range of 1500\n◎Cooldown: 5 seconds"
       }
     ]
   },
@@ -1719,28 +2057,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-11-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "600 範圍內的敵人{control|移速降低 15%}。",
-        "description_en": "Reduces the movement speed of enemies within 600 range by 15%."
-      },
-      {
-        "id": "skill-4-11-a1204a551c",
-        "name": "友軍增益",
-        "name_en": "Ally Buff",
+        "id": "A03W",
+        "name": "沙沙果實・Lv.2",
+        "name_en": "Sand Sand Fruit · Lv.2",
         "type": "",
-        "description": "周圍 500 範圍{buff|攻擊 +20%}，15 秒，{important|冷卻 35 秒}，不與同類咆哮技能重複。",
-        "description_en": "Increases the attack damage of allies within 500 range by 20% for 15 seconds. Does not stack with similar Roar skills. {important|Cooldown: 35 seconds}."
+        "description": "使用沙沙果實能力減緩附近敵人或吸收水分。\n\n◎基本效果：600 範圍內敵人移動速度降低 15%\n\n水分吸收\n◎觸發條件：攻擊時 7.5% 機率\n◎傷害：單體目標 {magic|17,500(x1~1.5) 魔法傷害}",
+        "description_en": "Uses the Sand-Sand Fruit's ability to slow down nearby enemies or absorb moisture.\n\n◎Basic Effect: Reduces enemy movement speed by 15% within a 600 range\n\nmoisture absorption\n◎Activation Condition: 7.5% chance on attack\n◎Damage: Single target 17,500(x1~1.5) {magic|Magic Damage}"
       },
       {
-        "id": "skill-4-11-moisture-absorb",
-        "name": "吸收水分",
-        "name_en": "Dehydration",
-        "type": "passive",
-        "description": "{chance|攻擊時 7.5%} 對單體造成 17,500 ×1～1.5 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|7.5% chance} to deal 17,500 × 1–1.5 {magic|magic damage} to one target."
+        "id": "A03V",
+        "name": "命令(Q)",
+        "name_en": "command(Q)",
+        "type": "",
+        "description": "以犯罪組織巴洛克華克首領的權威向部下下令。\n\n◎狂怒：提高 500 範圍內盟軍單位 20% 攻擊力，持續 15 秒\n　▶ 不能與相同狂怒技能疊加\n◎冷卻時間：35 秒",
+        "description_en": "Issues orders to subordinates with the authority of the leader of the criminal organization Baroque Works.\n\n◎Rage: Increases the attack power of allied units within a 500 range by 20% for 15 seconds\n　▶ Cannot stack with the same Rage skill\n◎Cooldown: 35 seconds"
       }
     ]
   },
@@ -1772,20 +2102,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-12-d664ef8c97",
-        "name": "單體控制",
-        "name_en": "Single-Target Control",
+        "id": "A03Q",
+        "name": "Chamsuk Yongin・Lv.1",
+        "name_en": "Chamsuk Yongin · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 15%}，25,000 {physical|物理}、{control|暈 0.9 秒}。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 25,000 {physical|physical damage} to one target and stun it for 0.9 seconds."
-      },
-      {
-        "id": "skill-4-12-c896bf89a5",
-        "name": "比例追擊",
-        "name_en": "HP-Based Follow-Up",
-        "type": "",
-        "description": "{chance|攻擊 10%}，路線怪目前生命 15% {explosive|爆發型傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal {explosive|explosive damage} equal to 15% of a lane monster’s current HP."
+        "description": "希留無情斬殺敵人。\n\n◎基本效果：攻擊時 15% 機率對單體敵人造成 {physical|25,000 物理傷害} 並暈眩 0.9 秒\n\n兇惡劍術\n◎發動條件：攻擊時 10% 機率\n◎傷害：若目標為路線怪，承受 {explosive|目前生命 15% 爆炸傷害}",
+        "description_en": "Shiryu mercilessly cuts down the enemy.\n\n◎Basic Effect: 15% chance on attack to deal 25,000 {physical|physical damage} to a single enemy and stun for 0.9 seconds\n\nFerocious Swordsmanship\n◎Activation Condition: 10% chance on attack\n◎Damage: If target is a lane monster 15% of current health {explosive|explosive damage}"
       }
     ]
   },
@@ -1817,28 +2139,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-13-d664ef8c97",
-        "name": "單體控制",
-        "name_en": "Single-Target Control",
+        "id": "A03Y",
+        "name": "霸王色霸氣",
+        "name_en": "Conqueror's Haki",
         "type": "",
-        "description": "{chance|攻擊 10%}，1 萬{physical|物理}、{control|暈 0.6 秒}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 10,000 {physical|physical damage} to one target and stun it for 0.6 seconds."
+        "description": "這是據說只有具備王者資質者才會與生俱來的霸王色霸氣。\n\n◎範圍：900\n◎傷害：每 0.2 秒魔法傷害 {magic|400}",
+        "description_en": "This is Conqueror's Haki, which is said to be born only to those with the qualities of a king.\n\n◎Range: 900\n◎Damage: {magic|Magic damage} per 0.2 seconds 400"
       },
       {
-        "id": "skill-4-13-0aad9bea5b",
-        "name": "果實技能",
-        "name_en": "Fruit Ability",
+        "id": "A03Z",
+        "name": "甜甜果實・Lv.1",
+        "name_en": "Charm Charm Fruit · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 10%}，350 範圍 6,000 {magic|魔法}，單體路線怪追加目前生命 10% {explosive|爆發型傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 6,000 {magic|magic damage} in a radius of 350. A lane monster takes additional {explosive|explosive damage} equal to 10% of its current HP."
-      },
-      {
-        "id": "skill-4-13-periodic-magic",
-        "name": "範圍魔法",
-        "name_en": "Area Magic Damage",
-        "type": "passive",
-        "description": "900 範圍內的敵人每 0.2 秒受到 400 {magic|魔法傷害}。",
-        "description_en": "Enemies within 900 range take 400 {magic|magic damage} every 0.2 seconds."
+        "description": "以甜甜果實之力讓敵人墜入愛河並石化。\n\n◎基本效果：攻擊時 10% 機率造成 {physical|10000 物理傷害} 並暈眩單體敵人 0.6 秒\n\n芳香腳\n◎額外效果：攻擊時 10% 機率對以敵人為中心 350 半徑造成 {magic|6000 魔法傷害}\n　▶ 若為線路小怪，單體目標 {explosive|目前生命 10% 爆炸傷害}",
+        "description_en": "With the power of the Charm Charm Fruit, he makes enemies fall in love and turns them to stone.\n\n◎Basic Effect: 10% chance on attack to deal 10000 {physical|Physical Damage} and stun a single enemy for 0.6 seconds\n\nPerfume Femer\n◎Additional Effect: 10% chance on attack to deal 6000 {magic|magic damage} in a 350 radius centered on an enemy\n　▶ If it is a lane monster, single target 10% of current HP {explosive|explosive damage}"
       }
     ]
   },
@@ -1865,20 +2179,20 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-14-blink",
-        "name": "瞬間移動",
-        "name_en": "Teleport",
-        "type": "active",
-        "description": "可在 1,500 範圍內瞬移，{important|冷卻 3 秒}。",
-        "description_en": "Teleports up to 1,500 units. {important|Cooldown: 3 seconds}."
+        "id": "A053",
+        "name": "光之移動(Q)",
+        "name_en": "Movement of Light(Q)",
+        "type": "",
+        "description": "沿指定路徑以光速瞬間移動。\n\n◎基本效果：傳送至 1500 範圍內\n◎冷卻時間：3 秒",
+        "description_en": "Moves along the specified path at the speed of light in an instant.\n\n◎Basic Effect: Teleport within a range of 1500\n◎Cooldown: 3 seconds"
       },
       {
-        "id": "skill-4-14-light-fruit",
-        "name": "閃閃果實 Lv.1",
-        "name_en": "Light-Light Fruit Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 15%} 發動彈跳攻擊，以 6,000 {magic|魔法傷害}為基礎，每次彈跳傷害 +10%，最多命中 8 名敵人。",
-        "description_en": "Attacks have a {chance|15% chance} to bounce between enemies. The first hit deals 6,000 {magic|magic damage}. Damage increases by 10% with each bounce, and the attack can hit up to 8 enemies."
+        "id": "A052",
+        "name": "閃閃果實・Lv.1",
+        "name_en": "Light-Light Fruit · Lv.1",
+        "type": "",
+        "description": "以閃光果實之力有效攻擊敵人。\n\n八咫鏡\n◎發動條件：攻擊時 15% 機率\n◎基本效果：對 8 名敵人造成 {magic|6000 魔法傷害}\n◎額外效果：每次彈跳傷害提高 10%",
+        "description_en": "Effectively attacks enemies with the power of the Light-Light Fruit.\n\npaljigyeong\n◎Activation Condition: 15% chance on attack\n◎Basic Effect: Deals 6000 {magic|magic damage} to 8 enemies\n◎Additional Effect: Damage increases by 10% with each bounce"
       }
     ]
   },
@@ -1907,29 +2221,29 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-7-1"
+      "stl-7-2"
     ],
     "skill_values": {
-      "stl-7-1": {
-        "value": 0.6,
+      "stl-7-2": {
+        "value": 0.5,
         "remark": ""
       }
     },
     "skills": [
       {
-        "id": "skill-4-15-18d09814a2",
-        "name": "生命回復",
-        "name_en": "HP Regeneration",
-        "type": "",
-        "description": "800 範圍內的友軍{buff|每秒回復 0.5 生命}。",
-        "description_en": "Allies within 800 range recover 0.5 HP per second."
+        "id": "A06V",
+        "name": "特別軍官・Lv.1",
+        "name_en": "Special Officer · Lv. 1",
+        "type": "passive",
+        "description": "以特別軍官身分提升友軍士氣。\n\n◎基本效果：800 範圍內的友軍{buff|每秒回復 0.5 生命}。",
+        "description_en": "Allies within 800 range {buff|regenerate 0.5 HP per second}."
       },
       {
-        "id": "skill-4-15-toy",
-        "name": "玩具人偶",
-        "name_en": "Toy Doll",
+        "id": "A03F",
+        "name": "童趣果實・Lv.1",
+        "name_en": "Hobby-Hobby Fruit · Lv. 1",
         "type": "passive",
-        "description": "{chance|攻擊時 10%} 召喚玩具人偶，造成 10,000 {physical|物理傷害}。",
+        "description": "能把人變成玩具的果實能力。\n\n◎基本效果：攻擊時 10% 機率召喚造成 {physical|10,000 物理傷害} 的玩具娃娃",
         "description_en": "Attacks have a {chance|10% chance} to summon a toy that deals 10,000 {physical|physical damage}."
       }
     ]
@@ -1958,20 +2272,20 @@ const ORD_DATA = [
     "skill_types": [],
     "skills": [
       {
-        "id": "skill-4-16-haki-swordsmanship",
-        "name": "霸氣劍術 Lv.1",
-        "name_en": "Swordsmanship of Valor Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 20%} 對單體觸發 2 倍暴擊並{control|暈眩 0.5 秒}。",
-        "description_en": "Attacks have a {chance|20% chance} to land a 2× critical hit on one enemy and stun it for 0.5 seconds."
+        "id": "A0EY",
+        "name": "勇氣劍術・Lv.1",
+        "name_en": "Swordsmanship of Valor · Lv.1",
+        "type": "",
+        "description": "將霸氣注入斬擊，造成強力傷害。\n\n◎發動條件：攻擊時 20% 機率\n◎基本效果：對單一敵人觸發 2 倍爆擊並暈眩 0.5 秒\n\n劈開天空\n◎發動條件：攻擊時 10% 機率\n◎傷害：{magic|6000 魔法傷害}",
+        "description_en": "Infuses sword strikes with Haki to inflict powerful damage.\n\n◎Activation Condition: 20% chance on attack\n◎Basic Effect: Trigger 2x Critical on a single enemy and stun for 0.5 seconds\n\nSky Splitting\n◎Activation Condition: 10% chance on attack\n◎Damage: 6000 {magic|Magic Damage}"
       },
       {
-        "id": "skill-4-16-magic-attack",
-        "name": "魔法攻擊",
-        "name_en": "Magic Attack",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%} 造成 6,000 {magic|魔法傷害}。另有 900 範圍每 0.2 秒造成 400 魔法傷害的效果。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 6,000 {magic|magic damage}. A separate effect deals 400 {magic|magic damage} every 0.2 seconds within 900 range."
+        "id": "A03Y",
+        "name": "霸王色霸氣",
+        "name_en": "Conqueror's Haki",
+        "type": "",
+        "description": "這是據說只有具備王者資質者才會與生俱來的霸王色霸氣。\n\n◎範圍：900\n◎傷害：每 0.2 秒魔法傷害 {magic|400}",
+        "description_en": "This is Conqueror's Haki, which is said to be born only to those with the qualities of a king.\n\n◎Range: 900\n◎Damage: {magic|Magic damage} per 0.2 seconds 400"
       }
     ]
   },
@@ -1998,12 +2312,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-17-diable-jambe",
+        "id": "A0FX",
         "name": "惡魔風腳",
         "name_en": "Diable Jambe",
-        "type": "passive",
-        "description": "{chance|攻擊時 20%}，對單體造成 5,000 ×0.8～1.5 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 5,000 × 0.8–1.5 {magic|magic damage} to one target."
+        "type": "",
+        "description": "以高速旋轉摩擦雙腿施展惡魔風腳。\n\n◎觸發條件：攻擊時 20% 機率\n◎基本效果：單體敵人 {magic|5000(x0.8~1.5) 魔法傷害}",
+        "description_en": "Uses Diable Jambe by rubbing the legs with rapid rotation.\n\n◎Activation Condition: 20% chance on attack\n◎Basic Effect: Single enemy 5000(x0.8~1.5) {magic|magic damage}"
       }
     ]
   },
@@ -2030,20 +2344,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-18-fast-attacks",
-        "name": "攻速強化",
-        "name_en": "Attack Speed Boost",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%} 使自身攻速達到最高值，持續 3 秒。",
-        "description_en": "Attacks have a {chance|10% chance} to grant this unit maximum attack speed for 3 seconds."
-      },
-      {
-        "id": "skill-4-18-area-attack",
-        "name": "範圍攻擊",
-        "name_en": "Area Attack",
-        "type": "passive",
-        "description": "{chance|攻擊時 8%}，對自身周圍 600 範圍造成 3,000 {physical|物理傷害}。",
-        "description_en": "Attacks have an {chance|8% chance} to deal 3,000 {physical|physical damage} within 600 range of this unit."
+        "id": "A0F0",
+        "name": "義肢：紅腳",
+        "name_en": "Prosthetic Leg: Red Foot",
+        "type": "",
+        "description": "快速移動義肢制伏敵人。\n\n◎基本效果：攻擊時 10% 機率將攻擊速度提高至最大，持續 3 秒\n◎額外效果：攻擊時 8% 機率對自身周圍 600 範圍造成 {physical|3000 物理傷害}",
+        "description_en": "Quickly move the prosthetic leg to subdue the enemy.\n\n◎Basic Effect: 10% chance on attack to increase attack speed to maximum for 3 seconds\n◎Additional Effect: 8% chance on attack to deal 3000 {physical|physical damage} in a 600 range around yourself"
       }
     ]
   },
@@ -2070,20 +2376,28 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-19-air-movement",
-        "name": "空中移動",
-        "name_en": "Flight",
-        "type": "passive",
-        "description": "可空中移動。",
-        "description_en": "Can fly."
+        "id": "A0K2",
+        "name": "變化(B)",
+        "name_en": "Change(B)",
+        "type": "",
+        "description": "使用時單位變更為新單位。\n\n◎變更單位：唐吉訶德·多佛朗明哥 - 變化\n◎施展時間：10 秒\n◎消耗：木材 10 + 可變化次數：1",
+        "description_en": "When used, the unit is changed into a new unit.\n\n◎Change Unit: Donquixote Doflamingo - Change\n◎Cast Time: 10 seconds\n◎Cost: Wood 10 + Changes available: 1"
       },
       {
-        "id": "skill-4-19-string-fruit",
-        "name": "線線果實 Lv.1",
-        "name_en": "String-String Fruit Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，350 範圍 6,000 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 6,000 {magic|magic damage} in a radius of 350."
+        "id": "A057",
+        "name": "天空幽靈",
+        "name_en": "Sky Ghost",
+        "type": "",
+        "description": "線線果實能力者多佛朗明哥將線連接至雲朵，在空中移動。\n\n◎基本效果：可於空中移動",
+        "description_en": "Doflamingo, the user of the String-String Fruit, moves through the air by connecting strings to clouds.\n\n◎Basic Effect: Allows air movement"
+      },
+      {
+        "id": "A058",
+        "name": "線線果實・Lv.1",
+        "name_en": "Silsil Fruit · Lv.1",
+        "type": "",
+        "description": "運用線線果實之力切斷敵人腳踝。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：350\n◎傷害：{magic|6000 魔法傷害}",
+        "description_en": "Sever the enemy's ankles with the power of the String-String Fruit.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 350\n◎Damage: 6000 {magic|Magic Damage}"
       }
     ]
   },
@@ -2124,20 +2438,12 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-21-4671035ec2",
-        "name": "冰凍時刻",
-        "name_en": "Ice Time",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 10%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 10%."
-      },
-      {
-        "id": "skill-4-21-1d3528b62d",
-        "name": "冰凍技能",
-        "name_en": "Ice Attack",
+        "id": "A023",
+        "name": "冰凍果實・Lv.1",
+        "name_en": "Ice Ice Fruit · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 10%}，405 範圍 9,000 {magic|魔法}、{control|暈 0.95 秒}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 9,000 {magic|magic damage} and {control|stun for 0.95 seconds} in a radius of 405."
+        "description": "以冰凍果實之力有效攻擊敵人。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：405\n◎傷害：{magic|9000 魔法傷害}\n◎額外效果：暈眩 0.95 秒\n\n冰河時代\n◎基本效果：降低 800 範圍內敵人 10% 移動速度",
+        "description_en": "Effectively attacks enemies with the power of the Ice-Ice Fruit.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 405\n◎Damage: 9000 {magic|Magic Damage}\n◎Additional Effect: 0.95 second stun\n\nIce Time\n◎Basic Effect: Reduces enemy movement speed by 10% within an 800 range"
       }
     ]
   },
@@ -2164,28 +2470,20 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-22-d664ef8c97",
-        "name": "單體控制",
-        "name_en": "Single-Target Control",
+        "id": "A038",
+        "name": "跳躍・Lv.1(Q)",
+        "name_en": "Leap · Lv.1(Q)",
         "type": "",
-        "description": "{chance|攻擊 35%}，2,500 {physical|物理}、{control|暈 0.75 秒}。",
-        "description_en": "Attacks have a {chance|35% chance} to deal 2,500 {physical|physical damage} to one target and stun it for 0.75 seconds."
+        "description": "跳躍一段距離。\n\n◎基本效果：傳送至 1500 範圍內\n◎冷卻時間：5 秒",
+        "description_en": "Leaps the distance.\n\n◎Basic Effect: Teleport within a range of 1500\n◎Cooldown: 5 seconds"
       },
       {
-        "id": "skill-4-22-bd40865c81",
-        "name": "追擊",
-        "name_en": "Follow-Up",
+        "id": "A0FQ",
+        "name": "勇氣之彈・Lv.1",
+        "name_en": "Bullet of Valor · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 12.5%}，追加 1 萬{magic|魔法}；特殊敵人 12.5% 目前生命 1%＋2 萬{important|固定}，故事排除。兩層判定關係未確認。",
-        "description_en": "Attacks have a {chance|12.5% chance} to deal 10,000 additional {magic|magic damage}. Against special enemies other than Story enemies, there is a {chance|12.5% chance} to deal 1% of their current HP plus 20,000 as {important|fixed damage}. The relationship between the two checks is unconfirmed."
-      },
-      {
-        "id": "skill-4-22-blink",
-        "name": "瞬間移動",
-        "name_en": "Teleport",
-        "type": "active",
-        "description": "可在 1,500 範圍內瞬移，{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 1,500 units. {important|Cooldown: 5 seconds}."
+        "description": "他的槍法好到足以阻止海軍上將。\n\n◎基本效果：攻擊時 35% 機率造成 {physical|2500 物理傷害} 並暈眩 0.75 秒\n◎額外效果：攻擊時 12.5% 機率 {magic|10,000 額外魔法傷害}\n　▶ 若為特殊怪物，12.5% 機率造成 {important|目前生命值 1% + 20,000 額外固定傷害}（故事除外）",
+        "description_en": "His marksmanship is good enough to stop even a Navy Admiral.\n\n◎Basic Effect: 35% chance on attack to deal 2500 {physical|physical damage} and stun for 0.75 seconds\n◎Additional Effect: 12.5% chance on attack 10,000 additional {magic|magic damage}\n　▶ If it is a special monster, there is a 12.5% chance to 1% of current HP + 20,000 additional {important|fixed damage} (excluding story)"
       }
     ]
   },
@@ -2215,20 +2513,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-23-fishman",
-        "name": "魚人 Lv.3",
-        "name_en": "Merman Lv. 3",
-        "type": "passive",
-        "description": "可在水中移動。{chance|攻擊時 20%} 對單體追加 2,000 {physical|物理傷害}並{control|暈眩 0.3 秒}。",
-        "description_en": "Can move through water. Attacks have a {chance|20% chance} to deal 2,000 additional {physical|physical damage} to one target and stun it for 0.3 seconds."
+        "id": "A0FN",
+        "name": "人魚・Lv.3",
+        "name_en": "Merman · Lv.3",
+        "type": "",
+        "description": "魚人的基本身體素質遠勝人類。\n\n◎基本效果：可在水中移動\n◎觸發條件：攻擊時 20% 機率\n◎傷害：單體敵人 {physical|2000 額外物理傷害}\n◎額外效果：暈眩單體敵人 0.3 秒",
+        "description_en": "The basic physical specifications of merfolk are far superior to those of humans.\n\n◎Basic Effect: Allows movement underwater\n◎Activation Condition: 20% chance on attack\n◎Damage: Single enemy 2000 bonus {physical|physical damage}\n◎Additional Effect: Stuns a single enemy for 0.3 seconds"
       },
       {
-        "id": "skill-4-23-mark-mark-fruit",
-        "name": "靶靶果實 Lv.1",
-        "name_en": "Target Target Fruit Lv. 1",
-        "type": "passive",
-        "description": "普攻造成 400 範圍 1,500 {magic|魔法傷害}。",
-        "description_en": "Basic attacks deal 1,500 {magic|magic damage} in a radius of 400."
+        "id": "A12F",
+        "name": "標靶果實・Lv.1",
+        "name_en": "Target Target Fruit · Lv.1",
+        "type": "",
+        "description": "以標靶果實之力，擲出任何東西都會成為攻擊。\n\n◎基本效果：普攻對 400 範圍內敵人造成 {magic|1500 魔法傷害}",
+        "description_en": "With the power of the Target Target Fruit, you can throw anything and it becomes an attack.\n\n◎Basic Effect: Basic attack deals 1500 {magic|magic damage} to enemies in a 400 range"
       }
     ]
   },
@@ -2258,12 +2556,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-24-area-attack",
-        "name": "範圍斬擊",
-        "name_en": "Area Slash",
-        "type": "passive",
-        "description": "{chance|攻擊時 8%}，450 範圍 10,000 {magic|魔法傷害}。另一個 8% 分支對 375 範圍造成 16,000 魔法傷害，並對單體造成 50,000 魔法傷害及{control|暈眩 2 秒}。",
-        "description_en": "Attacks have an {chance|8% chance} to deal 10,000 {magic|magic damage} in a radius of 450. A separate {chance|8% chance} deals 16,000 {magic|magic damage} in a radius of 375, plus 50,000 {magic|magic damage} and a 2-second stun to one target."
+        "id": "A0EV",
+        "name": "三刀流",
+        "name_en": "Samdo-ryu",
+        "type": "",
+        "description": "我使用三刀流。\n\n三刀流 鬼斬\n◎發動條件：攻擊時 8% 機率\n◎範圍：450\n◎傷害：{magic|10,000 魔法傷害}\n\n三刀流 虎狩\n◎發動條件：攻擊時 8% 機率\n◎範圍：375\n◎傷害：{magic|16,000 魔法傷害}\n　▶ 單一目標 {magic|50k 魔法傷害} 並暈眩 2 秒",
+        "description_en": "I use the Three-Sword Style.\n\nThree-Sword Style Goblin Decapitation\n◎Activation Condition: 8% chance on attack\n◎Range: 450\n◎Damage: 10,000 {magic|Magic Damage}\n\nThree-Sword Style Tiger Hunt\n◎Activation Condition: 8% chance on attack\n◎Range: 375\n◎Damage: 16,000 {magic|Magic Damage}\n　▶ Single target 50k {magic|magic damage} and 2-second stun"
       }
     ]
   },
@@ -2290,12 +2588,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-25-phoenix-fruit",
-        "name": "幻獸種・不死鳥果實 Lv.2",
-        "name_en": "Mythical Zoan: Phoenix Fruit Lv. 2",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，對自身周圍最多 10 名敵人造成 10,000 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 10,000 {magic|magic damage} to up to 10 nearby enemies."
+        "id": "A0FD",
+        "name": "幻獸種 - 不死鳥果實・Lv.2",
+        "name_en": "Mythical Zoan - Phoenix Fruit · Lv.2",
+        "type": "",
+        "description": "據說比自然系更稀有的幻獸種。\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 馬可周圍最多 10 人\n◎傷害 : {magic|10,000 魔法傷害}",
+        "description_en": "A Mythical Zoan, said to be rarer than a Logia.\n\n◎Activation Condition: 10% chance on attack\n◎Range: Up to 10 people around Marco\n◎Damage: 10,000 {magic|Magic Damage}"
       }
     ]
   },
@@ -2325,12 +2623,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-26-b9a6d31bee",
-        "name": "暗水追擊",
-        "name_en": "Dark Water Follow-Up",
+        "id": "A056",
+        "name": "烏鴉",
+        "name_en": "Crows",
         "type": "",
-        "description": "{chance|攻擊 12%}，單體 17,000 {magic|魔法}、{magic|魔法}增傷 4%，拉向自身；Boss／故事僅受傷不被拉動。",
-        "description_en": "Attacks have a {chance|12% chance} to deal 17,000 {magic|magic damage} to one target, amplify {magic|magic damage} taken by 4%, and pull it toward this unit. Bosses and Story enemies take damage without being pulled."
+        "description": "以暗暗果實之力將敵人吸過來。\n\n◎發動條件：攻擊時 12% 機率\n◎傷害：單體敵人承受 {magic|17,000 魔法傷害} 與 魔法傷害增幅 4%\n◎額外效果：將單位拉至自身身邊\n　▶ BOSS／故事僅承受傷害，不會被拉動",
+        "description_en": "Pulls enemies in with the power of the Dark-Dark Fruit.\n\n◎Activation Condition: 12% chance on attack\n◎Damage: Single enemy 17,000 {magic|Magic Damage} and {magic|Magic Damage} amplified by 4%\n◎Additional Effect: Pulls a unit to yourself\n　▶ Boss / Story only takes damage and is not pulled in"
       }
     ]
   },
@@ -2369,12 +2667,12 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-27-058b47306c",
-        "name": "幽靈果實 Lv.1",
-        "name_en": "Holo Holo Fruit Lv. 1",
-        "type": "passive",
-        "description": "600 範圍內的敵人{control|緩速 20%}。",
-        "description_en": "Reduces the movement speed of enemies within 600 range by 20%."
+        "id": "A03R",
+        "name": "靈靈果實・Lv.1",
+        "name_en": "Holo Holo Fruit · Lv.1",
+        "type": "",
+        "description": "以培羅娜的能力降低敵人士氣。\n\n◎基本效果：降低 600 範圍內敵人 20% 移動速度",
+        "description_en": "Lowers the enemy's morale with Perona's ability.\n\n◎Basic Effect: Reduces enemy movement speed by 20% within a 600 range"
       }
     ]
   },
@@ -2401,20 +2699,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-28-venom-fruit",
-        "name": "毒毒果實 Lv.1",
-        "name_en": "Venom-Venom Fruit Lv. 1",
-        "type": "passive",
-        "description": "普攻使單體中毒 4 秒，每秒受到 2,500 {magic|魔法傷害}。",
-        "description_en": "Basic attacks poison one target for 4 seconds, dealing 2,500 {magic|magic damage} per second."
-      },
-      {
-        "id": "skill-4-28-area-poison",
-        "name": "範圍毒霧",
-        "name_en": "Area Poison Cloud",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，對自身周圍 1,000 範圍造成持續{magic|魔法傷害}，每 0.1 秒 1,250，持續 3 秒。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 1,250 {magic|magic damage} every 0.1 seconds for 3 seconds to enemies within 1,000 range of this unit."
+        "id": "A0FF",
+        "name": "毒毒果實・Lv.1",
+        "name_en": "Poisonous Fruit · Lv.1",
+        "type": "",
+        "description": "麥哲倫以毒液能力毒害接觸到的敵人。\n\n◎基本效果：普通攻擊持續 4 秒，每秒對單體敵人造成 {magic|2500 魔法傷害}\n\n召喚毒龍九頭蛇\n◎發動條件：攻擊時 10% 機率\n◎範圍：自身周圍 1000 範圍\n◎傷害：{magic|持續 3 秒，每 0.1 秒造成 1250 魔法傷害}",
+        "description_en": "Poisons enemies that come into contact with Magellan using his venom ability.\n\n◎Basic Effect: Basic attacks deal 2500 {magic|magic damage} per second to a single enemy for 4 seconds\n\nSummon Poison Dragon Hydra\n◎Activation Condition: 10% chance on attack\n◎Range: 1000 range around itself\n◎Damage: 1250 {magic|magic damage} per 0.1 second over 3 seconds"
       }
     ]
   },
@@ -2450,20 +2740,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-29-97d343be08",
-        "name": "攻擊支援",
-        "name_en": "Attack Support",
-        "type": "passive",
-        "description": "900 範圍內的友軍{buff|攻擊增加 25%}。角強化使自身攻擊力較高、攻速較慢。",
-        "description_en": "Increases the attack damage of allies within 900 range by 25%. Horn Point gives Chopper higher attack damage and slower attack speed."
+        "id": "A0EW",
+        "name": "靈魂點數",
+        "name_en": "Soul Points",
+        "type": "",
+        "description": "雙角獲得強化。\n\n◎基本效果：攻擊速度較慢，但攻擊力提高。\n\n撞擊\n◎觸發條件：攻擊時 12% 機率\n◎範圍：以敵人為中心 375 範圍\n◎傷害：{physical|35000 額外攻城物理傷害}\n　▶ 對單體敵人造成 50% 額外傷害",
+        "description_en": "The horns are reinforced.\n\n◎Basic Effect: Attack speed is slow, but attack power is increased.\n\nstriking\n◎Activation Condition: 12% chance on attack\n◎Range: 375 range centered on the enemy\n◎Damage: 35000 additional Siege {physical|Physical Damage}\n　▶ 50% additional damage to a single enemy"
       },
       {
-        "id": "skill-4-29-charge",
-        "name": "衝撞",
-        "name_en": "Charge",
-        "type": "passive",
-        "description": "{chance|攻擊時 12%}，以敵人為中心對 375 範圍造成 35,000 {physical|攻城物理傷害}，單體再加 50%。",
-        "description_en": "Attacks have a {chance|12% chance} to deal 35,000 {physical|siege physical damage} within 375 range of the target. A single target takes 50% extra damage."
+        "id": "A0EN",
+        "name": "可愛 Lv.2",
+        "name_en": "Cuteness Lv.2",
+        "type": "",
+        "description": "喬巴的可愛提升友軍士氣。\n\n◎基本效果 : 使 900 範圍內友軍單位攻擊力提高 25%",
+        "description_en": "Chopper's cuteness boosts the morale of allies.\n\n◎Basic Effect: Increases the attack power of allied units within a 900 range by 25%"
       }
     ]
   },
@@ -2493,12 +2783,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-30-yoru",
-        "name": "黑刀・夜 Lv.1",
-        "name_en": "Black Blade: Yoru Lv. 1",
-        "type": "passive",
-        "description": "普攻具有 300 範圍濺射。{chance|攻擊時 10%} 對單體造成 12,500 ×1～2 {magic|魔法傷害}。",
-        "description_en": "Basic attacks deal splash damage in a radius of 300. Attacks have a {chance|10% chance} to deal 12,500 × 1–2 {magic|magic damage} to one target."
+        "id": "A0F4",
+        "name": "黑刀・夜・Lv.1",
+        "name_en": "Black Island Yoru · Lv.1",
+        "type": "",
+        "description": "使用世界最強黑劍士的夜攻擊敵人。\n\n◎基本效果 : 基本攻擊 300 範圍濺射傷害\n◎發動條件 : 攻擊時 10% 機率\n◎傷害 : 單體目標{magic|12,500(x1~2) 魔法傷害}",
+        "description_en": "Attacks the enemy using Yoru, the world's greatest black swordsman.\n\n◎Basic Effect: Basic attack splash damage with a 300 range\n◎Activation Condition: 10% chance on attack\n◎Damage: Single target 12,500(x1~2) {magic|Magic Damage}"
       }
     ]
   },
@@ -2535,20 +2825,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-31-8b79df27ba",
-        "name": "普攻",
-        "name_en": "Basic Attacks",
-        "type": "passive",
-        "description": "每次普攻對單體追加 2,000 {important|固定傷害}。",
-        "description_en": "Each basic attack deals 2,000 additional {important|fixed damage} to one target."
-      },
-      {
-        "id": "skill-4-31-183fc9799f",
-        "name": "斬擊",
-        "name_en": "Slash",
+        "id": "A0FB",
+        "name": "黑刀秋水・Lv.1",
+        "name_en": "Black Sword Shusui · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 10%}，375 範圍 4,500 {magic|魔法}，路線怪追加目前生命 10% {explosive|爆發型傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 4,500 {magic|magic damage} in a radius of 375. Lane monsters take extra {explosive|explosive damage} equal to 10% of their current HP."
+        "description": "這是龍馬非常強大的黑刀秋水。\n\n◎基本效果：每次攻擊造成 {important|2000 固定傷害}\n◎觸發條件：攻擊時 10% 機率\n◎範圍：375\n◎傷害：{magic|4500 魔法傷害}\n　▶ 若目標為線路小怪，{explosive|目前生命 10% 額外爆炸傷害}",
+        "description_en": "This is Ryuma's very powerful black sword, Shusui.\n\n◎Basic Effect: Deals 2000 {important|fixed damage} on every attack\n◎Activation Condition: 10% chance on attack\n◎Range: 375\n◎Damage: 4500 {magic|Magic Damage}\n　▶ If target is a lane monster 10% of current health additional {explosive|explosive damage}"
       }
     ]
   },
@@ -2579,12 +2861,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-32-gear-third",
-        "name": "三檔",
-        "name_en": "Gear Third",
-        "type": "passive",
-        "description": "普攻具有 320 範圍濺射。{chance|攻擊時 25%} 對 320 範圍造成 3,000 {physical|物理傷害}。另有 15% 對單體造成 30,000 {magic|魔法傷害}並暈眩 2 秒，追加 500 範圍 22,500 魔法傷害。",
-        "description_en": "Basic attacks deal splash damage in a radius of 320 and have a {chance|25% chance} to deal 3,000 {physical|physical damage} in that area. A separate {chance|15% chance} deals 30,000 {magic|magic damage} and a 2-second stun to one target, plus 22,500 {magic|magic damage} in a radius of 500."
+        "id": "A05H",
+        "name": "橡膠果實・三檔",
+        "name_en": "Gum-Gum Fruit · Gears of Third",
+        "type": "",
+        "description": "以巨大拳頭對敵人發動強力攻擊。\n\n◎基本效果：普通攻擊 320 範圍濺射\n◎發動條件：攻擊時 25% 機率\n◎範圍：320\n◎傷害：{physical|3000 物理傷害}\n◎額外效果：攻擊時 15% 機率對單一敵人造成 {magic|30,000 魔法傷害}\n　▶ 暈眩單一敵人 2 秒\n　▶ 500 範圍 {magic|22500 額外魔法傷害}",
+        "description_en": "Delivers a powerful attack to the enemy with a massive fist.\n\n◎Basic Effect: Basic attack 320 range splash\n◎Activation Condition: 25% chance on attack\n◎Range: 320\n◎Damage: 3000 {physical|Physical Damage}\n◎Additional Effect: 15% chance on attack to deal 30,000 {magic|magic damage} to a single enemy\n　▶ Stun single enemy for 2 seconds\n　▶ 500 range 22500 bonus {magic|magic damage}"
       }
     ]
   },
@@ -2614,12 +2896,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-33-splash",
-        "name": "普攻濺射",
-        "name_en": "Basic Attack Splash",
-        "type": "passive",
-        "description": "普攻具有 260 範圍濺射，{chance|攻擊時 30%} 對同範圍追加 5,000 {physical|物理傷害}。",
-        "description_en": "Basic attacks deal splash damage in a radius of 260 and have a {chance|30% chance} to deal an additional 5,000 {physical|physical damage} in that area."
+        "id": "A002",
+        "name": "巨斧",
+        "name_en": "Great Axe",
+        "type": "",
+        "description": "使用戰桃丸的主要武器巨斧進行範圍攻擊。\n\n◎基本效果：普攻濺射範圍 260\n◎額外效果：攻擊時 30% 機率對 260 範圍造成 {physical|5000 額外物理傷害}",
+        "description_en": "Uses Sentomaru's main weapon, the great axe, to perform an area attack.\n\n◎Basic Effect: Basic attack splash with a 260 range\n◎Additional Effect: 30% chance on attack to deal 5000 additional {physical|physical damage} in a 260 range"
       }
     ]
   },
@@ -2647,12 +2929,12 @@ const ORD_DATA = [
     "skill_types": [],
     "skills": [
       {
-        "id": "skill-4-34-wano-swordsmanship",
-        "name": "和之國劍術 Lv.1",
-        "name_en": "Wano Country Swordsmanship Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 25%} 對單體造成 10,000 {magic|魔法傷害}。另有 10% 對 450 範圍造成 6,000 魔法傷害。",
-        "description_en": "Attacks have a {chance|25% chance} to deal 10,000 {magic|magic damage} to one target and a separate {chance|10% chance} to deal 6,000 {magic|magic damage} in a radius of 450."
+        "id": "A03X",
+        "name": "和之國劍術・Lv.1",
+        "name_en": "Wano Country Swordsmanship · Lv.1",
+        "type": "",
+        "description": "和之國武士錦衛門是和之國的劍術高手。\n\n◎基本效果：攻擊時 25% 機率對單體敵人造成 {magic|10,000 魔法傷害}\n\n火焰裂斬\n◎發動條件：攻擊時 10% 機率\n◎範圍：450\n◎傷害：{magic|6000 魔法傷害}",
+        "description_en": "Kin'emon, a samurai of Wano Country, is a master of swordsmanship in Wano Country.\n\n◎Basic Effect: 25% chance on attack to deal 10,000 {magic|magic damage} to a single enemy\n\nFlame Split\n◎Activation Condition: 10% chance on attack\n◎Range: 450\n◎Damage: 6000 {magic|Magic Damage}"
       }
     ]
   },
@@ -2682,20 +2964,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-35-peacock-string",
-        "name": "孔雀弦 Lv.1",
-        "name_en": "Peacock String Lv. 1",
-        "type": "passive",
-        "description": "普攻可同時攻擊 4 名單位。",
-        "description_en": "Basic attacks can hit 4 units at once."
+        "id": "A0FU",
+        "name": "孔雀線・Lv.1",
+        "name_en": "Peacock String · Lv.1",
+        "type": "",
+        "description": "投擲環刃攻擊。\n\n◎基本效果 : 同時攻擊 4 個單位",
+        "description_en": "Attacks by throwing a chakram.\n\n◎Basic Effect: Attacks 4 units simultaneously"
       },
       {
-        "id": "skill-4-35-peacock-slasher",
-        "name": "孔雀斬 Lv.1",
-        "name_en": "Peacock Slasher Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，對單體造成 20,000 {physical|物理傷害}並{control|暈眩 0.5 秒}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 20,000 {physical|physical damage} to one target and stun it for 0.5 seconds."
+        "id": "A0K4",
+        "name": "變化(B)",
+        "name_en": "Change(B)",
+        "type": "",
+        "description": "使用時單位變更為新單位。\n\n◎變更單位：納菲魯塔莉·薇薇 - 變化\n◎施展時間：10 秒\n◎消耗：木材 10 + 可變化次數：1",
+        "description_en": "When used, the unit is changed into a new unit.\n\n◎Change Unit: Nefertari Vivi - Change\n◎Cast Time: 10 seconds\n◎Cost: Wood 10 + Changes available: 1"
+      },
+      {
+        "id": "A0FV",
+        "name": "孔雀連斬機・Lv.1",
+        "name_en": "Peacock Slasher · Lv.1",
+        "type": "",
+        "description": "聚集並投擲圓盤刃。\n\n◎發動條件：攻擊時 10% 機率\n◎基本效果：單一敵人 {physical|20,000 物理傷害} 並暈眩 0.5 秒",
+        "description_en": "Gathers and throws a chakram.\n\n◎Activation Condition: 10% chance on attack\n◎Basic Effect: Single enemy 20,000 {physical|physical damage} and 0.5 second stun"
       }
     ]
   },
@@ -2722,12 +3012,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-36-magma-fruit",
-        "name": "熔岩果實 Lv.1",
-        "name_en": "Lava Lava Fruit Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 12%} 對單體造成 10,000 {magic|魔法傷害}。另有 10% 對 700 範圍造成 8,000 魔法傷害。",
-        "description_en": "During attacks, there is a {chance|12% chance} to deal 10,000 {magic|magic damage} to a single target. Additionally, there’s a {chance|10% chance} to deal 8,000 {magic|magic damage} to areas within a radius of 700 units."
+        "id": "A02E",
+        "name": "岩漿果實・Lv.1",
+        "name_en": "Lava Lava Fruit · Lv.1",
+        "type": "",
+        "description": "釋放足以熔化敵人的岩漿攻擊。\n\n◎觸發條件：攻擊時 12% 機率\n◎基本效果：單體敵人 {magic|10k 魔法傷害}\n\n流星火山\n◎觸發條件：攻擊時 10% 機率\n◎範圍：700\n◎傷害：{magic|8000 魔法傷害}",
+        "description_en": "Unleashes a magma attack strong enough to melt enemies.\n\n◎Activation Condition: 12% chance on attack\n◎Basic Effect: Single enemy 10k {magic|Magic Damage}\n\nMeteor Volcano\n◎Activation Condition: 10% chance on attack\n◎Range: 700\n◎Damage: 8000 {magic|Magic Damage}"
       }
     ]
   },
@@ -2763,12 +3053,12 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-37-d6af0ac31b",
-        "name": "降防支援",
-        "name_en": "Defense Reduction",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|降防 10}。",
-        "description_en": "Reduces the defense of enemies within 800 range by 10."
+        "id": "A0FW",
+        "name": "革命軍參謀",
+        "name_en": "Revolutionary Army Staff Officer",
+        "type": "",
+        "description": "我是革命軍參謀。\n\n◎基本效果：降低 800 範圍內敵人 10 點防禦",
+        "description_en": "I am a staff officer of the Revolutionary Army.\n\n◎Basic Effect: Reduces enemy defense by 10 within an 800 range"
       }
     ]
   },
@@ -2795,12 +3085,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-38-area-attack",
-        "name": "範圍攻擊",
-        "name_en": "Area Attack",
-        "type": "passive",
-        "description": "{chance|攻擊時 12.5%}，700 範圍 7,000 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|12.5% chance} to deal 7,000 {magic|magic damage} in a radius of 700."
+        "id": "A03P",
+        "name": "排擊貝",
+        "name_en": "Reject Dial",
+        "type": "",
+        "description": "使用能釋放強力衝擊波的衝擊貝。\n\n◎觸發條件：攻擊時 12.5% 機率\n◎範圍：700\n◎傷害：{magic|7000 魔法傷害}",
+        "description_en": "Uses an impact dial that emits a powerful shockwave.\n\n◎Activation Condition: 12.5% chance on attack\n◎Range: 700\n◎Damage: 7000 {magic|Magic Damage}"
       }
     ]
   },
@@ -2827,20 +3117,20 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-39-blink",
-        "name": "跳躍 Q",
-        "name_en": "Leap (Q)",
-        "type": "active",
-        "description": "可在 1,500 範圍內瞬移，{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 1,500 units. {important|Cooldown: 5 seconds}."
+        "id": "A038",
+        "name": "跳躍・Lv.1(Q)",
+        "name_en": "Leap · Lv.1(Q)",
+        "type": "",
+        "description": "跳躍一段距離。\n\n◎基本效果：傳送至 1500 範圍內\n◎冷卻時間：5 秒",
+        "description_en": "Leaps the distance.\n\n◎Basic Effect: Teleport within a range of 1500\n◎Cooldown: 5 seconds"
       },
       {
-        "id": "skill-4-39-area-stun",
-        "name": "範圍攻擊",
-        "name_en": "Area Attack",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，485 範圍 7,500 {magic|魔法傷害}，並{control|暈眩 1.15 秒}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 7,500 {magic|magic damage} and {control|stun enemies for 1.15 seconds} in a radius of 485."
+        "id": "A03K",
+        "name": "致命綠色城堡",
+        "name_en": "Deadly Green Castle",
+        "type": "",
+        "description": "使用從波音列島取得的奇異植物束縛敵人雙腳。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：485\n◎傷害：{magic|7500 魔法傷害}\n◎額外效果：受影響區域暈眩 1.15 秒",
+        "description_en": "Use a strange plant obtained from the Boin Archipelago to bind the enemy's feet.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 485\n◎Damage: 7500 {magic|Magic Damage}\n◎Additional Effect: 1.15 second stun in the affected area"
       }
     ]
   },
@@ -2870,12 +3160,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-40-area-attack",
-        "name": "範圍攻擊",
-        "name_en": "Area Attack",
-        "type": "passive",
-        "description": "{chance|攻擊時 15%}，375 範圍造成 7,000＋5,000～10 萬{magic|魔法傷害}，單體{control|暈眩 1.5 秒}。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 7,000 plus 5,000–100,000 {magic|magic damage} in a radius of 375 and stun a single target for 1.5 seconds."
+        "id": "A0FH",
+        "name": "重擊",
+        "name_en": "A heavy blow",
+        "type": "",
+        "description": "強力斬擊敵人。\n\n◎發動條件：攻擊時 15% 機率\n◎範圍：375\n◎傷害：{magic|7000 魔法傷害 +（5000~100,000）魔法傷害}\n◎額外效果：單體敵人暈眩 1.5 秒",
+        "description_en": "Powerfully slashes through enemies.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 375\n◎Damage: 7000 {magic|Magic Damage} + (5000~100,000) {magic|Magic Damage}\n◎Additional Effect: Stun single enemy for 1.5 seconds"
       }
     ]
   },
@@ -2906,12 +3196,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-4-41-splash",
-        "name": "普攻濺射",
-        "name_en": "Basic Attack Splash",
-        "type": "passive",
-        "description": "普攻具有 200 範圍濺射。{chance|普攻時 20%} 對單體觸發 2 倍暴擊及{control|暈眩 2.5 秒}。",
-        "description_en": "Basic attacks deal splash damage in a radius of 200 and have a {chance|20% chance} to land a 2× critical hit and stun one target for 2.5 seconds."
+        "id": "A0DS",
+        "name": "巨人之力",
+        "name_en": "The Power of the Giant",
+        "type": "",
+        "description": "強大的巨人。\n\n◎基本效果：普通攻擊造成 200 範圍濺射傷害\n◎額外效果：普通攻擊時 20% 機率對單體敵人觸發雙倍暴擊並暈眩 2.5 秒",
+        "description_en": "It is a powerful giant.\n\n◎Basic Effect: Basic attack splash damage with a range of 200\n◎Additional Effect: 20% chance on basic attack to trigger a double critical hit on a single enemy and stun for 2.5 seconds"
       }
     ]
   },
@@ -2938,12 +3228,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-42-area-attack",
-        "name": "範圍衝擊",
-        "name_en": "Area Impact",
-        "type": "passive",
-        "description": "{chance|攻擊時 11%}，600 範圍 10,000 {magic|魔法傷害}，並{control|暈眩 0.9 秒}。單體受到 35,000 魔法傷害，對故事目標此單體傷害為兩倍。",
-        "description_en": "Attacks have an {chance|11% chance} to deal 10,000 {magic|magic damage} and {control|stun enemies for 0.9 seconds} in a radius of 600. A single target takes 35,000 {magic|magic damage}, with 2× damage against Story targets."
+        "id": "A0F3",
+        "name": "超級力量・翻地",
+        "name_en": "Super Strength · Ground Flipping",
+        "type": "",
+        "description": "運用驚人蠻力掀翻地面\n\n◎觸發條件：攻擊時 11% 機率\n◎範圍：600\n◎傷害：{magic|10,000 魔法傷害}\n　▶ 單體敵人 {magic|35,000 魔法傷害}（對故事雙倍傷害）\n◎額外效果：受影響區域暈眩 0.9 秒",
+        "description_en": "Utilizes immense brute strength to overturn the ground\n\n◎Activation Condition: 11% chance on attack\n◎Range: 600\n◎Damage: 10,000 {magic|Magic Damage}\n　▶ Single enemy 35,000 {magic|magic damage} (Double damage to Story)\n◎Additional Effect: 0.9 second stun in the affected area"
       }
     ]
   },
@@ -2970,12 +3260,20 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-43-arms-fruit",
-        "name": "武器果實 Lv.1",
-        "name_en": "Weapon Weapon Fruit Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 15%}，450 範圍 10,000 ×1～2 {magic|魔法傷害}，單體另受 10,000 魔法傷害。",
-        "description_en": "During attacks, there is a {chance|15% chance} that enemies within a radius of 450 units will receive 10,000 × 1–2 points of {magic|magic damage}. Each individual enemy also suffers an additional 10,000 points of {magic|magic damage}."
+        "id": "A0K3",
+        "name": "變化(B)",
+        "name_en": "Change(B)",
+        "type": "",
+        "description": "使用時單位變更為新單位。\n\n◎變更單位：baby5 - 變化\n◎施展時間：10 秒\n◎消耗：木材 10 + 可變化次數：1",
+        "description_en": "When used, the unit is changed into a new unit.\n\n◎Change Unit: baby5 - Change\n◎Cast Time: 10 seconds\n◎Cost: Wood 10 + Changes available: 1"
+      },
+      {
+        "id": "A0FP",
+        "name": "武器果實・Lv.1",
+        "name_en": "Weapon Weapon Fruit · Lv.1",
+        "type": "",
+        "description": "這是能變成武器的能力。\n\n◎觸發條件：攻擊時 15% 機率\n◎範圍：450\n◎傷害：{magic|10k(x1~2) 魔法傷害}\n◎額外效果：額外對單體敵人造成 {magic|10,000 魔法傷害}",
+        "description_en": "This is an ability to convert into a weapon.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 450\n◎Damage: 10k(x1~2) {magic|Magic Damage}\n◎Additional Effect: Additional single enemy 10,000 {magic|Magic Damage}"
       }
     ]
   },
@@ -3002,12 +3300,28 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-4-44-six-powers",
-        "name": "六式 Lv.3",
-        "name_en": "Six Powers Lv. 3",
-        "type": "passive",
-        "description": "自身{buff|攻速 +33%}。{chance|攻擊時 15%} 對單體造成 5,000 {physical|物理傷害}，另有 13% 發動直線 8,000 {magic|魔法傷害}。",
-        "description_en": "Physical attack speed increased by 33%. When attacking, there is a {chance|15% chance} to deal 5,000 {physical|physical damage} to a single target. Additionally, there is a {chance|13% chance} to inflict 8,000 {magic|magic damage} in a straight line."
+        "id": "A0K6",
+        "name": "變化(B)",
+        "name_en": "Change(B)",
+        "type": "",
+        "description": "使用時單位變更為新單位。\n\n◎變更單位：卡古 - 變化\n◎施展時間：10 秒\n◎消耗：木材 10 + 可變化次數：1",
+        "description_en": "When used, the unit is changed into a new unit.\n\n◎Change Unit: Kaku - Change\n◎Cast Time: 10 seconds\n◎Cost: Wood 10 + Changes available: 1"
+      },
+      {
+        "id": "A0F6",
+        "name": "肉食・Lv.3",
+        "name_en": "Six Powers · Lv.3",
+        "type": "",
+        "description": "這是政府直屬暗殺集團 CP9 的武術。\n\n◎觸發條件：攻擊時 15% 機率\n◎傷害：單體敵人 {physical|5000 物理傷害}",
+        "description_en": "This is the martial arts of CP9, a government-affiliated assassination group.\n\n◎Activation Condition: 15% chance on attack\n◎Damage: Single enemy 5000 {physical|Physical Damage}"
+      },
+      {
+        "id": "A0F7",
+        "name": "Ramgak・Judan",
+        "name_en": "Ramgak · Judan",
+        "type": "",
+        "description": "使用加入旋轉力提高破壞力的嵐腳。\n\n◎基本效果：攻擊速度增加 33%\n◎觸發條件：攻擊時 13% 機率\n◎範圍：直線\n◎傷害：{magic|8000 魔法傷害}",
+        "description_en": "Uses a Rankyaku with increased destructive power by adding rotational force.\n\n◎Basic Effect: Attack speed increased by 33%\n◎Activation Condition: 13% chance on attack\n◎Range: straight line\n◎Damage: 8000 {magic|Magic Damage}"
       }
     ]
   },
@@ -3049,12 +3363,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-4-45-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的敵人{control|降防 5、緩速 10%}。普攻對 235 範圍造成目前攻擊力 22% 的{explosive|爆發型傷害}，故事目標不適用。",
-        "description_en": "Reduces the defense of enemies within 825 range by 5 and their movement speed by 10%. Basic attacks deal {explosive|explosive damage} equal to 22% of current attack damage in a radius of 235. This damage does not affect Story targets."
+        "id": "A132",
+        "name": "巨型爬蟲類",
+        "name_en": "Giant Reptiles",
+        "type": "",
+        "description": "以巨大爬蟲類製造恐懼感並散發威壓。\n\n◎基本效果：降低 825 範圍內敵人 10% 移動速度\n◎額外效果：降低 825 範圍內敵人 5 點防禦",
+        "description_en": "Creates a sense of fear and exudes pressure with a giant reptile.\n\n◎Basic Effect: Reduces enemy movement speed by 10% within an 825 range\n◎Additional Effect: Reduces enemy defense by 5 in an 825 range"
+      },
+      {
+        "id": "A0QZ",
+        "name": "龍龍果實・古代種異特龍",
+        "name_en": "Dragon-Dragon Fruit · Ancient Zoan Allosaurus",
+        "type": "",
+        "description": "龍龍果實::變身為古代種異特龍。\n\n◎發動條件：進行普通攻擊時\n◎範圍：235\n◎傷害：{explosive|目前攻擊力 22% 的爆炸傷害}\n ▶  不適用於故事。",
+        "description_en": "Dragon-Dragon Fruit :: Transformed into an ancient Allosaurus.\n\n◎Activation Condition: When performing a basic attack\n◎Range: 235\n◎Damage: 22% of current attack power as {explosive|explosive damage}\n ▶  Does not apply to the story."
       }
     ]
   },
@@ -3072,12 +3394,12 @@ const ORD_DATA = [
     "skill_types": [],
     "skills": [
       {
-        "id": "skill-4-46-dark-king-swordsmanship",
-        "name": "冥王劍術 Lv.1",
-        "name_en": "Dark King's Swordsmanship Lv. 1",
-        "type": "passive",
-        "description": "{chance|攻擊時 20%}，對單體造成 60,000 {magic|魔法傷害}並{control|暈眩 0.5 秒}。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 60,000 {magic|magic damage} to one target and stun it for 0.5 seconds."
+        "id": "A0F8",
+        "name": "冥王劍術・Lv.1",
+        "name_en": "Dark King's Swordsmanship · Lv.1",
+        "type": "",
+        "description": "以足以掌握自然系能力者本質並戰鬥的霸氣制伏敵人。\n\n◎基本效果：攻擊時 20% 機率使單體敵人暈眩 0.5 秒並造成 {magic|60,000 魔法傷害}",
+        "description_en": "Subdues enemies with enough Haki to grasp the true nature of Logia users and fight.\n\n◎Basic Effect: 20% chance on attack to stun a single enemy for 0.5 seconds and 60,000 {magic|magic damage}"
       }
     ]
   },
@@ -3123,28 +3445,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-1-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 25%}，範圍內友軍{buff|攻速 +20%}，攻速光環排除自身。",
-        "description_en": "Enemies within 800 units experience a 25% reduction in attack speed. Allies within the same range receive a +20% increase in attack speed. The attack speed aura does not apply to the attacker himself."
+        "id": "A06L",
+        "name": "英珠副理",
+        "name_en": "Deputy Manager Yeongju",
+        "type": "",
+        "description": "我擔任缺席領主的代理人。\n\n◎基本效果：提高 800 範圍內盟軍單位 20% 攻擊速度（自身除外）\n◎額外效果：降低 800 範圍內敵方單位 25% 移動速度",
+        "description_en": "I am acting as the deputy of the absent Lord.\n\n◎Basic Effect: Increases the attack speed of allied units within an 800 range by 20% (excluding yourself)\n◎Additional Effect: Reduces the movement speed of enemy units within an 800 range by 25%"
       },
       {
-        "id": "skill-5-1-d827a94d3f",
-        "name": "時間果實",
+        "id": "A06M",
+        "name": "時時果實",
         "name_en": "Time Time Fruit",
         "type": "",
-        "description": "{chance|攻擊 10%} 觸發，400 範圍 25 萬{magic|魔法傷害}，單體另加 25 萬{magic|魔法傷害}。",
-        "description_en": "During an attack, there is a {chance|10% chance} of triggering this effect. Enemies within a radius of 400 units will suffer 250,000 {magic|magic damage} points. Individual entities will additionally suffer another 250,000 {magic|magic damage} points."
-      },
-      {
-        "id": "skill-5-1-09132bddbf",
-        "name": "時間加速",
-        "name_en": "Time Acceleration",
-        "type": "",
-        "description": "每 9 秒使自身及 450 範圍內兩名傳說以上友軍{buff|攻速 +35%}，持續 6 秒。受益者離開範圍仍保有效果，範圍內出現新單位時更新對象。與其他加速效果互斥。",
-        "description_en": "Every 9 seconds, grants this unit and two nearby allies of Legend rarity or higher 35% attack speed for 6 seconds, within a radius of 450. Recipients retain the effect when leaving the area. Targets are updated when new units enter. Does not stack with other acceleration effects."
+        "description": "我是時時果實能力者，能將自己或他人送往未來。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：400\n◎傷害：{magic|250,000 魔法傷害}\n　▶ 單一敵人 {magic|250,000 額外魔法傷害}\n◎加速：每 9 秒，提高自身與 450 範圍內 2 個傳說以上單位 35% 攻擊速度，持續 6 秒。\n　▶ 即使增益目標移出範圍仍持續，範圍內出現新單位時刷新目標。\n　▶ 不能與其他加速技能疊加",
+        "description_en": "I am a user of the Time-Time Fruit, capable of sending myself or others into the future.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 400\n◎Damage: 250,000 {magic|magic damage}\n　▶ Single enemy 250,000 bonus {magic|magic damage}\n◎Acceleration: Every 9 seconds, increase Attack Speed by 35% for yourself and 2 Legendary or higher units within 450 range for 6 seconds.\n　▶ The buff target persists even if they move out of range, and the target is refreshed when a new unit appears within range.\n　▶ Cannot stack with other acceleration skills"
       }
     ]
   },
@@ -3183,36 +3497,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-2-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|防禦降低 12}。",
-        "description_en": "Reduces the defense of enemies within 850 range by 12."
-      },
-      {
-        "id": "skill-5-2-f5e9a1ef95",
-        "name": "屏障球",
-        "name_en": "Barrier Ball",
-        "type": "",
-        "description": "{chance|攻擊 3%} 觸發，255 範圍 35 萬{magic|魔法傷害}。",
-        "description_en": "During an attack, there is a {chance|3% chance} of triggering this effect. Enemies within a radius of 255 units will suffer 350,000 {magic|magic damage}."
-      },
-      {
-        "id": "skill-5-2-46c219b5e7",
-        "name": "屏障果實",
-        "name_en": "Barrier Barrier Fruit",
-        "type": "",
-        "description": "{chance|攻擊時 12.5%}，550 範圍造成 20 萬{magic|魔法傷害}，路線怪 ×1、Boss ×2、故事 ×3，並{control|暈眩 2.2 秒}。",
-        "description_en": "Attacks have a {chance|12.5% chance} to deal 200,000 {magic|magic damage} and {control|stun for 2.2 seconds} in a radius of 550. The damage multiplier is ×1 against lane monsters, ×2 against Bosses, and ×3 against Story enemies."
-      },
-      {
-        "id": "skill-5-2-4c5e4df24c",
+        "id": "A09D",
         "name": "屏障拳",
         "name_en": "Barrier Fist",
         "type": "",
-        "description": "{chance|攻擊 17%} 觸發，單體 6,000 {physical|物理傷害}及{control|暈眩 0.5 秒}。",
-        "description_en": "During attacks, there is a {chance|17% chance} of triggering this effect. It causes 6,000 {physical|physical damage} to a single target, along with a stun effect that lasts for 0.5 seconds."
+        "description": "以屏障包覆拳頭攻擊。\n\n◎發動條件 : 攻擊時 17% 機率\n◎傷害 : 單體敵人{physical|6000 物理傷害}\n◎追加效果 : 暈眩 0.5 秒",
+        "description_en": "Attacks by wrapping a fist around the barrier.\n\n◎Activation Condition: 17% chance on attack\n◎Damage: Single enemy 6000 {physical|Physical Damage}\n◎Additional Effect: 0.5 second stun"
+      },
+      {
+        "id": "A09F",
+        "name": "屏障球",
+        "name_en": "Barrier Ball",
+        "type": "",
+        "description": "製造屏障球體碾壓敵人。\n\n◎發動條件：攻擊時 3% 機率\n◎範圍：255\n◎傷害：{magic|350,000 魔法傷害}",
+        "description_en": "Creates a sphere with a barrier to crush enemies.\n\n◎Activation Condition: 3% chance on attack\n◎Range: 255\n◎Damage: 350,000 {magic|Magic Damage}"
+      },
+      {
+        "id": "A09E",
+        "name": "屏障果實・Lv.2",
+        "name_en": "Barrier Barrier Fruit · Lv.2",
+        "type": "",
+        "description": "使用更堅硬的屏障攻擊敵人。\n\n◎發動條件 : 攻擊時 12.5% 機率\n◎範圍 : 550\n◎傷害 : {magic|200,000 x 依單位類型而定的追加魔法傷害倍率}\n　▶ 路線怪物 x1 / BOSS x2 / 故事 x3\n◎追加效果 : 受影響區域暈眩 2.2 秒",
+        "description_en": "Attacks enemies using a harder barrier.\n\n◎Activation Condition: 12.5% chance on attack\n◎Range: 550\n◎Damage: 200,000 x additional {magic|magic damage} multiplier based on unit type\n　▶ Lane Monster x1 / Boss x2 / Story x3\n◎Additional Effect: 2.2 second stun in the affected area"
+      },
+      {
+        "id": "A09H",
+        "name": "殘暴",
+        "name_en": "Brutality",
+        "type": "",
+        "description": "兇猛的外表令敵人畏懼。\n\n◎基本效果：降低 850 範圍內敵人 12 點防禦",
+        "description_en": "Its fierce appearance intimidates enemies.\n\n◎Basic Effect: Reduces enemy defense by 12 within an 850 range"
       }
     ]
   },
@@ -3244,36 +3558,36 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-5-3-1c317154bc",
+        "id": "A098",
+        "name": "如果你去旅行(Q)",
+        "name_en": "If you go on a trip(Q)",
+        "type": "",
+        "description": "利用肉球果實的力量飛往想去的地方。\n\n◎使用效果：無距離限制瞬移\n◎冷卻時間：8 秒",
+        "description_en": "You fly to wherever you want to go using the power of the Paw-Paw Fruit.\n\n◎Use Effect: Unlimited range teleportation\n◎Cooldown: 8 seconds"
+      },
+      {
+        "id": "A099",
+        "name": "轉換・若你去旅行(W)",
+        "name_en": "Transition · If You Go on a Trip(W)",
+        "type": "",
+        "description": "運用肉球果實之力將敵人傳送至自身前方位置。\n\n◎使用效果：將 275 範圍內敵人移至自身身邊\n　▶ 僅可對自身路線區域單位使用\n◎冷卻時間：60 秒",
+        "description_en": "Teleports the enemy to your position in front of you using the power of the Paw-Paw Fruit.\n\n◎Use Effect: Moves enemies in a 275 range to yourself\n　▶ Can only be used on units in your own lane zone\n◎Cooldown: 60 seconds"
+      },
+      {
+        "id": "A09A",
+        "name": "壓力砲",
+        "name_en": "Pressure Cannon",
+        "type": "",
+        "description": "高速彈開空氣、發射厚重熊掌形衝擊波的技巧\n\n◎發動條件 : 攻擊時 12% 機率\n◎範圍 : 500\n◎傷害 : {magic|120,000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 2 秒",
+        "description_en": "Attacks have a 12% chance to deal 120,000 {magic|magic damage} within 500 range and stun enemies in the area for 2 seconds."
+      },
+      {
+        "id": "A09B",
         "name": "熊掌衝擊",
         "name_en": "Ursus Shock",
         "type": "",
-        "description": "魔力 115，600 範圍造成 225 萬＋敵人已損失生命 1% 的{magic|魔法傷害}，{control|暈眩 1.05 秒}。",
-        "description_en": "Costs 115 mana. Deals 2,250,000 plus 1% of the targets’ missing HP as {magic|magic damage} and {control|stuns for 1.05 seconds} in a radius of 600."
-      },
-      {
-        "id": "skill-5-3-6f03e01d64",
-        "name": "肉球果實",
-        "name_en": "Paw-Paw Fruit",
-        "type": "",
-        "description": "{chance|攻擊時 12%}觸發壓力砲，對 500 範圍造成 12 萬{magic|魔法傷害}並{control|暈眩 2 秒}。",
-        "description_en": "Attacks have a {chance|12% chance} to trigger Pressure Cannon, dealing 120,000 {magic|magic damage} and stunning enemies for 2 seconds in a radius of 500."
-      },
-      {
-        "id": "skill-5-3-2caa1df90d",
-        "name": "轉移 W",
-        "name_en": "Transfer (W)",
-        "type": "active",
-        "description": "把 275 範圍內屬於自身路線區的敵人移至身前。{important|冷卻 60 秒}。",
-        "description_en": "Move the enemies within the range of 275 units that belong to your own path forward. {important|Cooldown: 60 seconds}."
-      },
-      {
-        "id": "skill-5-3-f38282f5ed",
-        "name": "瞬間移動 Q",
-        "name_en": "Teleport (Q)",
-        "type": "active",
-        "description": "可無距離限制瞬移。{important|冷卻 8 秒}。",
-        "description_en": "Teleports with unlimited range. {important|Cooldown: 8 seconds}."
+        "description": "以雙臂聚集空氣並壓縮，再使其爆炸釋放強力衝擊波。\n\n◎發動條件：魔力 115\n◎範圍：600\n◎傷害：{magic|2,250,000 + 已損失生命值 1% 魔法傷害}\n◎額外效果：影響區域內暈眩 1.05 秒",
+        "description_en": "At 115 mana, releases compressed air within 600 range, dealing {magic|magic damage} equal to 2,250,000 + 1% of missing HP and stunning enemies for 1.05 seconds."
       }
     ]
   },
@@ -3325,36 +3639,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-4-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 35%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 35%."
-      },
-      {
-        "id": "skill-5-4-02cec3269c",
-        "name": "粉紅毒蜂",
+        "id": "A090",
+        "name": "粉紅大黃蜂",
         "name_en": "Pink Hornet",
         "type": "",
-        "description": "{chance|攻擊時 5.5%} 觸發，對 333 範圍造成 3 段、每段 10 萬{magic|魔法傷害}。若主目標是路線怪，每段另受目前生命 8.5% 的{explosive|爆發型傷害}。",
-        "description_en": "During attacks, there is a {chance|5.5% chance} of triggering this ability. It causes 3 stages of damage over a range of 333 units, with each stage resulting in 100,000 {magic|magic damage}. If the main target is a monster along the path, it will also suffer from {explosive|explosive damage} equal to 8.5% of its current HP per stage."
+        "description": "發射淬毒球形飛彈。\n\n◎發動條件：攻擊時 5.5% 機率\n◎範圍：333\n◎傷害：{magic|100,000 魔法傷害} * 3 次\n　▶ 若目標為線路怪物，單一敵人 {explosive|目前生命值 8.5% 爆炸傷害} * 3 次",
+        "description_en": "Fires a poisoned spherical missile.\n\n◎Activation Condition: 5.5% chance on attack\n◎Range: 333\n◎Damage: 100,000 {magic|Magic Damage} * 3 times\n　▶ If the target is a lane monster, single enemy 8.5% of current HP {explosive|explosive damage} * 3 times"
       },
       {
-        "id": "skill-5-4-7b7538dd79",
-        "name": "毒球",
-        "name_en": "Poison Orb",
+        "id": "A091",
+        "name": "戰鬥服",
+        "name_en": "Raid Suit",
         "type": "",
-        "description": "{chance|攻擊時 10%}，333 範圍 21 萬{magic|魔法傷害}。若主目標是路線怪，另受 2 段、每段目前生命 11% 的{explosive|爆發型傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 210,000 {magic|magic damage} in a radius of 333. If the primary target is a lane monster, it takes 2 additional hits, each dealing {explosive|explosive damage} equal to 11% of its current HP."
+        "description": "穿著家族視覺戰鬥服。\n\n◎基本效果：可在空中移動",
+        "description_en": "Wearing the Family Vision Raid Suit.\n\n◎Basic Effect: Allows air movement"
       },
       {
-        "id": "skill-5-4-943a389d70",
-        "name": "攻擊附毒",
-        "name_en": "Poison on Hit",
+        "id": "A092",
+        "name": "毒",
+        "name_en": "Poison",
         "type": "",
-        "description": "目標持續 6 秒，每秒 20 萬{magic|魔法傷害}、移速 -15%；可飛行。",
-        "description_en": "The target remains stationary for 6 seconds. It deals 200,000 {magic|magic damage} per second, and its movement speed is reduced by 15%. It can fly."
+        "description": "以毒阻礙敵人移動。\n\n◎基本效果：降低 800 範圍內敵人 35% 移動速度\n◎額外效果：對攻擊單位每秒造成 {magic|200,000 魔法傷害，持續 6 秒}，並降低 15% 移動速度",
+        "description_en": "Hinders the enemy's movement with poison.\n\n◎Basic Effect: Reduces enemy movement speed by 35% within an 800 range\n◎Additional Effect: Deals 200,000 {magic|magic damage} per second to the attacking unit for 6 seconds and reduces movement speed by 15%"
+      },
+      {
+        "id": "A093",
+        "name": "毒粉紅・毒球",
+        "name_en": "Poison Pink · Poison Orb",
+        "type": "",
+        "description": "製造由強力毒液組成的大毒球，使敵人中毒。\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 333\n◎傷害 : {magic|210,000 魔法傷害}\n　▶ 若目標為路線怪物，單體敵人受到{explosive|目前生命 11% 爆炸傷害} * 2 次",
+        "description_en": "Creates a large poison ball made of powerful venom to poison enemies.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 333\n◎Damage: 210,000 {magic|Magic Damage}\n　▶ If the target is a lane monster, single enemy 11% of current HP {explosive|explosive damage} * 2 times"
       }
     ]
   },
@@ -3402,36 +3716,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-5-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "摩利亞與殭屍將軍的基礎攻擊力均為 5 萬。850 範圍內的敵人{control|移速降低 30%}。普攻對 375 範圍造成目前攻擊力 60% 的{explosive|爆發型傷害}。",
-        "description_en": "Moria and the General Zombie each have 50,000 base attack damage. Reduces the movement speed of enemies within 850 range by 30%. Basic attacks deal {explosive|explosive damage} equal to 60% of current attack damage in a radius of 375."
-      },
-      {
-        "id": "skill-5-5-2c8f13f28b",
+        "id": "A0AS",
         "name": "影子吸收",
         "name_en": "Shadow Absorption",
         "type": "",
-        "description": "普攻觸發。刪除路線目標並召喚殭屍將軍，其他目標受到 30 萬{magic|魔法傷害}。吸收後自身變大，{buff|攻速 +35%}，持續 3 秒。{important|絕對冷卻 9 秒}。",
-        "description_en": "Basic attack triggers. Route targets are removed, and a Zombie General is summoned. Other targets suffer 300,000 {magic|magic damage}. After absorption, the entity grows in size, with attack speed increased by 35%. This effect lasts for 3 seconds. {important|Absolute Cooldown: 9 seconds}."
+        "description": "吸收影子，短時間內變得更強。\n\n◎發動條件 : 基本攻擊時發動\n◎傷害 : 若目標為路線怪物，將其刪除並召喚將軍殭屍\n　▶ 若非路線怪物，{magic|300,000 魔法傷害}\n◎追加效果 : 吸收影子時體型變大 3 秒，攻擊速度提高 35%。\n◎絕對冷卻 : 9 秒",
+        "description_en": "Basic attacks remove the targeted lane monster and summon a General Zombie. Other targets take 300,000 {magic|magic damage}. Absorbing a shadow increases size and attack speed by 35% for 3 seconds. Absolute cooldown is 9 seconds."
       },
       {
-        "id": "skill-5-5-b4d0657bbb",
-        "name": "殭屍將軍召喚",
-        "name_en": "Zombie General Summon",
+        "id": "A0AT",
+        "name": "影影果實・剪影",
+        "name_en": "Shadow-Shadow Fruit · Shadow Cut",
         "type": "",
-        "description": "殭屍將軍持續 18 秒，攻擊力與攻速和摩利亞相同，也可獲得增益。普攻對 375 範圍造成自身目前攻擊力 60% 的{explosive|爆發型傷害}。",
-        "description_en": "The Zombie General remains active for 18 seconds. Its attack power, attack speed, and other abilities are similar to those of Moriya. It can also gain certain buffs. Its basic attacks deal {explosive|explosive damage} to targets within a range of 375 units, with the damage being 60% of its current attack power."
+        "description": "落下影子。\n\n◎基本效果：降低 850 範圍內敵人 30% 移動速度\n◎發動條件：攻擊時 10% 機率\n◎範圍：400\n◎傷害：{magic|150,000 魔法傷害}\n◎額外效果：對單一敵人每秒造成 {magic|50,000 魔法傷害，持續 2 秒}\n\n殭屍將軍\n◎基本效果：殭屍將軍攻擊時， {explosive|對 375 範圍內敵人造成目前攻擊力 60% 的爆炸傷害}\n　▶ 殭屍將軍的攻擊速度與攻擊力與摩利亞相同，並受增益影響。\n◎持續時間：18 秒",
+        "description_en": "Slows enemies within 850 range by 30%. Attacks have a 10% chance to deal 150,000 {magic|magic damage} within 400 range and 50,000 {magic|magic damage} per second to one enemy for 2 seconds.\n\nGeneral Zombie\nAttacks deal {explosive|explosive damage} equal to 60% of current attack power within 375 range. The zombie shares Moria's attack speed and power, benefits from buffs and lasts 18 seconds."
       },
       {
-        "id": "skill-5-5-shadow-magic",
-        "name": "範圍魔法",
-        "name_en": "Area Magic Damage",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，400 範圍 15 萬{magic|魔法傷害}，單體另每秒受到 5 萬{magic|魔法傷害}，持續 2 秒。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 400 units will receive 150,000 {magic|magic damage}. One target also suffers an additional 50,000 {magic|magic damage} per second, this effect lasts for 2 seconds."
+        "id": "A065",
+        "name": "影子集合地",
+        "name_en": "Shadow Asgard",
+        "type": "",
+        "description": "你處於吸收影子後的強化狀態。\n\n◎觸發條件：普攻時\n◎範圍：375\n◎傷害：{explosive|目前攻擊力 60% 爆炸傷害}\n◎額外效果：傳說升級時攻擊力提升至 1500▲\n　▶ 基礎攻擊速度提升降至 80%▼",
+        "description_en": "After absorbing shadows, basic attacks deal {explosive|explosive damage} equal to 60% of current attack power within 375 range. Legend upgrades raise the attack power gain to 1,500 and reduce the base attack speed gain to 80%."
       }
     ]
   },
@@ -3488,36 +3794,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-6-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的敵人{control|防禦降低 20}。",
-        "description_en": "Reduces the defense of enemies within 825 range by 20."
-      },
-      {
-        "id": "skill-5-6-35b2e25185",
-        "name": "香狄亞之矛",
-        "name_en": "Shandian Spear",
+        "id": "A08G",
+        "name": "山迪亞的長槍(Q)",
+        "name_en": "Shandian's Spear(Q)",
         "type": "",
-        "description": "魔力 40，使攻速達最大值，持續 5.25 秒。",
-        "description_en": "Consumes 40 points of mana. Increases attack speed to maximum value for 5.25 seconds."
+        "description": "身為山迪亞大戰士，對敵人發動無情攻擊。\n\n◎發動條件 : 40 魔力\n◎基本效果 : 攻擊速度達到上限，持續 5.25 秒",
+        "description_en": "As a Shandian Warlord, unleash merciless attacks on enemies.\n\n◎Activation Condition: 40 Mana\n◎Basic Effect: Max Attack Speed for 5.25 seconds"
       },
       {
-        "id": "skill-5-6-3822caad9f",
-        "name": "普攻穿甲",
-        "name_en": "Armor-Piercing Basic Attacks",
-        "type": "passive",
-        "description": "被普攻命中的路線怪／故事敵人額外{control|降防 20}，Boss 額外{control|降防 40}，持續 20 秒；不與其他防具貫穿技能重複。",
-        "description_en": "Basic attacks reduce the target’s defense for 20 seconds. Lane monsters and Story enemies lose an additional 20 defense, and Bosses lose an additional 40 defense. Does not stack with other armor penetration skills."
-      },
-      {
-        "id": "skill-5-6-d6b6e99e06",
-        "name": "暴擊暈眩",
-        "name_en": "Critical Stun",
+        "id": "A05Z",
+        "name": "山迪亞的能量",
+        "name_en": "The Energy of Shandia",
         "type": "",
-        "description": "{chance|普攻 25%} 觸發 10 倍暴擊及 0.4 秒{control|暈眩}，{control|無視抗性}。",
-        "description_en": "Basic attacks have a {chance|25% chance} to land a 10× critical hit and {control|stun the target for 0.4 seconds}. The stun {control|ignores resistance}."
+        "description": "卡爾葛拉以山迪亞的神聖氣息震懾敵人。\n\n◎發動條件：普通攻擊時 25% 機率造成 10 倍暴擊傷害 + 暈眩 0.4 秒（無視抗性）",
+        "description_en": "Kalgara emits the holy aura of Shandian upon the enemy.\n\n◎Activation Condition: 25% chance on basic attack to deal 10x critical damage + 0.4 second stun (ignores resistance)"
+      },
+      {
+        "id": "A060",
+        "name": "山迪亞的大戰士",
+        "name_en": "The Great Warrior of Shandia",
+        "type": "",
+        "description": "強悍的山迪亞戰士。\n\n◎基本效果 : 使 825 範圍內敵人防禦降低 20\n◎穿甲 : 被基本攻擊命中的敵人額外降低護甲\n　▶ 路線怪物、故事：防禦額外降低 20，持續 20 秒\n　▶ BOSS：護甲額外降低 40，持續 20 秒\n　▶ 無法與其他穿甲技能疊加",
+        "description_en": "A tough Shandian warrior.\n\n◎Basic Effect: Reduces enemy defense by 20 in an 825 range\n◎Armor Penetration: Additional armor reduction for enemies hit by basic attacks\n　▶ Lane Monster, Story: Reduces Defense by an additional 20 for 20 seconds\n　▶ Boss: Reduces armor by an additional 40 for 20 seconds\n　▶ Cannot stack with other armor penetration skills"
       }
     ]
   },
@@ -3564,36 +3862,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-7-4fb1c17ef2",
-        "name": "魚人空手道",
-        "name_en": "Fish-Man Karate",
+        "id": "A063",
+        "name": "終極魚人空手道",
+        "name_en": "The Ultimate Fishman Karate",
         "type": "",
-        "description": "魔力 85，750 範圍 120 萬{magic|魔法傷害}，單體追加 60 萬；範圍內{control|破甲}達 10 的敵人{control|降防 25}，僅套用一次，不與超越甚平重疊。",
-        "description_en": "Consumes 85 points of magic energy. Enemies within a radius of 750 units receive 1,200,000 {magic|magic damage}. Each individual enemy suffers an additional damage of 600,000. Enemies with armor value of 10 or higher in this area have their armor reduced by 25. This effect applies only once per unit. It does not overlap with effects that exceed the level of “Normal”."
+        "description": "以達到終極境界的魚人空手道攻擊敵人。\n\n◎發動條件 : 85 魔力\n◎範圍 : 750\n◎傷害 : {magic|1,200,000 魔法傷害}\n　▶ 對單體敵人造成{magic|600,000 追加魔法傷害}\n◎追加效果 : 目標區域破甲達 10 以上的敵人防禦降低 25\n　▶ 此效果僅套用一次。",
+        "description_en": "Attacks the enemy with Fishman Karate that has reached the ultimate level.\n\n◎Activation Condition: 85 Mana\n◎Range: 750\n◎Damage: 1,200,000 {magic|Magic Damage}\n　▶ Deals 600,000 additional {magic|magic damage} to a single enemy\n◎Additional Effect: Target area Armor Break Enemies with 10 or more Defense reduced by 25\n　▶ This effect applies only once and does not stack with Jinbe Transcendence."
       },
       {
-        "id": "skill-5-7-a901567bd9",
-        "name": "海流過肩摔",
-        "name_en": "Ocean Current Shoulder Throw",
+        "id": "A064",
+        "name": "海流一本背負・Lv.1",
+        "name_en": "Ocean Current One-Shot Throw · Lv.1",
         "type": "",
-        "description": "普攻觸發，以目標為中心對 750 範圍每 0.4 秒造成 15 萬{magic|魔法傷害}，持續 2 秒。{important|絕對冷卻 7 秒}。",
-        "description_en": "When the primary attack is triggered, {magic|magic damage} of 150,000 is applied to a radius of 750 units, with each hit occurring every 0.4 seconds. This effect lasts for 2 seconds. The process of cooling down takes 7 seconds."
+        "description": "◎發動條件：普通攻擊時發動\n◎範圍：以敵人為中心 750 範圍\n◎傷害：每 0.4 秒{magic|150,000 魔法傷害}\n◎持續時間：2 秒\n◎絕對冷卻：7 秒",
+        "description_en": "◎Activation Condition: Activates on basic attack\n◎Range: 750 range centered on the enemy\n◎Damage: Every 0.4 seconds 150,000 {magic|magic damage}\n◎Duration: 2 seconds\n◎Absolute Cooldown: 7 seconds"
       },
       {
-        "id": "skill-5-7-6e21a25fd9",
-        "name": "普攻追加",
-        "name_en": "Bonus Basic Attack Damage",
-        "type": "passive",
-        "description": "{chance|攻擊 25%} 造成單體 60 萬{physical|物理傷害}、{control|暈眩 0.6 秒}。",
-        "description_en": "Attacks have a {chance|25% chance} to deal 600,000 {physical|physical damage} to one target and stun it for 0.6 seconds."
-      },
-      {
-        "id": "skill-5-7-f38282f5ed",
+        "id": "A067",
         "name": "義理",
         "name_en": "Loyalty",
         "type": "",
-        "description": "自身{buff|每秒回復 2 魔力}。700 範圍內友軍（含自身）另{buff|每秒回復 2.5 魔力}。",
-        "description_en": "It recovers 2 units of mana per second. Allies within a range of 700 units (including itself) recover an additional 2.5 units of mana per second."
+        "description": "◎基本效果：自身魔力每秒增加 2\n◎額外效果：700 範圍內友軍魔力每秒增加 2.5（包含自身）",
+        "description_en": "◎Basic Effect: Increases your mana by 2 per second\n◎Additional Effect: Increases mana of allies within a 700 range by 2.5 per second (including yourself)"
+      },
+      {
+        "id": "A066",
+        "name": "魚人領袖",
+        "name_en": "Leader of the Fishmen",
+        "type": "",
+        "description": "魚人族領袖、太陽海賊團船長吉貝爾的身體素質遠勝人類。\n\n◎基本效果：攻擊時 25% 機率暈眩單體敵人 0.6 秒，並造成 {physical|600,000 物理傷害}",
+        "description_en": "The physical specifications of Jinbe, the leader of the Fishman tribe and captain of the Sun Pirates, are far superior to those of a human.\n\n◎Basic Effect: 25% chance on attack to stun a single enemy for 0.6 seconds and 600,000 {physical|physical damage}"
       }
     ]
   },
@@ -3654,36 +3952,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-8-1c4b2cba05",
+        "id": "A05N",
         "name": "注射射擊",
         "name_en": "Injection Shot",
         "type": "",
-        "description": "{chance|攻擊時 13%}，400 範圍 8 萬{magic|魔法傷害}，另加目標目前生命 0.4% 的{important|固定傷害}。劇情目標只承受生命比例傷害的 33%。單體緩速 99% 共 2.5 秒，先僵直 1.25 秒，之後逐漸恢復移速。狂暴另受目前生命 15% 的魔法傷害。",
-        "description_en": "Attacks have a {chance|13% chance} to deal 80,000 {magic|magic damage} in a radius of 400, plus {important|fixed damage} equal to 0.4% of current HP. Story enemies take 33% of the HP-based component. One target is slowed by 99% for 2.5 seconds, staggered for the first 1.25 seconds, and then gradually regains movement speed. Berserk enemies take additional {magic|magic damage} equal to 15% of current HP."
+        "description": "如瞄準要害般鎖定單一點，發動強力突刺。\n\n◎發動條件 : 攻擊時 13% 機率\n◎範圍 : 400\n◎傷害 : {magic|80,000 魔法傷害} + 依目標{important|目前生命 0.4% 固定傷害}\n　▶ 對故事目標，生命比例傷害降至 33%\n◎追加效果 : 使單體敵人移動速度降低 99%，持續 2.5 秒（初始暈眩 1.25 秒後移動速度逐漸提高）\n　▶ 狂暴狀態敵人受到{magic|目前生命 15% 魔法傷害}",
+        "description_en": "Attacks have a 13% chance to deal 80,000 {magic|magic damage} plus {important|fixed damage} equal to 0.4% of current HP within 400 range. Story targets take 33% of the HP-based damage. Slows one enemy by 99% for 2.5 seconds. Movement speed gradually recovers after an initial 1.25-second stun. Berserk enemies take {magic|magic damage} equal to 15% of current HP."
       },
       {
-        "id": "skill-5-8-4b5d58c4c6",
-        "name": "手術果實",
-        "name_en": "Op-Op Fruit",
+        "id": "A05O",
+        "name": "手術果實「分解」:: Lv.1",
+        "name_en": "Op-Op Fruit · Disassembly Lv.1",
         "type": "",
-        "description": "{chance|攻擊時 4.5%}，525 範圍 28.5 萬{magic|魔法傷害}，另加目標目前生命 1% 的{important|固定傷害}。生命比例項對 Boss／故事分別按 50%／33% 計算。",
-        "description_en": "Attacks have a {chance|4.5% chance} to deal 285,000 {magic|magic damage} in a radius of 525, plus {important|fixed damage} equal to 1% of current HP. Bosses take 50% of the HP-based component, and Story enemies take 33% of it."
+        "description": "使用手術果實之力切開空間，分解敵人身體。\n\n◎觸發條件：攻擊時 5% 機率\n◎範圍：525\n◎傷害：{magic|110,000 魔法傷害} + 以目標為準 {important|目前生命 1.1% 固定傷害}\n　▶ 對故事目標，生命比例傷害降至 33%",
+        "description_en": "Attacks have a 5% chance to deal 110,000 {magic|magic damage} plus {important|fixed damage} equal to 1.1% of the target's current HP within 525 range. Story targets take 33% of the HP-based damage."
       },
       {
-        "id": "skill-5-8-12ec165d84",
-        "name": "外科手術 W",
-        "name_en": "Surgery (W)",
-        "type": "active",
-        "description": "指定友軍{buff|攻速 +150%}，持續 12 秒，與其他加速技能互斥。{important|冷卻 50 秒}。",
-        "description_en": "Specifies that the enemy's attack speed increases by 150% for 12 seconds. This ability is mutually exclusive with other acceleration skills. It takes 50 seconds to cool down."
+        "id": "A05P",
+        "name": "手術・Lv.3(W)",
+        "name_en": "Surgery · Lv.3(W)",
+        "type": "",
+        "description": "進行手術，暫時提高單位的攻擊速度。\n\n◎加速：提高目標友軍 150% 攻擊速度，持續 12 秒\n　▶ 無法與其他加速技能疊加\n◎冷卻時間：50 秒",
+        "description_en": "Perform surgery to momentarily increase the unit's attack speed.\n\n◎Acceleration: Increases the attack speed of a target ally by 150% for 12 seconds\n　▶ Cannot stack with other acceleration skills\n◎Cooldown: 50 seconds"
       },
       {
-        "id": "skill-5-8-warp",
-        "name": "手術果實・瞬移 Q",
-        "name_en": "Op-Op Fruit: Warp (Q)",
-        "type": "active",
-        "description": "可無距離限制瞬移。{important|冷卻 15 秒}。",
-        "description_en": "Teleports with unlimited range. {important|Cooldown: 15 seconds}."
+        "id": "A05Q",
+        "name": "手術果實「傳送」(Q)",
+        "name_en": "Surgery Surgery Fruit 'Warp'(Q)",
+        "type": "",
+        "description": "以手術果實之力可長距離傳送。\n\n◎基本效果：無限範圍傳送\n◎冷卻時間：15 秒",
+        "description_en": "With the power of the Ope Ope no Mi, you can teleport long distances.\n\n◎Basic Effect: Unlimited range teleportation\n◎Cooldown: 15 seconds"
       }
     ]
   },
@@ -3729,28 +4027,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-9-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的敵人{control|降防 33}。",
-        "description_en": "Reduces the defense of enemies within 825 range by 33."
+        "id": "A0AO",
+        "name": "十字架",
+        "name_en": "crucifix",
+        "type": "",
+        "description": "以十字形火焰攻擊敵人。\n\n◎發動條件 : 氧化/回復技能發動時 25% 機率\n◎基本效果 : 以敵人為中心 500 範圍\n◎傷害 : {magic|200,000 魔法傷害}",
+        "description_en": "Attacks enemies with cross-shaped flames.\n\n◎Activation Condition: 25% chance when Oxidation/Recovery skill is activated\n◎Basic Effect: 500 range centered on the enemy\n◎Damage: 200,000 {magic|Magic Damage}"
       },
       {
-        "id": "skill-5-9-33e73a6cfd",
-        "name": "神火・不知火",
-        "name_en": "Divine Fire: Shiranui",
+        "id": "A0AN",
+        "name": "氧化作用",
+        "name_en": "oxidative oxidization",
         "type": "",
-        "description": "{chance|攻擊 10%} 觸發，單體 20 萬{magic|魔法傷害} ×2、{control|暈眩 2 秒}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 200,000 {magic|magic damage} twice and stun a single target for 2 seconds."
+        "description": "艾斯運用燒燒果實的力量製造強大的火焰長槍並擲向敵人。\n\n◎發動條件 : 攻擊時 10% 機率對單體敵人造成{magic|200,000 魔法傷害} * 2 次\n◎追加效果 : 暈眩 2 秒",
+        "description_en": "Ace creates a powerful spear of fire at the enemy using the power of the Mera Mera no Mi and hurls it.\n\n◎Activation Condition: 10% chance on attack to deal 200,000 {magic|magic damage} * 2 times to a single enemy\n◎Additional Effect: 2-second stun"
       },
       {
-        "id": "skill-5-9-84f73cda69",
-        "name": "十字火",
-        "name_en": "Cross Fire",
+        "id": "A0AP",
+        "name": "燒燒果實・陽炎",
+        "name_en": "Blazing Fruit · Heat Haze",
         "type": "",
-        "description": "上述技能發動時再以 {chance|25% 觸發}，敵人中心 500 範圍 20 萬{magic|魔法傷害}。",
-        "description_en": "When the above skill is activated, it will trigger with a {chance|25% chance} of causing 200,000 {magic|magic damage} to enemies within a radius of 500 units from the enemy’s center."
+        "description": "以燒燒果實之力，自身周圍高溫熱浪熔化物體。\n\n◎基本效果：825 範圍內敵人防禦降低 33",
+        "description_en": "With the power of the Mera Mera no Mi, high-temperature heat waves around it melt objects.\n\n◎Basic Effect: Reduces enemy defense by 33 in an 825 range"
       }
     ]
   },
@@ -3811,28 +4109,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-11-c923e196b6",
+        "id": "A05I",
+        "name": "肉食體型",
+        "name_en": "Six Powers",
+        "type": "",
+        "description": "運用食肉食物制伏敵人。\n\n◎發動條件：攻擊時 20% 機率\n◎傷害：單體敵人暈眩 0.3 秒 + {magic|155000 魔法傷害}\n\n地軍\n◎發動條件：攻擊時 12.5% 機率\n◎範圍：375\n◎傷害：{magic|125000 魔法傷害}\n　▶ 若單體目標為一般路線怪，承受 {explosive|目前生命 25% 追加爆炸傷害}\n　▶ BOSS／故事／狂暴承受 {magic|125000 追加魔法傷害}",
+        "description_en": "Subdue enemies using carnivorous food.\n\n◎Activation Condition: 20% chance on attack\n◎Damage: Stun single enemy for 0.3 seconds + 155000 {magic|Magic Damage}\n\njigun\n◎Activation Condition: 12.5% chance on attack\n◎Range: 375\n◎Damage: 125000 {magic|Magic Damage}\n　▶ If the single target is a normal lane monster 25% of current health additional {explosive|explosive damage}\n　▶ Boss / Story / Berserk 125000 Bonus {magic|Magic Damage}"
+      },
+      {
+        "id": "A05J",
         "name": "勇氣吶喊",
         "name_en": "Cry of Courage",
         "type": "",
-        "description": "魔力 115，周圍 900 範圍友軍{buff|攻擊 +20%}、生命及魔力恢復 +1，持續 5 秒；不與其他同類憤怒技能重複。",
-        "description_en": "Consumes 115 points of mana. Grants allies within a radius of 900 units a +20% increase in attack power, as well as a +1 increase in health and mana recovery. This effect lasts for 5 seconds. Cannot overlap with other similar skills that trigger anger-related abilities."
-      },
-      {
-        "id": "skill-5-11-2be4aac01c",
-        "name": "六式・剃",
-        "name_en": "Six Powers: Shave",
-        "type": "",
-        "description": "{chance|攻擊 20%}，單體 15.5 萬{magic|魔法傷害}、{control|暈眩 0.3 秒}。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 155,000 {magic|magic damage} to one target and stun it for 0.3 seconds."
-      },
-      {
-        "id": "skill-5-11-5b6007f73a",
-        "name": "指槍",
-        "name_en": "Finger Pistol",
-        "type": "",
-        "description": "{chance|攻擊時 12.5%}，375 範圍 12.5 萬{magic|魔法傷害}。單體一般路線怪另受目前生命 25% 的{explosive|爆發型傷害}，Boss／故事／狂暴改為額外 12.5 萬魔法傷害。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} that enemies within a radius of 375 units will suffer 125,000 {magic|magic damage}. Individual lane monsters generally receive an additional 25% of their current HP in {explosive|explosive damage}. For bosses, Story enemies, and Berserk enemies, this additional damage amounts to 125,000 {magic|magic damage} per unit."
+        "description": "以改變世界命運的勇敢吶喊提高盟友攻擊力。\n\n◎發動條件：魔力 115\n◎範圍：自身周圍 900 範圍\n◎狂怒：友方單位攻擊力提高 20% + 生命值與魔力回復提高 1\n　▶ 不能與其他狂怒技能疊加\n◎持續時間：5 秒",
+        "description_en": "Increases the attack power of allies with a courageous shout that changed the fate of the world.\n\n◎Activation Condition: Mana 115\n◎Range: 900 range around itself\n◎Rage: Increases friendly unit attack power by 20% + increases health and mana regeneration by 1\n　▶ Cannot stack with other Rage skills\n◎Duration: 5 seconds"
       }
     ]
   },
@@ -3885,28 +4175,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-12-5ce5b99934",
-        "name": "急襲",
-        "name_en": "Ambush",
+        "id": "A07A",
+        "name": "忍術 - 分身",
+        "name_en": "Ninjutsu - Clone",
         "type": "",
-        "description": "{chance|攻擊時 15%}，單體 40 萬{magic|魔法傷害}。路線怪追加最大生命 7% 的{explosive|爆發型傷害}，Boss 追加最大生命 1.5% 的魔法傷害。分身也會發動，機率及效果各減半。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 400,000 {magic|magic damage} to one target. Lane monsters take additional {explosive|explosive damage} equal to 7% of max HP, and Bosses take additional {magic|magic damage} equal to 1.5% of max HP. Clones can trigger this effect at half the chance and half the strength."
+        "description": "召喚分身。\n\n◎發動條件：攻擊時 8% 機率召喚分身，持續 2 秒\n◎傷害：分身每次攻擊對 325 範圍造成 {magic|50,000 魔法傷害}\n◎額外效果：召喚分身時單體敵人暈眩 1.5 秒",
+        "description_en": "Summons a clone.\n\n◎Activation Condition: 8% chance on attack to summon a clone for 2 seconds\n◎Damage: Clone deals 50,000 {magic|magic damage} in a 325 range on every attack\n◎Additional Effect: Stun a single enemy for 1.5 seconds when summoning a clone"
       },
       {
-        "id": "skill-5-12-bc9376695b",
-        "name": "忍術・分身",
-        "name_en": "Ninja Art: Clone",
+        "id": "A07B",
+        "name": "襲擊",
+        "name_en": "Raid",
         "type": "",
-        "description": "{chance|攻擊 8%} 召喚 2 秒分身；召喚時單體{control|暈眩 1.5 秒}，分身每次普攻造成 325 範圍 5 萬{magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|8% chance} to summon a clone for 2 seconds. The clone causes a stun on the summoner for 1.5 seconds. Each attack of the clone deals 50,000 {magic|magic damage} to enemies within a radius of 325 units."
+        "description": "突襲敵人。\n\n◎發動條件：攻擊時 15% 機率\n◎傷害：單體敵人承受 {magic|400,000 魔法傷害}\n　▶ 路線怪：{explosive|總生命 7% 爆炸傷害}\n　▶ BOSS：{magic|總生命 1.5% 追加魔法傷害}\n◎額外效果：分身也會使用，且分身發動機率與效果降低 50%",
+        "description_en": "Raid the enemy.\n\n◎Activation Condition: 15% chance on attack\n◎Damage: Single enemy 400,000 {magic|magic damage}\n　▶ Lane Monster: 7% of total health {explosive|explosive damage}\n　▶ Boss: 1.5% of total HP additional {magic|magic damage}\n◎Additional Effect: Also uses a clone, and the clone's activation probability and effect are reduced by 50%"
       },
       {
-        "id": "skill-5-12-76ab7f4084",
-        "name": "寶物辨識 R",
-        "name_en": "Treasure Detection (R)",
-        "type": "active",
-        "description": "施法 1 秒，偵測自身路線區的寶物。{important|冷卻 300 秒}。",
-        "description_en": "Detects treasure in this unit’s lane after a 1-second cast. {important|Cooldown: 300 seconds}."
+        "id": "A07F",
+        "name": "寶藏色(R)",
+        "name_en": "Treasure Color(R)",
+        "type": "",
+        "description": "忍偵測寶藏。\n\n◎使用效果：偵測自身路線區域的寶藏。\n◎施法時間：1 秒\n◎冷卻時間：300 秒",
+        "description_en": "Shinobu detects treasure.\n\n◎Use Effect: Detects treasures in your lane zone.\n◎Cast Time: 1 second\n◎Cooldown: 300 seconds"
       }
     ]
   },
@@ -3953,28 +4243,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-13-3bb19f4d6a",
-        "name": "甜甜果實",
-        "name_en": "Charm Charm Fruit",
+        "id": "A094",
+        "name": "甜甜果實・Lv.2",
+        "name_en": "Charm Charm Fruit · Lv.2",
         "type": "",
-        "description": "{chance|攻擊 20%}，單體追加 15 萬{physical|物理傷害}、{control|暈眩 0.8 秒}。未處於吻槍時，{chance|攻擊 10%} 造成 415 範圍 15 萬 ×1～1.5 {magic|魔法傷害}，單體另加 100%，路線怪另受最大生命 5% {explosive|爆發型傷害}。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 150,000 additional {physical|physical damage} to one target and stun it for 0.8 seconds. While Pistol Kiss is inactive, attacks have a {chance|10% chance} to deal 150,000 × 1–1.5 {magic|magic damage} in a radius of 415. One target takes 100% additional damage, and lane monsters take {explosive|explosive damage} equal to 5% of their max HP."
+        "description": "以甜甜果實之力將迷戀自己的敵人石化。\n\n◎基本效果：攻擊時 20% 機率對單體敵人造成 {physical|150,000 額外物理傷害} 並暈眩 0.8 秒\n\n◎吻槍狀態 X：攻擊時 10% 機率對以敵人為中心 415 半徑造成 {magic|150,000 (x1~1.5) 魔法傷害}\n　▶ 對單體敵人造成 {magic|100% 額外魔法傷害}\n　▶ 若為線路小怪 {explosive|總生命 5% 爆炸傷害}\n◎吻槍狀態 O：每次攻擊對單體敵人造成 {explosive|總生命 7% 爆炸傷害}\n　▶ BOSS、故事中 {magic|150,000 魔法傷害}",
+        "description_en": "With the power of the Charm Charm Fruit, he turns enemies who fall for him into stone.\n\n◎Basic Effect: 20% chance on attack to deal 150,000 extra {physical|physical damage} to a single enemy and stun for 0.8 seconds\n\n◎Pistol Kiss Status X: 10% chance on attack to deal 150,000 (x1~1.5) {magic|magic damage} in a 415 radius centered on the enemy\n　▶ Deals 100% additional {magic|magic damage} to a single enemy\n　▶ If it is a lane monster 5% of total health {explosive|explosive damage}\n◎Pistol Kiss Status O: Deals 7% of total health {explosive|explosive damage} to a single enemy on every attack\n　▶ Boss, in the story 150,000 {magic|magic damage}"
       },
       {
-        "id": "skill-5-13-f313370cc4",
-        "name": "吻槍期間",
-        "name_en": "Pistol Kiss Effects",
-        "type": "",
-        "description": "每次攻擊對單體造成最大生命 7% {explosive|爆發型傷害}；Boss／故事為 15 萬{magic|魔法傷害}。",
-        "description_en": "Each attack deals {explosive|explosive damage} equal to 7% of max HP to one target. Bosses and Story enemies instead take 150,000 {magic|magic damage}."
-      },
-      {
-        "id": "skill-5-13-f59bd91a2b",
+        "id": "A09T",
         "name": "吻槍",
         "name_en": "Pistol Kiss",
         "type": "",
-        "description": "{chance|攻擊時 9%} 進入吻槍狀態，自身攻速 +45%，持續 0.4 秒。期間每擊對 345 範圍造成普攻傷害 125%＋8.5 萬的{magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|9% chance} to enter a kissing gun state. During this period, the attacker’s attack speed increases by 45%, lasting for 0.4 seconds. During this time, every attack deals 125% × 85,000 {magic|magic damage} to targets within a range of 345 units."
+        "description": "將甜甜果實之力注入霸氣，如槍般射出造成傷害。\n\n◎發動條件：攻擊時 9% 機率\n◎傷害：持續期間自身攻擊速度提高 45%\n　▶ 持續時間 0.4 秒\n◎額外效果：每次攻擊，345 範圍 {magic|普通攻擊傷害 125% + 85,000 額外魔法傷害}",
+        "description_en": "Infuses the power of the Charm Charm Fruit with Haki and fires it like a gun to deal damage.\n\n◎Activation Condition: 9% chance on attack\n◎Damage: Increases your attack speed by 45% for the duration\n　▶ Duration 0.4 seconds\n◎Additional Effect: On every attack, 345 range 125% of basic attack damage + 85,000 additional {magic|magic damage}"
       }
     ]
   },
@@ -4006,28 +4288,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-5-14-facf1c84f8",
-        "name": "落石",
-        "name_en": "Falling Rocks",
+        "id": "A06T",
+        "name": "飄飄果實",
+        "name_en": "Float-Float Fruit",
         "type": "",
-        "description": "{chance|攻擊時 10%}召喚浮游物 1.05 秒，對 400 範圍每擊造成 87,500{physical|物理傷害}並施加{control|破甲 1（上限 75）}。單體另有{chance|20% 機率}受到 172,500{physical|物理傷害}。浮游物受攻速光環影響。",
-        "description_en": "Attacks have a {chance|10% chance} to summon floating rocks for 1.05 seconds. Each hit deals 87,500 {physical|physical damage} and applies 1 {control|Armor Break} stack in a radius of 400 (up to 75 stacks). One target also has a {chance|20% chance} to take 172,500 {physical|physical damage}. The rocks are affected by attack speed auras."
+        "description": "使用飄飄果實之力。\n\n◎基本效果：可在空中移動\n\n落岩\n◎觸發條件：攻擊時 10% 機率召喚漂浮物體\n◎範圍：400\n◎傷害：{physical|每擊 87,500 物理傷害}\n　▶ 20% 機率對單體敵人造成 {physical|172,500 物理傷害}\n◎額外效果：受影響區域 1 層破甲（最高疊加至 75）\n◎持續時間：1.05 秒",
+        "description_en": "Allows flight.\n\nFalling Rocks\nAttacks have a 10% chance to summon floating rocks for 1.05 seconds. Each hit deals 87,500 {physical|physical damage} within 400 range, with a 20% chance to deal 172,500 {physical|physical damage} to one enemy. Applies 1 stack of armor break in the area, up to 75."
       },
       {
-        "id": "skill-5-14-3fceda3658",
+        "id": "A0MQ",
         "name": "海水禁錮",
-        "name_en": "Seawater Bind",
+        "name_en": "Seawater containment",
         "type": "",
-        "description": "{chance|攻擊 12%}，525 範圍 14.5 萬{magic|魔法傷害}、{control|暈眩 2.5 秒}、{control|破甲 1}，上限 75。",
-        "description_en": "During attacks, there is a {chance|12% chance} that enemies within a radius of 525 units will suffer 145,000 {magic|magic damage}, experience a {control|stun for 2.5 seconds}, and have their armor reduced by 1 unit. The maximum damage capacity is 75 units."
-      },
-      {
-        "id": "skill-5-14-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "可飛行。",
-        "description_en": "Can fly."
+        "description": "將敵人困在海水中使其無力化。\n\n◎觸發條件：攻擊時 12% 機率\n◎範圍：525\n◎傷害：{magic|145000 魔法傷害}\n◎額外效果：受影響區域暈眩 2.5 秒並 1 破甲（最高疊加至 75）",
+        "description_en": "Trap enemies in seawater to neutralize them.\n\n◎Activation Condition: 12% chance on attack\n◎Range: 525\n◎Damage: 145000 {magic|Magic Damage}\n◎Additional Effect: 2.5 second stun in the affected area and 1's Armor Break (stacks up to 75)"
       }
     ]
   },
@@ -4079,36 +4353,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-15-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的敵人{control|降防 5、緩速 10%}。",
-        "description_en": "Reduces the defense and movement speed of enemies within 825 range by 5 and 10%, respectively."
-      },
-      {
-        "id": "skill-5-15-7be020a7b0",
-        "name": "火災",
-        "name_en": "Imperial Flame",
+        "id": "A132",
+        "name": "巨型爬蟲類",
+        "name_en": "Giant Reptiles",
         "type": "",
-        "description": "{chance|攻擊 14.25%}，450 範圍 20 萬{magic|魔法傷害}，另在 2.7 秒內每 0.27 秒造成 4.25 萬{magic|魔法傷害}；毒藥效果{control|降防 20}，不與同類毒藥重複。技能另使範圍{control|降防 10}，約 2 秒。",
-        "description_en": "Attacks have a {chance|14.25% chance} to deal 200,000 {magic|magic damage} in a radius of 450, then deal 42,500 {magic|magic damage} every 0.27 seconds for 2.7 seconds. The poison reduces defense by 20 and does not stack with similar poisons. The skill also reduces defense in the area by 10 for about 2 seconds."
+        "description": "以巨大爬蟲類製造恐懼感並散發威壓。\n\n◎基本效果：降低 825 範圍內敵人 10% 移動速度\n◎額外效果：降低 825 範圍內敵人 5 點防禦",
+        "description_en": "Creates a sense of fear and exudes pressure with a giant reptile.\n\n◎Basic Effect: Reduces enemy movement speed by 10% within an 825 range\n◎Additional Effect: Reduces enemy defense by 5 in an 825 range"
       },
       {
-        "id": "skill-5-15-392eea858e",
-        "name": "普攻灼燒",
-        "name_en": "Burning Basic Attacks",
-        "type": "passive",
-        "description": "單體移速 -45%，每秒 25 萬{magic|魔法傷害}，持續 3 秒。",
-        "description_en": "Single unit movement speed reduced by 45%. {magic|Magic damage} per second: 250,000. Effect lasts for 3 seconds."
-      },
-      {
-        "id": "skill-5-15-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A05T",
+        "name": "龍龍果實・無齒翼龍",
+        "name_en": "Dragon Fruit · Pteranodon",
         "type": "",
-        "description": "可飛行。",
-        "description_en": "Can fly."
+        "description": "龍龍果實::翼龍型態能力者。\n\n◎基本效果：可於空中移動\n◎額外效果：攻擊時，降低單一敵人 45% 移動速度，持續 3 秒 + 每秒造成 {magic|250,000 魔法傷害}",
+        "description_en": "DDDragon-Dragon Fruit :: Pteranodon holder.\n\n◎Basic Effect: Allows air movement\n◎Additional Effect: On attack, slows a single enemy's movement speed by 45% for 3 seconds + deals 250,000 {magic|magic damage} per second"
+      },
+      {
+        "id": "A05U",
+        "name": "火焰",
+        "name_en": "fire",
+        "type": "",
+        "description": "三災之一，引發火魔。\n\n◎發動條件 : 攻擊時 14.25% 機率\n◎範圍 : 450\n◎傷害 : {magic|200,000 魔法傷害} + 2.7 秒內每 0.27 秒{magic|42,500 魔法傷害}\n◎毒 : 被技能命中的敵人防禦降低 20\n　▶ 無法與其他毒技能疊加\n　▶ 技能發動時，受影響區域 2 秒內護甲額外降低 10。",
+        "description_en": "Among the Three Calamities, it causes a fire demon.\n\n◎Activation Condition: 14.25% chance on attack\n◎Range: 450\n◎Damage: 200,000 {magic|Magic Damage} + 42,500 {magic|Magic Damage} every 0.27 seconds for 2.7 seconds\n◎Poison: Enemies hit by the skill Defense reduced by 20\n　▶ Cannot stack with other poison skills\n　▶ When the skill is activated, Armor is reduced by an additional 10 for 2 seconds in the affected area."
       }
     ]
   },
@@ -4150,20 +4416,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-16-0f2827be47",
-        "name": "西裝套餐（슈트코스）",
-        "name_en": "Suit Course",
+        "id": "A08Z",
+        "name": "黑足",
+        "name_en": "Black Legs",
         "type": "",
-        "description": "每次攻擊對單體造成 4 萬 ×0.8～1.5 {magic|魔法傷害}；一般路線怪追加目前生命 3.5% {magic|魔法傷害}。",
-        "description_en": "Each attack deals 40,000 × 0.8–1.5 {magic|magic damage} to one target. Regular lane monsters take additional {magic|magic damage} equal to 3.5% of current HP."
+        "description": "快速移動黑色雙腿攻擊敵人。\n\n◎發動條件 : 攻擊時 14.25% 機率\n◎範圍 : 315\n◎傷害 : {magic|100,000(x0.8~1.5) 魔法傷害}",
+        "description_en": "Attacks enemies by moving its black legs very quickly.\n\n◎Activation Condition: 14.25% chance on attack\n◎Range: 315\n◎Damage: 100,000(x0.8~1.5) {magic|Magic Damage}"
       },
       {
-        "id": "skill-5-16-e4938224f6",
-        "name": "黑足",
-        "name_en": "Black Leg",
+        "id": "A0JT",
+        "name": "套裝課程",
+        "name_en": "Suit Course",
         "type": "",
-        "description": "{chance|攻擊 14.25%}，315 範圍 10 萬 ×0.8～1.5 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|14.25% chance} to deal 100,000 × 0.8–1.5 {magic|magic damage} in a radius of 315."
+        "description": "使用快速攻擊全身的連擊技巧。\n\n◎基本效果：每次攻擊對單體敵人造成 {magic|40k(x0.8~1.5) 魔法傷害}\n　▶ 若單體目標為一般線路小怪，{magic|目前生命 3.5% 額外魔法傷害}",
+        "description_en": "Uses a combo technique that quickly attacks the entire body.\n\n◎Basic Effect: Deals 40k(x0.8~1.5) {magic|magic damage} to a single enemy on every attack\n　▶ If single target is a normal lane monster 3.5% of current health bonus {magic|magic damage}"
       }
     ]
   },
@@ -4193,20 +4459,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-5-17-70f7700e54",
-        "name": "鏡鏡果實",
-        "name_en": "Mirror-Mirror Fruit",
-        "type": "active",
-        "description": "布蕾變成選定的傳說級單位；合成配方單位或自己的單位，需天賦點數 1。",
-        "description_en": "Bree becomes a legendary unit of choice. Units created using synthesis formulas, or those belonging to the user itself, require 1 talent point."
-      },
-      {
-        "id": "skill-5-17-180636d497",
-        "name": "限制效果",
-        "name_en": "Restrictions",
+        "id": "A114",
+        "name": "鏡鏡果實・複製(Z)",
+        "name_en": "Mirror Mirror Fruit · Copy(Z)",
         "type": "",
-        "description": "變化後單位受到{buff|攻速 -5%} 減益",
-        "description_en": "After the change, the unit’s attack speed is reduced by 5%."
+        "description": "透過鏡鏡果實的力量，變成鏡中映照的對象。\n\n◎使用效果：變為夏洛特·布蕾所選的 傳說 單位。\n◎限制：只能對組合公式或自身單位使用（1 次）\n　▶ 需要 1 點特性點數",
+        "description_en": "Transforms into the object reflected in the mirror through the power of the Mirror-Mirror Fruit.\n\n◎Use Effect: Changes to the Legend unit selected by Charlotte Brûlée.\n◎Restrictions: Can only be used on combination formulas or your own units (1 time)\n　▶ Requires 1 trait point"
       }
     ]
   },
@@ -4257,36 +4515,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-18-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "725 範圍內的敵人{control|降防 25}。",
-        "description_en": "Reduces the defense of enemies within 725 range by 25."
-      },
-      {
-        "id": "skill-5-18-a8b3e0af1c",
-        "name": "螺旋突刺",
-        "name_en": "Spiral Thrust",
+        "id": "A08W",
+        "name": "3 Jangseong爆竹",
+        "name_en": "3 Jangseong Crackers",
         "type": "",
-        "description": "{chance|攻擊 8%}，550 範圍 25 萬{magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|8% chance} to deal 250,000 {magic|magic damage} in a radius of 550."
+        "description": "光是畢古麻姆麾下三將星的名號就足以震懾敵人。\n\n◎基本效果：725 範圍內敵人防禦降低 25",
+        "description_en": "The mere name of the Three Generals under Big Mom is enough to intimidate the enemy.\n\n◎Basic Effect: Reduces enemy defense by 25 in a 725 range"
       },
       {
-        "id": "skill-5-18-7af1e64fd3",
-        "name": "克力架餅乾 B",
-        "name_en": "Cracker Biscuit (B)",
-        "type": "active",
-        "description": "施法 3 秒，指定自有單位，使其永久{buff|攻擊 +19%、攻速 +9%}。與其他飽足效果互斥。{important|冷卻 240 秒}。",
-        "description_en": "Applies a spell for 3 seconds. Specifies the designated unit to be permanently attacked, with +19% attack damage and +9% attack speed. This effect is mutually exclusive with other effects that grant fullness of enjoyment. {important|Cooldown: 240 seconds}."
+        "id": "A08X",
+        "name": "椒鹽捲餅",
+        "name_en": "Roll Pretzel",
+        "type": "",
+        "description": "發出足以貫穿武裝色霸氣硬化的螺旋突刺。\n\n◎基本效果：每次攻擊對單一敵人造成 {magic|20,000 魔法傷害}\n\n螺旋刺擊\n◎發動條件：攻擊時 8% 機率\n◎範圍：550\n◎傷害：{magic|250,000 魔法傷害}",
+        "description_en": "Delivers a spiral thrust strong enough to penetrate even Armament Haki hardening.\n\n◎Basic Effect: Deals 20,000 {magic|magic damage} to a single enemy on every attack\n\nSpiral Stab\n◎Activation Condition: 8% chance on attack\n◎Range: 550\n◎Damage: 250,000 {magic|magic damage}"
       },
       {
-        "id": "skill-5-18-6e21a25fd9",
-        "name": "普攻追加",
-        "name_en": "Bonus Basic Attack Damage",
-        "type": "passive",
-        "description": "每次攻擊追加單體 2 萬{magic|魔法傷害}。",
-        "description_en": "Each attack inflicts 20,000 {magic|magic damage} on a single target."
+        "id": "A08Y",
+        "name": "克力架餅乾(B)",
+        "name_en": "Cracker Biscuit(B)",
+        "type": "",
+        "description": "克力架端出他的餅乾。\n\n◎飽足：永久提高目標單位攻擊力 19%、攻擊速度 9%\n　▶ 只能對玩家自己的單位使用\n　▶ 不能與其他飽足技能疊加\n◎施展時間：3 秒\n◎冷卻時間：240 秒",
+        "description_en": "The cracker serves his biscuits.\n\n◎Satiety: Permanently increase target unit's Attack Power by 19% and Attack Speed by 9%\n　▶ Can only be used on the player's own units\n　▶ Cannot stack with other satiety skills\n◎Cast Time: 3 seconds\n◎Cooldown: 240 seconds"
       }
     ]
   },
@@ -4332,28 +4582,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-19-b8eafa7555",
-        "name": "天候棒 Lv.2",
-        "name_en": "Clima-Tact Lv. 2",
+        "id": "A0AK",
+        "name": "財務直覺・Lv.1",
+        "name_en": "Financial Sense · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 8.8%} 或生命能量 35 觸發；攻擊獲得能量 +1。575 範圍 22.5 萬 ×1～1.5 {magic|魔法傷害}，{magic|魔法}增傷 1%，維持{control|緩速 42%} 共 3 秒。",
-        "description_en": "During attacks, there is a {chance|8.8% chance} of triggering the effect, requiring 35 life points as a trigger condition. Attacks gain an additional +1 in energy expenditure. Enemies within a radius of 575 receive a {magic|magic damage} of 225,000 × 1–1.5. This effect increases {magic|magic damage} by 1%, and it remains active for 3 seconds at a rate of 42%."
+        "description": "憑藉出色理財感，總能在金錢上取得好成果。\n\n◎基本效果：若娜美的小賊貓至少組合過一次，回合中擊殺單位獲得的金幣增加 60%。",
+        "description_en": "With an excellent financial sense, you always achieve good results with money.\n\n◎Basic Effect: If Nami's Cat Thief has been combined at least once, gold gain from killing units in a round increases by 60%."
       },
       {
-        "id": "skill-5-19-73bb6f1751",
-        "name": "尋寶",
-        "name_en": "Treasure Hunt",
+        "id": "A0AM",
+        "name": "小賊貓娜美",
+        "name_en": "Nami the Cat Burglar",
         "type": "",
-        "description": "召喚後探索範圍 +15%；之後尋寶成功有 {chance|65% 機率}獲得雙倍獎勵。",
-        "description_en": "After summoning, the exploration range increases by 15%. If successful in finding treasures, there’s a {chance|65% chance} of obtaining double rewards."
+        "description": "娜美討厭貧窮的海賊，因此對寶藏有強烈渴望。\n\n◎基本效果：搜尋範圍增加 15%，尋寶成功時 65% 機率獲得雙倍獎勵。",
+        "description_en": "Nami hates poor pirates, so she has a strong desire for treasure.\n\n◎Basic Effect: Increases search range by 15% and has a 65% chance to obtain double rewards upon successful treasure hunt."
       },
       {
-        "id": "skill-5-19-e79f81a531",
-        "name": "金錢收益",
-        "name_en": "Gold Income",
+        "id": "A0AL",
+        "name": "天候棒・Lv.2",
+        "name_en": "Clima Tect · Lv.2",
         "type": "",
-        "description": "曾合成傳說娜美後，玩家{buff|擊殺回合單位的金錢收益 +60%}。",
-        "description_en": "Once the player has combined Legend Nami, killing wave enemies grants 60% more gold."
+        "description": "使用以空島貝改造的天候棒。\n\n◎觸發條件：攻擊時 8.8% 機率或生命 35（攻擊時 +1）\n◎範圍：575\n◎傷害：{magic|225000(x1~1.5) 魔法傷害}\n◎額外效果：受影響區域敵人受 魔法傷害增幅 1%\n◎餘震：受影響區域內移動速度降低 42%，持續 3 秒。",
+        "description_en": "Uses a Clima Tact modified with a Sky Island dial.\n\n◎Activation Condition: 8.8% chance on attack or 35 Health (+1 on attack)\n◎Range: 575\n◎Damage: 225000(x1~1.5) {magic|Magic Damage}\n◎Additional Effect: Enemies in the affected area take 1% {magic|Magic Damage} Amplification\n◎Aftershock: Reduces movement speed by 42% for 3 seconds within the affected area."
       }
     ]
   },
@@ -4419,36 +4669,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-20-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|降防 20}，800 範圍內友軍{buff|攻擊 +25%}。",
-        "description_en": "Reduces enemy defense by 20 within 900 range and increases allied attack damage by 25% within 800 range."
-      },
-      {
-        "id": "skill-5-20-8bae2577af",
-        "name": "霸氣釋放",
-        "name_en": "Haki Release",
+        "id": "A06O",
+        "name": "冥王劍術・Lv.2",
+        "name_en": "Dark King's Swordsmanship · Lv.2",
         "type": "",
-        "description": "魔力 115，以目標為中心對 600 範圍造成 100 萬 ×1～1.5 {physical|物理傷害}＋120 萬{magic|魔法傷害}，並{control|暈眩 3 秒、破甲 3}，破甲上限 75。",
-        "description_en": "Consumes 115 points of mana. Causing 1,000,000 {physical|physical damage} of 1–1.5 per unit within a range of 600 units, along with 1,200,000 {magic|magic damage}. Also causes a {control|stun for 3 seconds}, with armor penetration of 3 units. Maximum armor penetration capacity: 75 units."
+        "description": "以足以掌握自然系能力者真身並戰鬥的霸氣制伏敵人。\n\n◎基本效果：普通攻擊 325 範圍濺射\n◎額外效果：攻擊時 12% 機率對 325 範圍造成 {physical|70,000 物理傷害} + 單體敵人暈眩 0.6 秒",
+        "description_en": "Subdues enemies with enough Haki to grasp the true form of a Logia user and fight.\n\n◎Basic Effect: Basic attack 325 range splash\n◎Additional Effect: 12% chance on attack to deal 70,000 {physical|physical damage} in 325 range + stun a single enemy for 0.6 seconds"
       },
       {
-        "id": "skill-5-20-6e21a25fd9",
-        "name": "普攻追加",
-        "name_en": "Bonus Basic Attack Damage",
-        "type": "passive",
-        "description": "{chance|攻擊時 12%}，對 325 範圍造成 7 萬{physical|物理傷害}，並使單體{control|暈眩 0.6 秒}。",
-        "description_en": "Attacks have a {chance|12% chance} to deal 70,000 {physical|physical damage} in a radius of 325 and stun one target for 0.6 seconds."
-      },
-      {
-        "id": "skill-5-20-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0TB",
+        "name": "精神訓練",
+        "name_en": "Training of Spirit",
         "type": "",
-        "description": "普攻 325 範圍濺射。",
-        "description_en": "Basic attacks deal splash damage in a radius of 325."
+        "description": "雷利透過霸氣訓練提高友軍單位效率。\n\n◎基本效果：提高 800 範圍內友軍單位 25% 攻擊力",
+        "description_en": "Rayleigh increases the efficiency of allied units through Haki training.\n\n◎Basic Effect: Increases the attack power of allied units within an 800 range by 25%"
+      },
+      {
+        "id": "A06Q",
+        "name": "冥王的纏身之靈・Lv.1",
+        "name_en": "Dark King's Haunting Spirit · Lv.1",
+        "type": "",
+        "description": "使用一般人難以駕馭的強大霸氣。\n\n◎基本效果：900 範圍內敵人防禦降低 20\n\n強化\n◎觸發條件：魔力 115\n◎範圍：以敵人為中心 600 範圍\n◎傷害：{physical|1 million(x1~1.5) 物理傷害} + {magic|1.2 million 魔法傷害}\n◎額外效果：受影響區域暈眩 3 秒並 3 破甲（最高疊加至 75）",
+        "description_en": "Uses a powerful Haki that even ordinary people find difficult to handle.\n\n◎Basic Effect: Reduces enemy defense by 20 within a 900 range\n\nEmpowerment\n◎Activation Condition: Mana 115\n◎Range: 600 range centered on the enemy\n◎Damage: 1 million(x1~1.5) {physical|physical damage} + 1.2 million {magic|magical damage}\n◎Additional Effect: 3-second stun in the affected area and 3's Armor Break (stacks up to 75)"
       }
     ]
   },
@@ -4505,36 +4747,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-21-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "{control|防禦降低 27}。",
-        "description_en": "Defense has been reduced by 27."
+        "id": "A06D",
+        "name": "羊毛兜帽",
+        "name_en": "Wool Hood",
+        "type": "",
+        "description": "進行充滿霸氣的頭槌攻擊。\n\n◎發動條件：攻擊時 15% 機率\n◎範圍：425\n◎傷害：{physical|基礎攻擊傷害 85% + 115,000 物理傷害}\n\n流星羊毛頭盔\n◎發動條件：生命 35（基礎回復 0.5／攻擊 +1）\n◎範圍：450\n◎傷害：{important|基礎攻擊傷害 170% + 230,000 固定傷害}\n　▶ 對 BOSS 造成 2 倍傷害／對故事造成 3 倍傷害\n◎額外效果：1 層破甲（最多疊加 75 層）",
+        "description_en": "Performs a headbutt attack filled with Haki.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 425\n◎Damage: 85% of base attack damage + 115,000 {physical|physical damage}\n\nMeteor Wool Hood\n◎Activation Condition: Health 35 (Base HP regeneration 0.5 / +1 on attack)\n◎Range: 450\n◎Damage: 170% of base attack damage + 230,000 {important|fixed damage}\n　▶ 2x damage to bosses / 3x damage to story\n◎Additional Effect: 1's Armor Break (Stacks up to 75)"
       },
       {
-        "id": "skill-5-21-ebfb562017",
-        "name": "流星烏爾頭槍",
-        "name_en": "Meteor Ul-Tora Gun",
+        "id": "A06E",
+        "name": "恐懼",
+        "name_en": "Fear",
         "type": "",
-        "description": "生命能量 35，自然每秒 +0.5、{buff|攻擊 +1}；450 範圍造成普攻傷害 170%＋23 萬{important|固定傷害}，Boss ×2、故事 ×3；{control|破甲 1}，上限 75。",
-        "description_en": "Costs 35 Life Energy. Passively gains 0.5 Life Energy per second and 1 attack damage. Deals 170% of basic attack damage plus 230,000 {important|fixed damage} in a radius of 450, with ×2 damage against Bosses and ×3 against Story enemies. Applies 1 stack of {control|Armor Break}, up to 75 stacks."
+        "description": "他隨時發脾氣的模樣令周圍的人恐懼。\n\n◎基本效果：900 範圍內敵人防禦降低 27",
+        "description_en": "The way he loses his temper at any time strikes fear into those around him.\n\n◎Basic Effect: Reduces enemy defense by 27 within a 900 range"
       },
       {
-        "id": "skill-5-21-fc0b7d35f1",
-        "name": "烏爾頭槍",
-        "name_en": "Ul-Tora Gun",
+        "id": "A06F",
+        "name": "龍龍果實・古代種腫頭龍",
+        "name_en": "Dragon-Dragon Fruit · Ancient Zoan Pachycephalosaurus",
         "type": "",
-        "description": "{chance|攻擊 15%}，425 範圍造成普攻傷害 85%＋11.5 萬{physical|物理傷害}。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 85% of basic attack damage plus 115,000 as {physical|physical damage} in a radius of 425."
-      },
-      {
-        "id": "skill-5-21-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "自身基礎攻擊力高。普攻在 275 範圍追加普攻傷害 33% 的{physical|物理傷害}。對 Boss／故事普攻時有{chance|33%} 機率觸發 10 倍暴擊。",
-        "description_en": "Has high base attack damage. Basic attacks deal additional {physical|physical damage} equal to 33% of basic attack damage in a radius of 275. Basic attacks against Bosses or Story targets have a {chance|33% chance} to land a 10× critical hit."
+        "description": "龍龍果實古代種 :: 腫頭龍的使用者。\n\n◎基本效果 : 極高的基礎攻擊傷害 + 基本攻擊對 275 範圍造成{physical|基礎攻擊傷害 33% 的物理傷害}\n◎追加效果 : 對故事或 BOSS 基本攻擊時 33% 機率 10 倍暴擊\n◎追加效果 2 : 傳說升級時攻擊力成長提高至3500▲\n　▶ 基礎攻擊速度成長降至40%▼，攻擊速度成長降至3%▼",
+        "description_en": "A user of the Dragon-Dragon Fruit, Ancient Zoan :: Pachycephalosaurus.\n\n◎Basic Effect: Very high base attack damage + 275 range on basic attack 33% of base attack damage as {physical|physical damage}\n◎Additional Effect: 33% chance of 10x critical when performing a basic attack on Story or Bosses\n◎Additional Effect 2: Attack power increase upon Legendary upgrade rises to 3500▲\n　▶ Base attack speed increase reduced to 40%▼, Attack speed increase reduced to 3%▼"
       }
     ]
   },
@@ -4586,28 +4820,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-22-c3a2a4c3cf",
-        "name": "獅子歌歌",
-        "name_en": "Song of the Lion",
+        "id": "A0A7",
+        "name": "斬斷鋼鐵的男人",
+        "name_en": "The Man Who Cut Steel",
         "type": "",
-        "description": "{chance|攻擊時 10%}，385 範圍 15 萬{magic|魔法傷害}。單體另受 90 萬 ×1～1.5 魔法傷害並暈眩 1 秒，路線主目標另受最大生命 5% 的魔法傷害。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 385 units will suffer 150,000 {magic|magic damage}. Individual enemies also incur an additional 900,000 × 1–1.5 times the {magic|magic damage} per unit, resulting in a {control|stun for 1 second}. For main targets along the path, up to 5% of their max HP may be damaged by magic attacks."
+        "description": "死亡狀態下，索隆感知萬物，擁有瞬間斬斷鋼鐵的力量。\n\n◎基本效果：傳說升級時攻擊力提升增至 1200▲\n　▶ 基礎攻擊速度提升降至 85%▼，攻擊速度提升增至 6%▲\n◎額外效果：30% 機率造成 {physical|500,000 物理傷害} 並暈眩 1 秒（無視抗性）",
+        "description_en": "In the state of death, Zoro senses all things and possesses power sufficient to cut through steel in an instant.\n\n◎Basic Effect: Attack power increase upon Legendary upgrade rises to 1200▲\n　▶ Base attack speed increase decreased to 85%▼, Attack speed increase increased to 6%▲\n◎Additional Effect: 30% chance to deal 500,000 {physical|Physical Damage} and stun for 1 second (ignores resistance)"
       },
       {
-        "id": "skill-5-22-fc99a633f3",
-        "name": "暴擊與處決",
-        "name_en": "Critical Hits and Execution",
+        "id": "A0A8",
+        "name": "死亡境界",
+        "name_en": "The realm of death",
         "type": "",
-        "description": "{chance|普攻時 66%} 觸發 5 倍暴擊。普攻命中的單體路線怪生命 ≤10% 時立即處決，門檻依目標承受的魔法增傷提高，最高 12.5%。",
-        "description_en": "Basic attacks have a {chance|66% chance} to land a 5× critical hit. A lane monster hit at 10% HP or less is executed. The threshold rises with the target’s {magic|magic damage} vulnerability, up to 12.5%."
+        "description": "感知萬物呼吸，領悟劍的意志。\n\n◎基本效果：普通攻擊時 66% 機率觸發 5 倍暴擊\n◎額外效果：若單體路線怪生命為 10% 或以下，立即處決\n　▶ 處決生命門檻依目標的 魔法傷害增幅 最多提高至 12.5%",
+        "description_en": "Sensing the breath of all things, I realize the will of the sword.\n\n◎Basic Effect: 66% chance to trigger a 5x critical hit on basic attacks\n◎Additional Effect: Instantly execute a single lane monster if its health is 10% or less\n　▶ Execution health threshold increases up to 12.5% based on target's {magic|Magic Damage} Amplification"
       },
       {
-        "id": "skill-5-22-0cad33747e",
-        "name": "Boss 追擊",
-        "name_en": "Boss Follow-Up",
+        "id": "A0A9",
+        "name": "一刀流居合 獅子歌歌・Lv.1",
+        "name_en": "One-Sword Style Draw Sword Lion's Song · Lv.1",
         "type": "",
-        "description": "攻擊 Boss 時 30% 造成 50 萬{physical|物理傷害}、{control|暈眩 1 秒}，{control|無視抗性}。",
-        "description_en": "Attacks against Bosses have a {chance|30% chance} to deal 500,000 {physical|physical damage} and {control|stun for 1 second}, ignoring resistance."
+        "description": "死亡狀態下，瞬間強力快速斬擊對手。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：385\n◎傷害：{magic|150k 魔法傷害}\n　▶ 單一目標 {magic|900,000(x1~1.5) 魔法傷害} 並暈眩 1 秒\n　▶ 若目標為線路怪物，{magic|總生命值 5% 額外魔法傷害}",
+        "description_en": "In a state of death, instantly slash the opponent strongly and quickly.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 385\n◎Damage: 150k {magic|Magic Damage}\n　▶ Single target 900,000(x1~1.5) {magic|magic damage} and 1 second stun\n　▶ If the target is a lane monster 5% of total health additional {magic|magic damage}"
       }
     ]
   },
@@ -4658,36 +4892,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-23-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "875 範圍內的敵人{control|緩速 30%}。",
-        "description_en": "Reduces the movement speed of enemies within 875 range by 30%."
-      },
-      {
-        "id": "skill-5-23-9ef0f61070",
+        "id": "A0A3",
         "name": "羽毛轟炸",
         "name_en": "Feather Bombardment",
         "type": "",
-        "description": "生命能量 25，自然 +0.5、{buff|攻擊 +1}；525 範圍造成普攻傷害 4.75 倍＋47.5 萬{physical|物理傷害}。單體另受該技能傷害 40% {important|固定傷害}，最多另擊中 7 名敵人各 40 萬{magic|魔法傷害}；可套用暴擊。",
-        "description_en": "Costs 25 Life Energy. Passive gain increases by 0.5, and attack damage increases by 1. Deals 4.75× basic attack damage plus 475,000 as {physical|physical damage} in a radius of 525. One target also takes {important|fixed damage} equal to 40% of skill damage. Hits up to 7 additional enemies for 400,000 {magic|magic damage} each. This skill can critically hit."
+        "description": "以不死鳥之羽轟擊。\n\n◎發動條件 : 生命 25（基礎治療 0.5 / 攻擊時 +1）\n◎範圍 : 525\n◎傷害 : 基本攻擊傷害 4.75 倍 + {physical|475,000 物理傷害}\n　▶ 對單體敵人造成{important|此技能傷害 40% 的追加真實傷害}\n◎追加效果 : 發動時對最多 7 名額外敵人造成{magic|400,000 魔法傷害}\n　▶ 可能適用暴擊。",
+        "description_en": "Bombards with Phoenix Feathers.\n\n◎Activation Condition: Health 25 (Base HP regeneration 0.5 / +1 on attack)\n◎Range: 525\n◎Damage: 4.75 times basic attack damage + 475,000 {physical|physical damage}\n　▶ Deals 40% of this skill's damage as additional {important|true damage} to a single enemy\n◎Additional Effect: When activated, deals 400,000 {magic|magic damage} to up to 7 additional enemies\n　▶ Critical hits may apply."
       },
       {
-        "id": "skill-5-23-6e21a25fd9",
-        "name": "普攻追加",
-        "name_en": "Bonus Basic Attack Damage",
-        "type": "passive",
-        "description": "普攻對 285 範圍造成 1 萬＋普攻傷害 85% 的{physical|物理傷害}。",
-        "description_en": "Basic attacks deal 10,000 plus damage per attack. This damage is calculated as 85% of the {physical|physical damage} caused by basic attacks, with a maximum range of 285 units."
-      },
-      {
-        "id": "skill-5-23-b722e70d3f",
-        "name": "不死鳥果實",
-        "name_en": "Phoenix Fruit",
+        "id": "A0A4",
+        "name": "不死鳥之翼・風壓 Lv.1",
+        "name_en": "Phoenix Wings · Wind Pressure Lv.1",
         "type": "",
-        "description": "{chance|攻擊時 15%} 觸發 3 倍暴擊並對單體追加 10 萬{physical|物理傷害}。可空中移動。",
-        "description_en": "During attacks, there is a {chance|15% chance} to trigger a triple attack, causing 100,000 {physical|physical damage} to a single target. Can move in the air."
+        "description": "不死鳥形態時，翅膀產生的風壓阻礙敵人保持姿勢。\n\n◎基本效果：降低 875 範圍內敵人 30% 移動速度",
+        "description_en": "In Phoenix form, the wind pressure from the wings hinders enemies from maintaining their stance.\n\n◎Basic Effect: Reduces enemy movement speed by 30% in an 875 range"
+      },
+      {
+        "id": "A0A5",
+        "name": "幻獸種 - 不死鳥果實・Lv.3",
+        "name_en": "Mythical Zoan - Phoenix Fruit · Lv.3",
+        "type": "",
+        "description": "據說比自然系更稀有的幻獸種。\n\n◎基本效果 : 基本攻擊對 285 範圍造成{physical|10,000 + 基本攻擊傷害 85% 的追加物理傷害}\n◎追加效果 : 攻擊時 15% 機率 3 倍暴擊\n+ 單體 {physical|100,000 物理傷害}",
+        "description_en": "A Mythical Zoan, said to be rarer than a Logia.\n\n◎Basic Effect: Basic attack deals 285 range 10,000 + 85% of basic attack damage as bonus {physical|physical damage}\n◎Additional Effect: 15% chance of 3x critical on attack\n+ Single target 100,000 {physical|physical damage}"
       }
     ]
   },
@@ -4739,28 +4965,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-24-58599736e7",
-        "name": "暗暗果實",
-        "name_en": "Dark-Dark Fruit",
+        "id": "A09Z",
+        "name": "烏鴉・Lv.2",
+        "name_en": "Crows · Lv.2",
         "type": "",
-        "description": "生命能量 40，每秒 +0.5、{buff|攻擊 +1}；敵人中心 700 範圍造成目前生命 1%＋50 萬{magic|魔法傷害}。",
-        "description_en": "Costs 40 Life Energy. Gains 0.5 Life Energy per second and 1 attack damage. Deals {magic|magic damage} equal to 1% of current HP plus 500,000 in a radius of 700 centered on the target."
+        "description": "以暗暗果實之力將敵人吸過來。\n\n◎發動條件：攻擊時 17.5% 機率\n◎快速發動： 對 BOSS 與狂暴單位 無視條件發動 1 次\n　▶ 不與其他快速發動效果重疊。\n◎傷害：單體目標承受 {magic|300,000 魔法傷害} + 魔法傷害增幅 8% + 全傷害增幅 10%\n　▶ 對狂暴敵人不提高傷害，改為造成 {magic|400 萬魔法傷害}\n◎額外效果：將單位拉至自身身邊並暈眩 3 秒\n　▶ BOSS／故事承受 {magic|300,000 追加魔法傷害} 且不會被拉動",
+        "description_en": "Pulls enemies in with the power of the Dark-Dark Fruit.\n\n◎Activation Condition: 17.5% chance on attack\n◎Quick:  Bosses and Berserk Units 1 times limited condition-ignoring activation\n　▶ Does not overlap with other quick activation effects.\n◎Damage: Single target 300,000 {magic|magic damage} + 8% {magic|magic damage} amplification + 10% all damage amplification\n　▶ Instead of increased damage against enraged enemies, 4 million {magic|magic damage}\n◎Additional Effect: Pulls a unit to yourself and stuns it for 3 seconds\n　▶ Boss / Story deals 300,000 additional {magic|magic damage} and is not pulled"
       },
       {
-        "id": "skill-5-24-95d38e7162",
-        "name": "暗水 Lv.2",
-        "name_en": "Dark Water Lv. 2",
+        "id": "A0A0",
+        "name": "暗暗果實・碎屑",
+        "name_en": "Dark-Dark Fruit · Debrision",
         "type": "",
-        "description": "{chance|攻擊 17.5%}，單體 30 萬{magic|魔法傷害}、{magic|魔法}增傷 8% 及全部傷害增幅 10%；Boss／狂暴可各無視條件觸發一次，不與其他速攻重複。",
-        "description_en": "Attacks have a {chance|17.5% chance} to deal 300,000 {magic|magic damage} to one target and increase its {magic|magic damage} taken by 8% and its overall damage taken by 10%. Can trigger once each against a Boss or Berserk enemy without meeting the usual condition. Does not stack with other quick attack effects."
-      },
-      {
-        "id": "skill-5-24-7447752104",
-        "name": "對象差異",
-        "name_en": "Effects by Target",
-        "type": "",
-        "description": "狂暴以 400 萬{magic|魔法傷害}取代增傷；一般敵人被拉向自身並{control|暈 3 秒}，Boss／故事不拉動，改追加 30 萬{magic|魔法傷害}。",
-        "description_en": "Berserk enemies take 4,000,000 {magic|magic damage} in place of the damage amplification. Regular enemies are pulled toward this unit and stunned for 3 seconds. Bosses and Story enemies take 300,000 additional {magic|magic damage} in place of the pull."
+        "description": "以暗暗果實之力對範圍內敵人造成巨大傷害。\n\n◎發動條件：生命值 40（基礎回復 0.5 / 攻擊時 +1）\n◎範圍：以敵人為中心 700 範圍\n◎傷害：{magic|目前生命值 1% 魔法傷害 + 500,000 魔法傷害}",
+        "description_en": "Deals massive damage to enemies within range using the power of the Dark-Dark Fruit.\n\n◎Activation Condition: Health 40 (Base HP regeneration 0.5 / +1 on attack)\n◎Range: 700 range centered on the enemy\n◎Damage: 1% of current HP {magic|Magic Damage} + 500,000 {magic|Magic Damage}"
       }
     ]
   },
@@ -4812,20 +5030,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-25-8aad4ba6c3",
-        "name": "黑腕",
-        "name_en": "Black Arm",
+        "id": "A06B",
+        "name": "武裝色霸氣・型・澤法",
+        "name_en": "Armament Haki · Type. Zephyr",
         "type": "",
-        "description": "{chance|攻擊 25%}，325 範圍 20 萬{magic|魔法傷害}；Boss 追加目前生命 2% {important|固定傷害}，狂暴追加最大生命 12% {important|固定傷害}。攻擊 Boss／狂暴時，另在 650 範圍造成最大生命 0.4% {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|25% chance} to deal 200,000 {magic|magic damage} in a radius of 325. Bosses take additional {important|fixed damage} equal to 2% of current HP, and Berserk enemies take {important|fixed damage} equal to 12% of max HP. Attacking a Boss or Berserk enemy also deals {magic|magic damage} equal to 0.4% of max HP in a radius of 650."
+        "description": "噴射的武裝色霸氣已達到大師境界。\n\n◎基本效果：攻擊時 30% 機率對單體敵人造成 {physical|150,000 物理傷害}\n◎額外效果：單體敵人暈眩 0.8 秒（無視抗性）",
+        "description_en": "Jet's Armament Haki has reached the level of a master.\n\n◎Basic Effect: 30% chance on attack to deal 150,000 {physical|physical damage} to a single enemy\n◎Additional Effect: Stuns a single enemy for 0.8 seconds (ignores resistance)"
       },
       {
-        "id": "skill-5-25-c53c25660e",
-        "name": "武裝色霸氣",
-        "name_en": "Armament Haki",
+        "id": "A06C",
+        "name": "黑手",
+        "name_en": "Black Hand",
         "type": "",
-        "description": "{chance|攻擊 30%}，單體 15 萬{physical|物理傷害}、{control|暈眩 0.8 秒}，{control|無視抗性}。",
-        "description_en": "Attacks have a {chance|30% chance} to deal 150,000 {physical|physical damage} to one target and stun it for 0.8 seconds. The stun {control|ignores resistance}."
+        "description": "這是過去僅憑赤手空拳橫掃敵人的黑腕傑法。\n\n◎觸發條件：攻擊時 25% 機率\n◎範圍：325\n◎傷害：{magic|200,000 魔法傷害}\n　▶ BOSS：{important|目前生命 2% 追加固定傷害}\n　▶ 狂暴：{important|總生命 12% 額外固定傷害}\n◎額外效果：攻擊 BOSS、狂暴時對 650 範圍造成 {magic|總生命 0.4% 魔法傷害}",
+        "description_en": "This is Zephyr of the Black Arms from the past, who swept away enemies with only his bare hands.\n\n◎Activation Condition: 25% chance on attack\n◎Range: 325\n◎Damage: 200,000 {magic|Magic Damage}\n　▶ Boss: 2% of current health added {important|fixed damage}\n　▶ Berserk: 12% of total health additional {important|fixed damage}\n◎Additional Effect: Boss, Enraged attack deals 650 range 0.4% of total HP as {magic|magic damage}"
       }
     ]
   },
@@ -4871,28 +5089,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-26-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|降防 30}。",
-        "description_en": "Reduces the defense of enemies within 900 range by 30."
+        "id": "A08U",
+        "name": "武術世界",
+        "name_en": "Martial Arts World",
+        "type": "",
+        "description": "以毒氣毒害附近敵人，降低其防禦。\n\n◎基本效果：降低 900 範圍內敵人 30 點防禦",
+        "description_en": "Poisons nearby enemies with poison gas, reducing their defense.\n\n◎Basic Effect: Reduces enemy defense by 30 within a 900 range"
       },
       {
-        "id": "skill-5-26-c893dfb59d",
+        "id": "A08V",
         "name": "瓦斯果實",
         "name_en": "Gas-Gas Fruit",
         "type": "",
-        "description": "對 1,000 範圍內的敵人每 0.4 秒造成 33,333 {magic|魔法傷害}。",
-        "description_en": "Causes 33,333 {magic|magic damage} per enemy within the range of 1,000 units every 0.4 seconds."
-      },
-      {
-        "id": "skill-5-26-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "無視地形移動。",
-        "description_en": "Can move across terrain without restrictions."
+        "description": "自然系瓦斯果實，比麥哲倫的毒更強，必定能殺死敵人。\n\n◎基本效果：無視地形移動\n◎額外效果：每 0.4 秒對 1000 範圍造成 {magic|33333 魔法傷害}",
+        "description_en": "Moves across any terrain and deals 33,333 {magic|magic damage} within 1,000 range every 0.4 seconds."
       }
     ]
   },
@@ -4948,36 +5158,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-27-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的敵人{control|降防 18}，同範圍友軍{buff|攻速 +20%}。",
-        "description_en": "Reduces enemy defense by 18 and increases allied attack speed by 20% within 825 range."
-      },
-      {
-        "id": "skill-5-27-8bb12f9d81",
-        "name": "刻蹄・櫻",
-        "name_en": "Cloven Hoof: Cherry Blossom",
+        "id": "A0CU",
+        "name": "診斷・Lv.1",
+        "name_en": "Diagnosis · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 15%}，單體 15 萬 ×1～3 {magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|15% chance} to deal 150,000 × 1–3 {magic|magic damage} to a single target."
+        "description": "無需接觸便分析鑽石形蹄子之外的敵人，找出弱點。\n\n◎基本效果 : 使 825 範圍內敵人防禦降低 18",
+        "description_en": "Analyzes enemies beyond the diamond-shaped hooves to find weaknesses without touching them.\n\n◎Basic Effect: Reduces enemy defense by 18 in an 825 range"
       },
       {
-        "id": "skill-5-27-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0CV",
+        "name": "腳力強化・功夫",
+        "name_en": "Speed Point · Kung Fu",
         "type": "",
-        "description": "普攻具有 300 範圍濺射。",
-        "description_en": "Basic attacks deal splash damage in a radius of 300."
+        "description": "以藍波球提升附近單位速度。\n\n◎基本效果 : 使 825 範圍內友軍單位攻擊速度提高 20%",
+        "description_en": "Boosts the speed of nearby units with a rumble ball.\n\n◎Basic Effect: Increases the attack speed of allied units in an 825 range by 20%"
       },
       {
-        "id": "skill-5-27-jump",
-        "name": "柔力跳躍 Q",
-        "name_en": "Soft Leap (Q)",
-        "type": "active",
-        "description": "可在 1,500 範圍內瞬移。{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 1,500 units. {important|Cooldown: 5 seconds}."
+        "id": "A0CW",
+        "name": "可能已強化",
+        "name_en": "Likely strengthened",
+        "type": "",
+        "description": "這是專精功夫的強力強化形態\n\n◎基本效果：普攻濺射傷害範圍 300\n\n刻蹄櫻\n◎觸發條件：攻擊時 15% 機率\n◎範圍：單體\n◎傷害：{magic|150,000(x1~3) 魔法傷害}",
+        "description_en": "This is a powerful enhanced form specialized for Kung Fu\n\n◎Basic Effect: Basic attack splash damage with a 300 range\n\nHoof Roseo\n◎Activation Condition: 15% chance on attack\n◎Range: single\n◎Damage: 150,000(x1~3) {magic|Magic Damage}"
+      },
+      {
+        "id": "A0WF",
+        "name": "功夫跳躍(Q)",
+        "name_en": "Kung Fu Jump(Q)",
+        "type": "",
+        "description": "長距離跳躍。\n\n◎使用效果：傳送至 1500 範圍內\n◎冷卻時間：5 秒",
+        "description_en": "Leaps a long distance.\n\n◎Use Effect: Teleport within a range of 1500\n◎Cooldown: 5 seconds"
       }
     ]
   },
@@ -5029,36 +5239,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-28-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 50%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 50%."
-      },
-      {
-        "id": "skill-5-28-bf47b83071",
-        "name": "白色煙幕",
+        "id": "A06W",
+        "name": "白茫茫",
         "name_en": "White Out",
         "type": "",
-        "description": "魔力 50，自然 +0.5、{buff|攻擊 +0.5}；500 範圍 45 萬 ×1～1.5 {magic|魔法傷害}，單體 2 倍傷害、清除增益、{control|僵直 0.5 秒}；{control|破甲 3}。",
-        "description_en": "Costs 50 mana. Passive regeneration increases by 0.5, and attack damage increases by 0.5. Deals 450,000 × 1–1.5 {magic|magic damage} in a radius of 500. One enemy takes 2× damage, loses its buffs, and staggers for 0.5 seconds. Applies 3 stacks of {control|Armor Break}."
+        "description": "以具現化的煙霧束縛敵人。\n\n◎發動條件 : 魔力 50（基礎回復 0.5 / 攻擊 +0.5）\n◎範圍 : 500\n◎傷害 : {magic|450,000(x1~1.5) 魔法傷害}\n　▶ 對單體敵人雙倍傷害 + 0.5 秒踉蹌\n◎追加效果 : 對應範圍破甲3",
+        "description_en": "Binds enemies with visualized smoke.\n\n◎Activation Condition: Mana 50 (Base recovery 0.5 / Attack +0.5)\n◎Range: 500\n◎Damage: 450,000(x1~1.5) {magic|Magic Damage}\n　▶ Double damage to single enemy + 0.5 second stagger\n◎Additional Effect: Armor Break of the corresponding range 3"
       },
       {
-        "id": "skill-5-28-98f75a871d",
-        "name": "白蔓",
-        "name_en": "White Vine",
+        "id": "A06X",
+        "name": "煙霧果實・Lv.2",
+        "name_en": "Smoke-Smoke Fruit · Lv.2",
         "type": "",
-        "description": "{chance|攻擊時 24%}，500 範圍 15 萬 ×1～1.5 {magic|魔法傷害}並施加{control|破甲 1}，上限 75。",
-        "description_en": "During attacks, there is a {chance|24% chance} that enemies within a radius of 500 units will receive 150,000 × 1–1.5 points of {magic|magic damage}. Additionally, their armor will be reduced by 1 level, with a maximum reduction of 75."
+        "description": "使用斯摩格的煙霧果實能力。\n\n◎基本效果：800 範圍內敵人移動速度降低 50%\n\n白蔓\n◎觸發條件：攻擊時 24% 機率\n◎範圍：500\n◎傷害：{magic|150,000(x1~1.5) 魔法傷害}\n◎額外效果：對應範圍破甲 1（最高疊加至 75）",
+        "description_en": "Uses Smoker's Smoke-Smoke Fruit ability.\n\n◎Basic Effect: Reduces enemy movement speed by 50% within an 800 range\n\nWhiteVine\n◎Activation Condition: 24% chance on attack\n◎Range: 500\n◎Damage: 150,000(x1~1.5) {magic|Magic Damage}\n◎Additional Effect: Armor Break of the corresponding range 1 (Stacks up to 75)"
       },
       {
-        "id": "skill-5-28-a3181836f8",
-        "name": "白拳",
+        "id": "A06Y",
+        "name": "白擊",
         "name_en": "White Blow",
         "type": "",
-        "description": "{chance|攻擊 18%}，單體 25 萬{physical|物理傷害}、{control|暈眩 0.85 秒}，{control|無視抗性}。",
-        "description_en": "Attacks have a {chance|18% chance} to deal 250,000 {physical|physical damage} to one target and stun it for 0.85 seconds. The stun {control|ignores resistance}."
+        "description": "揮出煙霧形成的拳頭。\n\n◎基本效果：攻擊時 18% 機率對單體敵人造成 {physical|250,000 物理傷害}\n◎額外效果：暈眩單體敵人 0.85 秒（無視抗性）",
+        "description_en": "Throws a punch made of smoke.\n\n◎Basic Effect: 18% chance on attack to deal 250,000 {physical|physical damage} to a single enemy\n◎Additional Effect: Stun single enemy for 0.85 seconds (Ignores resistance)"
       }
     ]
   },
@@ -5115,36 +5317,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-29-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "2,000 範圍內的敵人{control|降防 22}。",
-        "description_en": "Reduces the defense of enemies within 2,000 range by 22."
-      },
-      {
-        "id": "skill-5-29-ca596043fd",
+        "id": "A0HJ",
         "name": "狙擊手",
-        "name_en": "Sniper",
+        "name_en": "sniper",
         "type": "",
-        "description": "每秒攻擊 0.9 次，不受任何攻速增加效果影響。",
-        "description_en": "Attacks 0.9 times per second. Does not suffer any effects related to increased attack speed."
+        "description": "我是海軍秘密特種部隊「SWORD」的狙擊手。\n\n◎基本效果：基礎攻擊力高，但攻擊速度固定。\n　▶ 攻擊速度固定為每秒 0.9 次\n　▶ 不受任何攻擊速度提升效果影響。",
+        "description_en": "I am a sniper from the Navy's secret special forces unit 'SWORD'.\n\n◎Basic Effect: Has high base attack power, but its attack speed is fixed.\n　▶ Attack speed fixed at 0.9 per second\n　▶ Is not affected by any attack speed increase effects."
       },
       {
-        "id": "skill-5-29-9291c7cdc7",
+        "id": "A0HK",
+        "name": "GP之花",
+        "name_en": "GP Flower",
+        "type": "",
+        "description": "貝加龐克博士的發明，將其他武器射出的彈藥變成花朵使其失效。\n\n◎基本效果：降低 2000 範圍內 22 點防禦",
+        "description_en": "Dr. Vegapunk's invention, neutralizes ammunition fired from other weapons by turning it into flowers.\n\n◎Basic Effect: Reduces defense by 22 in a 2000 range"
+      },
+      {
+        "id": "A0HR",
         "name": "百發百中",
-        "name_en": "Sure Shot",
+        "name_en": "Perfect Aim",
         "type": "",
-        "description": "每 4 次普攻命中，800 範圍 50 萬{magic|魔法傷害}；單體路線怪另受最大生命 22.5% {physical|物理傷害}，Boss／狂暴另受最大生命 7.5% {magic|魔法傷害}，故事為 200 萬{magic|魔法傷害}；單體{control|暈 3 秒}、{control|無視抗性}。",
-        "description_en": "Every 4 successful basic attacks deals 500,000 {magic|magic damage} in a radius of 800. A single lane monster takes additional {physical|physical damage} equal to 22.5% of max HP. Bosses and Berserk enemies take additional {magic|magic damage} equal to 7.5% of max HP. Story enemies take 2,000,000 {magic|magic damage}. Stuns one target for 3 seconds, ignoring resistance."
+        "description": "【等級 1】\n我擁有完美槍法。\n\n◎發動條件：普通攻擊命中 4 次後發動\n◎範圍：800\n◎傷害：{magic|500,000 魔法傷害}\n　▶ 單一線路怪物：{physical|總生命值 22.5% 額外物理傷害}\n　▶ BOSS、狂暴：{magic|總生命值 7.5% 額外魔法傷害}\n　▶ 故事：{magic|2 百萬魔法傷害}\n◎額外效果：暈眩單一敵人 3 秒（無視抗性）\n　▶ 目前 0 次攻擊\n\n【等級 2】\n我擁有完美槍法。\n\n◎發動條件：普通攻擊命中 4 次後發動\n◎範圍：800\n◎傷害：{magic|500,000 魔法傷害}\n　▶ 單一線路怪物：{physical|總生命值 22.5% 額外物理傷害}\n　▶ BOSS、狂暴：{magic|總生命值 7.5% 額外魔法傷害}\n　▶ 故事：{magic|2 百萬魔法傷害}\n◎額外效果：暈眩單一敵人 3 秒（無視抗性）\n　▶ 目前 1 次攻擊\n\n【等級 3】\n我擁有完美槍法。\n\n◎發動條件：普通攻擊命中 4 次後發動\n◎範圍：800\n◎傷害：{magic|500,000 魔法傷害}\n　▶ 單一線路怪物：{physical|總生命值 22.5% 額外物理傷害}\n　▶ BOSS、狂暴：{magic|總生命值 7.5% 額外魔法傷害}\n　▶ 故事：{magic|2 百萬魔法傷害}\n◎額外效果：暈眩單一敵人 3 秒（無視抗性）\n　▶ 目前第 2 次攻擊\n\n【等級 4】\n我擁有完美槍法。\n\n◎發動條件：普通攻擊命中 4 次後發動\n◎範圍：800\n◎傷害：{magic|500,000 魔法傷害}\n　▶ 單一線路怪物：{physical|總生命值 22.5% 額外物理傷害}\n　▶ BOSS、狂暴：{magic|總生命值 7.5% 額外魔法傷害}\n　▶ 故事：{magic|2 百萬魔法傷害}\n◎額外效果：暈眩單一敵人 3 秒（無視抗性）\n　▶ 目前第 3 次攻擊\n\n【等級 5】\n我擁有完美槍法。\n\n◎發動條件：普通攻擊命中 4 次後發動\n◎範圍：800\n◎傷害：{magic|500,000 魔法傷害}\n　▶ 單一線路怪物：{physical|總生命值 22.5% 額外物理傷害}\n　▶ BOSS、狂暴：{magic|總生命值 7.5% 額外魔法傷害}\n　▶ 故事：{magic|2 百萬魔法傷害}\n◎額外效果：暈眩單一敵人 3 秒（無視抗性）\n　▶ 目前 4 次攻擊",
+        "description_en": "After 4 basic attack hits, deals 500,000 {magic|magic damage} within 800 range and stuns one enemy for 3 seconds regardless of resistance. One lane monster takes 22.5% of maximum HP as additional {physical|physical damage}. Boss and Berserk targets take 7.5% of maximum HP as additional {magic|magic damage}. Story damage is 2 million {magic|magic damage}. Attack counter by level: 0, 1, 2, 3 and 4 hits."
       },
       {
-        "id": "skill-5-29-af8c5e5507",
-        "name": "愛心便當 B",
-        "name_en": "Love Bento (B)",
-        "type": "active",
-        "description": "施法 2 秒製作一份愛心便當。便當為一次性物品，限對自有單位使用，使目標永久{buff|攻速 +12%}，超越克比改為 +20%。與其他飽足效果互斥。",
-        "description_en": "Applying this spell for 2 seconds will create a “Love Pancake”. This pancake is a one-time use item, and can only be used within one’s own unit. It increases the target’s attack speed by 12%, with a maximum increase of 20% when compared to Kribo. This effect is mutually exclusive with other effects that provide satiety."
+        "id": "A0HL",
+        "name": "愛的便當(B)",
+        "name_en": "Lunchbox of Love(B)",
+        "type": "",
+        "description": "這是裝滿愛意、要送給克比前輩的便當。\n\n◎使用效果：製作 1 個愛心便當\n◎施展時間：2 秒",
+        "description_en": "This is a lunch box filled with love to give to Senior Kobe.\n\n◎Use Effect: Create 1 Love Lunchbox\n◎Cast Time: 2 seconds"
       }
     ]
   },
@@ -5192,36 +5394,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-30-9b4e42a793",
-        "name": "普攻爆發",
-        "name_en": "Basic Attack Burst",
-        "type": "passive",
-        "description": "375 範圍，攻擊力 50% {explosive|爆發型傷害}。",
-        "description_en": "Deals {explosive|explosive damage} equal to 50% of attack damage in a radius of 375."
+        "id": "A0DU",
+        "name": "花魁拳套",
+        "name_en": "Oiran Knuckles",
+        "type": "",
+        "description": "以戴著鋼製指虎的拳頭打擊敵人，造成強力一擊。\n\n◎基本效果：普通攻擊對 375 範圍內敵人造成 {explosive|目前攻擊傷害 50% 的爆炸傷害}\n\n左手是安眠藥\n◎發動條件：攻擊時 30% 機率\n◎範圍：500\n◎傷害：{magic|450,000 魔法傷害}\n\n右手是通往冥界之路\n◎發動條件：每第 13 次攻擊時\n◎範圍：500\n◎傷害：{explosive|目前攻擊力 5 倍 + 總生命 0.9% 追加爆炸傷害}（故事模式適用 75%）",
+        "description_en": "Strikes the enemy with a fist clad in steel knuckles to deliver a powerful blow.\n\n◎Basic Effect: Basic attack deals 50% of current attack damage as {explosive|explosive damage} to enemies in a 375 radius\n\nLeft hand is sleeping pills\n◎Activation Condition: 30% chance on attack\n◎Range: 500\n◎Damage: 450,000 {magic|Magic Damage}\n\nThe right hand is the road to the underworld\n◎Activation Condition: On every 13th attack\n◎Range: 500\n◎Damage: 5x current Attack + 0.9% of total HP additional {explosive|explosive damage} (75% applied in Story mode)"
       },
       {
-        "id": "skill-5-30-5196c82a4e",
-        "name": "左手是安眠藥",
-        "name_en": "Sleeping Pill in the Left Hand",
+        "id": "A09S",
+        "name": "蜘蛛果實",
+        "name_en": "Spider Spider Fruit",
         "type": "",
-        "description": "{chance|攻擊 30%}，500 範圍 45 萬{magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|30% chance} to deal 450,000 {magic|magic damage} in a radius of 500."
-      },
-      {
-        "id": "skill-5-30-d310f004c0",
-        "name": "右手是黃泉路",
-        "name_en": "Road to the Underworld in the Right Hand",
-        "type": "",
-        "description": "每第 13 次攻擊對 500 範圍造成目前攻擊力 ×5 ＋目標最大生命 0.9% 的{explosive|爆發型傷害}。故事目標只承受 75%。",
-        "description_en": "Each 13th attack causes {explosive|explosive damage} to an area of 500 units. The damage is calculated as follows: current attack power × 5, plus 0.9% of the target’s max HP. Story targets only bear 75% of this damage."
-      },
-      {
-        "id": "skill-5-30-379d096600",
-        "name": "暈眩",
-        "name_en": "Stun",
-        "type": "",
-        "description": "{chance|攻擊 15%}，單體{control|暈眩 1 秒}。",
-        "description_en": "There is a {chance|15% chance} of a stun lasting for 1 second during attacks."
+        "description": "使用蜘蛛蜘蛛果實羅莎米加勒·格拉沃格里型能力。\n\n◎基本效果：傳說升級時攻擊力提升至 3500▲\n　▶ 基礎攻擊速度提升降至 40%▼，攻擊速度提升降至 3%▼\n◎額外效果：攻擊時 15% 機率暈眩單體敵人 1 秒",
+        "description_en": "Uses the ability of the Spider-Spider Fruit Rosamigale Gravogelli.\n\n◎Basic Effect: Attack power increase upon Legendary upgrade rises to 3500▲\n　▶ Base attack speed increase reduced to 40%▼, Attack speed increase reduced to 3%▼\n◎Additional Effect: 15% chance on attack to stun a single enemy for 1 second"
       }
     ]
   },
@@ -5292,36 +5478,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-31-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "750 範圍內的敵人{control|降防 15}，Boss／故事另降防 30。",
-        "description_en": "Reduces enemy defense by 15 within 750 range. Bosses and Story targets lose an additional 30 defense."
+        "id": "A06G",
+        "name": "搶佔先機",
+        "name_en": "Seizing the initiative",
+        "type": "",
+        "description": "以蘊含地震之力的拳頭率先打擊敵人。\n\n◎發動條件：生命 115（基礎回復 0.8／攻擊 +1）\n◎快速發動： 對 BOSS 與狂暴單位 無視條件發動 1 次\n　▶ 不與其他快速發動效果重疊。\n◎範圍：600\n◎傷害：{physical|125 萬 + 總生命 2% 物理傷害}\n　▶ 對單體敵人造成 50% 追加固定傷害 {important|技能傷害}\n◎額外效果：受影響區域暈眩 3 秒（無視 50% 抗性）",
+        "description_en": "Strikes the enemy first with a fist imbued with the power of an earthquake.\n\n◎Activation Condition: Health 115 (Base HP regeneration 0.8 / +1 on attack)\n◎Quick:  Bosses and Berserk Units 1 times limited condition-ignoring activation\n　▶ Does not overlap with other quick activation effects.\n◎Range: 600\n◎Damage: 1.25 million + 2% of total HP {physical|physical damage}\n　▶ Deals 50% additional {important|fixed damage} to a single enemy skill damage\n◎Additional Effect: Stun for 3 seconds in the affected area (ignores 50% resistance)"
       },
       {
-        "id": "skill-5-31-b451304c3f",
-        "name": "先聲奪人",
-        "name_en": "Preemptive Strike",
+        "id": "A06I",
+        "name": "強者之魂",
+        "name_en": "The Spirit of the Strong",
         "type": "",
-        "description": "生命能量 115，自然 +0.8、{buff|攻擊 +1}；600 範圍造成 125 萬＋最大生命 2% {physical|物理傷害}，單體追加技能傷害 50% {important|固定傷害}；{control|暈 3 秒}、無視 50% 抗性。Boss／狂暴可無視條件觸發一次，不與其他速攻重複。",
-        "description_en": "Costs 115 Life Energy. Passive gain increases by 0.8, and attack damage increases by 1. Deals 1,250,000 plus 2% of max HP as {physical|physical damage} in a radius of 600. One target takes additional {important|fixed damage} equal to 50% of skill damage. {control|Stuns for 3 seconds}, ignoring 50% of resistance. Can trigger once against Bosses or Berserk enemies without meeting the usual condition. Does not stack with other quick attack effects."
+        "description": "非凡的氣勢。敵人越強，越能感受到他的威嚴。\n\n◎基本效果：降低 750 範圍內敵人 15 點防禦\n◎額外效果：BOSS、故事敵人防禦額外降低 30",
+        "description_en": "It is an extraordinary spirit. The stronger the enemy, the more strongly one feels his stature.\n\n◎Basic Effect: Reduces enemy defense by 15 within a 750 range\n◎Additional Effect: Boss, Story Defense reduced by an additional 30"
       },
       {
-        "id": "skill-5-31-5279f6fc3b",
-        "name": "震震果實",
-        "name_en": "Tremor-Tremor Fruit",
+        "id": "A06H",
+        "name": "震震果實・Lv.1",
+        "name_en": "Shaking Fruit · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 11%}，600 範圍 20 萬{magic|魔法傷害}；{control|緩速 25%} 共 3 秒，另維持{control|緩速 10%} 共 2 秒。",
-        "description_en": "Attacks have an {chance|11% chance} to deal 200,000 {magic|magic damage} in a radius of 600. Slows by 25% for 3 seconds, followed by a 10% slow for 2 seconds."
-      },
-      {
-        "id": "skill-5-31-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "普攻具有 350 範圍濺射。",
-        "description_en": "Basic attacks deal splash damage in a radius of 350."
+        "description": "以震震果實之力有效攻擊敵人。\n\n◎基本效果：普通攻擊 350 範圍濺射\n◎發動條件：攻擊時 11% 機率\n◎範圍：600\n◎傷害：{magic|200,000 魔法傷害}\n◎暈眩：降低被技能命中的敵人 25% 移動速度，持續 3 秒\n◎餘震：降低影響區域內 10% 移動速度，持續 2 秒",
+        "description_en": "Effectively attacks enemies with the power of the Tremor-Tremor Fruit.\n\n◎Basic Effect: Basic attack 350 range splash\n◎Activation Condition: 11% chance on attack\n◎Range: 600\n◎Damage: 200,000 {magic|Magic Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 25% for 3 seconds\n◎Aftershock: Reduces movement speed by 10% for 2 seconds within the affected area"
       }
     ]
   },
@@ -5372,28 +5550,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-32-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的友軍{buff|攻擊 +35%、攻速 +7%}。",
-        "description_en": "Increases attack damage by 35% and attack speed by 7% for allies in a radius of 800."
+        "id": "A09L",
+        "name": "風風果實・Lv.1",
+        "name_en": "Wind-Wind Fruit · Lv.1",
+        "type": "",
+        "description": "生成強風對敵人造成重大傷害。\n\n◎發動條件：攻擊時 11% 機率\n◎範圍：525\n◎傷害：{magic|180,000 魔法傷害}\n◎額外效果：影響區域內暈眩 2.65 秒",
+        "description_en": "Attacks have an 11% chance to deal 180,000 {magic|magic damage} within 525 range and stun enemies for 2.65 seconds."
       },
       {
-        "id": "skill-5-32-6227d9429f",
-        "name": "風風果實",
-        "name_en": "Wind-Wind Fruit",
+        "id": "A09J",
+        "name": "破壞工作",
+        "name_en": "Sabotage",
         "type": "",
-        "description": "{chance|攻擊 11%}，525 範圍 18 萬{magic|魔法傷害}、{control|暈眩 2.65 秒}。",
-        "description_en": "Attacks have a {chance|11% chance} to deal 180,000 {magic|magic damage} and {control|stun enemies for 2.65 seconds} in a radius of 525."
+        "description": "我們正在各區域展開行動，建立革命據點。\n\n◎基本效果：故事防禦額外降低 45",
+        "description_en": "We are launching operations in each region to establish bases for the revolution.\n\n◎Basic Effect: Story Defense reduced by an additional 45"
       },
       {
-        "id": "skill-5-32-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A09M",
+        "name": "革命軍",
+        "name_en": "Revolutionary Army",
         "type": "",
-        "description": "故事敵人額外{control|降防 45}；自身攻擊力額外 +3 萬。",
-        "description_en": "The story’s enemies have an additional defense reduction of 45; their own attack power is increased by 30,000."
+        "description": "我是革命軍龍。\n\n◎基本效果：800 範圍內盟友攻擊速度增加 7%，攻擊力增加 35%",
+        "description_en": "Dragon increases allies' attack speed by 7% and attack power by 35% within 800 range."
       }
     ]
   },
@@ -5453,28 +5631,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-33-fc99a633f3",
-        "name": "暴擊",
-        "name_en": "Critical Hit",
+        "id": "A09U",
+        "name": "影子吸收",
+        "name_en": "Shadow Absorption",
         "type": "",
-        "description": "{chance|普攻 18%} 觸發 11 倍暴擊、單體{control|暈 3 秒}，{control|無視抗性}。",
-        "description_en": "Basic attacks have an {chance|18% chance} to land an 11× critical hit and stun one target for 3 seconds, ignoring resistance."
+        "description": "你處於吸收影子後的強化狀態。\n\n◎基本效果：攻擊力 +100,000 加成\n◎額外效果：傳說升級時攻擊力提升至 2000▲\n　▶ 基礎攻擊速度提升降至 135%▼，攻擊速度提升降至 4%▼\n◎額外效果 2：靈魂爆炸觸發時 3% 機率攻擊加成增加 20,000\n　▶ 攻擊力提升加成最高 200,000",
+        "description_en": "You are in a strengthened state after absorbing shadows.\n\n◎Basic Effect: Attack Power +100,000 Bonus\n◎Additional Effect: Attack power increase upon Legendary upgrade rises to 2000▲\n　▶ Base attack speed increase reduced to 135%▼, attack speed increase reduced to 4%▼\n◎Additional Effect 2: 3% chance to increase Attack bonus by 20,000 when Spirit Explosion is triggered\n　▶ Attack power increase bonus up to a maximum of 200,000"
       },
       {
-        "id": "skill-5-33-61377f3850",
-        "name": "怨魂爆發",
-        "name_en": "Vengeful Spirit Burst",
+        "id": "A09V",
+        "name": "影襲・一擊必殺",
+        "name_en": "Shadow Strike · One-Shot Kill",
         "type": "",
-        "description": "對單體造成至少 36 萬傷害時觸發，含防禦計算；500 範圍造成該傷害 8%＋25 萬{magic|魔法傷害}，單體另加 50 萬{important|固定傷害}。Boss／狂暴每次命中皆觸發，另受最大生命 2% {important|固定傷害}。",
-        "description_en": "Triggers when a single target takes at least 360,000 damage after defense. Deals 8% of that damage plus 250,000 as {magic|magic damage} in a radius of 500. One target takes 500,000 additional {important|fixed damage}. Every hit against Bosses or Berserk enemies triggers the effect and deals additional {important|fixed damage} equal to 2% of max HP."
-      },
-      {
-        "id": "skill-5-33-17890bfcdc",
-        "name": "攻擊成長",
-        "name_en": "Attack Damage Growth",
-        "type": "passive",
-        "description": "自身{buff|攻擊 +10 萬}。怨魂爆發時有 3% 機率使此加成再 +2 萬，加成最多 20 萬。傳說升級的攻擊增量為 2,000、基礎攻速增量為 135%、後續攻速增量為 4%。",
-        "description_en": "Self-attack power increases by 100,000. When a vengeful spirit is activated, there is a {chance|3% chance} that this increase can further increase by 20,000, with a maximum increase of 200,000. The attack power increment during legendary upgrades is 2,000, the base attack speed increment is 135%, and the subsequent attack speed increment is 4%."
+        "description": "我以蘊含老練劍士精神的劍術發出單一劈斬。\n\n◎發動條件：普通攻擊時 18% 機率造成 11 倍爆擊\n◎額外效果：暈眩 3 秒（無視抗性）\n\n怨靈爆發\n◎發動條件：對單一敵人造成 360,000 以上傷害時（包括護甲計算）\n◎範圍：500\n◎傷害：{magic|傷害 8% + 250,000 魔法傷害}\n　▶ 對單一敵人額外造成 {important|500,000 固定傷害}\n   ▶ BOSS、狂暴：{important|總生命值 2% 額外固定傷害}\n◎額外效果：對 BOSS 與狂暴無視條件，每擊發動",
+        "description_en": "I deliver a single cleave with swordsmanship imbued with the spirit of a seasoned swordsman.\n\n◎Activation Condition: 18% chance of 11x critical on basic attack\n◎Additional Effect: 3-second stun (ignores resistance)\n\nVengeful Spirit Explosion\n◎Activation Condition: When dealing 360,000 or more damage to a single enemy (including armor calculation)\n◎Range: 500\n◎Damage: 8% of damage + 250,000 {magic|magic damage}\n　▶ Deals an additional 500,000 {important|fixed damage} to a single enemy\n   ▶ Boss, Enraged: 2% of total HP additional {important|fixed damage}\n◎Additional Effect: For Bosses and Enraged, it ignores conditions and activates with every hit"
       }
     ]
   },
@@ -5530,36 +5700,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-34-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 20%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 20%."
+        "id": "A072",
+        "name": "正義君臨",
+        "name_en": "Justice Reigning",
+        "type": "",
+        "description": "戰國的正義感壓制敵人。\n\n◎基本效果：降低 800 範圍內敵人 20% 移動速度",
+        "description_en": "Sengoku's sense of justice overwhelms his enemies.\n\n◎Basic Effect: Reduces enemy movement speed by 20% within an 800 range"
       },
       {
-        "id": "skill-5-34-64a8045f6c",
-        "name": "人人果實",
-        "name_en": "Human-Human Fruit",
+        "id": "A073",
+        "name": "人人果實・大佛 Lv.1",
+        "name_en": "Person Person Fruit · Great Buddha Lv.1",
         "type": "",
-        "description": "{chance|攻擊 10%}，600 範圍 24.5 萬{magic|魔法傷害}；單體非路線怪額外承受技能傷害 225% 的{physical|物理傷害}。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 600 units will suffer 245,000 {magic|magic damage}. Additionally, individual monsters that are not part of the main path will incur an extra 225% {physical|physical damage} from skill attacks."
+        "description": "據說與自然系同樣稀有的人人果實・幻獸種・大佛型態。\n\n◎基本效果：普通攻擊 285 範圍濺射\n◎發動條件：攻擊時 10% 機率\n◎範圍：600\n◎傷害：{magic|245000 魔法傷害}\n◎額外效果：非路線怪的單體敵人承受 {physical|技能傷害 225% 追加物理傷害}",
+        "description_en": "The Human-Human Fruit, Model: Great Buddha, a Mythical Zoan said to be as rare as a Logia.\n\n◎Basic Effect: Basic attack splash with a range of 285\n◎Activation Condition: 10% chance on attack\n◎Range: 600\n◎Damage: 245000 {magic|Magic Damage}\n◎Additional Effect: Single enemy that is not a lane monster takes 225% of skill damage additional {physical|physical damage}"
       },
       {
-        "id": "skill-5-34-daa5f95e2c",
-        "name": "仁義不滅",
-        "name_en": "Unbroken Loyalty",
+        "id": "A074",
+        "name": "仁慈不會消失",
+        "name_en": "Benevolence does not disappear",
         "type": "",
-        "description": "{chance|攻擊 10%}，900 範圍友軍{buff|攻擊 +30%}，敵人{control|降防 20}，持續 6 秒；不與其他同類激怒技能重複。",
-        "description_en": "Attacks have a {chance|10% chance} to increase allied attack damage by 30% and reduce enemy defense by 20 in a radius of 900 for 6 seconds. Does not stack with other effects of this type."
-      },
-      {
-        "id": "skill-5-34-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "普攻 285 範圍濺射。",
-        "description_en": "Basic attacks deal splash damage in a radius of 285."
+        "description": "提高友軍士氣並降低敵人士氣。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：900\n◎怒吼：提高友軍 30% 攻擊力\n　▶ 降低敵人 20 點防禦\n　▶ 無法與其他怒吼技能疊加\n◎持續時間：6 秒",
+        "description_en": "Raises friendly morale and lowers enemy morale.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 900\n◎Rage: Increases allies' attack power by 30%\n　▶ Reduces enemy defense by 20\n　▶ Cannot stack with other Rage skills\n◎Duration: 6 seconds"
       }
     ]
   },
@@ -5621,36 +5783,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-35-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的友軍{buff|攻擊 +32%}，800 範圍內的敵人{control|緩速 30%}。",
-        "description_en": "Enemy attacks within range of 825 increase by 32%. Enemies within range of 800 slow down by 30%."
+        "id": "A0AG",
+        "name": "守護領主",
+        "name_en": "Guardian Lord",
+        "type": "",
+        "description": "這是貓蝮蛇的別名。\n\n◎基本效果：825 範圍內我方攻擊力增加 32%\n◎額外效果：800 範圍內敵人移動速度降低 30%",
+        "description_en": "This is Nekomamushi's alias.\n\n◎Basic Effect: Increases the attack power of allies in an 825 range by 32%\n◎Additional Effect: Reduces enemy movement speed by 30% within an 800 range"
       },
       {
-        "id": "skill-5-35-a374f048f9",
-        "name": "狂憤",
-        "name_en": "Fury",
+        "id": "A0AH",
+        "name": "光",
+        "name_en": "Light",
         "type": "",
-        "description": "生命能量 30，自然每秒 +2。攻擊 Boss 時立即使用，對 600 範圍造成 200 萬＋最大生命 5% 的{important|固定傷害}，另有同範圍 50 萬＋最大生命 0.25% 的{magic|魔法傷害}。",
-        "description_en": "Consumes 30 points of health energy. Naturally increases damage by 2 per second. Should be used immediately when attacking bosses. Causes {important|fixed damage} of 2,000,000 plus 5% of the target’s max HP to all enemies within a range of 600 units. Additionally, causes {magic|magic damage} of 500,000 plus 0.25% of the target’s max HP to enemies within the same range."
+        "description": "你生氣了。\n\n◎觸發條件：生命 30（基礎回復 2）\n◎目標：攻擊 BOSS 時立即使用狂亂\n◎範圍：600\n◎傷害：{important|2 million + 總生命 5% 固定傷害}\n　▶ 目標範圍 {magic|500,000 + 總生命 0.25% 魔法傷害}",
+        "description_en": "You are angry.\n\n◎Activation Condition: Health 30 (Base Recovery 2)\n◎Target: Use Frenzy immediately upon attacking a boss\n◎Range: 600\n◎Damage: 2 million + 5% of total HP {important|fixed damage}\n　▶ Target range 500,000 + 0.25% of total HP {magic|magic damage}"
       },
       {
-        "id": "skill-5-35-f21f24ca13",
-        "name": "電擊",
-        "name_en": "Electric Shock",
+        "id": "A0AI",
+        "name": "電擊・貓蝮蛇",
+        "name_en": "Dengeki · Nekomamushi",
         "type": "",
-        "description": "{chance|攻擊 14%}，500 範圍 22.25 萬＋最大生命 0.24% {important|固定傷害}；狂暴另受最大生命 7.5% {important|固定傷害}。",
-        "description_en": "During attacks, there is a {chance|14% chance} that enemies within a radius of 500 units will suffer {important|fixed damage}: 222,500 + 0.24% of the enemy’s max HP. In addition to this, the Furious mode also causes a {important|fixed damage} to enemies, amounting to 7.5% of their max HP."
-      },
-      {
-        "id": "skill-5-35-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "普攻 315 範圍 4 萬{magic|魔法}，單體另加 50%；自身{buff|攻擊 +4} 萬。",
-        "description_en": "Basic attacks deal 40,000 {magic|magic damage} in a radius of 315, with 50% additional damage to one target. Increases this unit’s attack damage by 40,000."
+        "description": "◎基本效果：自身攻擊力提升 40,000\n◎額外效果：每次攻擊對 315 範圍造成{magic|40k 魔法傷害}\n　▶ 對單體敵人造成{magic|額外 50% 魔法傷害}\n\n閃電\n◎發動條件：攻擊時 14% 機率\n◎範圍：500\n◎傷害：{important|222,500 + 總生命 0.24% 固定傷害}\n　▶ 對狂暴單位造成{important|總生命 7.5% 的額外真實傷害}",
+        "description_en": "◎Basic Effect: Increases own Attack Power by 40,000\n◎Additional Effect: Deals 315 range 40k {magic|magic damage} with every attack\n　▶ Deals 50% additional {magic|magic damage} to a single enemy\n\nLightning\n◎Activation Condition: 14% chance on attack\n◎Range: 500\n◎Damage: 222,500 + 0.24% of total HP {important|fixed damage}\n　▶ Deals 7.5% of total health as additional {important|true damage} to enraged units"
       }
     ]
   },
@@ -5697,20 +5851,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-36-a2182d59f3",
-        "name": "六王槍",
-        "name_en": "Six King Gun",
+        "id": "A0AB",
+        "name": "肉食・Lv.4",
+        "name_en": "Six Powers · Lv.4",
         "type": "",
-        "description": "{chance|攻擊 12%}，315 範圍 10 萬{magic|魔法傷害}；單體 34.5 萬 ×1～2 {magic|魔法傷害}，路線怪追加目前生命 34% {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|12% chance} to deal 100,000 {magic|magic damage} in a radius of 315. One target takes 345,000 × 1–2 {magic|magic damage}. Lane monsters take additional {magic|magic damage} equal to 34% of current HP."
+        "description": "這是政府直屬暗殺集團 CP9 的武術。\n\n◎基本效果：攻擊時 15% 機率對單體敵人造成 {physical|250,000 物理傷害}\n◎額外效果：暈眩單體敵人 0.6 秒",
+        "description_en": "This is the martial arts of CP9, a government-affiliated assassination group.\n\n◎Basic Effect: 15% chance on attack to deal 250,000 {physical|physical damage} to a single enemy\n◎Additional Effect: Stuns a single enemy for 0.6 seconds"
       },
       {
-        "id": "skill-5-36-a4c6d4ea9a",
-        "name": "六式 Lv.4",
-        "name_en": "Six Powers Lv. 4",
+        "id": "A0AC",
+        "name": "六王",
+        "name_en": "Six Kings",
         "type": "",
-        "description": "{chance|攻擊時 15%}，對單體造成 25 萬{physical|物理傷害}並{control|暈眩 0.6 秒}。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 250,000 {physical|physical damage} to one target and stun it for 0.6 seconds."
+        "description": "CP9 以終極技巧六王劍打擊敵人。\n\n◎發動條件 : 攻擊時 12% 機率\n◎範圍 : 315\n◎傷害 : {magic|100,000 魔法傷害}\n　▶ 單體目標{magic|345000(x1~2) 魔法傷害}\n　▶ 若目標為路線怪物，{magic|目前生命 34% 追加魔法傷害}",
+        "description_en": "CP9 Strikes the enemy with the ultimate technique, the Six Kings' Sword.\n\n◎Activation Condition: 12% chance on attack\n◎Range: 315\n◎Damage: 100,000 {magic|Magic Damage}\n　▶ Single target 345000(x1~2) {magic|magic damage}\n　▶ If target is a lane monster 34% of current health bonus {magic|magic damage}"
       }
     ]
   },
@@ -5752,20 +5906,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-37-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|緩速 25%}。傳說升級的攻擊增量為 850、基礎攻速增量為 76%、後續攻速增量為 7%。",
-        "description_en": "Enemies within the range of 850 will experience a 25% slowdown in attack speed. For units with legendary upgrades, the increased attack speed is 850; for those with basic upgrades, it’s 76%, and for those with further upgrades, it’s 7%."
+        "id": "A05K",
+        "name": "重重果實",
+        "name_en": "Gravity Gravity Fruit",
+        "type": "",
+        "description": "以重重果實之力碾壓周圍敵人。\n\n◎基本效果：降低 850 範圍內敵人 25% 移動速度",
+        "description_en": "Crushes surrounding enemies with the power of the Gravity Gravity Fruit.\n\n◎Basic Effect: Reduces enemy movement speed by 25% within an 850 range"
       },
       {
-        "id": "skill-5-37-5affe311e0",
+        "id": "A05L",
         "name": "重力刀",
         "name_en": "Gravity Sword",
         "type": "",
-        "description": "{chance|攻擊 14%}，450 範圍 19.25 萬{magic|魔法傷害}；單體追加 2.5 倍{physical|物理傷害}，範圍{control|暈眩 2.4 秒}、{magic|魔法}{control|防禦降低 1%}。",
-        "description_en": "During attacks, there is a {chance|14% chance} that enemies within a radius of 450 units will suffer 192,500 {magic|magic damage}. Each individual enemy also receives an additional 2.5 times {physical|physical damage}. The area experiences a {control|stun for 2.4 seconds}, and the magic defense of enemies decreases by 1%."
+        "description": "將重力加諸於劍上。\n\n◎基本效果 : 傳說升級時攻擊力成長提高至850▲\n　▶ 基礎攻擊速度成長降至76%▼，攻擊速度成長提高至7%▲\n◎發動條件 : 攻擊時 14% 機率\n◎範圍 : 450\n◎傷害 : {magic|192500 魔法傷害}\n　▶ 單體目標{physical|2.5 倍追加物理傷害}\n◎追加效果 : 受影響區域暈眩 2.4 秒，並使魔法防禦降低 1%",
+        "description_en": "Adds the force of gravity to the sword.\n\n◎Basic Effect: Attack power increase upon Legendary upgrade rises to 850▲\n　▶ Base attack speed increase decreased to 76%▼, Attack speed increase increased to 7%▲\n◎Activation Condition: 14% chance on attack\n◎Range: 450\n◎Damage: 192500 {magic|Magic Damage}\n　▶ Single target 2.5x bonus {physical|physical damage}\n◎Additional Effect: Stuns for 2.4 seconds in the affected area and Reduces Magic Defense by 1%"
       }
     ]
   },
@@ -5804,28 +5958,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-38-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "600 範圍內的友軍{buff|攻速增加 17%}。",
-        "description_en": "Increases the attack speed of allies within 600 range by 17%."
+        "id": "A0AD",
+        "name": "友情",
+        "name_en": "Friendship",
+        "type": "",
+        "description": "守護友情的堅定鯨魚。\n\n◎基本效果：提高 600 範圍內友軍單位 17% 攻擊速度",
+        "description_en": "It is a steadfast whale that protects friendship.\n\n◎Basic Effect: Increases the attack speed of allied units within a 600 range by 17%"
       },
       {
-        "id": "skill-5-38-545152fd07",
-        "name": "頭槌",
-        "name_en": "Headbutt",
+        "id": "A0AE",
+        "name": "擊碎紅土大陸的頭槌",
+        "name_en": "A headbutt that breaks the redline",
         "type": "",
-        "description": "{chance|攻擊 27%} 觸發，第 7 次打擊必定發動；575 範圍 17.5 萬{magic|魔法傷害}，單體追加 30 萬 ×路線怪 1／Boss 2／故事 3 的{magic|魔法傷害}；{control|暈眩 2.25 秒}。",
-        "description_en": "Attacks have a {chance|27% chance} to trigger this effect, and every 7th hit always triggers it. Deals 175,000 {magic|magic damage} and {control|stuns for 2.25 seconds} in a radius of 575. One target takes 300,000 additional {magic|magic damage}, multiplied by 1 for lane monsters, 2 for Bosses, and 3 for Story targets."
-      },
-      {
-        "id": "skill-5-38-d0b9c615df",
-        "name": "限制／其他",
-        "name_en": "Restrictions and Other Effects",
-        "type": "",
-        "description": "發動後自身無法行動 0.65 秒；普攻 250 範圍濺射。",
-        "description_en": "Cannot act for 0.65 seconds after activation. Basic attacks deal splash damage in a radius of 250."
+        "description": "拉布為了與倫巴海賊團重逢，不斷撞擊紅土大陸。\n\n◎基本效果：傳說升級時攻擊力增加提升至 1500▲\n　▶ 基礎攻擊速度增加降至 35%▼，攻擊速度增加降至 4%▼\n◎額外效果：普通攻擊 250 範圍濺射\n\n頭槌\n◎發動條件：攻擊時 27% 機率\n　▶ 第 7 次攻擊必定發動頭槌\n◎範圍：575\n◎傷害：{magic|175000 魔法傷害}\n　▶ 對單體敵人造成 {magic|300,000 x 倍率（路線 x1／BOSS x2／故事 x3）追加魔法傷害}\n◎額外效果：受影響區域暈眩 2.25 秒\n◎懲罰：頭槌後 0.65 秒內無法移動。",
+        "description_en": "Laboon constantly rams into the Red Line to meet the Rumbar Pirates.\n\n◎Basic Effect: Attack power increase upon Legendary upgrade rises to 1500▲\n　▶ Base attack speed increase reduced to 35%▼, Attack speed increase reduced to 4%▼\n◎Additional Effect: Basic attack 250 range splash\n\nheadbutt\n◎Activation Condition: 27% chance on attack\n　▶ Guaranteed Headbutt on 7th hit\n◎Range: 575\n◎Damage: 175000 {magic|Magic Damage}\n　▶ Deals 300,000 x multiplier (Line x1 / Boss x2 / Story x3) additional {magic|magic damage} to a single enemy\n◎Additional Effect: 2.25 second stun in the affected area\n◎Penalty: Becomes immobile for 0.65 seconds after Headbutt."
       }
     ]
   },
@@ -5869,28 +6015,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-39-eedeb64c87",
-        "name": "霸王色劍舞",
-        "name_en": "Conqueror's Sword Dance",
+        "id": "A077",
+        "name": "勇氣劍術・Lv.2",
+        "name_en": "Swordsmanship of Valor · Lv.2",
         "type": "",
-        "description": "{chance|攻擊 11%}，600 範圍 12.5 萬{magic|魔法傷害}、{control|暈眩 2.2 秒}。",
-        "description_en": "Attacks have a {chance|11% chance} to deal 125,000 {magic|magic damage} and {control|stun enemies for 2.2 seconds} in a radius of 600."
+        "description": "將霸氣注入斬擊，造成強力傷害。\n\n◎發動條件：普通攻擊時 20% 機率造成 10 倍爆擊傷害 + {physical|250,000 物理傷害}\n◎額外效果：暈眩單一敵人 0.75 秒\n\n霸王色霸氣\n◎發動條件：普通攻擊時 11% 機率\n◎範圍：600\n◎傷害：{magic|125000 魔法傷害}\n◎額外效果：影響區域內暈眩 2.2 秒",
+        "description_en": "Infuses sword strikes with Haki to inflict powerful damage.\n\n◎Activation Condition: 20% chance on basic attack to deal 10x critical damage + 250,000 {physical|physical damage}\n◎Additional Effect: Stuns a single enemy for 0.75 seconds\n\nHaki of the Conqueror\n◎Activation Condition: 11% chance on basic attack\n◎Range: 600\n◎Damage: 125000 {magic|Magic Damage}\n◎Additional Effect: 2.2 second stun in the affected area"
       },
       {
-        "id": "skill-5-39-46ff4ab5f9",
-        "name": "霸王色霸氣",
-        "name_en": "Conqueror's Haki",
+        "id": "A078",
+        "name": "霸王色霸氣 - 傑克・Lv.1",
+        "name_en": "Conqueror's Haki - Shanks · Lv.1",
         "type": "",
-        "description": "1,050 範圍每 0.5 秒造成 31,250{magic|魔法傷害}；敵人進入範圍時，另受最大生命 3% {magic|魔法傷害}、{control|暈眩 0.64 秒}，並使敵人承受的{magic|魔法傷害}增加 8%，每個體僅一次，不可重複。",
-        "description_en": "Deals 31,250 {magic|magic damage} every 0.5 seconds in a radius of 1,050. When an enemy enters the area, it takes {magic|magic damage} equal to 3% of max HP, is stunned for 0.64 seconds, and takes 8% more {magic|magic damage}. This entry effect triggers once per enemy."
-      },
-      {
-        "id": "skill-5-39-9ded110c27",
-        "name": "暴擊追擊",
-        "name_en": "Critical Follow-Up",
-        "type": "",
-        "description": "{chance|普攻 20%} 觸發 10 倍暴擊＋25 萬{physical|物理傷害}、單體{control|暈眩 0.75 秒}。",
-        "description_en": "When used as a basic attack, there is a {chance|20% chance} to trigger a 10-fold damage boost of 250,000 {physical|physical damage}. Additionally, each unit will be knocked unconscious for 0.75 seconds."
+        "description": "強大的霸王色霸氣，光是靠近就足以令人窒息。\n\n◎基本效果：每 0.5 秒對自身周圍 1,050 範圍內的敵人造成 {magic|31,250 魔法傷害}\n◎霸氣：敵人接近自身周圍 1050 範圍時發動\n◎傷害：單體敵人承受 {magic|總生命 3% 魔法傷害} + 暈眩 0.64 秒\n　▶ 霸氣對每個單位僅發動一次，且不與其他霸氣疊加。\n◎額外效果：對目標造成 魔法傷害增幅 8%",
+        "description_en": "It is a powerful Conqueror's Haki strong enough to suffocate you just by getting close.\n\n◎Basic Effect: Deals 31,250 {magic|magic damage} to enemies within a 1,050 radius around yourself every 0.5 seconds\n◎Haki: Activates when an enemy approaches within a 1050 radius around yourself\n◎Damage: Single enemy 3% of total HP {magic|magic damage} + 0.64 second stun\n　▶ Haki activates only once per entity and does not stack with other Haki.\n◎Additional Effect: Increases {magic|magic damage} taken by the target by 8%."
       }
     ]
   },
@@ -5917,7 +6055,7 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-6-4",
-      "stl-7-1",
+      "stl-7-2",
       "stl-8-2",
       "stl-6-5"
     ],
@@ -5926,8 +6064,8 @@ const ORD_DATA = [
         "value": null,
         "remark": ""
       },
-      "stl-7-1": {
-        "value": 1.25,
+      "stl-7-2": {
+        "value": 1.2,
         "remark": ""
       },
       "stl-8-2": {
@@ -5937,20 +6075,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-5-40-73c072744c",
-        "name": "生命回復光環",
-        "name_en": "HP Regeneration Aura",
-        "type": "",
-        "description": "800 範圍內的友軍{buff|每秒回復 1.2 生命}。",
-        "description_en": "Allies within 800 range regenerate 1.2 HP per second."
+        "id": "A04I",
+        "name": "特別軍官・Lv.2",
+        "name_en": "Special Officer · Lv. 2",
+        "type": "passive",
+        "description": "以特別軍官身分提升友軍士氣。\n\n◎基本效果：800 範圍內的友軍{buff|每秒回復 1.2 生命}。",
+        "description_en": "Allies within 800 range {buff|regenerate 1.2 HP per second}."
       },
       {
-        "id": "skill-5-40-79a8788e85",
-        "name": "玩具 No.31",
-        "name_en": "Toy No. 31",
-        "type": "",
-        "description": "消耗 100 生命，對 400 範圍造成 50 萬{magic|魔法傷害}，隨機刪除範圍內一名路線怪並召喚玩具 No.31。玩具會攻擊砂糖的攻擊目標。Boss／狂暴可各免條件觸發一次，與其他速攻互斥。",
-        "description_en": "Consumes 100 HP and deals 500,000 {magic|magic damage} in a radius of 400. Removes a random lane monster within that area and summons Toy No. 31, which attacks Sugar’s target. Against Bosses or Berserk enemies, this can trigger once each without the normal condition. Does not stack with other quick attack effects."
+        "id": "A06Z",
+        "name": "童趣果實・Lv.2",
+        "name_en": "Hobby-Hobby Fruit · Lv. 2",
+        "type": "passive",
+        "description": "能把人變成玩具的果實能力。\n\n◎發動條件：生命 100（基礎回復 0.5／攻擊 +1）\n◎快速發動： 對 BOSS 與狂暴單位 無視條件發動 1 次\n　▶ 不與其他快速發動效果重疊。\n◎範圍：400\n◎傷害：{magic|500,000 魔法傷害}\n　▶ 刪除範圍內 1 名隨機路線怪並召喚「玩具 No.31」\n　▶ 召喚的「玩具 No.31」會攻擊砂糖正在攻擊的目標。",
+        "description_en": "Turns people into toys.\n\n◎Activation: 100 HP (base regeneration 0.5 HP per second, +1 HP per attack).\n◎Quick activation: Can trigger once against Boss and Berserk units without meeting the usual condition. Does not stack with other quick activation effects.\n◎Range: 400\n◎Damage: 500,000 {magic|magic damage}\n▶ Removes one random lane monster in range and summons Toy No. 31.\n▶ Toy No. 31 attacks Sugar's current target."
       }
     ]
   },
@@ -5967,28 +6105,20 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-5-41-stitch-fruit",
-        "name": "針針果實",
+        "id": "A0II",
+        "name": "針針果實・Lv.2",
         "name_en": "Stitch-Stitch Fruit",
-        "type": "passive",
-        "description": "850 範圍敵人{control|緩速 10%}。每次攻擊對 550 範圍造成 30 萬{important|固定傷害}。航法選擇霸王之路的戒嚴令後，緩速提高至 20%，攻擊改為 650 範圍 50 萬固定傷害。故事目標只承受 33%。",
-        "description_en": "Enemies within a range of 850 receive a 10% reduction in speed. Each attack causes a {important|fixed damage} of 300,000 to enemies within a range of 550. After issuing a ban order for the “Path of Domination,” the reduction in speed increases to 20%. Attacks now inflict a {important|fixed damage} of 500,000 on enemies within a radius of 650. Story enemies only suffer a 33% reduction in damage."
+        "type": "",
+        "description": "【等級 1】\n運用縫縫果實之力封印並束縛敵人。\n\n◎基本效果：降低 850 範圍內敵人 10% 移動速度\n◎額外效果：每次攻擊對 550 範圍造成 {important|300,000 固定傷害}\n　▶ 對故事目標僅適用 33% 傷害。\n\n【等級 2】\n運用縫縫果實之力封印並束縛敵人。\n\n◎基本效果：降低 850 範圍內敵人 20% 移動速度\n◎額外效果：每次攻擊對 650 範圍造成 {important|500000 固定傷害}\n　▶ 對故事目標僅適用 33% 傷害。\n\n高級訂製拼布\n◎發動條件：每第 4 次攻擊時\n◎範圍：650\n◎傷害：{important|120 萬固定傷害}\n　▶ 對故事目標僅適用 33% 傷害。\n◎額外效果：受影響區域暈眩 1.6 秒",
+        "description_en": "【Level 1】\nSlows enemies within 850 range by 10%. Each attack deals 300,000 {important|fixed damage} within 550 range. Story targets take 33% damage.\n\n【Level 2】\nSlows enemies within 850 range by 20%. Each attack deals 500,000 {important|fixed damage} within 650 range. Every 4th attack also deals 1.2 million {important|fixed damage} within 650 range and stuns for 1.6 seconds. Story targets take 33% damage."
       },
       {
-        "id": "skill-5-41-patchwork",
-        "name": "拼接縫補",
-        "name_en": "Patchwork",
-        "type": "passive",
-        "description": "每第 4 次攻擊對 650 範圍造成 120 萬{important|固定傷害}，並{control|暈眩 1.6 秒}。故事目標只承受 33% 傷害。",
-        "description_en": "Every 4th attack deals 1,200,000 {important|fixed damage} and {control|stuns for 1.6 seconds} in a radius of 650. Story targets take 33% of the damage."
-      },
-      {
-        "id": "skill-5-41-fixed-speed",
-        "name": "固定攻速",
-        "name_en": "Fixed Attack Speed",
-        "type": "passive",
-        "description": "每秒固定攻擊 1 次，免疫攻速增加及降低效果。可空中移動。",
-        "description_en": "Attacks once per second, unaffected by attack speed increases or decreases. Can fly."
+        "id": "A0QF",
+        "name": "咚塔塔族最強戰士",
+        "name_en": "Tontata's Strongest Warrior",
+        "type": "",
+        "description": "里歐是咚塔塔族最強的戰士，總是站在前線戰鬥。\n\n◎基本效果：里歐的攻擊速度固定。\n　▶ 攻擊速度固定為每秒 1 次\n　▶ 不受任何攻擊速度增加或減少效果影響。\n◎額外效果：可空中移動",
+        "description_en": "Leo is the strongest warrior of the Tontata tribe and always fights on the front lines.\n\n◎Basic Effect: Leo's attack speed is fixed.\n　▶ Attack speed fixed at 1 per second\n　▶ Is not affected by any attack speed increase or decrease effects.\n◎Additional Effect: Allows aerial movement"
       }
     ]
   },
@@ -6018,44 +6148,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-5-42-dual-eyes",
-        "name": "雙極眼 F",
-        "name_en": "Bipolar Eye (F)",
-        "type": "active",
-        "description": "按 F 在兩種型態間切換，{important|冷卻 10 秒}。蘆薈型態將箭轟擊替換成蘆薈，必中之箭改用已損失生命比例的{magic|魔法傷害}。切回箭轟擊型態時，必中之箭恢復最大生命比例的{explosive|爆發型傷害}。",
-        "description_en": "Press F to switch between the two forms. {important|Cooldown: 10 seconds}. In Aloe form, Aloe replaces Arrow Bombardment and Sure-Hit Arrow deals {magic|magic damage} based on missing HP. In Arrow Bombardment form, Sure-Hit Arrow deals {explosive|explosive damage} based on max HP."
+        "id": "A0LN",
+        "name": "雙極之眼(F)",
+        "name_en": "Dual Eyes (F)",
+        "type": "",
+        "description": "【等級 1】\n展現連世界之王都覬覦的巨大潛力。\n\n◎使用效果：「必中之箭」 變更效果\n　▶ 追加傷害變更為 {magic|依已損失生命比例計算的魔法傷害}\n◎額外效果：「箭雨」 → 「蘆薈」 變更\n　▶ 變更為對少數敵人造成致命 {magic|魔法傷害} 的技能\n◎冷卻時間：10 秒\n\n【等級 2】\n展現連世界之王都覬覦的巨大潛力。\n\n◎使用效果：「必中之箭」 變更效果\n　▶ 追加傷害變更為 {explosive|依總生命比例計算的爆炸傷害}\n◎額外效果：「蘆薈」 → 「箭雨」 變更\n　▶ 變更為對多名敵人造成 {explosive|爆炸傷害} 的技能\n◎冷卻時間：10 秒",
+        "description_en": "【Level 1】\nChanges Sure-Hit Arrow's bonus to {magic|magic damage} based on missing HP. Replaces Arrow Barrage with Aloe, concentrating {magic|magic damage} on fewer targets. Cooldown is 10 seconds.\n\n【Level 2】\nChanges the bonus to {explosive|explosive damage} based on maximum HP. Replaces Aloe with Arrow Barrage, dealing {explosive|explosive damage} to multiple enemies. Cooldown is 10 seconds."
       },
       {
-        "id": "skill-5-42-arrow-bombardment",
-        "name": "箭轟擊",
-        "name_en": "Arrow Bombardment",
-        "type": "passive",
-        "description": "普通攻擊時發動，施法時間 1 秒，生成大量箭矢轟炸敵人所在位置。550 範圍內命中 10 次，每次造成 5 萬＋目標最大生命值 0.175% 的{explosive|爆炸傷害}，對劇情目標效果減半。{important|絕對冷卻 16 秒}。",
-        "description_en": "Triggers on a basic attack and takes 1 second to cast. A volley of arrows hits 10 times in a radius of 550 around the target’s position. Each hit deals 50,000 plus 0.175% of the target’s max HP as {explosive|explosive damage}. The effect is halved against Story targets. {important|Absolute cooldown: 16 seconds}."
-      },
-      {
-        "id": "skill-5-42-arrow-fruit",
-        "name": "箭箭果實 Lv.1",
-        "name_en": "Arrow Arrow Fruit Lv. 1",
-        "type": "passive",
-        "description": "從體內拔出必中箭攻擊敵人。{chance|攻擊時 15%} 機率對單一敵人額外造成 20 萬{physical|物理傷害}，並使其{control|暈眩 0.8 秒}。",
-        "description_en": "Pulls a sure-hit arrow from the body to attack. Attacks have a {chance|15% chance} to deal 200,000 additional {physical|physical damage} to one target and stun it for 0.8 seconds."
-      },
-      {
-        "id": "skill-5-42-sure-hit-arrow",
-        "name": "必中之箭",
-        "name_en": "Sure-Hit Arrow",
-        "type": "passive",
-        "description": "{chance|攻擊時 15%}，385 範圍命中 3 次，每次造成 6 萬{important|固定傷害}。箭轟擊型態對範圍內隨機路線怪追加最大生命 3.75% 的{explosive|爆發型傷害}。蘆薈型態若攻擊目標為路線怪，改對該目標追加已損失生命 7.5% 的{magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|15% chance} to hit 3 times in a radius of 385 for 60,000 {important|fixed damage} per hit. In Arrow Bombardment form, a random lane monster in range takes additional {explosive|explosive damage} equal to 3.75% of max HP. In Aloe form, if the attack target is a lane monster, that target instead takes additional {magic|magic damage} equal to 7.5% of missing HP."
-      },
-      {
-        "id": "skill-5-42-aloe",
+        "id": "A0TL",
         "name": "蘆薈",
         "name_en": "Aloe",
-        "type": "passive",
-        "description": "蘆薈型態下普攻觸發，施法 1 秒。對單體命中 10 次，每次造成 10 萬{magic|魔法傷害}，路線目標另受已損失生命 5% 的魔法傷害。{important|絕對冷卻 16 秒}。",
-        "description_en": "When the Aloe-type attack is activated, the spell takes effect for 1 second. If the spell hits a single target 10 times, each hit causes 100,000 {magic|magic damage}. Targets along the path receive an additional 5% of their lost health in {magic|magic damage}. The Cooldown is 16 seconds."
+        "type": "",
+        "description": "【等級 1】\n生成大量箭矢轟擊敵人所在位置。\n\n◎發動條件：普通攻擊時發動\n◎施放時間：1 秒\n◎範圍：550\n◎傷害：每擊爆炸傷害 {explosive|50k + 總生命值 0.175%}（對故事目標適用一半）\n◎命中次數：10 擊\n◎絕對冷卻：16 秒\n\n【等級 2】\n生成無情追蹤目標的箭矢，將敵人引向死亡。\n\n◎發動條件：普通攻擊時發動\n◎施放時間：1 秒\n◎傷害：每擊對單一敵人造成 {magic|100,000 魔法傷害}\n　▶ 若目標為線路怪物，單一敵人 {magic|已損失生命值 5% 魔法傷害}\n◎命中次數：10 擊\n◎絕對冷卻：16 秒",
+        "description_en": "Basic attacks trigger 10 hits after a 1-second cast. Absolute cooldown is 16 seconds.\n\n【Level 1】\nEach hit deals {explosive|explosive damage} equal to 50,000 + 0.175% of maximum HP within 550 range. Story targets take half damage.\n\n【Level 2】\nEach hit deals 100,000 {magic|magic damage} to one enemy. A targeted lane monster takes {magic|magic damage} equal to 5% of missing HP."
+      },
+      {
+        "id": "A1BF",
+        "name": "箭箭果實・Lv.1",
+        "name_en": "Arrow-Arrow Fruit · Lv.1",
+        "type": "",
+        "description": "【等級 1】\n從身體抽出必中之箭攻擊敵人。\n\n◎基本效果 : 攻擊時 15% 機率對單體敵人造成{physical|200,000 追加物理傷害}並暈眩 0.8 秒\n\n必中之箭 :: 敵\n◎發動條件 : 攻擊時 15% 機率\n◎範圍 : 385\n◎傷害 : 每擊固定傷害{important|60,000 }\n　▶ 對範圍內隨機路線怪物造成{explosive|總生命 3.75% 爆炸傷害}\n◎命中次數 : 3 次\n\n【等級 2】\n從身體抽出必中之箭攻擊敵人。\n\n◎基本效果 : 攻擊時 15% 機率對單體敵人造成{physical|200,000 追加物理傷害}並暈眩 0.8 秒\n\n必中之箭 :: 藍\n◎發動條件 : 攻擊時 15% 機率\n◎範圍 : 385\n◎傷害 : 每擊固定傷害{important|60,000 }\n　▶ 若目標為路線怪物，對單體敵人造成{magic|已損失生命 7.5% 魔法傷害}\n◎命中次數 : 3 次",
+        "description_en": "Attacks have a 15% chance to deal an extra 200,000 {physical|physical damage} to one enemy and stun it for 0.8 seconds. Sure-Hit Arrow has a 15% chance on attack to strike 3 times within 385 range for 60,000 {important|fixed damage} per hit.\n\n【Level 1】\nA random lane monster in range takes {explosive|explosive damage} equal to 3.75% of maximum HP.\n\n【Level 2】\nIf the target is a lane monster, it takes {magic|magic damage} equal to 7.5% of missing HP."
       }
     ]
   },
@@ -6088,36 +6202,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-6-1-e81606c43e",
-        "name": "知識強化砲擊",
-        "name_en": "Knowledge-Enhanced Bombardment",
+        "id": "A0HC",
+        "name": "先制攻擊",
+        "name_en": "Preemptive Attack",
         "type": "",
-        "description": "有貝加龐克的知識時，魔力 100 觸發，600 範圍 185 萬{magic|魔法傷害}、{control|暈眩 3 秒}，無視 70% 抗性。",
-        "description_en": "When having the knowledge of Begapanks, consuming 100 points of magic energy triggers this effect. Enemies within a radius of 600 units will suffer 1,850,000 {magic|magic damage}, experiencing a {control|stun for 3 seconds}. 70% of enemies’ resistance to this damage is ignored."
+        "description": "以最先進技術提供即時戰術應對。\n\n◎快速攻擊：對 BOSS 與狂暴單位 無視條件發動 1 次\n　▶ 不與其他快速發動效果重疊。\n◎基本效果：發動咆哮砲 MAX 技能。\n◎額外效果：若目標為狂暴單位，承受 {magic|總生命 45% 追加魔法傷害}",
+        "description_en": "Provides immediate tactical response with state-of-the-art technology.\n\n◎Quick Attack: Bosses and Berserk Units 1-time limited condition-ignoring activation\n　▶ Does not overlap with other quick activation effects.\n◎Basic Effect: Activates Roar Cannon MAX skill.\n◎Additional Effect: If the target is a Berserk unit 45% of total health additional {magic|magic damage}"
       },
       {
-        "id": "skill-6-1-5aa5743556",
-        "name": "一般砲擊",
-        "name_en": "Standard Bombardment",
+        "id": "A0HD",
+        "name": "咆哮！",
+        "name_en": "Roar!",
         "type": "",
-        "description": "無該效果時，{chance|攻擊 10%}，600 範圍 20 萬{magic|魔法傷害}、{control|暈眩 1.4 秒}。",
-        "description_en": "When this effect is not active, there is a {chance|10% chance} that enemies within a radius of 600 units will suffer 200,000 {magic|magic damage}, causing a {control|stun for 1.4 seconds} during attacks."
+        "description": "將千陽號裝滿最大量可樂，發射獅吼炮。\n\n◎發動條件：不認識貝加龐克時，攻擊時 10%\n◎範圍：600\n◎傷害：{magic|200,000 魔法傷害}\n◎額外效果：影響區域內暈眩 1.4 秒\n\n獅吼炮 MAX\n與佛朗基在一起時變得更強的獅吼炮\n\n◎發動條件：貝加龐克的知識啟動時 100 魔力\n◎範圍：600\n◎傷害：{magic|1,850,000 魔法傷害}\n◎額外效果：暈眩單一敵人 3 秒並暈眩區域 3 秒（無視 70% 抗性）",
+        "description_en": "Fill the Sunny with the maximum amount of cola and fire the Roar Cannon.\n\n◎Activation Condition: 10% on attack when not knowing Vegapunk\n◎Range: 600\n◎Damage: 200,000 {magic|Magic Damage}\n◎Additional Effect: 1.4 second stun in the affected area\n\nRoar Cannon MAX\nRoar Cannon that gets stronger when with Franky\n\n◎Activation Condition: 100 Mana while Vegapunk's Knowledge is active\n◎Range: 600\n◎Damage: 1,850,000 {magic|Magic Damage}\n◎Additional Effect: Stuns a single enemy for 3 seconds and stuns the area for 3 seconds (ignores 70% resistance)"
       },
       {
-        "id": "skill-6-1-15c23c3403",
-        "name": "強化砲擊速攻",
-        "name_en": "Enhanced Quick Bombardment",
+        "id": "A0HE",
+        "name": "海賊船・千陽號",
+        "name_en": "Pirate Ship · Thousand Sunny",
         "type": "",
-        "description": "Boss／狂暴各可無視條件發動一次強化砲擊，與其他速攻互斥。狂暴目標另受最大生命 45% 的{magic|魔法傷害}。",
-        "description_en": "Both the Boss and the “Furious” states allow for the activation of enhanced attacks once per turn. These abilities are mutually exclusive with other fast-attack abilities. Targets under the Furious state also receive {magic|magic damage} equal to 45% of their max HP."
-      },
-      {
-        "id": "skill-6-1-multi-target",
-        "name": "多重普攻",
-        "name_en": "Multi-Target Basic Attacks",
-        "type": "passive",
-        "description": "普攻可同時攻擊 3 名敵人。",
-        "description_en": "The basic attack can hit up to 3 enemies at the same time."
+        "description": "身為海賊船，配備冒險所需的各種裝備。\n\n◎基本效果 : 基本攻擊同時攻擊 3 名敵人",
+        "description_en": "As a pirate ship, it is equipped with various gear necessary for adventure.\n\n◎Basic Effect: Attacks 3 enemies simultaneously on basic attack"
       }
     ]
   },
@@ -6173,28 +6279,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-2-7923e734a6",
-        "name": "魔力斬擊",
-        "name_en": "Mana Slash",
+        "id": "A0FY",
+        "name": "殘雪",
+        "name_en": "Remaining Snow",
         "type": "",
-        "description": "魔力 35，45 萬{magic|魔法傷害}；路線怪／狂暴最大生命 35% {magic|魔法傷害}，Boss 為最大生命 7%。",
-        "description_en": "Costs 35 mana and deals 450,000 {magic|magic damage}. The skill deals {magic|magic damage} equal to 35% of max HP against lane monsters and Berserk enemies, or 7% of max HP against Bosses."
+        "description": "發射多道圓形斬擊斬倒敵人。\n\n◎發動條件：35 魔力\n◎傷害：{magic|450,000 魔法傷害}\n◎額外效果：依該類型單一敵人總生命值等比例的 {magic|魔法傷害}\n　▶ 普通、狂暴：{magic|總生命值 35% 魔法傷害}\n　▶ BOSS：{magic|總生命值 7% 魔法傷害}",
+        "description_en": "Fires multiple circular slashes to cut down the enemy.\n\n◎Activation Condition: 35 Mana\n◎Damage: 450,000 {magic|Magic Damage}\n◎Additional Effect: Damage proportional to total HP of a single enemy of that type {magic|Magic Damage}\n　▶ Normal, Enraged: 35% of total health {magic|magic damage}\n　▶ Boss: 7% of total health {magic|magic damage}"
       },
       {
-        "id": "skill-6-2-05766f938a",
-        "name": "範圍斬擊",
-        "name_en": "Area Slash",
+        "id": "A0FZ",
+        "name": "和之國劍術・小菊",
+        "name_en": "Wano Country Swordsmanship · Kiku",
         "type": "",
-        "description": "{chance|攻擊時 14%}，475 範圍 20 萬{magic|魔法傷害}，單體另受 10 萬 ×1～3 魔法傷害。",
-        "description_en": "During attacks, there is a {chance|14% chance} that enemies within a radius of 475 units will suffer 200,000 {magic|magic damage}. Each individual enemy also suffers an additional damage of 100,000 × 1–3."
-      },
-      {
-        "id": "skill-6-2-swordsmanship",
-        "name": "和之國劍術",
-        "name_en": "Wano Country Swordsmanship",
-        "type": "passive",
-        "description": "{chance|攻擊時 20%}，單體 10 萬{physical|物理傷害}並{control|暈眩 2 秒}。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 100,000 {physical|physical damage} to one target and stun it for 2 seconds."
+        "description": "和之國武士菊之丞是劍術高手。\n\n◎發動條件：攻擊時 20% 機率\n◎傷害：{physical|100,000 物理傷害}\n◎額外效果：單體敵人暈眩 2 秒\n\n拔刀\n◎發動條件：攻擊時 14% 機率\n◎範圍：475\n◎傷害：{magic|200,000 魔法傷害 }\n　▶ 單體敵人承受 {magic|100,000(x1~3) 追加魔法傷害}",
+        "description_en": "Kikunojo, the samurai of Wano Country, is a master of swordsmanship.\n\n◎Activation Condition: 20% chance on attack\n◎Damage: 100,000 {physical|Physical Damage}\n◎Additional Effect: Stun single enemy for 2 seconds\n\nBaldo\n◎Activation Condition: 14% chance on attack\n◎Range: 475\n◎Damage: 200,000 {magic|magic damage}\n　▶ Single enemy 100,000(x1~3) bonus {magic|magic damage}"
       }
     ]
   },
@@ -6259,52 +6357,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-3-5edf60d756",
-        "name": "範圍電擊",
-        "name_en": "Area Electric Shock",
+        "id": "A0K7",
+        "name": "凱洛特王座形態切換(F)",
+        "name_en": "Carrot Throne Form Switch(F)",
         "type": "",
-        "description": "普通形態下{chance|攻擊時 15%}，425 範圍 30 萬{magic|魔法傷害}，受擊敵人承受的魔法傷害增加 1%。",
-        "description_en": "In normal form, attacks have a {chance|15% chance} to deal 300,000 {magic|magic damage} in a radius of 425. Enemies hit take 1% more {magic|magic damage}."
+        "description": "加洛特可以王座化。\n\n◎普通形態 : 攻擊速度提高 / 攻擊力降低 / 魔法傷害增幅\n◎王座形態 : 攻擊速度降低 / 攻擊力提高 / 空中移動 / {explosive|爆炸傷害增幅}\n◎冷卻時間 : 10 秒",
+        "description_en": "Carrot can be Thronized.\n\n◎Normal Form: Increase Attack Speed / Decrease Attack Power / Amplify {magic|Magic Damage}\n◎Throne Form: Attack Speed Decrease / Attack Power Increase / Air Movement / {explosive|Explosive Damage} Amplification\n◎Cooldown: 10 seconds"
       },
       {
-        "id": "skill-6-3-e0357a77da",
-        "name": "路線怪追擊",
-        "name_en": "Lane Monster Follow-Up",
+        "id": "A0G2",
+        "name": "衝擊",
+        "name_en": "Shock",
         "type": "",
-        "description": "普通形態下{chance|攻擊時 15%}，400 範圍 15 萬{magic|魔法傷害}，路線主目標另受目前生命 28% 的魔法傷害。",
-        "description_en": "In normal form, attacks have a {chance|15% chance} to deal 150,000 {magic|magic damage} in a radius of 400. If the primary target is a lane monster, it takes additional {magic|magic damage} equal to 28% of its current HP."
+        "description": "我擁有操控電力的力量。\n\n◎發動條件：攻擊時 20% 機率\n◎傷害：單一敵人 {physical|300k 物理傷害} 並暈眩 0.6 秒\n\n衝擊波\n◎發動條件：攻擊時 15% 機率\n◎範圍：400\n◎傷害：{magic|150k 魔法傷害}\n　▶ 若目標為線路怪物，單一敵人 {magic|目前生命值 28% 魔法傷害}",
+        "description_en": "I have the power to handle electricity.\n\n◎Activation Condition: 20% chance on attack\n◎Damage: Single enemy 300k {physical|Physical Damage} and 0.6 second stun\n\nshockwave\n◎Activation Condition: 15% chance on attack\n◎Range: 400\n◎Damage: 150k {magic|Magic Damage}\n　▶ If target is a lane monster, single enemy 28% of current health {magic|magic damage}"
       },
       {
-        "id": "skill-6-3-form-switch",
-        "name": "形態切換",
-        "name_en": "Form Switch",
-        "type": "active",
-        "description": "普通形態提高攻速、降低攻擊力，使用魔法增傷。月獅形態降低攻速、提高攻擊力，可空中移動並使用{explosive|爆發型增傷}。{important|冷卻 10 秒}。",
-        "description_en": "Normal form increases attack speed, reduces attack damage, and uses {magic|magic damage} amplification. Sulong form reduces attack speed, increases attack damage, can fly, and uses {explosive|explosive damage} amplification. {important|Cooldown: 10 seconds}."
+        "id": "A0G0",
+        "name": "艾雷克洛",
+        "name_en": "Elecclo",
+        "type": "",
+        "description": "施加電擊。\n\n◎發動條件 : 攻擊時 15% 機率\n◎範圍 : 425\n◎傷害 : {magic|300,000 魔法傷害}\n◎追加效果 : 受此技能傷害的敵人魔法傷害增幅 1%",
+        "description_en": "Applies an electric shock.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 425\n◎Damage: 300,000 {magic|Magic Damage}\n◎Additional Effect: Enemies damaged by this skill {magic|Magic Damage} Amplified by 1%"
       },
       {
-        "id": "skill-6-3-normal-strike",
-        "name": "普通形態・電擊",
-        "name_en": "Normal Form: Electric Shock",
-        "type": "passive",
-        "description": "{chance|攻擊時 20%} 對單體造成 30 萬{physical|物理傷害}並{control|暈眩 0.6 秒}。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 300,000 {physical|physical damage} to one target and stun it for 0.6 seconds."
+        "id": "A0RD",
+        "name": "高速電擊",
+        "name_en": "High-Speed Electro",
+        "type": "",
+        "description": "我擁有操控電力的力量。\n\n◎基本效果：攻擊時 50% 機率對單一敵人造成 {physical|350,000 物理傷害} 並暈眩 0.45 秒\n\n電氣露娜\n◎發動條件：攻擊時 16% 機率\n◎範圍：425\n◎傷害：{explosive|200,000 爆炸傷害 }\n◎額外效果：目標範圍內敵人 {explosive|爆炸傷害增幅 1%}\n　▶ 爆炸傷害增幅最高提高 25%。",
+        "description_en": "Attacks have a 50% chance to deal 350,000 {physical|physical damage} to one enemy and stun it for 0.45 seconds.\n\nElectro Luna\nAttacks have a 16% chance to deal 200,000 {explosive|explosive damage} within 425 range. Increases {explosive|explosive damage} taken in the area by 1%, up to 25%."
       },
       {
-        "id": "skill-6-3-sulong-strike",
-        "name": "月獅形態・電擊",
-        "name_en": "Sulong Form: Electric Shock",
-        "type": "passive",
-        "description": "{chance|攻擊時 50%} 對單體造成 35 萬{physical|物理傷害}並{control|暈眩 0.45 秒}。",
-        "description_en": "Attacks have a {chance|50% chance} to deal 350,000 {physical|physical damage} to one target and stun it for 0.45 seconds."
+        "id": "A0RG",
+        "name": "月之獅子・王座",
+        "name_en": "Lion of the Moon · Throne",
+        "type": "",
+        "description": "毛皮族在滿月下變得非常快速且強大。\n\n◎基本效果：高基礎攻擊傷害\n◎額外效果：可空中移動",
+        "description_en": "The Mink Tribe becomes very fast and powerful under a full moon.\n\n◎Basic Effect: High base attack damage\n◎Additional Effect: Allows aerial movement"
       },
       {
-        "id": "skill-6-3-sulong-area",
-        "name": "月獅形態・範圍追擊",
-        "name_en": "Sulong Form: Area Follow-Up",
-        "type": "passive",
-        "description": "兩個分支皆為{chance|攻擊時 16%}。其一對 425 範圍造成 20 萬{explosive|爆發型傷害}並提高{explosive|爆發型承傷} 1%，最高 25%。其二對 400 範圍造成 10 萬{explosive|爆發型傷害}，路線主目標另受目前生命 20% 的{explosive|爆發型傷害}。",
-        "description_en": "Both effects have an {chance|16% chance} to trigger on attack. One deals 200,000 {explosive|explosive damage} in a radius of 425 and increases {explosive|explosive damage} taken by 1%, up to 25%. The other deals 100,000 {explosive|explosive damage} in a radius of 400. If the primary target is a lane monster, it also takes {explosive|explosive damage} equal to 20% of current HP."
+        "id": "A0RH",
+        "name": "月光步伐",
+        "name_en": "Moonlight Steps",
+        "type": "",
+        "description": "以月光之力打擊附近敵人。\n\n◎發動條件：攻擊時 16% 機率\n◎範圍：400\n◎傷害：{explosive|100,000 爆炸傷害}\n　▶ 若目標為路線怪，單體敵人承受 {explosive|目前生命 20% 爆炸傷害}",
+        "description_en": "Attacks have a 16% chance to deal 100,000 {explosive|explosive damage} within 400 range. If the target is a lane monster, it takes {explosive|explosive damage} equal to 20% of its current HP."
       }
     ]
   },
@@ -6351,20 +6449,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-4-975b0214b4",
-        "name": "機率追擊",
-        "name_en": "Chance-Based Follow-Up",
+        "id": "A0GO",
+        "name": "吸血・Lv.1",
+        "name_en": "Vampirism · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 14%}，315 範圍 10 萬{magic|魔法傷害}；單體追加目前生命 25% {explosive|爆發型傷害}，Boss／狂暴／故事改為 20 萬{magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|14% chance} that enemies within a radius of 315 units will suffer 100,000 {magic|magic damage}. Each individual enemy also receives an additional burst damage equal to 25% of their current HP. For bosses, Berserk enemies, and Story enemies, the damage amount increases to 200,000 {magic|magic damage}."
+        "description": "斯圖西吸血。\n\n◎發動條件：攻擊時 14% 機率\n◎範圍：315\n◎傷害：{magic|100,000 魔法傷害}\n　▶ 對單體敵人造成 {explosive|目前生命 25% 爆炸傷害}\n　▶ 對 BOSS、狂暴與故事造成 {magic|200,000 魔法傷害}",
+        "description_en": "Stussy sucks blood.\n\n◎Activation Condition: 14% chance on attack\n◎Range: 315\n◎Damage: 100,000 {magic|Magic Damage}\n　▶ Deals 25% of current health {explosive|explosive damage} to a single enemy\n　▶ Deals 200,000 {magic|magic damage} to bosses, enraged, and story mode"
       },
       {
-        "id": "skill-6-4-blink",
-        "name": "瞬間移動",
-        "name_en": "Teleport",
-        "type": "active",
-        "description": "可在 1,500 範圍內瞬移，{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 1,500 units. {important|Cooldown: 5 seconds}."
+        "id": "A0GP",
+        "name": "月報・Cp.0(Q)",
+        "name_en": "Moonwalk · CP0 (Q)",
+        "type": "",
+        "description": "跳躍更遠的距離。\n\n◎使用效果：傳送至 1500 範圍內\n◎冷卻時間：5 秒",
+        "description_en": "Leaps a longer distance.\n\n◎Use Effect: Teleport within a range of 1500\n◎Cooldown: 5 seconds"
       }
     ]
   },
@@ -6409,20 +6507,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-5-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "925 範圍內的敵人{control|緩速 40%}，800 範圍內的友軍{buff|每秒回復 1.25 生命}。",
-        "description_en": "Enemies within range of 925 experience a 40% reduction in movement speed. Allies within range of 800 regain 1.25 health per second."
+        "id": "A0C0",
+        "name": "海賊船・莫比迪克號",
+        "name_en": "Pirate Ship · The Moby Dick",
+        "type": "",
+        "description": "身為海賊船，配備冒險所需的各種裝備。\n\n◎基本效果 : 基本攻擊同時攻擊 5 名敵人",
+        "description_en": "As a pirate ship, it is equipped with various gear necessary for adventure.\n\n◎Basic Effect: Attacks 5 enemies simultaneously on basic attack"
       },
       {
-        "id": "skill-6-5-multi-target",
-        "name": "白鯨號・多重普攻",
-        "name_en": "Moby Dick: Multi-Target Attacks",
-        "type": "passive",
-        "description": "普攻可同時攻擊五名敵人。",
-        "description_en": "The basic attack can hit up to five enemies at the same time."
+        "id": "A0C1",
+        "name": "白鬍子的訊息",
+        "name_en": "Whitebeard's Message",
+        "type": "",
+        "description": "這是白鬍子的訊息。\n\n◎基本效果：925 範圍內敵人移動速度降低 40%",
+        "description_en": "This is a message from Whitebeard.\n\n◎Basic Effect: Reduces enemy movement speed by 40% within a range of 925"
+      },
+      {
+        "id": "A0C2",
+        "name": "白鬍子的鼓勵",
+        "name_en": "Whitebeard's Encouragement",
+        "type": "",
+        "description": "白鬍子鼓舞我方。\n\n◎基本效果：800 範圍內我方每秒回復 1.25 生命",
+        "description_en": "Whitebeard encourages the allies.\n\n◎Basic Effect: Restores 1.25 health per second to allies within an 800 range"
       }
     ]
   },
@@ -6473,28 +6579,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-6-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 11}。",
-        "description_en": "Reduces the defense of enemies within 850 range by 11."
-      },
-      {
-        "id": "skill-6-6-cb08e8d901",
-        "name": "荷爾蒙果實 Q",
-        "name_en": "Hormones Hormones Fruit (Q)",
-        "type": "active",
-        "description": "指定單位{buff|攻擊 +45%、每秒回復 1 生命}，持續 50 秒。與其他鬥志效果互斥。{important|冷卻 30 秒}。",
-        "description_en": "Grants the selected unit 45% attack damage and 1 HP regeneration per second for 50 seconds. Does not stack with other Fighting Spirit effects. {important|Cooldown: 30 seconds}."
-      },
-      {
-        "id": "skill-6-6-374fcc5e00",
-        "name": "範圍衝擊",
-        "name_en": "Area Impact",
+        "id": "A0DF",
+        "name": "新人妖拳法",
+        "name_en": "New Kama",
         "type": "",
-        "description": "{chance|攻擊時 11%}，500 範圍 10 萬{magic|魔法傷害}並{control|暈眩 1.65 秒}。",
-        "description_en": "Attacks have a {chance|11% chance} to deal 100,000 {magic|magic damage} and {control|stun enemies for 1.65 seconds} in a radius of 500."
+        "description": "光是存在便能降低敵人士氣，這就是新人妖。\n\n◎基本效果 : 使 850 範圍內敵人防禦降低 11",
+        "description_en": "A being that lowers the enemy's morale with its very existence, this is Newkama.\n\n◎Basic Effect: Reduces enemy defense by 11 within an 850 range"
+      },
+      {
+        "id": "A0DP",
+        "name": "荷爾蒙果實・Lv.2 (Q)",
+        "name_en": "Hormone Hormone Fruit · Lv.2 (Q)",
+        "type": "",
+        "description": "為友方單位注入荷爾蒙，強化其戰鬥能力。\n\n◎鬥志：目標單位攻擊 45% + 生命值回復每秒提高 1\n◎持續時間：50 秒\n　▶ 不能與其他鬥志技能疊加\n◎冷卻時間：30 秒\n\n死亡媚眼\n◎基本效果：攻擊時 11% 機率在 {magic|500 範圍內造成 100,000 魔法傷害}\n◎額外效果：影響區域內暈眩 1.65 秒",
+        "description_en": "Injects hormones into friendly units to enhance their combat abilities.\n\n◎Fighting Spirit: Target unit's Attack 45% + Health regeneration increases by 1 per second\n◎Duration: 50 seconds\n　▶ Cannot stack with other Fighting Spirit skills\n◎Cooldown: 30 seconds\n\nDeath Wink\n◎Basic Effect: 11% chance on attack to deal 100,000 {magic|magic damage} in a 500 range\n◎Additional Effect: 1.65 second stun in the affected area"
       }
     ]
   },
@@ -6525,20 +6623,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-6-7-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "850 範圍友軍{buff|攻速增加 22%}。900 範圍敵人每秒受到 20,000 {magic|魔法傷害}。",
-        "description_en": "The attack speed of allies within the range of 850 increases by 22%. Enemies within the range of 900 suffer 20,000 {magic|magic damage} per second."
+        "id": "A0BP",
+        "name": "海上餐廳",
+        "name_en": "Sea Restaurant",
+        "type": "",
+        "description": "這是海上餐廳。為單位供應美味食物，為敵人供應廚餘。\n\n◎基本效果：850 範圍內我方單位攻擊速度增加 22%\n◎額外效果：900 範圍內敵人每秒受 {magic|20k 魔法傷害}",
+        "description_en": "This is a maritime restaurant. It supplies delicious food to units and food waste to enemies.\n\n◎Basic Effect: Increases the attack speed of allied units within an 850 range by 22%\n◎Additional Effect: 900 range enemies per second 20k {magic|magic damage}"
       },
       {
-        "id": "skill-6-7-448ab8f4c3",
-        "name": "指定加速",
-        "name_en": "Targeted Haste",
-        "type": "active",
-        "description": "指定友軍{buff|攻速 +150%}，持續 12 秒，{important|冷卻 50 秒}。與其他指定加速同類效果互斥。",
-        "description_en": "Specifies that the enemy's attack speed increases by 150% for 12 seconds, with a {important|cooldown of 50 seconds}. This effect is mutually exclusive to other acceleration-related effects."
+        "id": "A0BO",
+        "name": "最棒的食物(W)",
+        "name_en": "The Best Food(W)",
+        "type": "",
+        "description": "以最佳食物提高盟軍單位士氣。\n\n◎加速：提高目標盟友 150% 攻擊速度，持續 12 秒\n　▶ 不能與其他加速技能疊加\n◎冷卻時間：50 秒",
+        "description_en": "Increases the morale of allied units with the best food.\n\n◎Acceleration: Increases the attack speed of a target ally by 150% for 12 seconds\n　▶ Cannot stack with other acceleration skills\n◎Cooldown: 50 seconds"
       }
     ]
   },
@@ -6585,28 +6683,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-8-bd6a2516b3",
-        "name": "魔力血雨",
-        "name_en": "Mana Blood Rain",
+        "id": "A0C3",
+        "name": "兇暴劍術",
+        "name_en": "Ferocious Swordsmanship",
         "type": "",
-        "description": "魔力 100，600 範圍 225 萬{magic|魔法傷害}；故事敵人以外另受最大生命 1.75% {magic|魔法傷害}。",
-        "description_en": "Consuming 100 points of magic energy, enemies within a radius of 600 units suffer 2,250,000 {magic|magic damage}. For enemies other than the main Story enemies, the maximum damage they can sustain is 1.75% of their max HP."
+        "description": "施展凶猛劍術。\n\n◎觸發條件：攻擊時 14% 機率\n◎範圍：450\n◎傷害：{magic|400,000 魔法傷害}\n　▶ 對單體線路小怪造成 {magic|總生命 8% 額外魔法傷害}",
+        "description_en": "Wields ferocious swordsmanship.\n\n◎Activation Condition: 14% chance on attack\n◎Range: 450\n◎Damage: 400,000 {magic|Magic Damage}\n　▶ Deals 8% of total health as bonus {magic|magic damage} to single-lane monsters"
       },
       {
-        "id": "skill-6-8-6908507080",
-        "name": "機率劍術",
-        "name_en": "Chance-Based Swordsmanship",
+        "id": "A0C4",
+        "name": "血友病",
+        "name_en": "Hemophilia",
         "type": "",
-        "description": "{chance|攻擊時 14%}，450 範圍 40 萬{magic|魔法傷害}。若主目標是路線怪，另受最大生命 8% 的魔法傷害。",
-        "description_en": "During attacks, there is a {chance|14% chance} that enemies within a radius of 450 units will suffer 400,000 {magic|magic damage}. If the main target is a monster along the path, they will also incur damage equal to 8% of their max HP."
+        "description": "雨之希留的一擊，因鮮血如雨般灑落而得名。\n\n◎發動條件：魔力 100\n◎範圍：600\n◎傷害：{magic|2,250,000 魔法傷害}\n　▶ 故事敵人除外，承受 {magic|總生命 1.75% 追加魔法傷害}",
+        "description_en": "It is the strike of Shiryu of the Rain, named because blood pours down like rain.\n\n◎Activation Condition: 100 Mana\n◎Range: 600\n◎Damage: 2,250,000 {magic|Magic Damage}\n　▶ Exclude Story 1.75% of Total Health Bonus {magic|Magic Damage}"
       },
       {
-        "id": "skill-6-8-dragon-slaying",
-        "name": "斬戮龍人 Lv.2",
-        "name_en": "Dragon Slayer Lv. 2",
-        "type": "passive",
-        "description": "{chance|攻擊時 15%} 觸發 4 倍暴擊，追加 25 萬{magic|魔法傷害}並{control|暈眩 0.9 秒}。",
-        "description_en": "During attacks, there is a {chance|15% chance} to trigger a 4-fold attack damage boost. This will add an additional 250,000 {magic|magic damage} to the attack, causing a {control|stun for 0.9 seconds}."
+        "id": "A0C5",
+        "name": "Chamsuk Yongin・Lv.2",
+        "name_en": "Chamsuk Yongin · Lv.2",
+        "type": "",
+        "description": "希留無情斬殺敵人。\n\n◎基本效果：攻擊時 15% 機率造成四倍暴擊 + {magic|250,000 魔法傷害} 並暈眩 0.9 秒",
+        "description_en": "Shiryu mercilessly cuts down the enemy.\n\n◎Basic Effect: 15% chance on attack to quadruple critical + 250,000 {magic|magic damage} and 0.9 second stun"
       }
     ]
   },
@@ -6651,28 +6749,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-9-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|防禦降低 20}，850 範圍友軍{buff|攻擊增加 25%}。",
-        "description_en": "Reduces enemy defense by 20 within 900 range and increases allied attack damage by 25% within 850 range."
-      },
-      {
-        "id": "skill-6-9-99a8ab7d8a",
-        "name": "霸氣砲擊",
-        "name_en": "Haki Bombardment",
+        "id": "A0BC",
+        "name": "調解人部門",
+        "name_en": "Mediator's Dept.",
         "type": "",
-        "description": "{chance|攻擊 15%}，500 範圍 27.5 萬{magic|魔法傷害}，單體承受兩倍傷害。Boss 追加最大生命 1.75% {magic|魔法傷害}，狂暴追加最大生命 7.5% {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 275,000 {magic|magic damage} in a radius of 500. One target takes 2× damage. Bosses take additional {magic|magic damage} equal to 1.75% of max HP, and Berserk enemies take additional {magic|magic damage} equal to 7.5% of max HP."
+        "description": "這是調停馬林福特戰爭的船。\n\n◎基本效果：850 範圍內我方攻擊力增加 25%",
+        "description_en": "This is the ship that mediated the Battle of Marineford.\n\n◎Basic Effect: Increases the attack power of allies in an 850 range by 25%"
       },
       {
-        "id": "skill-6-9-multi-target",
-        "name": "砲火掌控",
-        "name_en": "Artillery Control",
-        "type": "passive",
-        "description": "普攻可同時攻擊 3 名敵人。對 Boss／故事攻擊時，{chance|30%} 觸發 5 倍暴擊及單體{control|暈眩 0.7 秒}。",
-        "description_en": "Basic attacks can hit 3 enemies at once. Attacks against Bosses or Story targets have a {chance|30% chance} to land a 5× critical hit and stun one target for 0.7 seconds."
+        "id": "A0BD",
+        "name": "勇氣之炮",
+        "name_en": "Cannon of Valor",
+        "type": "",
+        "description": "將霸氣注入紅色勢力號大炮，造成強力傷害。\n\n◎發動條件：攻擊時 15% 機率\n◎範圍：500\n◎傷害：{magic|275000 魔法傷害}（對單一敵人雙倍傷害）\n　▶ BOSS：{magic|總生命值 1.75% 額外魔法傷害}\n　▶ 狂暴：{magic|總生命值 7.5% 額外魔法傷害}",
+        "description_en": "Infuses Red Force's cannon with Haki to inflict powerful damage.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 500\n◎Damage: 275000 {magic|Magic Damage} (Double damage to a single enemy)\n　▶ Boss: 1.75% of total HP additional {magic|magic damage}\n　▶ Berserk: 7.5% of total health bonus {magic|magic damage}"
+      },
+      {
+        "id": "A0BE",
+        "name": "握力",
+        "name_en": "Grip power",
+        "type": "",
+        "description": "散發強大氣勢的船。\n\n◎基本效果：降低 900 範圍內敵人 20 點防禦\n◎額外效果：攻擊 BOSS 或故事敵人時 30% 機率造成 5 倍暴擊 + 單體敵人暈眩 0.7 秒",
+        "description_en": "It is a ship that exudes powerful spirit.\n\n◎Basic Effect: Reduces enemy defense by 20 within a 900 range\n◎Additional Effect: 30% chance for 5x Critical Hit when attacking Bosses or Story enemies + 0.7 second stun on a single enemy"
+      },
+      {
+        "id": "A0BF",
+        "name": "海賊船・紅色勢力號",
+        "name_en": "Pirate Ship · Red Force",
+        "type": "",
+        "description": "身為海賊船，配備冒險所需的各種裝備。\n\n◎基本效果 : 基本攻擊同時攻擊 3 名敵人",
+        "description_en": "As a pirate ship, it is equipped with various gear necessary for adventure.\n\n◎Basic Effect: Attacks 3 enemies simultaneously on basic attack"
       }
     ]
   },
@@ -6720,36 +6826,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-6-11-9688b569b7",
-        "name": "魔力投擲",
-        "name_en": "Mana Throw",
+        "id": "A0DV",
+        "name": "標靶果實・諾亞",
+        "name_en": "Target Target Fruit · Noah",
         "type": "",
-        "description": "魔力 95，800 範圍造成 300 萬＋已損失生命 4% {magic|魔法傷害}、{control|暈眩 1.5 秒}。",
-        "description_en": "Consumes 95 points of mana. Spreads damage over a range of 800 units. Causes {magic|magic damage} equal to 3,000,000 plus 4% of the missing HP. Also causes a {control|stun for 1.5 seconds}."
+        "description": "使用標靶果實之力，擲出諾瓦爾標靶攻擊任何位置的敵人。\n\n◎觸發條件：魔力 95\n◎範圍：800\n◎傷害：{magic|3 million + 已損失生命 4% 魔法傷害}\n◎額外效果：受影響區域暈眩 1.5 秒",
+        "description_en": "Using the power of the Target Target Fruit, throw Noir to target and attack enemies wherever they are.\n\n◎Activation Condition: Mana 95\n◎Range: 800\n◎Damage: 3 million + 4% of missing health {magic|magic damage}\n◎Additional Effect: 1.5 second stun in the affected area"
       },
       {
-        "id": "skill-6-11-xxx",
-        "name": "魚人 Lv.4",
-        "name_en": "Merman Lv. 4",
+        "id": "A0DW",
+        "name": "人魚・Lv.4",
+        "name_en": "Merman · Lv.4",
         "type": "",
-        "description": "{chance|攻擊時 20%}，單體 15 萬{physical|物理傷害}並{control|暈眩 0.4 秒}。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 150,000 {physical|physical damage} to one target and stun it for 0.4 seconds."
+        "description": "魚人的基本身體素質遠勝人類。\n\n◎基本效果：可在水中移動\n◎觸發條件：攻擊時 20% 機率\n◎傷害：單體敵人 {physical|150,000 物理傷害} 並暈眩 0.4 秒",
+        "description_en": "The basic physical specifications of merfolk are far superior to those of humans.\n\n◎Basic Effect: Allows movement underwater\n◎Activation Condition: 20% chance on attack\n◎Damage: Single enemy 150,000 {physical|physical damage} and 0.4 second stun"
       },
       {
-        "id": "skill-6-11-646515f164",
-        "name": "機率投擲",
-        "name_en": "Chance-Based Throw",
+        "id": "A12K",
+        "name": "標靶果實・Lv.2",
+        "name_en": "Target Target Fruit · Lv.2",
         "type": "",
-        "description": "{chance|攻擊時 6.25%} 投擲巨型武器，造成 400 範圍 18 萬{magic|魔法傷害}，單體再追加 30 萬魔法傷害。",
-        "description_en": "During attacks, there is a {chance|6.25% chance} to throw giant weapons. This will cause damage of 180,000 magic points to enemies within a radius of 400 units. Additionally, each individual enemy will receive an additional 300,000 {magic|magic damage}."
-      },
-      {
-        "id": "skill-6-11-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "可在水中移動。普攻對 450 範圍造成 8,500 {magic|魔法傷害}。",
-        "description_en": "It can move through water. Its basic attack causes 8,500 {magic|magic damage} on targets within a range of 450 units."
+        "description": "以標靶果實之力，擲出任何東西都會成為攻擊。\n\n◎基本效果：普攻對 450 範圍造成 8500 魔法傷害 {magic| 範圍}\n\n擲出巨型武器\n◎觸發條件：攻擊時 6.25% 機率擲出大型武器\n◎傷害：400 範圍 {magic|180,000 魔法傷害} + 單體敵人 {magic|300,000 額外魔法傷害}",
+        "description_en": "With the power of the Target Target Fruit, you can throw anything and it becomes an attack.\n\n◎Basic Effect: Basic attack deals 8500 {magic|magic damage} in a 450 range  range\n\nThrow a giant weapon\n◎Activation Condition: 6.25% chance to throw a large weapon on attack\n◎Damage: 400 range 180,000 {magic|magic damage} + single enemy 300,000 bonus {magic|magic damage}"
       }
     ]
   },
@@ -6800,20 +6898,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-12-1de728d264",
-        "name": "方舟雷擊",
-        "name_en": "Ark Lightning",
+        "id": "A0BG",
+        "name": "腦靈",
+        "name_en": "Brain Spirit",
         "type": "",
-        "description": "魔力 150，800 範圍 215 萬{magic|魔法傷害}、{control|暈眩 1.2 秒}，{magic|魔法}防禦 -10%、{explosive|爆發型傷害}增幅 +10%。",
-        "description_en": "Costs 150 mana. Deals 2,150,000 {magic|magic damage} and {control|stuns for 1.2 seconds} in a radius of 800. Reduces magic defense by 10% and increases {explosive|explosive damage} taken by 10%."
+        "description": "神艾涅爾之力與方舟箴言的巨大引擎結合，生成落至地面的雷雲。\n\n◎發動條件：150 魔力\n◎範圍：800\n◎傷害：{magic|2150,000 魔法傷害}\n◎額外效果：影響區域內暈眩 1.2 秒並 降低魔法防禦 10% + {explosive|爆炸傷害增幅 10%}",
+        "description_en": "God Enel's power combines with the massive engine of Ark Maxim to generate a thundercloud that falls to the ground.\n\n◎Activation Condition: 150 Mana\n◎Range: 800\n◎Damage: 2150,000 {magic|Magic Damage}\n◎Additional Effect: 1.2 second stun in the affected area and reduce Magic Defense by 10% + Amplify {explosive|Explosive Damage} by 10%"
       },
       {
-        "id": "skill-6-12-rumble-fruit",
-        "name": "轟雷果實 Lv.2",
-        "name_en": "Rumble-Rumble Fruit Lv. 2",
-        "type": "passive",
-        "description": "普攻可同時攻擊四名敵人。{chance|攻擊時 14%} 對 600 範圍造成 20 萬{magic|魔法傷害}並{control|緩速 30%}，持續 3 秒。",
-        "description_en": "The basic attack can simultaneously target four enemies. When attacking, there is a {chance|14% chance} to cause 200,000 {magic|magic damage} to an area of 600 units. The effect also slows down the enemy by 30% for 3 seconds."
+        "id": "A0BH",
+        "name": "響雷果實・Lv.2",
+        "name_en": "Rumble Rumble Fruit · Lv.2",
+        "type": "",
+        "description": "使用方舟箴言以更多雷電打擊地面。\n\n◎基本效果：普攻同時攻擊 4 名敵人\n◎觸發條件：攻擊時 14% 機率\n◎範圍：600\n◎傷害：{magic|200,000 魔法傷害}\n◎暈眩：被技能命中的敵人移動速度降低 30%，持續 3 秒",
+        "description_en": "Use Ark Maxim to strike the ground with even more lightning.\n\n◎Basic Effect: Attacks 4 enemies simultaneously on basic attack\n◎Activation Condition: 14% chance on attack\n◎Range: 600\n◎Damage: 200,000 {magic|Magic Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by skills by 30% for 3 seconds"
       }
     ]
   },
@@ -6862,44 +6960,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-13-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "915 範圍內的友軍{buff|攻擊增加 35%}。",
-        "description_en": "Increases the attack damage of allies within 915 range by 35%."
-      },
-      {
-        "id": "skill-6-13-c313dbeb3a",
-        "name": "單體追擊",
-        "name_en": "Single-Target Follow-Up",
+        "id": "A0DZ",
+        "name": "突破紅土大陸的男人",
+        "name_en": "The man who broke through the red line",
         "type": "",
-        "description": "{chance|攻擊 17%}，單體 177,777 ×1～4 {magic|魔法傷害}；Boss／狂暴另受目前生命 2.5% {important|固定傷害}。",
-        "description_en": "Attacks have a {chance|17% chance} to deal 177,777 × 1–4 {magic|magic damage} to one target. Bosses and Berserk enemies take additional {important|fixed damage} equal to 2.5% of current HP."
+        "description": "他是徒手爬上紅土大陸的傳奇人物。\n\n◎基本效果：無視地形移動\n◎發動條件：攻擊時 22% 機率暈眩單一敵人 0.75 秒（無視抗性）",
+        "description_en": "He is a legendary figure who climbed the Red Line with his bare hands.\n\n◎Basic Effect: Move ignoring terrain\n◎Activation Condition: 22% chance on attack to stun a single enemy for 0.75 seconds (ignores resistance)"
       },
       {
-        "id": "skill-6-13-374fcc5e00",
-        "name": "範圍衝擊",
-        "name_en": "Area Impact",
+        "id": "A0E0",
+        "name": "獨自奪回聖地瑪麗喬亞之人",
+        "name_en": "The body that recaptured Marijoa alone",
         "type": "",
-        "description": "{chance|攻擊 10%}，515 範圍 21.5 萬{magic|魔法傷害}、{control|暈眩 2 秒}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 215,000 {magic|magic damage} and {control|stun enemies for 2 seconds} in a radius of 515."
+        "description": "擁有奇蹟般的力量，曾獨自奪回天龍人的奴隸市場瑪麗喬亞。\n\n◎發動條件：攻擊時 17% 機率\n◎傷害：單體目標承受 {magic|177,777(x1~4) 魔法傷害}\n◎額外效果：對 BOSS 與狂暴單位造成 {important|目前生命 2.5% 追加固定傷害}\n\n瑪麗喬亞崩塌\n◎發動條件：攻擊時 10% 機率\n◎範圍：515\n◎傷害：{magic|215000 魔法傷害}\n◎額外效果：區域暈眩 2 秒",
+        "description_en": "Possesses miraculous strength, having single-handedly recaptured Marijoa, the slave market of the Celestial Dragons.\n\n◎Activation Condition: 17% chance on attack\n◎Damage: Single target 177,777(x1~4) {magic|magic damage}\n◎Additional Effect: Deals 2.5% of current HP as additional {important|fixed damage} to bosses and enraged units\n\nMarizoa Collapse\n◎Activation Condition: 10% chance on attack\n◎Range: 515\n◎Damage: 215000 {magic|Magic Damage}\n◎Additional Effect: Stuns the area for 2 seconds"
       },
       {
-        "id": "skill-6-13-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0E1",
+        "name": "憎恨",
+        "name_en": "Hatred",
         "type": "",
-        "description": "無視地形移動。",
-        "description_en": "Can move across terrain without restrictions."
-      },
-      {
-        "id": "skill-6-13-single-stun",
-        "name": "單體控制",
-        "name_en": "Single-Target Control",
-        "type": "passive",
-        "description": "{chance|攻擊時 22%} 使單體{control|暈眩 0.75 秒}，無視抗性。",
-        "description_en": "During attacks, there is a {chance|22% chance} of causing a stun in individual units for 0.75 seconds. A stun ignores all resistances."
+        "description": "體現費雪泰格的憎恨，使盟友變強。\n\n◎基本效果：提高 915 範圍內盟軍單位 35% 攻擊力",
+        "description_en": "Fisher Tiger's hatred is embodied to make allies stronger.\n\n◎Basic Effect: Increases the attack power of allied units in a 915 range by 35%"
       }
     ]
   },
@@ -6939,20 +7021,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-14-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 11}。",
-        "description_en": "Reduces the defense of enemies within 850 range by 11."
+        "id": "A0DG",
+        "name": "轟炸天鵝・Lv.2",
+        "name_en": "Bombardment Swan · Lv.2",
+        "type": "",
+        "description": "馮克雷的絕招，腳上的天鵝發動攻擊。\n\n◎發動條件 : 攻擊時 12% 機率\n◎範圍 : 500\n◎傷害 : {magic|85,000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 1.65 秒",
+        "description_en": "Bon Clay's special move, the swan on his foot attacks.\n\n◎Activation Condition: 12% chance on attack\n◎Range: 500\n◎Damage: 85,000 {magic|Magic Damage}\n◎Additional Effect: 1.65 second stun in the affected area"
       },
       {
-        "id": "skill-6-14-b95c074a9a",
-        "name": "範圍踢擊",
-        "name_en": "Area Kick",
+        "id": "A0DF",
+        "name": "新人妖拳法",
+        "name_en": "New Kama",
         "type": "",
-        "description": "{chance|攻擊 12%}，500 範圍 8.5 萬{magic|魔法傷害}、{control|暈眩 1.65 秒}。",
-        "description_en": "Attacks have a {chance|12% chance} to deal 85,000 {magic|magic damage} and {control|stun enemies for 1.65 seconds} in a radius of 500."
+        "description": "光是存在便能降低敵人士氣，這就是新人妖。\n\n◎基本效果 : 使 850 範圍內敵人防禦降低 11",
+        "description_en": "A being that lowers the enemy's morale with its very existence, this is Newkama.\n\n◎Basic Effect: Reduces enemy defense by 11 within an 850 range"
       }
     ]
   },
@@ -7002,44 +7084,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-15-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 25}。",
-        "description_en": "Reduces the defense of enemies within 850 range by 25."
-      },
-      {
-        "id": "skill-6-15-abeadd70fb",
-        "name": "魔力攻擊",
-        "name_en": "Mana Attack",
+        "id": "A0GG",
+        "name": "金證森林",
+        "name_en": "Geumjeung Forest",
         "type": "",
-        "description": "魔力 85，600 範圍 150 萬 ×1～1.5 {physical|物理傷害}。命中故事目標時另有 225% 固定傷害。發動時使範圍敵人{control|降防 15}，持續 3 秒。",
-        "description_en": "Costs 85 mana and deals 1,500,000 × 1–1.5 {physical|physical damage} in a radius of 600. Story targets hit take 225% additional {important|fixed damage}. On activation, reduces enemy defense in the area by 15 for 3 seconds."
+        "description": "以森林覆蓋區域，使地面變形並掩埋敵人。\n\n◎發動條件 : 85 魔力\n◎範圍 : 600\n◎傷害 : {physical|1.5 million(x1~1.5) 物理傷害}\n　▶ 對故事追加{important|225% 追加固定傷害}\n\n林業 Lv.1\n◎發動條件 : 黃金森林發動時\n◎範圍 : 600\n◎基本效果 : 使目標區域內防禦降低 15，持續 3 秒",
+        "description_en": "Cover the area with forest to deform the ground and bury enemies.\n\n◎Activation Condition: 85 Mana\n◎Range: 600\n◎Damage: 1.5 million(x1~1.5) {physical|physical damage}\n　▶ Adds 225% additional {important|fixed damage} to story\n\nForestry Lv.1\n◎Activation Condition: When Gold Forest is activated\n◎Range: 600\n◎Basic Effect: Reduces defense by 15 for 3 seconds within the targeted area"
       },
       {
-        "id": "skill-6-15-d3b29fc147",
-        "name": "機率攻擊",
-        "name_en": "Chance-Based Attack",
+        "id": "A0GH",
+        "name": "樹藤",
+        "name_en": "Tree vine",
         "type": "",
-        "description": "{chance|攻擊 8%}，485 範圍 40 萬 ×1～1.5 {physical|物理傷害}。",
-        "description_en": "Attacks have a {chance|8% chance} to deal 400,000 × 1–1.5 {physical|physical damage} in a radius of 485."
+        "description": "以樹藤攻擊敵人並阻礙其移動。\n\n◎發動條件 : 攻擊時 8% 機率\n◎範圍 : 485\n◎傷害 : {physical|400k(x1~1.5) 物理傷害}",
+        "description_en": "Attacks enemies with tree vines and hinders their movement.\n\n◎Activation Condition: 8% chance on attack\n◎Range: 485\n◎Damage: 400k(x1~1.5) {physical|Physical Damage}"
       },
       {
-        "id": "skill-6-15-9a43741ccf",
-        "name": "技能聯動",
-        "name_en": "Skill Interactions",
-        "type": "",
-        "description": "技能發動時自身回魔 3，並使 500 範圍敵人{control|緩速 20%}，持續 3 秒。",
-        "description_en": "When the skill is activated, the user’s own mana is restored by 3 units. Additionally, all enemy units within a range of 500 units experience a 20% slowdown in movement for a duration of 3 seconds."
-      },
-      {
-        "id": "skill-6-15-absorb",
+        "id": "A0GI",
         "name": "養分吸收",
         "name_en": "Nutrient Absorption",
-        "type": "passive",
-        "description": "普攻使單體{control|緩速 15%}，並每秒造成 22.5 萬{magic|魔法傷害}，持續 5 秒。",
-        "description_en": "Basic attacks slow down individual units by 15%, and cause 225,000 {magic|magic damage} per second, lasting for 5 seconds."
+        "type": "",
+        "description": "每次攻擊都吸收敵人養分。\n\n◎基本效果 : 基本攻擊使單體目標移動速度降低 15%，持續 5 秒，並造成{magic|225000 魔法傷害/秒}\n\n◎追加效果 : 技能發動時回復 3 魔力",
+        "description_en": "Absorbs enemy nutrients with every attack.\n\n◎Basic Effect: Basic attacks slow a single target's movement speed by 15% for 5 seconds and deal 225000 {magic|magic damage} per second\n\n◎Additional Effect: Restores 3 mana when skill is activated"
+      },
+      {
+        "id": "A0GJ",
+        "name": "森森果實・Lv.1",
+        "name_en": "Forest Forest Fruit · Lv.1",
+        "type": "",
+        "description": "使用森森果實之力改變地面，破壞敵人架勢。\n\n◎基本效果：850 範圍內敵人防禦降低 25\n◎餘震：技能觸發時，500 範圍內移動速度降低 20%，持續 3 秒。",
+        "description_en": "Uses the power of the Forest Forest Fruit to transform the ground and break the enemy's stance.\n\n◎Basic Effect: Reduces enemy defense by 25 in an 850 range\n◎Aftershock: When the skill is activated, reduce movement speed by 20% for 3 seconds within a 500 range."
       }
     ]
   },
@@ -7099,28 +7173,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-16-c635e1e0c7",
-        "name": "魔力衝擊",
-        "name_en": "Mana Impact",
+        "id": "A0GQ",
+        "name": "最大揮擊",
+        "name_en": "Maximum Swing",
         "type": "",
-        "description": "魔力 100，600 範圍 125 萬{magic|魔法傷害}、{control|暈眩 2.5 秒}、{control|破甲 4}；另在 800 範圍{control|降防 18}，持續 5 秒。",
-        "description_en": "Consumes 100 points of magic energy. Enemies within a radius of 600 units suffer 1,250,000 {magic|magic damage}, experience a {control|stun for 2.5 seconds}, and have their armor reduced by 4 points. Additionally, a debuff reducing defense by 18 points is applied over a duration of 5 seconds, lasting within a radius of 800 units."
+        "description": "傾盡全力揮出強力一擊。\n\n◎發動條件：魔力 100\n◎範圍：600\n◎傷害：{magic|1,250,000 魔法傷害}\n◎額外效果：受影響區域暈眩 2.5 秒並施加 4 層破甲\n　▶ 800 範圍護甲降低 18，持續 5 秒",
+        "description_en": "Pours all his strength into delivering a powerful swing.\n\n◎Activation Condition: 100 Mana\n◎Range: 600\n◎Damage: 1,250,000 {magic|Magic Damage}\n◎Additional Effect: 2.5 second stun in the affected area and 4's Armor Break\n　▶ 800 range reduces armor by 18 for 5 seconds"
       },
       {
-        "id": "skill-6-16-43b15502d1",
-        "name": "機率竹擊",
-        "name_en": "Chance-Based Bamboo Strike",
+        "id": "A0GR",
+        "name": "武裝色霸氣・維爾戈",
+        "name_en": "Armament Haki · Vergo",
         "type": "",
-        "description": "{chance|攻擊時 20%}，400 範圍 24 萬{physical|物理傷害}並施加破甲 1，上限 75。單體另外受到破甲 1 與 30 萬{magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 240,000 {physical|physical damage} and apply 1 stack of {control|Armor Break} in a radius of 400, up to 75 stacks. One target also receives 1 stack of {control|Armor Break} and 300,000 {magic|magic damage}."
+        "description": "以武裝色霸氣對敵人釋放強力攻擊。\n\n◎觸發條件：攻擊時 20% 機率暈眩單體敵人 0.6 秒（無視抗性）",
+        "description_en": "Unleashes a powerful attack on the enemy using Armament Haki.\n\n◎Activation Condition: 20% chance on attack to stun a single enemy for 0.6 seconds (ignores resistance)"
       },
       {
-        "id": "skill-6-16-armament",
-        "name": "武裝色霸氣",
-        "name_en": "Armament Haki",
-        "type": "passive",
-        "description": "{chance|攻擊時 20%} 使單體{control|暈眩 0.6 秒}，無視抗性。",
-        "description_en": "Attacks have a {chance|20% chance} to stun a single target for 0.6 seconds, ignoring resistance."
+        "id": "A0GS",
+        "name": "妖精竹",
+        "name_en": "Goblin Bamboo",
+        "type": "",
+        "description": "以竹子發出劈開周圍的斬擊。\n\n◎發動條件：攻擊時 20% 機率\n◎範圍：400\n◎傷害：{physical|240,000 物理傷害}\n　▶ 對單一敵人額外 1 破甲 與 {magic|300,000 魔法傷害}\n◎額外效果：對應範圍破甲  1（最多疊加 75 層）",
+        "description_en": "Delivers a slash that splits the surroundings with bamboo.\n\n◎Activation Condition: 20% chance on attack\n◎Range: 400\n◎Damage: 240,000 {physical|Physical Damage}\n　▶ Additional 1 Armor Break and 300,000 {magic|Magic Damage} to a single enemy\n◎Additional Effect: Armor Break of the corresponding range 1 (Stacks up to 75)"
       }
     ]
   },
@@ -7161,36 +7235,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-17-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的敵人{control|降防 25}。",
-        "description_en": "Reduces the defense of enemies within 825 range by 25."
-      },
-      {
-        "id": "skill-6-17-single-slash",
+        "id": "A0GV",
         "name": "一刀",
-        "name_en": "Single Slash",
-        "type": "passive",
-        "description": "{chance|攻擊時 15%}，單體 25.25 萬 ×1～1.5 {magic|魔法傷害}，接著 1 秒內每 0.33 秒追加一次原傷害 30% 的虛斬。",
-        "description_en": "During attacks, there is a {chance|15% chance} to deal 252,500 × 1–1.5 {magic|magic damage} to a single target. Additionally, every 0.33 seconds, the original damage amount is increased by an additional 30% through virtual cuts."
+        "name_en": "Ildo",
+        "type": "",
+        "description": "使用強力斬擊。\n\n◎觸發條件：攻擊時 15% 機率\n◎傷害：單體目標 {magic|252,500(x1~1.5) 魔法傷害}\n◎額外效果：觸發時，1 秒內每 0.33 秒額外觸發虛擬斬擊，造成現有傷害 30%。",
+        "description_en": "Uses a powerful slash.\n\n◎Activation Condition: 15% chance on attack\n◎Damage: Single target 252,500(x1~1.5) {magic|Magic Damage}\n◎Additional Effect: Upon activation, trigger an additional Virtual Slash every 0.33 seconds for 1 second, dealing 30% of the existing damage."
       },
       {
-        "id": "skill-6-17-phantom-slash",
-        "name": "虛斬",
-        "name_en": "Phantom Slash",
-        "type": "passive",
-        "description": "每 2.15 秒從 750 範圍內的近處選取隨機敵人，造成 13.25 萬{magic|魔法傷害} ×2。",
-        "description_en": "Every 2.15 seconds, selects a random nearby enemy within 750 range and deals 132,500 {magic|magic damage} twice."
+        "id": "A0GW",
+        "name": "虛擬斬擊",
+        "name_en": "Virtual Slash",
+        "type": "",
+        "description": "望進鷹眼密佛格雙眼的敵人，感覺彷彿已被斬傷。\n\n◎基本效果：降低 825 範圍內敵人 25 點防禦\n◎額外效果：每 2.15 秒，對 750 範圍內隨機一名附近敵人造成 {magic|132,500 魔法傷害} * 2 次。",
+        "description_en": "Enemies who look into Mihawk's eyes feel as if they have been cut.\n\n◎Basic Effect: Reduces enemy defense by 25 in an 825 range\n◎Additional Effect: Every 2.15 seconds, deal 132,500 {magic|magic damage} * 2 times to a random nearby enemy within 750 range."
       },
       {
-        "id": "skill-6-17-yoru",
-        "name": "黑刀・夜 Lv.2",
-        "name_en": "Black Blade: Yoru Lv. 2",
-        "type": "passive",
-        "description": "普攻具有 300 範圍濺射。{chance|攻擊時 15%} 造成 600 範圍 20 萬{magic|魔法傷害}。",
-        "description_en": "Basic attacks deal splash damage in a radius of 300. Attacks have a {chance|15% chance} to deal 200,000 {magic|magic damage} in a radius of 600."
+        "id": "A0GY",
+        "name": "黑刀・夜・Lv.2",
+        "name_en": "Black Island Yoru · Lv.2",
+        "type": "",
+        "description": "使用世界最強黑劍士的夜攻擊敵人。\n\n◎基本效果 : 升級為隱藏時，攻擊力成長提高至1600▲\n　▶ 基礎攻擊速度成長降至60%▼，攻擊速度成長提高至6%▲\n◎追加效果 : 基本攻擊 300 範圍濺射\n◎追加效果 2 : 攻擊時 15% 機率對 600 範圍造成{magic|200,000 魔法傷害}",
+        "description_en": "Attacks the enemy using Yoru, the world's greatest black swordsman.\n\n◎Basic Effect: When upgraded to hidden, the attack power increase increases to 1600▲\n　▶ Base attack speed increase decreased to 60%▼, Attack speed increase increased to 6%▲\n◎Additional Effect: Basic attack 300 range splash\n◎Additional Effect 2: 15% chance on attack to deal 600 range 200,000 {magic|magic damage}"
       }
     ]
   },
@@ -7238,20 +7304,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-18-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|防禦降低 18}。",
-        "description_en": "Reduces the defense of enemies within 850 range by 18."
-      },
-      {
-        "id": "skill-6-18-gladiator",
+        "id": "A0G3",
         "name": "劍鬥士",
         "name_en": "Gladiator",
-        "type": "passive",
-        "description": "普攻具有 225 範圍濺射。{chance|攻擊時 20%}，225 範圍 15 萬{physical|物理傷害}並使單體{control|暈眩 1.25 秒}。",
-        "description_en": "Basic attacks deal splash damage in a radius of 225. Attacks have a {chance|20% chance} to deal 150,000 {physical|physical damage} in a radius of 225 and stun one target for 1.25 seconds."
+        "type": "",
+        "description": "我是競技場鬥士。\n\n◎基本效果：普通攻擊 225 範圍濺射\n◎發動條件：攻擊時 20% 機率\n◎範圍：225\n◎傷害：{physical|150,000 物理傷害}\n◎額外效果：暈眩單一敵人 1.25 秒",
+        "description_en": "I am a Colosseum gladiator.\n\n◎Basic Effect: Basic attack splash with a range of 225\n◎Activation Condition: 20% chance on attack\n◎Range: 225\n◎Damage: 150,000 {physical|Physical Damage}\n◎Additional Effect: Stuns a single enemy for 1.25 seconds"
+      },
+      {
+        "id": "A0G4",
+        "name": "見聞色霸氣：暴擊分析・Lv.1",
+        "name_en": "Observation Haki: Critical Hit Analysis · Lv.1",
+        "type": "",
+        "description": "運用見聞色霸氣分析敵人弱點。\n\n◎基本效果 : 使 850 範圍內敵人防禦降低 18",
+        "description_en": "Analyzes the enemy's weaknesses using Observation Haki.\n\n◎Basic Effect: Reduces enemy defense by 18 within an 850 range"
       }
     ]
   },
@@ -7303,28 +7369,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-19-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|降防 20、緩速 25%}。",
-        "description_en": "Reduces the defense and movement speed of enemies within 800 range by 20 and 25%, respectively."
-      },
-      {
-        "id": "skill-6-19-0c0702845b",
-        "name": "龍爪追擊",
-        "name_en": "Dragon's Claw Follow-Up",
+        "id": "A0DM",
+        "name": "龍爪",
+        "name_en": "Dragon's Claw",
         "type": "",
-        "description": "{chance|攻擊時 14%}，500 範圍 5 萬魔法＋50 萬 ×1～1.5 物理傷害。單體另受最大生命 3% 的物理傷害，Boss／狂暴／故事改為 30 萬魔法傷害。",
-        "description_en": "Attacks have a {chance|14% chance} to deal 50,000 {magic|magic damage} plus 500,000 × 1–1.5 {physical|physical damage} in a radius of 500. One enemy takes additional {physical|physical damage} equal to 3% of max HP. Bosses, Berserk enemies, and Story enemies instead take 300,000 additional {magic|magic damage}."
+        "description": "以打擊核心的技巧造成重大傷害。\n\n◎發動條件：攻擊時 14% 機率\n◎範圍：500\n◎傷害：{magic|50k 魔法傷害} + {physical|500k(x1~1.5) 物理傷害}\n　▶ 對單一敵人造成 {physical|總生命值 3% 額外物理傷害}\n　▶ BOSS、狂暴、故事為 {magic|300,000 額外魔法傷害}",
+        "description_en": "Inflicts significant damage with a technique that strikes the core.\n\n◎Activation Condition: 14% chance on attack\n◎Range: 500\n◎Damage: 50k {magic|Magic Damage} + 500k(x1~1.5) {physical|Physical Damage}\n　▶ Deals 3% of total health as bonus {physical|physical damage} to a single enemy\n　▶ Boss, Enraged, Story is 300,000 additional {magic|magic damage}"
       },
       {
-        "id": "skill-6-19-dragon-claw",
-        "name": "龍爪拳",
-        "name_en": "Dragon Claw Fist",
-        "type": "passive",
-        "description": "{chance|普攻時 15%} 觸發 4 倍暴擊並追加 15 萬{magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|15% chance} to trigger a 4-fold attack, along with an additional 150,000 {magic|magic damage}."
+        "id": "A0DN",
+        "name": "Yongjo Kwon",
+        "name_en": "Yongjo Kwon",
+        "type": "",
+        "description": "這是薩波的戰鬥技巧。\n\n◎基本效果：普攻時 15% 機率造成 4 倍暴擊傷害 + {magic|150,000 魔法傷害}",
+        "description_en": "This is the combat technique of Sabo.\n\n◎Basic Effect: 15% chance on basic attack to deal 4x critical damage + 150,000 {magic|magic damage}"
+      },
+      {
+        "id": "A0DO",
+        "name": "Pv・Lv.1",
+        "name_en": "Pv · Lv.1",
+        "type": "",
+        "description": "放棄強烈的推測。\n\n◎基本效果：降低 800 範圍內敵人 20 點防禦\n◎額外效果：降低 800 範圍內敵人 25% 移動速度",
+        "description_en": "Gives up strong speculation.\n\n◎Basic Effect: Reduces enemy defense by 20 within an 800 range\n◎Additional Effect: Reduces enemy movement speed by 25% within an 800 range"
       }
     ]
   },
@@ -7370,20 +7436,12 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-20-b4718f0315",
-        "name": "普攻追加傷害",
-        "name_en": "Bonus Basic Attack Damage",
+        "id": "A0C7",
+        "name": "黑刀秋水・Lv.2",
+        "name_en": "Black Sword Shusui · Lv.2",
         "type": "",
-        "description": "每次攻擊追加 11,500 {important|固定傷害}。",
-        "description_en": "Each attack causes a {important|fixed damage} of 11,500."
-      },
-      {
-        "id": "skill-6-20-3ef304f728",
-        "name": "機率斬擊",
-        "name_en": "Chance-Based Slash",
-        "type": "",
-        "description": "{chance|攻擊時 15%}，350 範圍 8 萬 ×1～1.5 {magic|魔法傷害}。路線主目標另受目前生命 25% 的魔法傷害並{control|暈眩 0.4 秒}，Boss／故事另受 15 萬魔法傷害。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 80,000 × 1–1.5 {magic|magic damage} in a radius of 350. A lane monster targeted by the attack takes additional {magic|magic damage} equal to 25% of current HP and is stunned for 0.4 seconds. Bosses and Story targets take 150,000 additional {magic|magic damage}."
+        "description": "這是龍馬非常強大的黑刀秋水。\n\n◎基本效果：每次攻擊 {important|11,500 固定傷害}\n◎觸發條件：攻擊時 15% 機率\n◎範圍：350\n◎傷害：{magic|80k(x1~1.5) 魔法傷害}\n　▶ 若目標為線路小怪，對單體敵人造成 {magic|目前生命 25% 額外魔法傷害} 並暈眩 0.4 秒\n　▶ BOSS、故事僅受 {magic|150,000 額外魔法傷害}",
+        "description_en": "This is Ryuma's very powerful black sword, Shusui.\n\n◎Basic Effect: On every attack 11,500 {important|fixed damage}\n◎Activation Condition: 15% chance on attack\n◎Range: 350\n◎Damage: 80k(x1~1.5) {magic|Magic Damage}\n　▶ If the target is a lane monster, deal 25% of current health bonus {magic|magic damage} to a single enemy and stun for 0.4 seconds\n　▶ Boss, Story only 150,000 additional {magic|magic damage}"
       }
     ]
   },
@@ -7443,28 +7501,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-21-2b3dcf8194",
-        "name": "冥狗",
-        "name_en": "Hell Hound",
-        "type": "",
-        "description": "{chance|攻擊時 16%}，對攻擊目標造成 25 萬{magic|魔法傷害}並使其{control|暈眩 2.75 秒}，無視抗性。Boss／故事各追加技能傷害 1,000%／150% 的魔法傷害，狂暴另受最大生命 18% 的固定傷害。",
-        "description_en": "Attacks have a {chance|16% chance} to deal 250,000 {magic|magic damage} to the target and stun it for 2.75 seconds, ignoring resistance. Bosses and Story targets take additional {magic|magic damage} equal to 1,000% and 150% of skill damage, respectively. Berserk enemies take additional {important|fixed damage} equal to 18% of max HP."
-      },
-      {
-        "id": "skill-6-21-justice",
-        "name": "徹底正義",
+        "id": "A0YQ",
+        "name": "徹底的正義",
         "name_en": "Thorough Justice",
-        "type": "passive",
-        "description": "攻擊 Boss 或狂暴目標時，每 3.5 秒立即發動冥狗。此方式發動的冥狗每次命中相同目標，傷害再提高 100%。",
-        "description_en": "When attacking a Boss or Berserk target, immediately triggers Hell Hound every 3.5 seconds. Each time Hell Hound triggered this way hits the same target, its damage increases by another 100%."
+        "type": "",
+        "description": "激進且殘酷徹底的正義感完全消除風險因素。\n- 「不容許名為海賊的『邪惡』！」\n\n◎發動條件 : 命中 BOSS 或狂暴敵人時每 3.5 秒發動\n◎基本效果 : 立即對目標施放名言\n◎追加效果 : 由「嚴格正義」發動的「死亡球」每次命中同一目標時傷害提高 100%。",
+        "description_en": "A radical and brutally thorough sense of justice completely eliminates risk factors.\n- \"Do not tolerate the 'evil' called pirates!\"\n\n◎Activation Condition: Activates every 3.5 seconds upon hitting a boss or enraged enemy\n◎Basic Effect: Instantly cast a famous line on the target\n◎Additional Effect: 'Death Sphere' triggered by 'Strict Justice' deals 100% more damage each time it hits the same target."
       },
       {
-        "id": "skill-6-21-heat",
-        "name": "灼熱餘波",
-        "name_en": "Scorching Aftershock",
-        "type": "passive",
-        "description": "使用技能時對 500 範圍造成 10 萬{magic|魔法傷害}並{control|緩速 10%}，持續 2 秒。",
-        "description_en": "When using this skill, it causes 100,000 {magic|magic damage} to areas within a radius of 500 units. It also slows down movement by 10% for a duration of 2 seconds."
+        "id": "A0GC",
+        "name": "融化大地的熱度・Lv.1",
+        "name_en": "Heat That Melts the Earth · Lv.1",
+        "type": "",
+        "description": "熔岩開始影響周圍區域。\n\n◎觸發條件：使用技能時 {magic|100,000 魔法傷害}\n◎範圍：500\n◎餘震：受影響區域內移動速度降低 10%，持續 2 秒",
+        "description_en": "The lava begins to affect the surrounding area.\n\n◎Activation Condition: When using a skill 100,000 {magic|magic damage}\n◎Range: 500\n◎Aftershock: Reduces movement speed by 10% for 2 seconds within the affected area"
+      },
+      {
+        "id": "A0GD",
+        "name": "岩漿果實－名言",
+        "name_en": "Lava Lava Fruit - Famous Phrase",
+        "type": "",
+        "description": "以蘊含熔岩之力的拳頭貫穿敵人身體。\n\n◎發動條件：攻擊時 16% 機率\n◎傷害：{magic|250,000 魔法傷害}\n◎額外效果：依類型對目標造成額外傷害\n　▶ BOSS：{magic|技能傷害 1000% 的額外魔法傷害}\n　▶ 故事：{magic|技能傷害 150% 的額外魔法傷害}\n　▶ 狂暴：{important|總生命值 18% 額外固定傷害}\n◎額外效果 2：暈眩單一敵人 2.75 秒（無視抗性）",
+        "description_en": "Delivers a punch imbued with the power of lava to the enemy, piercing their body.\n\n◎Activation Condition: 16% chance on attack\n◎Damage: 250,000 {magic|magic damage}\n◎Additional Effect: Deals additional damage to the target based on type\n　▶ Boss: 1000% of skill damage as bonus {magic|magic damage}\n　▶ Story: Skill damage equals 150% additional {magic|magic damage}\n　▶ Berserk: 18% of total health additional {important|fixed damage}\n◎Additional Effect 2: Stun single enemy for 2.75 seconds (Ignores resistance)"
       }
     ]
   },
@@ -7511,28 +7569,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-22-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 35%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 35%."
+        "id": "A0G8",
+        "name": "冰凍時刻",
+        "name_en": "Ice Time",
+        "type": "",
+        "description": "運用冰凍果實之力降低附近單位移動速度。\n\n◎基本效果：降低 800 範圍內敵人 35% 移動速度\n◎額外效果：自身路線區域 {explosive|爆炸傷害增幅 10%}",
+        "description_en": "Reduces the movement speed of nearby units using the power of the Ice-Ice Fruit.\n\n◎Basic Effect: Reduces enemy movement speed by 35% within an 800 range\n◎Additional Effect: Your lane zone {explosive|Explosive damage} amplified by 10%"
       },
       {
-        "id": "skill-6-22-b2c476db82",
-        "name": "冰凍衝擊",
-        "name_en": "Ice Impact",
+        "id": "A0G9",
+        "name": "冰凍果實・Lv.2",
+        "name_en": "Ice Ice Fruit · Lv.2",
         "type": "",
-        "description": "{chance|攻擊時 10%}，415 範圍 12 萬{magic|魔法傷害}並暈眩 1.7 秒，單體另受 275% 魔法傷害。普攻使目標緩速 15%，持續 10 秒。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 415 will suffer 120,000 {magic|magic damage} and experience a {control|stun for 1.7 seconds}. Individual enemies also receive an additional 275% {magic|magic damage}. Basic attacks slow down targets by 15% for a duration of 10 seconds."
+        "description": "以冰凍果實之力有效攻擊敵人。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：415\n◎傷害：{magic|120k 魔法傷害}\n　▶ 對單一敵人造成 {magic|275% 額外魔法傷害}\n◎額外效果：影響區域內暈眩 1.7 秒",
+        "description_en": "Effectively attacks enemies with the power of the Ice-Ice Fruit.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 415\n◎Damage: 120k {magic|Magic Damage}\n　▶ Deals 275% additional {magic|magic damage} to a single enemy\n◎Additional Effect: 1.7 second stun in the affected area"
       },
       {
-        "id": "skill-6-22-f0334f732f",
-        "name": "路線區增幅",
-        "name_en": "Lane Damage Amplification",
+        "id": "A0GB",
+        "name": "冰球",
+        "name_en": "Ice ball",
         "type": "",
-        "description": "自身路線區的敵人承受{explosive|爆發型傷害 +10%}。",
-        "description_en": "Enemies within the own path area suffer a +10% increase in {explosive|explosive damage}."
+        "description": "擲出冰塊凍結敵人。\n\n◎基本效果：普攻使目標移動速度額外降低 15%，持續 10 秒",
+        "description_en": "Throws a block of ice that freezes enemies.\n\n◎Basic Effect: Basic attacks reduce target's movement speed by an additional 15% for 10 seconds"
       }
     ]
   },
@@ -7591,36 +7649,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-6-23-22ff974668",
-        "name": "光環／常駐",
-        "name_en": "Auras and Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|降防 12}。普攻可同時攻擊三名敵人。",
-        "description_en": "Enemies within 800 units reduce their defense by 12. A single attack can hit three enemies simultaneously."
-      },
-      {
-        "id": "skill-6-23-3ef304f728",
-        "name": "機率斬擊",
-        "name_en": "Chance-Based Slash",
+        "id": "A0H3",
+        "name": "雙刃十字",
+        "name_en": "Double-edged cross",
         "type": "",
-        "description": "{chance|攻擊 10%}，8.5 萬 ×1～3 {magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|10% chance} of causing 85,000 × 1–3 points of {magic|magic damage}."
+        "description": "基拉交叉雙鐮攻擊多名敵人。\n\n◎基本效果：同時攻擊 3 個單位",
+        "description_en": "Killer crosses his Punishers to attack multiple enemies.\n\n◎Basic Effect: Attacks 3 units simultaneously"
       },
       {
-        "id": "skill-6-23-45357c2714",
-        "name": "特殊敵人追擊",
-        "name_en": "Special Enemy Follow-Up",
+        "id": "A0H4",
+        "name": "殺戮・Lv.2",
+        "name_en": "Slaughter · Lv.2",
         "type": "",
-        "description": "攻擊 Boss 時 40% 造成目前生命 0.9% {magic|魔法傷害}；狂暴敵人最大生命 5.75% {magic|魔法傷害}。",
-        "description_en": "Attacks against Bosses have a {chance|40% chance} to deal {magic|magic damage} equal to 0.9% of current HP. Against Berserk enemies, deals {magic|magic damage} equal to 5.75% of max HP."
+        "description": "以兩把鐮刀交叉切斷敵人脖子。\n\n◎基本效果：攻擊時 15% 機率造成 7 倍暴擊 + 單體敵人暈眩 1.35 秒\n　▶ 攻擊時 10% 機率造成 {magic|85,000(x1~3) 魔法傷害}\n◎額外效果：攻擊 BOSS 時 40% 機率造成 {magic|目前生命 0.9% 魔法傷害}\n　▶ 對狂暴單位造成 {magic|總生命 5.75% 魔法傷害}",
+        "description_en": "Sever the enemy's neck with two scythes in a cross motion.\n\n◎Basic Effect: 15% chance on attack to 7x critical + stun single enemy for 1.35 seconds\n　▶ 10% chance on attack to deal 85,000(x1~3) {magic|magic damage}\n◎Additional Effect: 40% chance on boss attack 0.9% of current HP as {magic|magic damage}\n　▶ Deals 5.75% of total health as {magic|magic damage} to enraged units"
       },
       {
-        "id": "skill-6-23-critical",
-        "name": "殺戮 Lv.2",
-        "name_en": "Slaughter Lv. 2",
-        "type": "passive",
-        "description": "{chance|攻擊時 15%} 觸發 7 倍暴擊並使單體{control|暈眩 1.35 秒}。",
-        "description_en": "During attacks, there is a {chance|15% chance} to trigger a 7-fold attack, which will leave the target dizzy for 1.35 seconds."
+        "id": "A0H5",
+        "name": "生存",
+        "name_en": "Living",
+        "type": "",
+        "description": "以殺意壓制敵人。\n\n◎基本效果：降低 800 範圍內敵人 12 點防禦",
+        "description_en": "Pressures the enemy with killing intent.\n\n◎Basic Effect: Reduces enemy defense by 12 within an 800 range"
       }
     ]
   },
@@ -7665,28 +7715,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-7-1-4fb1c17ef2",
-        "name": "魚人空手道",
-        "name_en": "Fish-Man Karate",
+        "id": "A0DJ",
+        "name": "革命軍代理教官",
+        "name_en": "Revolutionary Army Proxy Instructor",
         "type": "",
-        "description": "魔力 135，625 範圍 60 萬{important|固定傷害} ×6＋100 萬{magic|魔法傷害}，{control|暈眩 1.25 秒}。",
-        "description_en": "Consumes 135 points of mana. Enemies within a radius of 625 units receive a {important|fixed damage} of 600,000 × 6 + 1,000,000 {magic|magic damage}. Causes a {control|stun for 1.25 seconds}."
+        "description": "我是革命軍代理教官。\n\n◎基本效果：每秒回復 2 魔力\n　▶ 700 範圍內盟友魔力每秒提高 3.25（包括自身）\n◎額外效果：攻擊時 50% 機率暈眩單一敵人 0.75 秒（無視抗性）",
+        "description_en": "I am the proxy instructor of the Revolutionary Army.\n\n◎Basic Effect: Restores 2 mana per second\n　▶ Increases the mana of allies within a 700 range by 3.25 per second (including yourself)\n◎Additional Effect: 50% chance on attack to stun a single enemy for 0.75 seconds (ignores resistance)"
       },
       {
-        "id": "skill-7-1-c96eeac9ee",
-        "name": "瓦片迴旋踢",
-        "name_en": "Tile Roundhouse Kick",
+        "id": "A0DK",
+        "name": "屋頂迴旋踢",
+        "name_en": "Roof and spinning kick",
         "type": "",
-        "description": "{chance|攻擊 15%}，500 範圍 62.5 萬{magic|魔法傷害}；單體追加技能傷害 100% {important|固定傷害}，Boss／狂暴另受最大生命 2.5% {important|固定傷害}。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 625,000 {magic|magic damage} in a radius of 500. One target takes additional {important|fixed damage} equal to 100% of skill damage. Bosses and Berserk enemies take additional {important|fixed damage} equal to 2.5% of max HP."
+        "description": "使用魚人空手道的強力旋轉踢。\n\n◎觸發條件：攻擊時 15% 機率\n◎範圍：500\n◎傷害：{magic|625000 魔法傷害}\n◎額外效果：單體敵人 {important|技能傷害 100% 追加真實傷害}\n　▶ 對 BOSS 與狂暴敵人造成 {important|總生命 2.5% 額外固定傷害}",
+        "description_en": "Uses a powerful spinning kick from Fishman Karate.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 500\n◎Damage: 625000 {magic|Magic Damage}\n◎Additional Effect: Single enemy 100% of skill damage added as {important|true damage}\n　▶ Deals 2.5% of total HP as additional {important|fixed damage} to bosses and enraged enemies"
       },
       {
-        "id": "skill-7-1-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0DL",
+        "name": "魚人空手道・流氓型。克爾拉",
+        "name_en": "Fishman Karate · Rogue Type. Koala",
         "type": "",
-        "description": "自身{buff|每秒回魔 2}，700 範圍友軍（含自身）另{buff|每秒回魔 3.25}。{chance|攻擊時 50%} 使單體{control|暈眩 0.75 秒}，無視抗性。",
-        "description_en": "Restores 2 mana per second to this unit. Allies within 700 range, including this unit, restore an additional 3.25 mana per second. Attacks have a {chance|50% chance} to stun one target for 0.75 seconds, ignoring resistance."
+        "description": "雖然不如吉貝爾精湛，仍能使用強大的魚人空手道奧義「村雨貫」。\n\n◎發動條件 : 135 魔力\n◎範圍 : 625\n◎傷害 : {important|600,000 固定傷害} x 6 次 + {magic|1,000,000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 1.25 秒",
+        "description_en": "Although it is less polished compared to Jinbe, he still uses the powerful Fishman Karate Secret Technique, Muraikan.\n\n◎Activation Condition: 135 Mana\n◎Range: 625\n◎Damage: 600,000 {important|Fixed Damage} x 6 times + 1,000,000 {magic|Magic Damage}\n◎Additional Effect: 1.25 second stun in the affected area"
       }
     ]
   },
@@ -7739,36 +7789,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-7-2-e1b19aa6e9",
+        "id": "A0H6",
+        "name": "逆轉",
+        "name_en": "Plague",
+        "type": "",
+        "description": "三災之一，逆災引發疫病。\n\n◎發動條件 : 攻擊時 14% 機率\n◎範圍 : 450\n◎傷害 : {magic|250,000 魔法傷害}\n◎追加效果 : 使受影響區域護甲降低 20，約持續 2 秒\n\n冰鬼\n◎發動條件 : 攻擊時 15% 機率\n◎範圍 : 550\n◎傷害 : {magic|500,000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 1.1 秒並破甲 1（最多疊加 75）",
+        "description_en": "Attacks have a 14% chance to deal 250,000 {magic|magic damage} within 450 range and reduce armor by 20 for about 2 seconds.\n\nIce Oni\nAttacks have a 15% chance to deal 500,000 {magic|magic damage} within 550 range, stun enemies for 1.1 seconds and apply 1 armor break stack, up to 75."
+      },
+      {
+        "id": "A0H7",
+        "name": "放克舞蹈",
+        "name_en": "FUNK DANCE",
+        "type": "",
+        "description": "奎因跳舞提升友軍士氣。\n\n◎基本效果：每秒提高 700 範圍內友軍 1 點生命與魔力。",
+        "description_en": "Queen dances to boost the morale of allies.\n\n◎Basic Effect: Increases the health and mana of allies within a 700 range by 1 per second."
+      },
+      {
+        "id": "A0H8",
         "name": "腕龍炸彈",
         "name_en": "Brachio Bomber",
         "type": "",
-        "description": "魔力 65，600 範圍 165 萬 ×1～1.2 {physical|物理}＋65 萬{magic|魔法傷害}、{control|破甲 3}；Boss／狂暴各可無視條件發動一次，與其他速攻互斥。",
-        "description_en": "Costs 65 mana. Deals 1,650,000 × 1–1.2 {physical|physical damage} plus 650,000 {magic|magic damage} and applies 3 {control|Armor Break} stacks in a radius of 600. Can trigger once each against Bosses and Berserk enemies without meeting the usual condition. Does not stack with other quick attack effects."
-      },
-      {
-        "id": "skill-7-2-17563546fa",
-        "name": "疫災",
-        "name_en": "Plague",
-        "type": "",
-        "description": "{chance|攻擊 14%}，450 範圍 25 萬{magic|魔法傷害}、{control|降防 20} 約 2 秒。",
-        "description_en": "During attacks, there is a {chance|14% chance} that enemies within a radius of 450 units will suffer 250,000 {magic|magic damage}. This effect lasts for approximately 2 seconds after the enemy’s defense is reduced by 20 units."
-      },
-      {
-        "id": "skill-7-2-665d7da5f6",
-        "name": "冰鬼",
-        "name_en": "Ice Oni",
-        "type": "",
-        "description": "{chance|攻擊時 15%}，對 550 範圍造成 50 萬{magic|魔法傷害}，{control|暈眩 1.1 秒並施加破甲 1（上限 75）}。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 500,000 {magic|magic damage}, stun for 1.1 seconds, and apply 1 {control|Armor Break} stack in a radius of 550 (up to 75 stacks)."
-      },
-      {
-        "id": "skill-7-2-regeneration",
-        "name": "回復光環",
-        "name_en": "Regeneration Aura",
-        "type": "passive",
-        "description": "700 範圍內的友軍{buff|每秒回復 1 生命與 1 魔力}。",
-        "description_en": "Enemy units within the range of 700 units regain 1 health and 1 mana per second."
+        "description": "俯衝頭槌，以巨大腕龍之姿在半空中發出強力頭槌。\n\n◎發動條件：魔力 65\n◎快速： BOSS 與狂暴單位 1 次無視條件限制發動\n　▶ 不與其他快速突破疊加。\n◎範圍：以敵人為中心 600 範圍\n◎傷害：{physical|1.65 百萬(x1~1.2) 物理傷害} + {magic|650,000 魔法傷害}\n◎額外效果：3 破甲",
+        "description_en": "Diving Headbutt, delivers a powerful headbutt in mid-air as a massive Brachiosaurus.\n\n◎Activation Condition: Mana 65\n◎Quick:  Bosses and Berserk Units 1 times limited condition-ignoring activation\n　▶ Does not overlap with other quick activation effects.\n◎Range: 600 range centered on the enemy\n◎Damage: 1.65 million(x1~1.2) {physical|Physical Damage} + 650,000 {magic|Magical Damage}\n◎Additional Effect: 3's Armor Break"
       }
     ]
   },
@@ -7819,28 +7861,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-7-3-ee493ce341",
-        "name": "常駐／普攻",
-        "name_en": "Passive Effects and Basic Attacks",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|防禦降低 15}。普攻對 485 範圍造成 7.7 萬＋已損失生命 0.77% 的{physical|物理傷害}。{chance|攻擊時 30%} 對 500 範圍造成 50 萬{magic|魔法傷害}，每第 13 擊另造成 50 萬＋普攻傷害 ×5＋最大生命 1% 的{important|固定傷害}。另有{chance|15%} 使單體{control|暈眩 2 秒}。",
-        "description_en": "The enemy defenses within the range of 900 are reduced by 15%. When attacking with basic attacks, 77,000 plus 0.77% of the missing HP is applied as {physical|physical damage} to targets within a range of 485. There is a {chance|30% chance} that each attack will cause 500,000 {magic|magic damage} to targets within a range of 500. Additionally, every 13th attack will inflict a {important|fixed damage} equal to 500,000 plus the damage from the basic attack ×5, plus 1% of the max HP. Furthermore, there is a {chance|15% chance} that the target will be knocked unconscious for 2 seconds."
-      },
-      {
-        "id": "skill-7-3-3a094c27cf",
-        "name": "瑪利亞網 W",
-        "name_en": "Maria Net (W)",
-        "type": "active",
-        "description": "按 W 依序切換三種效果，前一效果結束才啟動下一種。施法 15 秒，{important|冷卻 2 秒}。",
-        "description_en": "Press W to switch between the three effects in order. Only start the next effect after the previous one is completed. The spell lasts for 15 seconds, with a {important|Cooldown of 2 seconds}."
-      },
-      {
-        "id": "skill-7-3-4e2ee0d165",
-        "name": "三種模式",
-        "name_en": "Three Modes",
+        "id": "A0RK",
+        "name": "花魁拳套",
+        "name_en": "Oiran Knuckles",
         "type": "",
-        "description": "每 5 秒在 900 範圍{control|暈 3.5 秒}；或 900 範圍{control|緩速 40%}、轉換需 6 秒；或每 5 秒在 900 範圍造成 20 萬{magic|魔法傷害}，路線怪／狂暴追加 50 萬＋已損失生命 5% {physical|物理傷害}。",
-        "description_en": "One mode stuns enemies within 900 range for 3.5 seconds every 5 seconds. Another slows enemies within 900 range by 40%, and switching takes 6 seconds. The damage mode deals 200,000 {magic|magic damage} within 900 range every 5 seconds. Lane monsters and Berserk enemies also take 500,000 plus 5% of missing HP as {physical|physical damage}."
+        "description": "以戴著鋼製指虎的拳頭打擊敵人，造成強力一擊。\n\n◎基本效果：普通攻擊對 485 範圍內敵人造成 {physical|77,000 + 已損失生命 0.77% 物理傷害}\n\n左手是安眠藥\n◎發動條件：攻擊時 30% 機率\n◎範圍：500\n◎傷害：{magic|500,000 魔法傷害}\n\n右手是通往冥界之路\n◎發動條件：每第 13 次攻擊時\n◎範圍：500\n◎傷害：{important|500k + 基礎攻擊傷害 5 倍 + 總生命 1% 固定傷害}",
+        "description_en": "Basic attacks deal {physical|physical damage} equal to 77,000 + 0.77% of missing HP within 485 range.\n\nLeft Hand: Sleeping Pill\nAttacks have a 30% chance to deal 500,000 {magic|magic damage} within 500 range.\n\nRight Hand: Road to the Underworld\nEvery 13th attack deals {important|fixed damage} equal to 500,000 + 5× base attack damage + 1% of maximum HP within 500 range."
+      },
+      {
+        "id": "A09R",
+        "name": "不要動，瑪麗亞",
+        "name_en": "Don't Move, Maria",
+        "type": "",
+        "description": "以瑪麗安娜的蛛網束縛身體、使對手無法動彈的技巧\n\n◎發動條件 : 每 5 秒發動\n◎基本效果 : 使以自身為中心 900 範圍暈眩 3.5 秒",
+        "description_en": "A technique that immobilizes the opponent by binding their body with Mariannet's webs\n\n◎Activation Condition: Activates every 5 seconds\n◎Basic Effect: Stun for 3.5 seconds in a 900 radius centered on itself"
+      },
+      {
+        "id": "A0T5",
+        "name": "瑪莉安奈特(W)",
+        "name_en": "Marianette(W)",
+        "type": "",
+        "description": "運用寄生線操控絲線。\n\n◎使用效果：變更寄生線的技能效果\n　▶ 依「瑪莉亞，不要動」→「瑪莉亞，停下」→「瑪莉亞，燃燒」的順序變更\n　▶ 目前生效的寄生線效果結束後才會發動\n◎施法時間：15 秒\n◎冷卻時間：2 秒",
+        "description_en": "Manipulate the web using Mariannet.\n\n◎Use Effect: Change Marianne's skill effect\n　▶ Change order from 'Maria, Don't Move' → 'Maria, Stop' → 'Maria, Burn'\n　▶ The next effect of the currently active Mariannet must end before it activates\n◎Cast Time: 15 seconds\n◎Cooldown: 2 seconds"
+      },
+      {
+        "id": "A0T8",
+        "name": "蜘蛛果實・羅莎米加勒・格拉沃格里",
+        "name_en": "Spider-Spider Fruit · Rosamigale Gravogelli",
+        "type": "",
+        "description": "使用蜘蛛蜘蛛果實羅莎米加勒·格拉沃格里型能力。\n\n◎基本效果：扭曲升級時攻擊力提升至 4000▲\n　▶ 基礎攻擊速度提升降至 40%▼，攻擊速度提升降至 2%▼\n◎額外效果：攻擊時 15% 機率暈眩單體敵人 2 秒",
+        "description_en": "Uses the ability of the Spider-Spider Fruit Rosamigale Gravogelli.\n\n◎Basic Effect: When Distortion is upgraded, the attack power increase rises to 4000▲\n　▶ Base attack speed increase reduced to 40%▼, Attack speed increase reduced to 2%▼\n◎Additional Effect: 15% chance on attack to stun a single enemy for 2 seconds"
+      },
+      {
+        "id": "A0T9",
+        "name": "幻霧",
+        "name_en": "Hwanmu",
+        "type": "",
+        "description": "散布引發幻覺的霧氣混淆敵人。\n\n◎基本效果：降低 900 範圍內敵人 15 點防禦",
+        "description_en": "Scatters a fog that causes hallucinations to confuse enemies.\n\n◎Basic Effect: Reduces enemy defense by 15 within a 900 range"
       }
     ]
   },
@@ -7877,28 +7935,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-7-4-d4dd9769cd",
-        "name": "普攻命中",
-        "name_en": "Basic Attack Effects",
-        "type": "passive",
-        "description": "普攻命中時對 425 範圍造成 7 萬{magic|魔法傷害}。路線主目標另受目前生命 7% 的{explosive|爆發型傷害}，故事／Boss／狂暴主目標另受 14 萬魔法傷害。",
-        "description_en": "When the primary attack hits its target, 70,000 {magic|magic damage} is inflicted on a range of 425 units. The main targets along the path also receive an {explosive|explosive damage} effect equal to 7% of their current HP. The main targets in the story/Boss/Furious categories, on the other hand, receive a total of 140,000 {magic|magic damage}."
-      },
-      {
-        "id": "skill-7-4-027826cb31",
+        "id": "A138",
         "name": "波動肘擊",
         "name_en": "Wave Elbow",
         "type": "",
-        "description": "每 12 秒，425 範圍 36 萬{magic|魔法傷害}；單體路線怪受目前生命 36% {explosive|爆發型傷害}，特殊敵人則列 72 萬{magic|魔法傷害}；範圍{control|暈 2.5 秒}。",
-        "description_en": "Every 12 seconds, deals 360,000 {magic|magic damage} and {control|stuns for 2.5 seconds} in a radius of 425. A single lane monster takes {explosive|explosive damage} equal to 36% of current HP. Special enemies take 720,000 {magic|magic damage} instead."
+        "description": "從鋼鐵般手肘釋放爆炸衝擊波，猛擊前方敵人。\n\n◎觸發條件：每 12 秒觸發\n　▶ 普攻傷害越高，冷卻越短。\n　▶ 每 10,000（10K）傷害冷卻減少 1 秒（最高 9 秒）\n◎範圍：425\n◎傷害：{magic|360,000 魔法傷害}\n　▶ 若目標為線路小怪，單體敵人 {explosive|目前生命 36% 爆炸傷害}\n　▶ 故事、BOSS 或狂暴狀態單體敵人 {magic|720,000 魔法傷害}\n◎額外效果：受影響區域暈眩 2.5 秒",
+        "description_en": "Unleashes an explosive shockwave from your steel-like elbow to strike enemies in front with great force.\n\n◎Activation Condition: Activates every 12 seconds\n　▶ The higher the basic attack damage, the shorter the cooldown.\n　▶ Cooldown reduced by 1 second for every 10,000 (10K) damage (max 9 seconds)\n◎Range: 425\n◎Damage: 360,000 {magic|Magic Damage}\n　▶ If the target is a lane monster, single enemy 36% of current HP {explosive|explosive damage}\n　▶ Single enemy 720,000 {magic|magic damage} in Story, Boss, or Enraged state\n◎Additional Effect: 2.5 second stun in the affected area"
       },
       {
-        "id": "skill-7-4-d776f6f10e",
-        "name": "冷卻成長",
-        "name_en": "Cooldown Scaling",
-        "type": "passive",
-        "description": "普攻傷害每 1 萬縮短肘擊{important|冷卻 1 秒}，最多縮短 9 秒；可水上移動。",
-        "description_en": "Basic attacks reduce the Cooldown of elbow strikes by 1 second for every 10,000 damage dealt. The reduction can reach a maximum of 9 seconds. The character can move on water as well."
+        "id": "A03J",
+        "name": "帆船臂勾",
+        "name_en": "Galleon Lariat",
+        "type": "",
+        "description": "以壓倒性力量從手臂釋放連石造建築都能切開的強力斬擊。\n\n◎觸發條件：普攻命中時\n◎範圍：425\n◎傷害：{magic|70k 魔法傷害}\n　▶ 若目標為線路小怪，單體敵人 {explosive|目前生命 7% 額外爆炸傷害}\n　▶ 故事、BOSS 或狂暴狀態單體敵人 {magic|140,000 魔法傷害}",
+        "description_en": "With overwhelming strength, he unleashes a powerful slash from his arm that slices through even stone buildings.\n\n◎Activation Condition: When hitting with a basic attack\n◎Range: 425\n◎Damage: 70k {magic|Magic Damage}\n　▶ If the target is a lane monster, single enemy 7% of current HP additional {explosive|explosive damage}\n　▶ Single enemy 140,000 {magic|magic damage} in Story, Boss, or Enraged state"
+      },
+      {
+        "id": "A139",
+        "name": "吉扎斯·巴傑斯",
+        "name_en": "Jesus Burgess",
+        "type": "",
+        "description": "雖然是惡魔果實能力者，巴吉斯不知為何能在海中自由游泳。\n- 「可惡！汀奇……我喜歡你！」\n\n◎基本效果：可在水下移動",
+        "description_en": "Despite being a Devil Fruit user, Burgess can swim freely in the sea for some reason.\n- \"Damn it! Teach... I like you!\"\n\n◎Basic Effect: Allows movement underwater"
       }
     ]
   },
@@ -7944,20 +8002,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-7-5-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|降防 40、緩速 25%}，同範圍友軍{buff|攻擊 +25%}。",
-        "description_en": "Within 900 range, reduces enemy defense by 40 and movement speed by 25%, and increases allied attack damage by 25%."
+        "id": "A13J",
+        "name": "燒燒果實・火拳 Lv.4",
+        "name_en": "Mera Mera Fruit · Fire Fist Lv.4",
+        "type": "",
+        "description": "使用燒燒果實之力在攻擊時釋放火焰。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：直線 320 範圍\n◎傷害：{magic|350,000 魔法傷害}\n　▶ 單體目標 {magic|500,000 額外魔法傷害 }",
+        "description_en": "Uses the power of the Flame-Flame Fruit to unleash flames upon attacking.\n\n◎Activation Condition: 10% chance on attack\n◎Range: Straight line 320 range\n◎Damage: 350,000 {magic|Magic Damage}\n　▶ Single target 500,000 bonus {magic|magic damage}"
       },
       {
-        "id": "skill-7-5-0670d39d91",
-        "name": "火拳",
-        "name_en": "Fire Fist",
+        "id": "A14K",
+        "name": "燒燒果實・陽炎 Lv.2",
+        "name_en": "Blazing Fruit · Heat Haze Lv.2",
         "type": "",
-        "description": "{chance|攻擊 10%}，直線 320 範圍 35 萬{magic|魔法傷害}，單體追加 50 萬{magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 320 units will receive 350,000 {magic|magic damage}. Each individual enemy can sustain an additional 500,000 {magic|magic damage}."
+        "description": "以燒燒果實之力，自身周圍高溫熱浪熔化物體。\n\n◎基本效果：900 範圍內敵人防禦降低 40",
+        "description_en": "With the power of the Mera Mera no Mi, high-temperature heat waves around it melt objects.\n\n◎Basic Effect: Reduces enemy defense by 40 within a 900 range"
+      },
+      {
+        "id": "A0R9",
+        "name": "鹽系統",
+        "name_en": "Salt System",
+        "type": "",
+        "description": "艾斯的火焰為敵人帶來絕望，為友軍帶來希望。\n\n◎基本效果 : 使 900 範圍內敵人移動速度降低 25%\n◎追加效果 : 使 900 範圍內友軍攻擊力提高 25%",
+        "description_en": "Ace's flame brings despair to enemies and hope to allies.\n\n◎Basic Effect: Reduces enemy movement speed by 25% within a 900 range\n◎Additional Effect: Increases attack power of allies within a 900 range by 25%"
       }
     ]
   },
@@ -8014,36 +8080,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-7-6-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "915 範圍內的敵人{control|緩速 45%}；自身路線區{explosive|爆發型傷害}增幅 10%。",
-        "description_en": "Slows enemies by 45% within 915 range. Increases {explosive|explosive damage} in this unit’s lane by 10%."
-      },
-      {
-        "id": "skill-7-6-48373fac63",
-        "name": "神風幽靈",
-        "name_en": "Kamikaze Hollow",
+        "id": "A0BI",
+        "name": "神風饒舌",
+        "name_en": "Kamikaze Rap",
         "type": "",
-        "description": "魔力 100，500 範圍 225 萬{explosive|爆發型傷害}、{control|暈 1.5 秒}。",
-        "description_en": "Consuming 100 points of magic energy, enemies within a radius of 500 units suffer 2,250,000 {explosive|explosive damage}, and experience a {control|stun for 1.5 seconds}."
+        "description": "製造巨大幻影並自爆。\n\n◎發動條件 : 100 魔力\n◎範圍 : 500\n◎傷害 : {explosive|2,250,000 爆炸傷害}\n◎追加效果 : 受影響區域暈眩 1.5 秒",
+        "description_en": "Creates a giant phantom and self-destructs.\n\n◎Activation Condition: 100 Mana\n◎Range: 500\n◎Damage: 2,250,000 {explosive|Explosive Damage}\n◎Additional Effect: 1.5 second stun in the affected area"
       },
       {
-        "id": "skill-7-6-296447df0b",
-        "name": "幽靈炸彈",
-        "name_en": "Ghost Bomb",
-        "type": "",
-        "description": "{chance|攻擊 12.5%}，400 範圍 30 萬{explosive|爆發型傷害}；其中 20% 發射大型靈體，造成 50 萬{explosive|爆發型傷害}。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} that enemies within a radius of 400 units will suffer 300,000 {explosive|explosive damage}. Additionally, 20% of these attacks result in the release of large spirits, causing an additional 500,000 {explosive|explosive damage}."
-      },
-      {
-        "id": "skill-7-6-c2399f6cb1",
+        "id": "A0BJ",
         "name": "消極幽靈",
         "name_en": "Negative Hollow",
         "type": "",
-        "description": "普攻觸發，對 450 範圍造成 30 萬{explosive|爆發型傷害}。刪除路線主目標，其他主目標另受 120 萬{explosive|爆發型傷害}。{important|絕對冷卻 7.5 秒}。",
-        "description_en": "Triggers on a basic attack and deals 300,000 {explosive|explosive damage} in a radius of 450. Removes the primary target if it is a lane monster. Other primary targets take 1,200,000 additional {explosive|explosive damage}. {important|Absolute cooldown: 7.5 seconds}."
+        "description": "放出靈體打擊敵人士氣。\n\n◎發動條件：普通攻擊時發動\n◎範圍：450\n◎傷害：{explosive|300k 爆炸傷害}\n　▶ 若攻擊目標為路線怪，將其刪除\n　▶ 若非路線怪，單體敵人承受 {explosive|120 萬爆炸傷害}\n◎絕對冷卻：7.5 秒",
+        "description_en": "Basic attacks deal 300,000 {explosive|explosive damage} within 450 range. Removes the targeted lane monster. Other targets take 1,200,000 {explosive|explosive damage}. Absolute cooldown is 7.5 seconds."
+      },
+      {
+        "id": "A0BK",
+        "name": "幽靈實驗室",
+        "name_en": "Ghost Lab",
+        "type": "",
+        "description": "發射靈體產生衝擊波。\n\n◎發動條件：攻擊時 12.5% 機率\n◎範圍：400\n◎傷害：{explosive|300k 爆炸傷害}\n◎額外效果：技能發動時 20% 機率發射更大的幻影 {explosive|500,000 爆炸傷害}",
+        "description_en": "Launches a spirit to generate a shockwave.\n\n◎Activation Condition: 12.5% chance on attack\n◎Range: 400\n◎Damage: 300k {explosive|Explosive Damage}\n◎Additional Effect: 20% chance to fire a larger phantom when skill activates 500,000 {explosive|explosive damage}"
+      },
+      {
+        "id": "A0BL",
+        "name": "靈靈果實・Lv.2",
+        "name_en": "Holo Holo Fruit · Lv.2",
+        "type": "",
+        "description": "以培羅娜的能力降低敵人士氣。\n\n◎基本效果：降低 915 範圍內敵人 45% 移動速度\n◎額外效果：可空中移動\n◎額外效果 2：自身路線區域 {explosive|爆炸傷害增幅 10%}",
+        "description_en": "Lowers the enemy's morale with Perona's ability.\n\n◎Basic Effect: Reduces enemy movement speed by 45% in a range of 915\n◎Additional Effect: Allows aerial movement\n◎Additional Effect 2: Your lane zone {explosive|Explosive damage} amplified by 10%"
       }
     ]
   },
@@ -8069,20 +8135,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-8-1-7c73496e40",
-        "name": "超過熱",
-        "name_en": "Overheat",
+        "id": "A0QW",
+        "name": "天空幽靈",
+        "name_en": "Sky Ghost",
         "type": "",
-        "description": "{chance|攻擊 10%}，單體 20 萬{magic|魔法傷害}；路線怪追加目前生命 25% {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 200,000 {magic|magic damage} to one target. Lane monsters take additional {magic|magic damage} equal to 25% of current HP."
+        "description": "線線果實能力者多佛朗明哥將線連接至雲朵，在空中移動。\n\n◎基本效果：可於空中移動",
+        "description_en": "Doflamingo, a user of the String-String Fruit, moves through the air by connecting strings to clouds.\n\n◎Basic Effect: Allows air movement"
       },
       {
-        "id": "skill-8-1-51290c3c87",
-        "name": "線線果實 Lv.2",
-        "name_en": "String-String Fruit Lv. 2",
+        "id": "A0QX",
+        "name": "過熱",
+        "name_en": "Overheat",
         "type": "",
-        "description": "{chance|攻擊 10%}，400 範圍 10 萬{magic|魔法傷害}；可飛行。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 400 units will suffer 100,000 {magic|magic damage}. Enemies can fly."
+        "description": "發射如高溫鞭子般的貫穿彈。\n\n◎發動條件：攻擊時 10% 機率對單一敵人造成 {magic|200,000 魔法傷害}\n　▶ 若目標為線路怪物  {magic|目前生命值 25% 額外魔法傷害}",
+        "description_en": "Fires a penetrating chamber similar to a high-temperature whip.\n\n◎Activation Condition: 10% chance on attack to deal 200,000 {magic|magic damage} to a single enemy\n　▶ If target is a lane monster  25% of current health bonus {magic|magic damage}"
+      },
+      {
+        "id": "A0QY",
+        "name": "線線果實・Lv.2",
+        "name_en": "Silsil Fruit · Lv.2",
+        "type": "",
+        "description": "使用線線果實之力。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：400\n◎傷害：{magic|100,000 魔法傷害}",
+        "description_en": "Uses the power of the String-String Fruit.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 400\n◎Damage: 100,000 {magic|Magic Damage}"
       }
     ]
   },
@@ -8108,28 +8182,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-8-2-21007f12a3",
-        "name": "過熱",
+        "id": "A0CR",
+        "name": "過熱中",
         "name_en": "Overheating",
         "type": "",
-        "description": "自身{buff|攻擊 +22,500}，攻擊時對 285 範圍造成 22,500 {magic|魔法傷害}。",
-        "description_en": "Self-attack damage +22,500. During attacks, causes 22,500 {magic|magic damage} to targets within a range of 285 units."
+        "description": "使友軍過熱。\n\n◎基本效果：攻擊力增加 22,500，攻擊時對 285 範圍造成 {magic|22,500 魔法傷害}\n◎加速：使用技能時，提高目標友軍 150% 攻擊速度，持續 12 秒\n　▶ 無法與其他加速技能疊加\n◎冷卻時間：50 秒",
+        "description_en": "Overheats allies.\n\n◎Basic Effect: Increases Attack Power by 22,500 and deals 285 range damage on attack 22,500 {magic|magic damage}\n◎Acceleration: When using a skill, increase the attack speed of the target ally by 150% for 12 seconds\n　▶ Cannot stack with other acceleration skills\n◎Cooldown: 50 seconds"
       },
       {
-        "id": "skill-8-2-42f1ae6942",
-        "name": "武器果實 Lv.2",
-        "name_en": "Weapon Weapon Fruit Lv. 2",
+        "id": "A0R1",
+        "name": "武器果實・Lv.2",
+        "name_en": "Weapon Weapon Fruit · Lv.2",
         "type": "",
-        "description": "{chance|攻擊時 10%}，450 範圍 10 萬{magic|魔法傷害}，單體再追加 7 萬魔法傷害，並對範圍內的敵人施加破甲 1，上限 75。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 450 units will receive 100,000 {magic|magic damage}. Each individual enemy also suffers an additional 70,000 {magic|magic damage}. Additionally, armor reduction of 1 is applied to enemies within the range, with a maximum reduction of 75."
-      },
-      {
-        "id": "skill-8-2-haste",
-        "name": "指定加速",
-        "name_en": "Targeted Haste",
-        "type": "active",
-        "description": "指定友軍{buff|攻速 +150%}，持續 12 秒。與其他加速效果互斥。{important|冷卻 50 秒}。",
-        "description_en": "Increases the selected ally’s attack speed by 150% for 12 seconds. Does not stack with other acceleration effects. {important|Cooldown: 50 seconds}."
+        "description": "使用高傷害武器殲滅該區域。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：450\n◎傷害：{magic|100,000 魔法傷害 }\n　▶ 對單體敵人造成 {magic|70,000 額外魔法傷害 }\n◎額外效果：對應範圍破甲 1（最高疊加至 75）",
+        "description_en": "Uses a high-damage weapon to obliterate the area.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 450\n◎Damage: 100,000 {magic|magic damage}\n　▶ Deals 70,000 additional {magic|magic damage} to a single enemy\n◎Additional Effect: Armor Break of the corresponding range 1 (Stacks up to 75)"
       }
     ]
   },
@@ -8164,36 +8230,28 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-8-3-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "750 範圍內的敵人{control|降防 11、緩速 20%}。",
-        "description_en": "Reduces the defense and movement speed of enemies within 750 range by 11 and 20%, respectively."
-      },
-      {
-        "id": "skill-8-3-beae521f0a",
-        "name": "孔雀連環 Lv.2",
-        "name_en": "Peacock Chain Lv. 2",
+        "id": "A0R6",
+        "name": "孔雀線・Lv.2",
+        "name_en": "Peacock String · Lv.2",
         "type": "",
-        "description": "{chance|攻擊 10%}，500 範圍 10 萬{magic|魔法}＋25 萬 ×0.7～1.5 {physical|物理傷害}。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 500 units will suffer 100,000 {magic|magic damage}, plus an additional 250,000 × 0.7–1.5 {physical|physical damage}."
+        "description": "投擲環刃攻擊。\n\n◎基本效果 : 基本攻擊同時攻擊 5 名敵人\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 500\n◎傷害 : {magic|100,000 魔法傷害} + {physical|250,000(x0.7~1.5) 物理傷害}",
+        "description_en": "Attacks by throwing a chakram.\n\n◎Basic Effect: Attacks 5 enemies simultaneously on basic attack\n◎Activation Condition: 10% chance on attack\n◎Range: 500\n◎Damage: 100,000 {magic|Magic Damage} + 250,000(x0.7~1.5) {physical|Physical Damage}"
       },
       {
-        "id": "skill-8-3-3442e64c0c",
-        "name": "孔雀切割",
-        "name_en": "Peacock Slash",
+        "id": "A0R7",
+        "name": "孔雀連斬機",
+        "name_en": "Peacock Slasher",
         "type": "",
-        "description": "{chance|攻擊 10%}，單體 25 萬{magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|10% chance} to cause 250,000 {magic|magic damage} to a single target."
+        "description": "擲出強力的環刃。\n\n◎基本效果：攻擊時 10% 機率對單體敵人造成 {magic|250,000 魔法傷害}",
+        "description_en": "Throws a powerful chakram.\n\n◎Basic Effect: 10% chance on attack to deal 250,000 {magic|magic damage} to a single enemy"
       },
       {
-        "id": "skill-8-3-multi-target",
-        "name": "孔雀連環・多重普攻",
-        "name_en": "Peacock Chain: Multi-Target Attacks",
-        "type": "passive",
-        "description": "普攻可同時攻擊五名敵人。",
-        "description_en": "The basic attack can hit up to five enemies at the same time."
+        "id": "A0R8",
+        "name": "魅惑香水",
+        "name_en": "Enchanting Perfume",
+        "type": "",
+        "description": "以魅惑香水弱化敵人。\n\n◎基本效果：750 範圍內敵人防禦降低 11\n◎額外效果：750 範圍內敵人移動速度降低 20%",
+        "description_en": "Weaken enemies using the perfume of enchantment.\n\n◎Basic Effect: Reduces enemy defense by 11 within a 750 range\n◎Additional Effect: Reduces enemy movement speed by 20% within a 750 range"
       }
     ]
   },
@@ -8220,20 +8278,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-8-4-988aecbd7e",
-        "name": "嵐腳",
-        "name_en": "Tempest Kick",
+        "id": "A0LV",
+        "name": "Ramgak・Sun",
+        "name_en": "Ramgak · Sun",
         "type": "",
-        "description": "自身{buff|攻速 +33%}。{chance|攻擊時 15%}，500 範圍 30 萬{magic|魔法傷害}。若主目標是路線怪，另受目前生命 20% 的{explosive|爆發型傷害}。",
-        "description_en": "Own attack speed increased by 33%. When attacking, there is a {chance|15% chance} that enemies within a radius of 500 units will suffer 300,000 {magic|magic damage}. If the main target is a monster along the path, it will also receive an {explosive|explosive damage} equal to 20% of its current HP."
+        "description": "以公羊踢製造強力暴風攻擊敵人。\n\n◎基本效果 : 自身攻擊速度提高 33%\n◎發動條件 : 攻擊時 15% 機率\n◎範圍 : 500\n◎傷害 : {magic|300,000 魔法傷害 }\n　▶ 若目標為路線怪物，單體敵人受到{explosive|目前生命 20% 的追加爆炸傷害}",
+        "description_en": "Attacks the enemy by creating a powerful storm with the Ram's Kick.\n\n◎Basic Effect: Increases your attack speed by 33%\n◎Activation Condition: 15% chance on attack\n◎Range: 500\n◎Damage: 300,000 {magic|magic damage}\n　▶ If the target is a lane monster, single enemy 20% of current HP additional {explosive|explosive damage}"
       },
       {
-        "id": "skill-8-4-f38282f5ed",
-        "name": "月步 Q",
-        "name_en": "Moonwalk (Q)",
-        "type": "active",
-        "description": "可在 1,500 範圍內瞬移。{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 1,500 units. {important|Cooldown: 5 seconds}."
+        "id": "A0GP",
+        "name": "月報・Cp.0(Q)",
+        "name_en": "Moonwalk · CP0 (Q)",
+        "type": "",
+        "description": "跳躍更遠的距離。\n\n◎使用效果：傳送至 1500 範圍內\n◎冷卻時間：5 秒",
+        "description_en": "Leaps a longer distance.\n\n◎Use Effect: Teleport within a range of 1500\n◎Cooldown: 5 seconds"
       }
     ]
   },
@@ -8324,44 +8382,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-1-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "普攻類型為穿刺。850 範圍內的敵人{control|降防 30}。友軍{buff|每秒回復 2.85 生命}。",
-        "description_en": "Basic attacks use the Piercing attack type. Reduces enemy defense by 30 in a radius of 850. Allies recover 2.85 HP per second."
-      },
-      {
-        "id": "skill-9-1-407274d061",
-        "name": "高速連擊",
-        "name_en": "Rapid Combo",
+        "id": "A0VR",
+        "name": "用卡塔克利代替長成麵粉",
+        "name_en": "Katakuri instead of Jangseong flour",
         "type": "",
-        "description": "生命能量至少 35 時，{chance|攻擊時 15%} 消耗 17 能量，使攻速達最高值 1.25 秒。期間每擊對 415 範圍造成普攻傷害 75%＋10 萬{physical|物理傷害}。天賦強化後持續 1.5 秒，範圍提高至 475。",
-        "description_en": "When the energy level is at least 35, there is a {chance|15% chance} of consuming 17 units of energy during attacks. This effect increases attack speed by 1.25 seconds. During this period, each attack causes 75% + 100,000 {physical|physical damage} to targets within a range of 415 units. This effect lasts for 1.5 seconds after the talent is activated, and the range increases to 475 units."
+        "description": "我是三將星中最強的粉大臣，興趣是甜甜圈時間。\n\n◎基本效果：降低 850 範圍內敵人 30 點防禦\n◎額外效果：盟友每秒回復 2.85 生命值\n◎額外效果 2：限制升級時攻擊力提升增至 3500▲\n　▶ 基礎攻擊速度提升降至 70%▼，攻擊速度提升增至 6%▲",
+        "description_en": "I am the strongest Flour Substitute among the three generals whose hobby is donut time.\n\n◎Basic Effect: Reduces enemy defense by 30 within an 850 range\n◎Additional Effect: Restores 2.85 health to allies per second\n◎Additional Effect 2: Attack power increase during Restriction upgrade rises to 3500▲\n　▶ Base attack speed increase decreased to 70%▼, Attack speed increase increased to 6%▲"
       },
       {
-        "id": "skill-9-1-d3b29fc147",
-        "name": "機率攻擊",
-        "name_en": "Chance-Based Attack",
+        "id": "A0RM",
+        "name": "見聞色霸氣《強化》:: 卡塔克利型",
+        "name_en": "Observation Haki · Katakuri (Enhanced)",
         "type": "",
-        "description": "20% 單體 15 萬{physical|物理}、{control|暈 1.2 秒}；14% 在 500 範圍 37.5 萬{magic|魔法}。",
-        "description_en": "For every 20% of the damage applied to a single target, 150,000 {physical|physical damage} is inflicted, causing a {control|stun for 1.2 seconds}. For 14% of the damage, enemies within a radius of 500 units will receive 375,000 {magic|magic damage}."
+        "description": "【等級 1】\n他能看見少許未來的見聞色霸氣，能有效應對先行威脅。\n\n◎基本效果：BOSS、狂暴、故事：每次攻擊 5.25 倍爆擊 + 暈眩 0.1 秒\n◎霸氣：敵人接近自身周圍 850 半徑內時 20% 機率發動\n◎範圍：500\n◎傷害：{physical|450,000 物理傷害}\n　▶ 對單一敵人造成 {physical|4.5 百萬物理傷害}\n◎額外效果：技能發動時，6 破甲\n　▶ 對 BOSS 與狂暴單位以 100% 機率發動\n　▶ 霸氣對每個實體僅發動一次，不與其他霸氣疊加。\n\n【等級 2】\n他能看見少許未來的見聞色霸氣，能有效應對先行威脅。\n\n◎基本效果：BOSS。狂暴、故事模式：每次攻擊 6.25 倍爆擊 + 暈眩 0.1 秒\n◎霸氣：敵人接近自身周圍 850 半徑內時以 100% 機率發動\n◎範圍：500\n◎傷害：{physical|450,000 物理傷害}\n　▶ 對單一敵人造成 {physical|4.5 百萬物理傷害}\n◎額外效果：技能發動時，6 破甲\n　▶ 霸氣對每個實體僅發動一次，不與其他霸氣疊加。",
+        "description_en": "【Level 1】\nEach attack against Boss, Berserk and Story enemies lands a 5.25× critical hit and stuns for 0.1 seconds. Haki has a 20% chance to trigger when an enemy comes within 850 range, or 100% against Boss and Berserk units.\n\n【Level 2】\nThe critical multiplier increases to 6.25× and Haki triggers with 100% probability against every enemy entering range.\n\nAt both levels, Haki deals 450,000 {physical|physical damage} within 500 range and 4.5 million {physical|physical damage} to one enemy. Applies 6 armor break stacks. Triggers once per enemy and does not stack with other Haki."
       },
       {
-        "id": "skill-9-1-fb1168cb2d",
-        "name": "接近觸發",
-        "name_en": "Proximity Trigger",
+        "id": "A0RO",
+        "name": "無雙甜甜圈《強化》",
+        "name_en": "Musou Donut (Enhanced)",
         "type": "",
-        "description": "敵人進入自身周圍 850 範圍時有 20% 機率觸發霸氣，Boss／狂暴必定觸發。對 500 範圍造成 45 萬{physical|物理傷害}，單體承受 450 萬物理傷害，並施加破甲 6。每個目標僅觸發一次，與其他霸氣互斥。",
-        "description_en": "When enemies enter an area of 850 units around them, there is a {chance|20% chance} that the “Domineering” ability will be activated. This ability is especially effective against Bosses and Crazed enemies. It causes 450,000 {physical|physical damage} to areas within 500 units. Individual enemies can sustain up to 4,500,000 {physical|physical damage}, and the ability also grants armor reduction of 6. This ability activates only once per target, and cannot be activated simultaneously with other Domineering abilities."
+        "description": "【等級 1】\n以糯米製造多個拳頭壓碎敵人。\n\n◎發動條件 : 生命 35 以上時，攻擊時 15% 機率消耗 17 生命（基礎治療 1.5）\n◎基本效果 : 攻擊速度達到上限，持續 1.25 秒\n◎傷害 : 每次攻擊對 415 範圍造成{physical|基礎攻擊傷害 75% + 100,000 物理傷害}\n\n【等級 2】\n以糯米製造多個拳頭壓碎敵人。\n\n◎發動條件 : 生命 35 以上時，攻擊時 15% 機率消耗 17 生命（基礎治療 1.5）\n◎基本效果 : 攻擊速度達到上限，持續 1.5 秒\n◎傷害 : 每次攻擊對 475 範圍造成{physical|基礎攻擊傷害 75% + 100,000 物理傷害}",
+        "description_en": "【Level 1】\nRequires at least 35 HP. Attacks have a 15% chance to spend 17 HP (base regeneration 1.5) and reach maximum attack speed for 1.25 seconds. Each attack deals 75% of base attack damage + 100,000 {physical|physical damage} within 415 range.\n\n【Level 2】\nCreate multiple fists out of rice cakes to crush enemies.\n\n◎Activation Condition: When HP is 35 or higher, 15% chance to consume 17 HP on attack (base HP regeneration 1.5)\n◎Basic Effect: Max Attack Speed for 1.5 seconds\n◎Damage: 475 range on each attack 75% of base attack damage + 100,000 {physical|physical damage}"
       },
       {
-        "id": "skill-9-1-observation",
-        "name": "見聞色霸氣・天賦強化",
-        "name_en": "Awakening: Observation Haki",
-        "type": "passive",
-        "description": "對 Boss、狂暴與劇情目標的普攻觸發 5.25 倍暴擊與暈眩 0.1 秒。投入 4 點天賦後，暴擊提高至 6.25 倍，接近霸氣機率提高至 100%，同時強化無雙甜甜圈。",
-        "description_en": "Basic attacks against Bosses, Berserk enemies, and Story targets deal 5.25× critical damage and stun for 0.1 seconds. With 4 Awakening Points, the critical multiplier rises to 6.25×, the proximity Haki always triggers, and Unrivaled Donut is enhanced."
+        "id": "A0RQ",
+        "name": "糯糯果實",
+        "name_en": "Rice cake fruit",
+        "type": "",
+        "description": "我是特殊超人系惡魔果實能力者，擁有驚人的彈性與硬度。\n\n◎發動條件：攻擊時 20% 機率\n◎傷害：對單一敵人造成 {physical|150,000 物理傷害} 並暈眩 1.2 秒\n\n年糕突刺\n◎發動條件：攻擊時 14% 機率\n◎範圍：500\n◎傷害：{magic|375000 魔法傷害}",
+        "description_en": "I am a user of a special Paramecia-type Devil Fruit ability boasting tremendous elasticity and hardness.\n\n◎Activation Condition: 20% chance on attack\n◎Damage: Deals 150,000 {physical|physical damage} to a single enemy and stuns for 1.2 seconds\n\nRice Cake Stab\n◎Activation Condition: 14% chance on attack\n◎Range: 500\n◎Damage: 375000 {magic|Magic Damage}"
+      },
+      {
+        "id": "A1AQ",
+        "name": "屬性強化・見聞色霸氣",
+        "name_en": "Attribute Enhancement · Observation Haki",
+        "type": "",
+        "description": "卡塔克利更有效率地攻擊敵人。\n\n◎基本效果：技能 「見聞色霸氣」、「無雙甜甜圈」 強化\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Katakuri attacks enemies more efficiently.\n\n◎Basic Effect: Skill 'Observation Haki', 'Musou Donut' Enhancement\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -8450,60 +8508,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-2-5cac94f799",
-        "name": "雷迎",
-        "name_en": "Raigo",
+        "id": "A19R",
+        "name": "屬性強化・神之審判",
+        "name_en": "Attribute Enhancement · Divine Judgment",
         "type": "",
-        "description": "魔力 145，800 範圍 450 萬＋最大生命 2% {magic|魔法傷害}、{control|魔抗 -18%}、{control|暈 3 秒}。",
-        "description_en": "Consumes 145 points of mana. Enemies within a radius of 800 units receive 4,500,000 + 2% of their max HP in {magic|magic damage}. Additionally, their magic resistance is reduced by 18%, and they experience a {control|stun for 3 seconds}."
+        "description": "展現神的威嚴。\n\n◎基本效果：技能 「放電」 強化\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Reveals the majesty of God.\n\n◎Basic Effect: Skill 'Discharge' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-9-2-b010239509",
-        "name": "連續落雷",
-        "name_en": "Chain Lightning Strikes",
+        "id": "A19Q",
+        "name": "放電《強化》",
+        "name_en": "Discharge (Enhanced)",
         "type": "",
-        "description": "{chance|攻擊 10%}，500 範圍 20 萬{magic|魔法傷害} ×4。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 500 units will suffer 200,000 {magic|magic damage} over four hits."
+        "description": "【等級 1】\n釋放力量電擊敵人。\n\n100 萬伏特放電\n◎發動條件：每 4 秒發動\n　▶ 雷擊以外的技能發動時額外觸發\n◎範圍：自身周圍 600 範圍\n◎傷害：{magic|200,000 魔法傷害}\n\n【等級 2】\n釋放力量電擊敵人。\n\n100 萬伏特放電\n◎發動條件：每 4 秒發動\n　▶ 雷擊以外的技能發動時額外觸發\n◎範圍：自身周圍 600 範圍\n◎傷害：{magic|200,000 魔法傷害}\n\n2000 萬伏特放電\n◎發動條件：放電觸發 5 次後發動\n◎範圍：自身周圍 700 範圍\n◎傷害：{magic|100 萬 + 總生命 1% 魔法傷害}\n\n1 億伏特放電\n◎發動條件：放電觸發 10 次後發動\n◎範圍：自身周圍 800 範圍\n◎傷害：{magic|200 萬 + 總生命 2% 魔法傷害}\n\n◈ 暈眩（共通）：降低被技能命中的敵人 35% 移動速度，持續 4 秒",
+        "description_en": "【Level 1】\nOnly the base discharge is available. The additional discharges after 5 and 10 activations unlock at level 2.\n\n【Level 2】\nRelease power to electrocute enemies.\n\n1 million volt discharge\n◎Activation Condition: Activates every 4 seconds\n　▶ Additional trigger when skills excluding Lightning Strike are activated\n◎Range: 600 range around itself\n◎Damage: 200,000 {magic|Magic Damage}\n\n20 million volt discharge\n◎Activation Condition: Activates after Discharge has been triggered 5 times\n◎Range: 700 range around itself\n◎Damage: 1 million + 1% of total HP {magic|magic damage}\n\n100 Million Volt Discharge\n◎Activation Condition: Activates after Discharge has been triggered 10 times\n◎Range: 800 range around itself\n◎Damage: 2 million + 2% of total HP {magic|magic damage}\n\n◈ Dizziness (Common): Reduces the movement speed of enemies hit by skills by 35% for 4 seconds"
       },
       {
-        "id": "skill-9-2-98790e0b18",
-        "name": "落雷",
-        "name_en": "Lightning Strike",
+        "id": "A0E5",
+        "name": "響雷果實・Lv.Max",
+        "name_en": "Rumble Rumble Fruit · Lv.Max",
         "type": "",
-        "description": "敵人進入自身周圍 1,050 範圍時有 14.25% 機率觸發，對 425 範圍造成 70 萬{magic|魔法傷害}，單體另受 700 萬魔法傷害。Boss／狂暴／故事必定發動，單體傷害加倍並追加最大生命 10% 的魔法傷害。每個目標只觸發一次，與其他霸氣互斥。",
-        "description_en": "When an enemy comes within 1,050 range, has a {chance|14.25% chance} to deal 700,000 {magic|magic damage} in a radius of 425 and 7,000,000 additional {magic|magic damage} to one target. Always triggers against Bosses, Berserk enemies, and Story targets, doubling the single-target damage and dealing additional {magic|magic damage} equal to 10% of max HP. Can trigger once per target and does not stack with other Haki."
+        "description": "這是據說為所有果實中最強的自然系響雷果實。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：500\n◎傷害：連續 4 道雷擊，造成 {magic|200,000 魔法傷害}",
+        "description_en": "This is the Logia-type Rumble-Rumble Fruit, said to be the strongest among all fruits.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 500\n◎Damage: 4 consecutive lightning strikes dealing 200,000 {magic|magic damage}"
       },
       {
-        "id": "skill-9-2-4bfbe9a725",
-        "name": "放電",
-        "name_en": "Discharge",
+        "id": "A0E6",
+        "name": "腦靈・Lv.2",
+        "name_en": "Brain Spirit · Lv.2",
         "type": "",
-        "description": "每 4 秒或其他非落雷技能發動時，600 範圍 20 萬{magic|魔法}。",
-        "description_en": "Every 4 seconds, or when a skill other than the lightning strike activates, deals 200,000 {magic|magic damage} in a radius of 600."
+        "description": "降下神艾涅爾以最大功率釋放的巨大雷雲，徹底蹂躪該區域。\n\n◎發動條件：145 魔力\n◎範圍：800\n◎傷害：{magic|4.5 百萬 + 總生命值 2% 魔法傷害}\n　▶ 被雷影命中的敵人 魔法防禦降低 18%\n◎額外效果：目標區域暈眩 3 秒",
+        "description_en": "Drops a giant thundercloud unleashed at maximum power by God Enel to completely devastate the area.\n\n◎Activation Condition: 145 Mana\n◎Range: 800\n◎Damage: 4.5 million + 2% of total HP {magic|Magic Damage}\n　▶ Enemies hit by Lightning Shadow Magic Defense reduced by 18%\n◎Additional Effect: 3-second stun in the targeted area"
       },
       {
-        "id": "skill-9-2-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0U4",
+        "name": "電流放電",
+        "name_en": "Current discharge",
         "type": "",
-        "description": "投入 4 點天賦強化放電。第 5 次放電追加自身周圍 700 範圍 100 萬＋最大生命 1%，第 10 次追加 800 範圍 200 萬＋最大生命 2%，均為{magic|魔法傷害}。",
-        "description_en": "Spend 4 Awakening Points to enhance Discharge. The 5th Discharge adds 1,000,000 plus 1% of max HP as {magic|magic damage} in a radius of 700 around this unit. The 10th adds 2,000,000 plus 2% of max HP as {magic|magic damage} in a radius of 800."
+        "description": "正在放電。\n\n◎基本效果：回復 700 範圍內盟友 1.5 魔力\n◎發動條件：攻擊時 50% 機率\n◎傷害：單一敵人 {physical|500,000 額外物理傷害} 並暈眩 2 秒",
+        "description_en": "Current is being discharged.\n\n◎Basic Effect: Restores 1.5 mana to allies within a 700 range\n◎Activation Condition: 50% chance on attack\n◎Damage: Single enemy 500,000 bonus {physical|physical damage} and 2-second stun"
       },
       {
-        "id": "skill-9-2-current",
-        "name": "電流釋放",
-        "name_en": "Electric Discharge",
-        "type": "passive",
-        "description": "700 範圍內友軍回復 1.5 魔力。{chance|攻擊時 50%} 對單體追加 50 萬{physical|物理傷害}並{control|暈眩 2 秒}。",
-        "description_en": "Within the range of 700 units, friendly units can restore 1.5 units of mana. When attacking, there is a {chance|50% chance} to inflict a {physical|physical damage} of 500,000 on a single target, causing a {control|stun for 2 seconds}."
-      },
-      {
-        "id": "skill-9-2-blink",
-        "name": "心綱 Q",
-        "name_en": "Mantra (Q)",
-        "type": "active",
-        "description": "可在 99,999 範圍內瞬移。{important|冷卻 10 秒}。",
-        "description_en": "Teleports up to 99,999 units. {important|Cooldown: 10 seconds}."
+        "id": "A0NT",
+        "name": "曼特拉・Lv.2(Q)",
+        "name_en": "Mantra · Lv.2 (Q)",
+        "type": "",
+        "description": "運用見聞色霸氣，能感知極廣範圍的行動並傳送。\n\n◎基本效果 : 在 99999 範圍內傳送\n◎冷卻時間 : 10 秒\n\n閃電\n◎霸氣 : 敵人接近自身周圍 1050 半徑內時 14.25% 機率發動\n◎範圍 : 425\n◎傷害 : {magic|700,000 魔法傷害}\n　▶ 對單體敵人追加{magic|7 million 魔法傷害}（對 BOSS、狂暴與故事敵人雙倍傷害 + {magic|總生命 10% 追加魔法傷害}）\n　▶ 對 BOSS、狂暴與故事敵人 100% 機率發動\n　▶ 霸氣對每個實體僅發動一次，且不與其他霸氣疊加。",
+        "description_en": "Teleports within 99,999 range. Cooldown is 10 seconds.\n\nLightning\nWhen an enemy enters 1,050 range, Haki has a 14.25% chance to deal 700,000 {magic|magic damage} within 425 range and 7 million additional {magic|magic damage} to one target. Against Boss, Berserk and Story enemies, the chance is 100%, the single-target bonus doubles and another 10% of maximum HP is dealt as {magic|magic damage}. Triggers once per enemy and does not stack with other Haki."
       }
     ]
   },
@@ -8564,36 +8614,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-3-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|降防 25}。自身固定每秒攻擊 0.9 次，不受攻速增加效果影響。每次普攻回魔 2 並使單體暈眩 3 秒，對 Boss 為 1.5 秒。",
-        "description_en": "Reduces enemy defense by 25 within 800 range. Attacks at a fixed 0.9 attacks per second, unaffected by attack speed increases. Each basic attack restores 2 mana and stuns a single target for 3 seconds, or 1.5 seconds against Bosses."
+        "id": "A0MV",
+        "name": "巴其快遞",
+        "name_en": "Buggy's Delivery",
+        "type": "",
+        "description": "她派出巴其速遞來協助。但亞爾麗塔似乎另有目的？\n-「出航的時刻到了！」\n\n◎發動條件：魔力 55\n◎範圍：600\n◎傷害：{magic|250 萬魔法傷害} + {physical|已損失生命 10% 追加物理傷害}\n　▶ 受影響區域暈眩 3 秒\n◎額外效果：10 層破甲\n◎怒吼：提高 750 範圍內友軍單位 33% 攻擊力，持續 4.5 秒。\n　▶ 無法與其他怒吼技能疊加",
+        "description_en": "She dispatches Buggy's Delivery to help her. But it seems Alvida has a different objective?\n- \"It's time to set sail!\"\n\n◎Activation Condition: Mana 55\n◎Range: 600\n◎Damage: 2.5 million {magic|Magic Damage} + 10% of missing HP Bonus {physical|Physical Damage}\n　▶ 3-second stun in the affected area\n◎Additional Effect: 10's Armor Break\n◎Rage: Increases the attack power of allied units within a 750 range by 33% for 4.5 seconds.\n　▶ Cannot stack with other Rage skills"
       },
       {
-        "id": "skill-9-3-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0MW",
+        "name": "鐵棒",
+        "name_en": "iron club",
         "type": "",
-        "description": "魔力 55，600 範圍 250 萬{magic|魔法傷害}＋已損失生命 10% 的{physical|物理傷害}，並暈眩 3 秒、施加破甲 10。另使 750 範圍友軍{buff|攻擊 +33%}，持續 4.5 秒，與其他憤怒效果互斥。",
-        "description_en": "Consumes 55 points of magic energy. Enemies within a radius of 600 units suffer 2,500,000 {magic|magic damage}, plus 10% of their lost health in {physical|physical damage}. They also experience a {control|stun for 3 seconds} and receive 10% armor reduction. Additionally, it increases the damage inflicted on allies within a range of 750 units by 33%, lasting for 4.5 seconds. This effect is mutually exclusive with other angry effects."
+        "description": "亞爾麗塔是僅憑一根鐵棒便在「最弱之海東海」活動的海賊。\n\n◎基本效果 : 基礎攻擊力高，但攻擊速度固定。\n　▶ 攻擊速度固定為每秒 0.9\n　▶ 不受任何攻擊速度提高效果影響。\n　▶ 每次攻擊回復 2 魔力\n◎追加效果 : 攻擊時 100% 機率使單體敵人暈眩 3 秒（BOSS 為 1.5 秒）",
+        "description_en": "Alvida is a pirate who operated in the 'Weakest Sea, East Blue' with nothing but an iron club.\n\n◎Basic Effect: Has high basic attack power but fixed attack speed.\n　▶ Attack speed fixed at 0.9 per second\n　▶ Is not affected by any attack speed increase effects.\n　▶ Restores 2 mana on every attack\n◎Additional Effect: 100% chance to stun a single enemy for 3 seconds on attack (1.5 seconds for bosses)"
       },
       {
-        "id": "skill-9-3-769cfab4b7",
-        "name": "三擊觸發",
-        "name_en": "Three-Hit Trigger",
+        "id": "A0MX",
+        "name": "滑滑重擊",
+        "name_en": "Slippery Smash",
         "type": "",
-        "description": "每 3 次普攻命中，對自身周圍 800 範圍造成普攻傷害 ×5 的{physical|物理傷害}並回魔 5。將 400 範圍內的敵人擊退 300 距離。",
-        "description_en": "For each three consecutive hits, inflict a {physical|physical damage} of ×5 on the area within 800 meters around the character. Additionally, restore 5 mana points. Enemies within a range of 400 meters will be repelled 300 units away."
+        "description": "以驚人力量揮舞鐵棒，將敵人擊飛。\n\n◎發動條件：普通攻擊命中 3 次後發動\n◎範圍：亞爾麗塔周圍 800 範圍\n◎傷害：{physical|基礎攻擊傷害 x 5 物理傷害}\n◎額外效果：技能發動時回復 5 魔力\n\n擊退\n◎基本效果：將亞爾麗塔周圍 400 範圍內的敵人擊退 300 距離。",
+        "description_en": "Swinging an iron club with tremendous strength, blows the enemy away.\n\n◎Activation Condition: Activates after hitting 3 times with basic attacks\n◎Range: 800 range around Alvida\n◎Damage: Basic attack damage x 5 {physical|Physical damage}\n◎Additional Effect: Restores 5 mana when skill is activated\n\nknockback\n◎Basic Effect: Knockback enemies within a 400 range around Alvida and 300 distance."
       },
       {
-        "id": "skill-9-3-4ef91f2d0a",
-        "name": "絕對冷卻技能",
-        "name_en": "Absolute Cooldown Skill",
+        "id": "A0MY",
+        "name": "滑滑超級滑行",
+        "name_en": "Slippery Superfly",
         "type": "",
-        "description": "普攻於冷卻結束後觸發，對自身周圍 800 範圍造成 50 萬{physical|物理傷害} ×3，末段另造成 200 萬＋已損失生命 6% 的物理傷害。回魔 10，並將 400 範圍內的敵人擊退 400 距離。{important|絕對冷卻 8 秒}。",
-        "description_en": "The first basic attack after cooldown hits 3 times for 500,000 {physical|physical damage} each within 800 range around this unit. The last hit deals additional {physical|physical damage} equal to 2,000,000 plus 6% of missing HP. Restores 10 mana and knocks enemies within 400 range back by 400 units. {important|Absolute cooldown: 8 seconds}."
+        "description": "我原本想用粉碎，但皮膚太滑，結果滑倒了。\n\n◎發動條件：不在冷卻時普通攻擊命中發動\n◎範圍：亞爾麗塔周圍 800 範圍\n◎傷害：{physical|500,000 物理傷害} * 3 次\n　▶ 最後一擊 {physical|2 百萬 + 已損失生命值 6% 額外物理傷害}\n◎額外效果：技能發動時回復 10 魔力\n◎絕對冷卻：8 秒\n\n擊退\n◎基本效果：擊退亞爾麗塔周圍 400 範圍內敵人，距離 400。",
+        "description_en": "I originally intended to use Smash, but my skin was slippery so I ended up slipping.\n\n◎Activation Condition: Activates upon hitting with a basic attack when not on cooldown\n◎Range: 800 range around Alvida\n◎Damage: 500,000 {physical|Physical Damage} * 3 times\n　▶ Last hit 2 million + 6% of missing health bonus {physical|physical damage}\n◎Additional Effect: Restores 10 Mana when skill is activated\n◎Absolute Cooldown: 8 seconds\n\nknockback\n◎Basic Effect: Knockback enemies within a 400 range around Alvida and a distance of 400."
+      },
+      {
+        "id": "A0MZ",
+        "name": "滑滑果實",
+        "name_en": "Slippery Fruit",
+        "type": "",
+        "description": "超人系惡魔果實，能賦予光滑肌膚與驚人美貌。\n\n◎基本效果：降低 800 範圍內敵人 25 點防禦\n◎額外效果：被亞爾麗塔技能命中的敵人會滑倒。",
+        "description_en": "It is a Paramecia-type Devil Fruit that grants smooth skin and incredible beauty.\n\n◎Basic Effect: Reduces enemy defense by 25 within an 800 range\n◎Additional Effect: Enemies hit by Alvida's skill slip."
       }
     ]
   },
@@ -8660,60 +8718,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-4-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|緩速 30%}。",
-        "description_en": "Reduces the movement speed of enemies within 850 range by 30%."
-      },
-      {
-        "id": "skill-9-4-cd2f309ce2",
-        "name": "暗襲",
-        "name_en": "Dark Ambush",
+        "id": "A0ZE",
+        "name": "屬性強化・多重影分身之術",
+        "name_en": "Attribute Enhancement · Multiple Shadow Clone Technique",
         "type": "",
-        "description": "生命能量 50，以 300% 傷害施放暗行並必定召喚分身；Boss／狂暴可無條件一次，不與赤犬／卡塔庫栗／千陽號同類效果重複。",
-        "description_en": "Costs 50 Life Energy to cast Dark Ambush at 300% damage and always summons a clone. Can trigger once against Bosses or Berserk enemies without meeting the usual condition. Does not stack with comparable effects from Akainu, Katakuri, or Thousand Sunny."
+        "description": "透過分身更有效率地攻擊敵人。\n\n◎基本效果 : 技能「忍術 - 分身」強化\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Attack enemies more efficiently through clones.\n\n◎Basic Effect: Skill 'Ninjutsu - Clone' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-9-4-e75bd7ad9f",
-        "name": "暗行",
-        "name_en": "Shadow Walk",
+        "id": "A05D",
+        "name": "[搜尋]《強化》",
+        "name_en": "[Search] (Enhanced)",
         "type": "",
-        "description": "{chance|攻擊時 12.5%}，單體 60 萬{magic|魔法傷害}。路線怪追加最大生命 7.5% 的{explosive|爆發型傷害}，Boss 追加最大生命 1.5% 的魔法傷害。另有攻擊時 10% 觸發 475 範圍 40 萬魔法傷害。",
-        "description_en": "Attacks have a {chance|12.5% chance} to deal 600,000 {magic|magic damage} to one target. Lane monsters also take {explosive|explosive damage} equal to 7.5% of max HP, while Bosses take additional {magic|magic damage} equal to 1.5% of max HP. A separate {chance|10% chance on attack} deals 400,000 {magic|magic damage} in a radius of 475."
+        "description": "【等級 1】\n你可以探索點擊地點周圍區域尋找寶箱。\n\n◎基本效果：找到寶箱時獲得 1 個小精靈（基本隨機、一般、罕見）。\n◎額外說明：寶箱每 10 回合在排除倉庫與製作公式的隨機位置重生（人數 + 4）。\n◎冷卻時間：100 秒\n\n【等級 2】\n你可以探索點擊地點周圍區域尋找寶箱。\n\n◎基本效果：找到寶箱時獲得 1 個小精靈（基本隨機、一般、罕見）。\n◎額外說明：寶箱每 10 回合在排除倉庫與製作公式的隨機位置重生（人數 + 4）。\n◎冷卻時間：80 秒",
+        "description_en": "【Level 1】\nCooldown is 100 seconds. Other effects match level 2.\n\n【Level 2】\nYou can find treasure chests by exploring the area around the clicked point.\n\n◎Basic Effect: When finding a treasure chest, obtain 1 Wisp (Basic Random, Common, Uncommon).\n◎Additional Explanation: Treasure chests respawn every 10 rounds at random locations excluding warehouses and crafting recipes (number of people + 4).\n◎Cooldown: 80 seconds"
       },
       {
-        "id": "skill-9-4-e16dbadf04",
-        "name": "分身",
-        "name_en": "Clone",
+        "id": "A0UT",
+        "name": "魅惑術的女忍者(Q)",
+        "name_en": "Kunoichi of Seductive Arts(Q)",
         "type": "",
-        "description": "{chance|攻擊 9%}，召喚時單體{control|暈 2.5 秒}；分身普攻 300 範圍 5 萬{magic|魔法}，暗行機率及效果減半。",
-        "description_en": "During attacks, there is a {chance|9% chance} of causing a stun in individual units for 2.5 seconds. When using clones, enemies within a radius of 300 units receive 50,000 {magic|magic damage} points. The probability and effects of this ability are halved."
+        "description": "女忍者能出現在任何地方。\n\n◎基本效果：降低 850 範圍內敵人 30% 移動速度\n◎使用效果：無限制範圍傳送\n◎冷卻時間：3 秒",
+        "description_en": "Kunoichi can appear anywhere.\n\n◎Basic Effect: Reduces enemy movement speed by 30% within an 850 range\n◎Use Effect: Unlimited range teleportation\n◎Cooldown: 3 seconds"
       },
       {
-        "id": "skill-9-4-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0UA",
+        "name": "忍術 - 分身・Lv.Max",
+        "name_en": "Ninjutsu - Clone · Lv.Max",
         "type": "",
-        "description": "投入 4 點天賦後，{chance|攻擊時 5%} 召喚強化分身。分身每擊對 300 範圍造成 7 萬{magic|魔法傷害}，暗行觸發機率與效果為本體的 60%。",
-        "description_en": "After investing 4 points in talent, there is a {chance|5% chance} of summoning a clone during attacks. Each clone causes 70,000 {magic|magic damage} to targets within a range of 300 units. The probability and effects of summoning clones are 60% of those of the main character’s own attacks."
+        "description": "【等級 1】\n召喚分身。\n\n◎發動條件：攻擊時 9% 機率召喚分身\n◎基本效果：分身每次攻擊對 300 範圍造成 {magic|50,000 魔法傷害}\n　▶ 召喚分身時單體目標暈眩 2.5 秒\n◎額外效果：分身也會使用潛行技能\n　▶ 潛行技能發動機率與效果降至 50%。\n\n【等級 2】\n召喚分身。\n\n◎發動條件：攻擊時 9% 機率召喚分身\n◎基本效果：分身每次攻擊對 300 範圍造成 {magic|50,000 魔法傷害}\n　▶ 召喚分身時單體目標暈眩 2.5 秒\n◎額外效果：分身也會使用潛行技能\n　▶ 潛行技能發動機率與效果降至 50%。\n\n多重影分身之術\n◎發動條件：攻擊時 5% 機率召喚強化分身\n◎基本效果：分身每次攻擊對 300 範圍造成 {magic|70,000 魔法傷害}\n　▶ 召喚分身時單體目標暈眩 2.5 秒\n◎額外效果：分身也會使用潛行技能\n　▶ 潛行技能發動機率與效果降至 60%。",
+        "description_en": "【Level 1】\nOnly the normal clone is available. The enhanced Multi-Shadow Clone technique unlocks at level 2.\n\n【Level 2】\nSummons a clone.\n\n◎Activation Condition: 9% chance to summon a clone on attack\n◎Basic Effect: Clone deals 50,000 {magic|magic damage} in a 300 range on every attack\n　▶ Stuns a single target for 2.5 seconds when summoning a clone\n◎Additional Effect: Clone also uses stealth skills\n　▶ The activation probability and effect of the Stealth skill are reduced to 50%.\n\nMultiple Clone Technique\n◎Activation Condition: 5% chance to summon an enhanced clone on attack\n◎Basic Effect: Clone deals 70,000 {magic|magic damage} in a 300 range on every attack\n　▶ Stuns a single target for 2.5 seconds when summoning a clone\n◎Additional Effect: Clone also uses stealth skills\n　▶ The activation probability and effect of the Stealth skill are reduced to 60%."
       },
       {
-        "id": "skill-9-4-search",
-        "name": "尋寶",
-        "name_en": "Treasure Hunt",
-        "type": "active",
-        "description": "找到寶箱時，獲得一個基本隨機、常見或不凡精靈。{important|冷卻 100 秒}，天賦強化後為 80 秒。",
-        "description_en": "When a treasure chest is found, players will receive either a basic random item, a common item, or an extraordinary item. The Cooldown is 100 seconds; after talent enhancement, the Cooldown reduces to 80 seconds."
+        "id": "A0UJ",
+        "name": "潛伏",
+        "name_en": "Undercover",
+        "type": "",
+        "description": "潛行行動，令敵人沉默。\n\n◎發動條件 : 攻擊時 12.5% 機率\n◎傷害 : 對單體敵人造成{magic|600,000 魔法傷害}\n　▶ 對路線怪物造成{explosive|總生命 7.5% 的追加爆炸傷害}\n　▶ 對 BOSS 造成{magic|總生命 1.5% 的追加魔法傷害}\n◎追加效果 : 使用分身，但發動機率與效果減半。\n\n伏擊\n◎發動條件 : 生命 50（基礎治療 0.25 / 攻擊時 +1）\n◎快速： BOSS 與狂暴單位限 1 次無視條件發動\n　▶ 不與其他快速突破重疊。\n◎基本效果 : 使用傷害提高 300% 的「潛行」技能\n◎追加效果 : 必定召喚分身",
+        "description_en": "Act stealthily to silence the enemy.\n\n◎Activation Condition: 12.5% chance on attack\n◎Damage: 600,000 {magic|magic damage} to a single enemy\n　▶ Deals 7.5% of total health as additional {explosive|explosive damage} to lane monsters\n　▶ Deals 1.5% of total health as additional {magic|magic damage} to bosses\n◎Additional Effect: Uses clones, but the activation probability and effect are halved.\n\nAmbush\n◎Activation Condition: Health 50 (Base HP regeneration 0.25 / +1 on attack)\n◎Quick:  Bosses and Berserk Units 1 times limited condition-ignoring activation\n　▶ Does not overlap with other quick activation effects.\n◎Basic Effect: Use 'Stealth' skill with 300% increased damage\n◎Additional Effect: Guaranteed summon of a clone"
       },
       {
-        "id": "skill-9-4-blink",
-        "name": "瞬間移動 Q",
-        "name_en": "Teleport (Q)",
-        "type": "active",
-        "description": "可無距離限制瞬移。{important|冷卻 3 秒}。",
-        "description_en": "Teleports with unlimited range. {important|Cooldown: 3 seconds}."
+        "id": "A0U9",
+        "name": "忍術：四星手裏劍",
+        "name_en": "Ninjutsu: Four-Star Shuriken",
+        "type": "",
+        "description": "擲出 4 枚手裏劍。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：475\n◎傷害：{magic|400,000 魔法傷害}",
+        "description_en": "Throws 4 shurikens.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 475\n◎Damage: 400,000 {magic|Magic Damage}"
       }
     ]
   },
@@ -8778,44 +8828,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-5-5524d56c03",
-        "name": "倒退",
-        "name_en": "Rewind",
+        "id": "A130",
+        "name": "屬性強化・還擊衝擊",
+        "name_en": "Attribute Enhancement · Return Shock",
         "type": "",
-        "description": "每次技能發動有 15% 機率使範圍內隨機三名非 Boss 敵人降至當前回合 −3～−5 級，返回狂暴怪物出現區並保留原目前生命比例的 85%。可反覆降級，降至當前回合低 7 級或更低時立即死亡。發動會重置破甲、魔防降低、魔法與{explosive|爆發型增傷}等效果。",
-        "description_en": "Each skill activation has a {chance|15% chance} to reduce 3 random non-Boss enemies in the area to 3–5 levels below the current wave. They return to the Berserk spawn area and retain 85% of their original current HP percentage. This can happen repeatedly. An enemy dies immediately if reduced to 7 or more levels below the current wave. Resets {control|Armor Break}, magic defense reduction, and magic and {explosive|explosive damage} amplification."
+        "description": "對多名敵人使用倒退果實能力。\n\n◎基本效果：追加技能 「倒退衝擊」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses the Back-Back Fruit's ability on multiple enemies.\n\n◎Basic Effect: Skill 'Return Shock' Add\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-9-5-e1a7a270ab",
-        "name": "機率範圍攻擊",
-        "name_en": "Chance-Based Area Attack",
+        "id": "A0IC",
+        "name": "爆裂彈發射",
+        "name_en": "Explosive shell firing",
         "type": "",
-        "description": "{chance|攻擊時 16%}，475 範圍 32 萬{magic|魔法傷害} ×2。{chance|攻擊時 4.75%}，500 範圍 24 萬魔法傷害 ×3。兩者皆對單體追加 30 萬魔法傷害，對狂暴目標此追加為 10 倍。",
-        "description_en": "During attacks, there is a {chance|16% chance} that enemies within a radius of 475 units will receive 320,000 {magic|magic damage} ×2. Additionally, during attacks, there is a {chance|4.75% chance} that enemies within a radius of 500 units will receive 240,000 {magic|magic damage} ×3. Both effects also grant an additional 300,000 {magic|magic damage} to individual units. For raging targets, this additional damage is multiplied by 10."
+        "description": "使用爆炸子彈。\n\n◎基本效果：普攻時 25% 機率暈眩單體敵人 1.75 秒\n\n爆炸彈速射\n◎觸發條件：攻擊時 4.75% 機率\n◎範圍：500\n◎傷害：{magic|240,000 魔法傷害} * 3 次\n　▶ 對單體敵人造成 {magic|300,000 額外魔法傷害}（對狂暴者 10 倍）",
+        "description_en": "Uses explosive bullets.\n\n◎Basic Effect: 25% chance on basic attack to stun a single enemy for 1.75 seconds\n\nExplosive Rounds Rapid Fire\n◎Activation Condition: 4.75% chance on attack\n◎Range: 500\n◎Damage: 240,000 {magic|Magic Damage} * 3 times\n　▶ Deals 300,000 additional {magic|magic damage} to a single enemy (10x against Berserkers)"
       },
       {
-        "id": "skill-9-5-780754d385",
-        "name": "普攻暈眩",
-        "name_en": "Basic Attack Stun",
-        "type": "passive",
-        "description": "25%，單體{control|暈 1.75 秒}。",
-        "description_en": "There is a {chance|25% chance} of causing a stun in the case of an attack. The duration of a stun is 1.75 seconds."
+        "id": "A0ID",
+        "name": "跳躍・Lv.2(Q)",
+        "name_en": "Leap · Lv.2(Q)",
+        "type": "",
+        "description": "跳躍更遠的距離。\n\n◎基本效果：傳送至 2000 範圍內\n◎冷卻時間：5 秒",
+        "description_en": "Leaps a longer distance.\n\n◎Basic Effect: Teleport within a range of 2000\n◎Cooldown: 5 seconds"
       },
       {
-        "id": "skill-9-5-blink",
-        "name": "跳躍 Q",
-        "name_en": "Leap (Q)",
-        "type": "active",
-        "description": "可在 2,000 範圍內瞬移。{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 2,000 units. {important|Cooldown: 5 seconds}."
+        "id": "A0IE",
+        "name": "肉食型・艾茵",
+        "name_en": "Six Powers · Ain",
+        "type": "",
+        "description": "以迅捷動作攻擊敵人。\n\n◎發動條件 : 攻擊時 16% 機率\n◎範圍 : 以敵人為中心 475 範圍\n◎傷害 : {magic|320,000 魔法傷害} * 2 次\n　▶ 對單體敵人造成{magic|300,000 追加魔法傷害}（對狂暴者 10 倍）",
+        "description_en": "Attacks the enemy with swift movements.\n\n◎Activation Condition: 16% chance on attack\n◎Range: 475 range centered on the enemy\n◎Damage: 320,000 {magic|Magic Damage} * 2 times\n　▶ Deals 300,000 additional {magic|magic damage} to a single enemy (10x against Berserkers)"
       },
       {
-        "id": "skill-9-5-return-shock",
-        "name": "回溯衝擊 W",
-        "name_en": "Rewind Shock (W)",
-        "type": "active",
-        "description": "投入 4 點天賦取得。對 325 範圍所有敵人套用倒退，將適用目標改為當前回合 −2 級。{important|冷卻 150 秒}。",
-        "description_en": "Unlocked with 4 Awakening Points. Applies Rewind to all enemies in a radius of 325, changing eligible targets to 2 levels below the current wave. {important|Cooldown: 150 seconds}."
+        "id": "A0IF",
+        "name": "倒退果實",
+        "name_en": "Back-back fruit",
+        "type": "",
+        "description": "利用將存在本身倒退 12 年的能力造成傷害。\n\n◎發動條件：每個技能發動時 15% 機率\n◎基本效果：將技能範圍內 3 名隨機敵人變成比目前回合低 3 至 5 級的怪物，並送回狂暴召喚區域。\n　▶ 變化後維持怪物變化前目前生命值的 85%。\n　▶ 不對 BOSS 發動 / 不會變成 BOSS\n　▶ 怪物等級可持續降低，若降至比目前回合低 7 級或更低，立即死亡。\n◎額外效果：此技能發動時，重置所有效果，包括 破甲 / 魔法防禦降低 / 魔法傷害增幅 / {explosive|爆炸傷害增幅} 等。",
+        "description_en": "Deals damage by utilizing the ability to revert existence itself to 12 years ago.\n\n◎Activation Condition: 15% chance when each skill is activated\n◎Basic Effect: 3 random enemies within the skill's range are changed into monsters with a level 3 to 5 lower than the current round, and return to the Berserk summon area.\n　▶ Changed to maintain 85% of the monster's current HP before the change.\n　▶ Does not activate on bosses / Does not change to boss\n　▶ Monster levels can continue to decrease, and if they drop to 7 levels or lower than the current round, they die immediately.\n◎Additional Effect: When this skill is activated, all effects are reset, including Armor Break / Magic Defense Reduction / {magic|Magic Damage} Amplification / {explosive|Explosive Damage} Amplification, etc."
       }
     ]
   },
@@ -8871,36 +8921,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-6-c987b676b7",
-        "name": "處刑者／斬首",
-        "name_en": "Execution and Decapitation",
+        "id": "A0SA",
+        "name": "屬性強化・火龍皇",
+        "name_en": "Attribute Enhancement · Karyuudon",
         "type": "",
-        "description": "目標破甲至少 50、自身魔力至少 35 時，耗魔 33 進入處刑 1.25 秒，自身攻速 +25%。期間殘酷劍術必定觸發，範圍與傷害均 ×1.5，周圍敵人破甲 1。單體另受 1,000 萬{important|固定傷害}，Boss／故事／狂暴改為 10 萬固定傷害。",
-        "description_en": "When the target has at least 50 {control|Armor Break} stacks and this unit has at least 35 mana, spends 33 mana to enter Execution for 1.25 seconds and gains 25% attack speed. Cruel Swordsmanship always triggers in this state with 1.5× range and damage, applying 1 stack of {control|Armor Break} to nearby enemies. One target takes 10,000,000 additional {important|fixed damage}, reduced to 100,000 against Bosses, Story enemies, and Berserk enemies."
+        "description": "將露娜利亞族的火焰能力發揮至極限。\n\n◎基本效果：技能 「火焰」 → 「火龍皇」 變更\n◎額外效果：外觀變更\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Maximizes the firing ability of the Lunarian tribe.\n\n◎Basic Effect: Skill 'Fire' → 'Karyuudon' Change\n◎Additional Effect: Change Appearance\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-9-6-2e47570b8f",
-        "name": "殘酷劍術",
+        "id": "A0S3",
+        "name": "火焰",
+        "name_en": "fire",
+        "type": "",
+        "description": "三災之一，透過火焰引發火魔。\n\n◎發動條件 : 攻擊時 14.25% 機率\n◎範圍 : 450\n◎傷害 : {magic|200,000 魔法傷害} + 2.7 秒內每 0.27 秒{magic|42,500 魔法傷害}\n◎毒 : 被技能命中的敵人防禦降低 20\n　▶ 無法與其他毒技能疊加\n　▶ 技能發動時，受影響區域防禦降低 10，約持續 2 秒。",
+        "description_en": "Among the Three Calamities, it causes a fire demon through fire.\n\n◎Activation Condition: 14.25% chance on attack\n◎Range: 450\n◎Damage: 200,000 {magic|Magic Damage} + 42,500 {magic|Magic Damage} every 0.27 seconds for 2.7 seconds\n◎Poison: Enemies hit by the skill Defense reduced by 20\n　▶ Cannot stack with other poison skills\n　▶ When the skill is activated, defense in the affected area is reduced by 10 for approximately 2 seconds."
+      },
+      {
+        "id": "A0S4",
+        "name": "處刑",
+        "name_en": "Execution",
+        "type": "",
+        "description": "準備處決敵人。\n\n◎發動條件：敵人 破甲 50 層以上 + 魔力 35 以上\n◎基本效果：消耗 33 魔力，成為處刑者 1.25 秒\n　▶ 處刑者形態期間攻擊速度增加 25%\n　▶ 已處於處刑者狀態時不發動。\n\n斬首\n◎發動條件：處刑者狀態\n◎基本效果：「殘暴劍術」技能強化並以 100% 機率發動\n　▶ 範圍與傷害增加 1.5 倍，並對附近敵人施加 1 層破甲（最多降低 75）\n　▶ 單體敵人承受 {important|10,000,000 固定傷害}（BOSS、故事、狂暴：{important|100,000 固定傷害}）",
+        "description_en": "Prepare to execute the enemy.\n\n◎Activation Condition: Enemy Armor Break 50 or more + Mana 35 or more\n◎Basic Effect: Consumes 33 mana and becomes Executioner for 1.25 seconds\n　▶ Increases attack speed by 25% while in Executioner form\n　▶ Does not activate if you are already in Executioner state.\n\nDecapitation\n◎Activation Condition: Executioner State\n◎Basic Effect: 'Brutal Swordsmanship' skill is enhanced and activates with a 100% probability\n　▶ Range and damage increase by 1.5x, and 1 Armor Break to nearby enemies (decrease up to 75)\n　▶ Single enemy 10,000,000 {important|fixed damage} (Boss, Story, Enraged: 100,000 {important|fixed damage})"
+      },
+      {
+        "id": "A0S5",
+        "name": "殘暴劍術",
         "name_en": "Brutal Swordsmanship",
         "type": "",
-        "description": "{chance|攻擊時 10%}，450 範圍 75 萬{physical|物理傷害}並對單體施加{control|破甲 4}，上限 75。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 450 units will suffer 750,000 {physical|physical damage}. Additionally, each enemy unit will receive 4 armor reduction points. The maximum reduction amount is 75."
+        "description": "擁有殘暴的劍術。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：450\n◎傷害：{physical|750,000 物理傷害}\n◎額外效果：對單體敵人施加 4 層破甲（最多降低 75）",
+        "description_en": "Possesses brutal swordsmanship.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 450\n◎Damage: 750,000 {physical|Physical Damage}\n◎Additional Effect: Armor Break on a single enemy 4 (reduces up to 75)"
       },
       {
-        "id": "skill-9-6-7be020a7b0",
-        "name": "火災",
-        "name_en": "Imperial Flame",
+        "id": "A0S6",
+        "name": "龍龍果實・無齒翼龍",
+        "name_en": "Dragon Fruit · Pteranodon",
         "type": "",
-        "description": "{chance|攻擊時 14.25%}，450 範圍 20 萬{magic|魔法傷害}，接著 2.7 秒內每 0.27 秒造成 42,500 魔法傷害。中毒敵人降防 20，與同類毒藥互斥；觸發時另使範圍敵人降防 10 約 2 秒。普攻使單體緩速 45% 並每秒受到 30 萬魔法傷害，持續 3 秒。",
-        "description_en": "During attacks, there is a {chance|14.25% chance} that enemies within a radius of 450 units will receive 200,000 {magic|magic damage}. Over the next 2.7 seconds, damage is distributed at a rate of 42,500 {magic|magic damage} per 0.27 seconds. Envenomed enemies have their defense reduced by 20 units. This effect is mutually exclusive with other poisons of the same type. Additionally, when this effect is triggered, enemy units within the range also have their defense reduced by 10 units for approximately 2 seconds. Regular attacks slow down individual enemies by 45%, and they suffer 300,000 {magic|magic damage} per second, lasting for 3 seconds."
-      },
-      {
-        "id": "skill-9-6-df4d195b17",
-        "name": "天賦強化・火龍皇",
-        "name_en": "Awakening: Karyuudon",
-        "type": "",
-        "description": "投入 4 點天賦，以火龍皇替換火災。攻擊時 14.25% 對 450 範圍造成 20 萬＋破甲值 ×10,000 的{important|固定傷害}。中毒目標在 2.7 秒內每 0.27 秒受 8 萬魔法傷害並降防 25，與同類毒藥互斥。觸發時另使範圍敵人降防 10 約 2 秒。可空中移動，普攻有 275 範圍濺射。",
-        "description_en": "Spend 4 Awakening Points to replace Imperial Flame with Karyuudon. Attacks have a {chance|14.25% chance} to deal 200,000 plus 10,000 per {control|Armor Break} stack as {important|fixed damage} in a radius of 450. Poisoned targets take 80,000 {magic|magic damage} every 0.27 seconds for 2.7 seconds and lose 25 defense. This poison does not stack with similar poisons. On activation, enemies in the area also lose 10 defense for about 2 seconds. This unit can fly and its basic attacks have a splash radius of 275."
+        "description": "龍龍果實::翼龍型態能力者。\n\n◎基本效果：普通攻擊造成 275 範圍濺射傷害並移至空中\n◎額外效果：攻擊時，降低單一敵人 45% 移動速度，持續 3 秒 + 每秒造成 {magic|300,000 魔法傷害}\n◎額外效果 2：限制升級時攻擊力提升增至 3000▲\n　▶ 基礎攻擊速度提升降至 70%▼，攻擊速度提升增至 7%▲",
+        "description_en": "DDDragon-Dragon Fruit :: Pteranodon holder.\n\n◎Basic Effect: Basic attack deals 275 splash damage and moves into the air\n◎Additional Effect: On attack, slows a single enemy's movement speed by 45% for 3 seconds + deals 300,000 {magic|magic damage} per second\n◎Additional Effect 2: Attack power increase during Restriction upgrade rises to 3000▲\n　▶ Base attack speed increase decreased to 70%▼, Attack speed increase increased to 7%▲"
       }
     ]
   },
@@ -8961,44 +9019,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-7-349193f119",
-        "name": "範圍攻擊",
-        "name_en": "Area Attack",
+        "id": "A0G5",
+        "name": "橫掃",
+        "name_en": "Sweep",
         "type": "",
-        "description": "{chance|攻擊 4%}，自身 750 範圍 50 萬＋最大生命 0.8% {magic|魔法}；{chance|攻擊 5%}，700 範圍 50 萬{magic|魔法}。",
-        "description_en": "During attacks, there is a {chance|4% chance} that enemies within a radius of 750 units will receive 500,000 plus 0.8% of their max HP in {magic|magic damage}. During attacks, there is also a {chance|5% chance} that enemies within a radius of 700 units will receive 500,000 {magic|magic damage}."
+        "description": "消滅附近敵人。\n\n◎觸發條件：攻擊時 4% 機率\n◎範圍：自身周圍 750 範圍\n◎傷害：{magic|500,000 + 總生命 0.8% 魔法傷害}",
+        "description_en": "Wipes out nearby enemies.\n\n◎Activation Condition: 4% chance on attack\n◎Range: 750 range around itself\n◎Damage: 500,000 + 0.8% of total HP {magic|Magic Damage}"
       },
       {
-        "id": "skill-9-7-c313dbeb3a",
-        "name": "單體追擊",
-        "name_en": "Single-Target Follow-Up",
-        "type": "",
-        "description": "{chance|攻擊時 20%}，使單體暈眩 1.5 秒並追加 42.5 萬{physical|物理傷害}。對 Boss 必定觸發，傷害加倍。每次攻擊另造成最大生命 2.15% 的固定傷害，對故事／Boss 改為 14.25 萬魔法傷害。",
-        "description_en": "Attacks have a {chance|20% chance} to stun one target for 1.5 seconds and deal 425,000 additional {physical|physical damage}. This always triggers against Bosses and deals double damage. Every attack also deals {important|fixed damage} equal to 2.15% of max HP. Against Story targets and Bosses, this is replaced with 142,500 {magic|magic damage}."
-      },
-      {
-        "id": "skill-9-7-e4fcf6023f",
-        "name": "天賦強化・血色爆煙",
-        "name_en": "Awakening: Bloody Explosion",
-        "type": "",
-        "description": "投入 4 點天賦取得。生命能量 55 觸發，對 900 範圍造成已損失生命 3% 的{important|固定傷害}。每次攻擊回復 1 生命。",
-        "description_en": "Unlocked with 4 Awakening Points. At 55 Life Energy, deals {important|fixed damage} equal to 3% of missing HP in a radius of 900. Each attack restores 1 HP."
-      },
-      {
-        "id": "skill-9-7-speed",
+        "id": "A0GM",
         "name": "沸騰之血",
         "name_en": "Boiling Blood",
-        "type": "passive",
-        "description": "自身{buff|攻速 +45%}。",
-        "description_en": "Own attack speed increased by 45%."
+        "type": "",
+        "description": "增幅身體的活性狀態。\n\n◎基本效果 : 自身攻擊速度提高 45%\n\n血液爆發\n◎發動條件 : 攻擊時 5% 機率\n◎範圍 : 700\n◎傷害 : {magic|500,000 魔法傷害}",
+        "description_en": "Amplifies the body's active state.\n\n◎Basic Effect: Increases your attack speed by 45%\n\nblood eruption\n◎Activation Condition: 5% chance on attack\n◎Range: 700\n◎Damage: 500,000 {magic|magic damage}"
       },
       {
-        "id": "skill-9-7-blink",
-        "name": "瞬間移動",
-        "name_en": "Teleport",
-        "type": "active",
-        "description": "可在 1,500 範圍內瞬移。{important|冷卻 3.5 秒}。",
-        "description_en": "Teleports up to 1,500 units. {important|Cooldown: 3.5 seconds}."
+        "id": "A0W7",
+        "name": "蝙蝠果實(Q)",
+        "name_en": "Bat Bat Fruit(Q)",
+        "type": "",
+        "description": "竊取敵人生命力。\n\n◎發動條件：攻擊時發動\n◎傷害：單體敵人承受 {important|總生命 2.15% 固定傷害}\n　▶ 故事與 BOSS：{magic|142,500 魔法傷害}\n\n飛行\n◎使用效果：傳送至 1500 範圍內\n◎冷卻時間：3.5 秒",
+        "description_en": "Steals enemy life force.\n\n◎Activation Condition: Activates on attack\n◎Damage: Single enemy 2.15% of total HP {important|fixed damage}\n　▶ Story and Boss: 142,500 {magic|Magic Damage}\n\nflight\n◎Use Effect: Teleport within a range of 1500\n◎Cooldown: 3.5 seconds"
+      },
+      {
+        "id": "A0GK",
+        "name": "矮小身材中的最強者",
+        "name_en": "The strongest in short stature",
+        "type": "",
+        "description": "他強到能獨自對抗白鬍子與羅傑海賊團。\n\n◎發動條件：攻擊時 20% 機率\n◎傷害：單一敵人 {physical|425,000 額外物理傷害} + 暈眩 1.5 秒\n　▶ 若目標為 BOSS，發動機率提高至 100%，傷害加倍。",
+        "description_en": "He is strong enough to fight Whitebeard and the Roger Pirates by himself.\n\n◎Activation Condition: 20% chance on attack\n◎Damage: Single enemy 425,000 bonus {physical|physical damage} + 1.5 second stun\n　▶ If the target is a boss, the activation chance increases to 100% and deals double damage."
+      },
+      {
+        "id": "A1AV",
+        "name": "屬性強化・血腥爆炸",
+        "name_en": "Attribute Enhancement · Bloody Explosion",
+        "type": "",
+        "description": "凝聚血液攻擊敵人。\n\n◎基本效果 : 新增技能「血腥爆炸」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Condenses blood to attack the enemy.\n\n◎Basic Effect: Skill 'Bloody Explosion' Added\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -9064,44 +9122,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-8-5a4417362f",
-        "name": "常駐／成長",
-        "name_en": "Passive Effects and Scaling",
-        "type": "passive",
-        "description": "{control|降防 38}；「傳說後裔」最多 20 級，技能發動時機率升級，每級{buff|攻擊 +3,000} 並提高技能傷害。",
-        "description_en": "Damage reduction: 38; The maximum level of “Descendant of Legends” is 20. The timing of skill activation improves with each level increase. For every additional level, damage per attack increases by 3,000, and the skill’s damage output also increases."
-      },
-      {
-        "id": "skill-9-8-8a7d56ea1d",
-        "name": "機率暈眩",
-        "name_en": "Chance-Based Stun",
+        "id": "A0RF",
+        "name": "特魯埃諾・森登西亞",
+        "name_en": "Trueno Sentencia",
         "type": "",
-        "description": "{chance|攻擊時 33%} 使單體{control|暈眩 3 秒}。另有{chance|16%} 觸發 2.5 倍暴擊及單體{control|暈眩 2 秒}。",
-        "description_en": "Attacks have a {chance|33% chance} to stun one target for 3 seconds and a separate {chance|16% chance} to land a 2.5× critical hit and stun one target for 2 seconds."
+        "description": "【等級 1】\n◎發動條件：生命 50（基礎回復 0.5 / 攻擊 +1）\n◎基本效果：發動粉碎技能\n　▶ 「傳說後裔」達到 20 級並滿足升級條件時，變更為Trueno Sentencia技能。\n\n【等級 2】\n與解除詛咒的居魯士一同衝向敵人，發動強力夾擊。\n\n◎發動條件 : 生命 50（基礎治療 0.5 / 攻擊時 +1）\n◎範圍 : 850\n◎傷害 : {physical|3.5 million 物理傷害}\n　▶ 對單體敵人造成{magic|350% 追加魔法傷害}\n◎暈眩 : 使被技能命中的敵人移動速度降低 60%，持續 2.5 秒。",
+        "description_en": "【Level 1】\nTriggers Crush at 50 HP (base regeneration 0.5, +1 per attack). Changes to Trueno Sentencia when Descendant of Legend reaches level 20 and the upgrade requirements are met.\n\n【Level 2】\nCharge at the enemy with Kyros, freed from the curse, and unleash a powerful pincer attack.\n\n◎Activation Condition: Health 50 (Base HP regeneration 0.5 / +1 on attack)\n◎Range: 850\n◎Damage: 3.5 million {physical|physical damage}\n　▶ Deals 350% additional {magic|magic damage} to a single enemy\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 60% for 2.5 seconds."
       },
       {
-        "id": "skill-9-8-349193f119",
-        "name": "粉碎",
-        "name_en": "Crush",
+        "id": "A0TA",
+        "name": "傳說的後裔・Lv.1～20",
+        "name_en": "Descendant of Legend · Lv.1–20",
         "type": "",
-        "description": "每第 10 次普攻觸發，以自身為中心對 850 範圍造成 80 萬＋傳說後裔等級 ×3 萬的{physical|物理傷害}，並{control|緩速 60%}，持續 2.5 秒。",
-        "description_en": "Every 10th basic attack deals 800,000 plus 30,000 per Descendant of Legend level as {physical|physical damage} in a radius of 850 around this unit. Slows enemies hit by 60% for 2.5 seconds."
+        "description": "我是被遺忘的競技場鬥士傳說後裔。\n\n◎基本效果：普通攻擊 325 範圍濺射\n◎額外效果：攻擊力提高 3000，技能傷害依傳說後裔技能等級提高。\n　▶ 技能發動時有機率提高技能等級（最高 20 級）\n◎攻擊力每級提高 3,000，20 級時共提高 60,000。",
+        "description_en": "Basic attacks splash within 325 range. Attack power increases by 3,000 per level, reaching 60,000 at level 20. Skill damage scales with level. Each skill activation has a chance to raise the level."
       },
       {
-        "id": "skill-9-8-ff3752659e",
-        "name": "追加攻擊",
-        "name_en": "Bonus Attack",
+        "id": "A0TE",
+        "name": "屬性強化・競技場戰士",
+        "name_en": "Attribute Enhancement · Colosseum Warrior",
         "type": "",
-        "description": "10%，450 範圍 60 萬＋技能等級 ×2.5 萬{physical|物理}，單體另加 350% {magic|魔法傷害}；Boss／狂暴機率增至 20%。倍率基準未確認；普攻 325 範圍濺射。",
-        "description_en": "Has a {chance|10% chance} to deal 600,000 plus 25,000 per skill level as {physical|physical damage} in a radius of 450. One target takes 350% additional {magic|magic damage}; the basis for the multiplier is unconfirmed. The chance rises to 20% against Bosses and Berserk enemies. Basic attacks have a splash radius of 325."
+        "description": "蕾貝卡重生為真正的戰士。\n\n◎基本效果：將技能 「傳說後裔」 等級變更為最大\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Rebecca is reborn as a true warrior.\n\n◎Basic Effect: Changes the level of skill 'Descendant of Legend' to maximum\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-9-8-training",
-        "name": "反覆修練",
-        "name_en": "Repeated Training",
-        "type": "passive",
-        "description": "消耗 50 生命發動粉碎，生命每秒回復 0.5，攻擊時 +1。傳說後裔滿 20 級後再滿足升級條件時，改發動 850 範圍 350 萬{physical|物理傷害}，單體追加 350% {magic|魔法傷害}，並{control|緩速 60%} 持續 2.5 秒。4 點天賦可直接將傳說後裔升至滿等。",
-        "description_en": "Spends 50 HP to trigger Crush. Regenerates 0.5 HP per second and gains 1 HP per attack. Once Descendant of Legend reaches level 20, meeting the level-up conditions again deals 3,500,000 {physical|physical damage} in a radius of 850, deals an additional 350% {magic|magic damage} to one target, and slows enemies by 60% for 2.5 seconds. Spend 4 Awakening Points to bring Descendant of Legend directly to its maximum level."
+        "id": "A0TF",
+        "name": "見聞色霸氣：暴擊分析・Lv.2",
+        "name_en": "Observation Haki: Critical Hit Analysis · Lv.2",
+        "type": "",
+        "description": "運用見聞色霸氣分析敵人弱點。\n\n◎基本效果 : 使 750 範圍內敵人防禦降低 38\n◎追加效果 : 攻擊時 33% 機率使單體敵人暈眩 3 秒",
+        "description_en": "Analyzes the enemy's weaknesses using Observation Haki.\n\n◎Basic Effect: Reduces enemy defense by 38 within a 750 range\n◎Additional Effect: 33% chance on attack to stun a single enemy for 3 seconds"
+      },
+      {
+        "id": "A0TG",
+        "name": "特魯埃諾・巴斯塔德",
+        "name_en": "Trueno Bastard",
+        "type": "",
+        "description": "一舉摧毀敵人身體與武器的強力一擊。\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 450\n◎傷害 : {physical|600,000 + 傳說後裔等級 x 25,000 追加物理傷害}\n　▶ 對單體敵人造成{magic|350% 追加魔法傷害}\n　▶ 對 BOSS 與狂暴單位發動機率提高至 20%",
+        "description_en": "A powerful blow that destroys the enemy's body and weapons at once.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 450\n◎Damage: 600,000 + Descendant of Legend Level x 25,000 Bonus {physical|Physical Damage}\n　▶ Deals 350% additional {magic|magic damage} to a single enemy\n　▶ Increased proc chance to 20% against Bosses and Berserk units"
+      },
+      {
+        "id": "A0TH",
+        "name": "劍士之舞",
+        "name_en": "Dance of the Swordsman",
+        "type": "",
+        "description": "這是運用見聞色霸氣的劍術。\n\n◎基本效果：限制升級時攻擊力提升至 6000▲\n　▶ 基礎攻擊速度提升降至 60%▼，攻擊速度提升降至 4%▼\n◎額外效果：16% 機率造成 2.5 倍暴擊 + 暈眩單體敵人 2 秒\n\n磨礪\n◎觸發條件：普攻 10 次後\n◎範圍：自身周圍 850 範圍\n◎傷害：{physical|800,000 + 傳說後裔等級 x 30,000 物理傷害}\n◎暈眩：被技能命中的敵人移動速度降低 60%，持續 2.5 秒。",
+        "description_en": "This is a swordsmanship technique that utilizes Observation Haki.\n\n◎Basic Effect: Attack power increase during Restriction upgrade rises to 6000▲\n　▶ Base attack speed increase reduced to 60%▼, Attack speed increase reduced to 4%▼\n◎Additional Effect: 16% chance for a 2.5x critical hit + stun a single enemy for 2 seconds\n\ngrind\n◎Activation Condition: After 10 basic attacks\n◎Range: 850 range around itself\n◎Damage: 800,000 + Descendant of Legend Level x 30,000 {physical|Physical Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 60% for 2.5 seconds."
       }
     ]
   },
@@ -9157,44 +9223,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-9-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 25、緩速 40%}。",
-        "description_en": "Reduces the defense and movement speed of enemies within 850 range by 25 and 40%, respectively."
-      },
-      {
-        "id": "skill-9-9-f2b9aa8f33",
-        "name": "單體技能",
-        "name_en": "Single-Target Skill",
+        "id": "A02U",
+        "name": "沙沙果實・Lv.3",
+        "name_en": "Sand Sand Fruit · Lv.3",
         "type": "",
-        "description": "{chance|攻擊 6%}，80 萬 ×1～2 {magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|6% chance} of causing 800,000 × 1–2 {magic|magic damage}."
+        "description": "使周圍乾涸並加以蹂躪。\n\n◎基本效果：降低 850 範圍內敵人 25 點護甲與 40% 移動速度",
+        "description_en": "Ddries out the surroundings and devastates them.\n\n◎Basic Effect: Reduces enemy armor by 25 and movement speed by 40% within an 850 range"
       },
       {
-        "id": "skill-9-9-f5b3af1a86",
-        "name": "物理範圍技能",
-        "name_en": "Physical Area Skill",
+        "id": "A031",
+        "name": "水分吸收・Lv.2",
+        "name_en": "Moisture Absorption · Lv.2",
         "type": "",
-        "description": "{chance|攻擊 10%}，425 範圍 85 萬{physical|物理傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 850,000 {physical|physical damage} in a radius of 425."
+        "description": "吸收敵人水分使其乾涸的強力攻擊。\n\n◎發動條件 : 攻擊時 6% 機率\n◎傷害 : 對單體敵人造成{magic|800,000(x1~2) 魔法傷害}",
+        "description_en": "A powerful attack that absorbs the enemy's moisture and dries them out.\n\n◎Activation Condition: 6% chance on attack\n◎Damage: 800,000(x1~2) {magic|magic damage} to a single enemy"
       },
       {
-        "id": "skill-9-9-f40e4036d0",
-        "name": "混合暈眩技能",
-        "name_en": "Mixed-Damage Stun",
+        "id": "A04L",
+        "name": "屬性強化・侵蝕輪迴",
+        "name_en": "Attribute Enhancement · Erosion Reincarnation",
         "type": "",
-        "description": "{chance|攻擊 5%}，550 範圍 20 萬{magic|魔法}＋100 萬 ×1～1.5 {physical|物理傷害}，{control|暈 2.5 秒}。",
-        "description_en": "During attacks, there is a {chance|5% chance} that enemies within a radius of 550 units will suffer 200,000 {magic|magic damage}, plus 1,000,000 × 1–1.5 {physical|physical damage}. Enemies will experience a {control|stun for 2.5 seconds}."
+        "description": "以沙之力使敵人乾涸。\n\n◎基本效果：獲得技能 「侵蝕輪迴」\n◎消耗：需要 4 屬性點數",
+        "description_en": "Ddd your enemies dry up with the power of sand.\n\n◎Basic Effect: Skill 'Erosion Cycle' Acquire\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-9-9-erosion",
-        "name": "天賦強化・侵蝕輪迴",
-        "name_en": "Awakening: Erosion Reincarnation",
-        "type": "passive",
-        "description": "投入 4 點天賦取得。生命能量 115，對 500 範圍每秒造成 35 萬物理傷害，持續 7 秒，末擊為 190 萬物理傷害。每擊使範圍敵人暈眩 0.2 秒並施加破甲 1，末擊另加破甲 3。",
-        "description_en": "Invested 4 points of talent to acquire this ability. Consumes 115 points of health energy. Causes 350,000 {physical|physical damage} per second over a range of 500 units. Lasts for 7 seconds. The final hit causes an additional 1,900,000 {physical|physical damage}. Each hit makes enemies within the range dizzy for 0.2 seconds and applies 1 point of armor degradation. The final hit adds an extra 3 points of armor degradation."
+        "id": "A004",
+        "name": "金剛走道",
+        "name_en": "Geumgang Walkway",
+        "type": "",
+        "description": "降下以沙硬化而成的巨劍。\n\n◎發動條件：攻擊時 5% 機率\n◎範圍：550\n◎傷害：{magic|200,000 魔法傷害} + {physical|1 百萬(x1~1.5) 物理傷害}\n◎額外效果：影響區域內暈眩 2.5 秒",
+        "description_en": "Drops a huge sword hardened with sand.\n\n◎Activation Condition: 5% chance on attack\n◎Range: 550\n◎Damage: 200,000 {magic|Magic Damage} + 1 million(x1~1.5) {physical|Physical Damage}\n◎Additional Effect: 2.5 second stun in the affected area"
+      },
+      {
+        "id": "A003",
+        "name": "沙漠大劍",
+        "name_en": "Desert Greatsword",
+        "type": "",
+        "description": "生成沙漠大劍貫穿敵人。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：425\n◎傷害：{physical|850,000 物理傷害}",
+        "description_en": "Generates a Desert Greatsword to pierce enemies.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 425\n◎Damage: 850,000 {physical|Physical Damage}"
       }
     ]
   },
@@ -9256,44 +9322,68 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-9-10-058b47306c",
-        "name": "緩速支援",
-        "name_en": "Slow Support",
-        "type": "passive",
-        "description": "875 範圍內的敵人在人形時{control|緩速 45%}，不死鳥形態時緩速 60%。可空中移動。",
-        "description_en": "Enemies within the range of 875 can experience a 45% slowdown when in human form, and a 60% slowdown when in bird form. They can move through the air."
-      },
-      {
-        "id": "skill-9-10-6a0ac4049b",
-        "name": "鳥鳥果實・不死鳥 F",
-        "name_en": "Bird-Bird Fruit: Mythical Zoan Phoenix (F)",
-        "type": "active",
-        "description": "可切換人形與不死鳥形態，{important|冷卻 10.75 秒}。人形{buff|攻速 +125%}、攻擊降低；{buff|攻擊時 10%} 機率對單體造成目前生命 20% {explosive|爆發型傷害}，特殊敵人改為 20 萬傷害。不死鳥形提高攻擊、降低攻速並強化果實技能。",
-        "description_en": "Can switch between human and bird forms. {important|Cooldown: 10.75 seconds}. In human form, attack speed increases by 125%, while damage is reduced. There is a {chance|10% chance} that each attack will cause {explosive|explosive damage} equal to 20% of the target’s current HP. For special enemies, this damage amounts to 200,000 damage points. In bird form, attack power increases, while attack speed decreases. Additionally, fruit-related skills become more effective."
-      },
-      {
-        "id": "skill-9-10-86ef78780f",
-        "name": "鳳凰印",
-        "name_en": "Phoenix Brand",
+        "id": "A17K",
+        "name": "不死鳥之炎",
+        "name_en": "Phoenix Flame",
         "type": "",
-        "description": "人形攻擊時基礎{chance|3%} 機率消耗 15 生命，機率隨生命值提高，最高 100%。對 450 範圍及另外最多 8 個目標造成 75 萬{magic|魔法傷害}。單體路線怪追加目前生命 30% {explosive|爆發型傷害}，Boss／故事另受 20 萬魔法傷害，主目標{control|暈眩 2 秒}。",
-        "description_en": "In human form, attacks have a base {chance|3% chance} to spend 15 HP. The chance increases with HP, up to 100%. Deals 750,000 {magic|magic damage} in a radius of 450 and to up to 8 additional targets. One lane monster takes additional {explosive|explosive damage} equal to 30% of current HP. Bosses and Story targets take 200,000 additional {magic|magic damage}. Stuns the primary target for 2 seconds."
+        "description": "以藍色火焰攻擊敵人。\n\n◎發動條件 : 攻擊時 3% 機率消耗 10 生命（基礎治療 0.5）\n　▶ 發動機率與生命成正比提高（最高 100%）\n◎範圍 : 500\n◎傷害 : {physical|基礎攻擊傷害 400% + 500,000 物理傷害}\n　▶ 發動時對額外 8 個目標造成{magic|750,000 魔法傷害}\n　▶ 對單體敵人{important|40% 追加固定傷害}\n　▶ 可能適用暴擊。",
+        "description_en": "Attacks have a 3% chance to consume 10 HP (base regeneration 0.5). The chance scales with HP up to 100%. Deals {physical|physical damage} equal to 400% of base attack damage + 500,000 within 500 range. Deals 750,000 {magic|magic damage} to 8 additional targets and 40% additional {important|fixed damage} to one enemy. Can critically strike."
       },
       {
-        "id": "skill-9-10-phoenix-strike",
-        "name": "不死鳥形態・追擊",
-        "name_en": "Phoenix Form: Follow-Up",
-        "type": "passive",
-        "description": "不死鳥形態攻擊時基礎{chance|3%} 機率消耗 10 生命，依生命值提高至最高 100%。對 500 範圍造成普攻傷害 400%＋50 萬{physical|物理傷害}，另對 8 個目標造成 75 萬{magic|魔法傷害}，單體另受 40% 固定傷害。此技能可受暴擊影響。",
-        "description_en": "In Phoenix form, attacks have a base {chance|3% chance} to spend 10 HP. The chance scales with HP, up to 100%. Deals 400% of basic attack damage plus 500,000 {physical|physical damage} in a radius of 500, 750,000 {magic|magic damage} to eight additional targets, and 40% additional {important|fixed damage} to the main target. This skill can benefit from critical hits."
+        "id": "A172",
+        "name": "鳥鳥果實・幻獸種・鳳凰(F)",
+        "name_en": "Bird-Bird Fruit · Mythical Zoan - Phoenix(F)",
+        "type": "",
+        "description": "馬爾科可以變身。\n\n◎人形態：攻擊速度增加 125%／攻擊力降低／攻擊時 10% 機率對單體敵人造成 {explosive|目前生命 20% 追加爆炸傷害}（對特殊怪物為 200,000）\n◎不死鳥形態：攻擊速度降低／攻擊力提高／幻獸種・不死鳥果實 強化\n◎冷卻時間：10.75 秒",
+        "description_en": "Marco can transform.\n\n◎Human Form: Attack Speed increased by 125% / Attack Power decreased / 10% chance on attack to deal 20% of current HP additional {explosive|explosive damage} to a single enemy (200,000 against special monsters)\n◎Phoenix Form: Attack Speed Decrease / Attack Power Increase / Mythical Zoan - Phoenix Fruit Enhancement\n◎Cooldown: 10.75 seconds"
       },
       {
-        "id": "skill-9-10-regeneration",
-        "name": "鳳梨力",
-        "name_en": "Pineapple Power",
-        "type": "passive",
-        "description": "友軍{buff|每秒回復 3 生命}。投入 4 點天賦後，每 20 秒使自身及 450 範圍內兩名傳說以上友軍在 1 秒內回復 60 生命及魔力，與其他再生技能互斥。",
-        "description_en": "Allies recover 3 HP per second. After spending 4 Awakening Points, every 20 seconds this unit and two allies of Legend rarity or higher within 450 range restore 60 HP and mana over 1 second. Does not stack with other regeneration skills."
+        "id": "A173",
+        "name": "不死鳥之翼・風壓 Lv.Max",
+        "name_en": "Phoenix Wings · Wind Pressure Lv.Max",
+        "type": "",
+        "description": "【等級 1】\n翅膀掀起的風壓妨礙敵人擺出架勢。\n\n◎基本效果：875 範圍內敵人移動速度降低 45%\n◎額外效果：可在空中移動\n\n【等級 2】\n翅膀掀起的風壓妨礙敵人擺出架勢。\n\n◎基本效果：875 範圍內敵人移動速度降低 60%\n◎額外效果：可在空中移動",
+        "description_en": "【Level 1】\nSlows enemies within 875 range by 45%.\n\n【Level 2】\nThe wind pressure from the wings hinders enemies from assuming their stance.\n\n◎Basic Effect: Reduces enemy movement speed by 60% in an 875 range\n◎Additional Effect: Allows aerial movement"
+      },
+      {
+        "id": "A174",
+        "name": "Bongryeok《強化》",
+        "name_en": "Bongryeok (Enhanced)",
+        "type": "",
+        "description": "【等級 1】\n散布治癒友軍的羽毛。\n\n◎基本效果：每秒提高友軍 3 點生命\n\n【等級 2】\n散布治癒友軍的羽毛。\n\n◎基本效果：每秒提高友軍 3 點生命\n◎再生：每 20 秒為自身與 450 範圍內 2 個傳說以上單位回復 60 生命與魔力，持續 1 秒。\n　▶ 即使增益目標移出範圍仍持續，範圍內出現新單位時刷新目標。\n　▶ 無法與其他再生技能疊加",
+        "description_en": "【Level 1】\nThe regeneration effect unlocks at level 2. Other effects are shared.\n\n【Level 2】\nScatters feathers that heal allies.\n\n◎Basic Effect: Increases allies' health by 3 per second\n◎Regeneration: Every 20 seconds, restore 60 Health and Mana for yourself and 2 Legendary or higher units within a 450 range for 1 second.\n　▶ The buff target persists even if they move out of range, and the target is refreshed when a new unit appears within range.\n　▶ Cannot stack with other regeneration skills"
+      },
+      {
+        "id": "A19E",
+        "name": "幻獸種 - 不死鳥果實・Lv.Max",
+        "name_en": "Mythical Zoan - Phoenix Fruit · Lv.Max",
+        "type": "",
+        "description": "據說比自然系更稀有的幻獸種。\n\n◎基本效果 : 攻擊時對 400 範圍造成{physical|基本攻擊傷害 80% 的物理傷害}\n◎追加效果 : 攻擊時 15% 機率 3 倍暴擊",
+        "description_en": "A Mythical Zoan, said to be rarer than a Logia.\n\n◎Basic Effect: 400 range on attack 80% of basic attack damage as {physical|physical damage}\n◎Additional Effect: 15% chance of 3x critical on attack"
+      },
+      {
+        "id": "A1B0",
+        "name": "屬性強化・不滅之炎",
+        "name_en": "Attribute Enhancement · Unextinguishable Flame",
+        "type": "",
+        "description": "強化不死鳥的火焰能力。\n\n◎基本效果：技能 「封印之力」 強化\n◎消耗：需要 4 屬性點數",
+        "description_en": "Enhances the Phoenix's flame ability.\n\n◎Basic Effect: Skill 'Sealing Power' Enhancement\n◎Cost: Requires 4 Attribute Points"
+      },
+      {
+        "id": "A175",
+        "name": "幻獸種 - 不死鳥果實・Lv.4",
+        "name_en": "Mythical Zoan - Phoenix Fruit · Lv.4",
+        "type": "",
+        "description": "據說比自然系更稀有的幻獸種。\n\n◎基本效果 : 攻擊時對 375 範圍造成基本攻擊傷害 100% 的魔法傷害 {magic|範圍}\n◎追加效果 : 攻擊時 15% 機率造成 3.25 倍暴擊傷害",
+        "description_en": "A Mythical Zoan, said to be rarer than a Logia.\n\n◎Basic Effect: Attack deals 100% of basic attack damage as {magic|magic damage} within a 375 range range\n◎Additional Effect: 15% chance on attack to deal 3.25x critical damage"
+      },
+      {
+        "id": "A15N",
+        "name": "不死鳥人",
+        "name_en": "Phoenix Man",
+        "type": "",
+        "description": "使用能產生衝擊波的踢擊。\n\n◎觸發條件：攻擊時 3% 機率消耗 15 生命（基礎回復 0.5）\n　▶ 觸發機率依生命比例提高（最高 100%）\n◎範圍：450\n◎傷害：{magic|750,000 魔法傷害}\n　▶ 若單體目標為線路小怪，{explosive|目前生命 30% 爆炸傷害}\n　▶ BOSS、故事受 {magic|200,000 魔法傷害}\n　▶ 觸發時，對 8 個額外目標造成 {magic|750,000 魔法傷害}\n◎額外效果：暈眩單體敵人 2 秒",
+        "description_en": "Uses a kick that emits a shockwave.\n\n◎Activation Condition: 3% chance to consume 15 HP on attack (base HP regeneration 0.5)\n　▶ Activation chance increases proportionally to health (max 100%)\n◎Range: 450\n◎Damage: 750,000 {magic|Magic Damage}\n　▶ If single target is a lane monster 30% of current health {explosive|explosive damage}\n　▶ Boss, 200,000 {magic|magic damage} to Story\n　▶ When activated, 750,000 {magic|magic damage} to 8 additional targets\n◎Additional Effect: Stun single enemy for 2 seconds"
       }
     ]
   },
@@ -9390,52 +9480,108 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-2-3938825943",
-        "name": "共通支援效果",
-        "name_en": "Shared Support Effects",
-        "type": "passive",
-        "description": "825 範圍內的友軍{buff|攻擊與攻速各 +40%}，範圍內敵人{control|緩速 40%}。",
-        "description_en": "Allies within 825 range gain 40% attack damage and attack speed. Enemies in the area are slowed by 40%."
+        "id": "A05M",
+        "name": "萬能吸收轉換器・貝加龐克",
+        "name_en": "Universal Absorption Transformer · Vegapunk",
+        "type": "",
+        "description": "吸收周圍能量並轉換成其他能量來幫助友軍的裝置。\n\n◎基本效果 : 使 825 範圍內友軍攻擊力提高 40%\n◎追加效果 : 使 825 範圍內友軍攻擊速度提高 40%",
+        "description_en": "A device that absorbs surrounding energy and converts it into other energy to help allies.\n\n◎Basic Effect: Increases the attack power of allies in an 825 range by 40%\n◎Additional Effect: Increases attack speed of allies in an 825 range by 40%"
       },
       {
-        "id": "skill-10-2-c635e1e0c7",
-        "name": "魔力衝擊",
-        "name_en": "Mana Impact",
+        "id": "A05G",
+        "name": "島嶼空調・貝加龐克",
+        "name_en": "Island Air Conditioner · Vegapunk",
         "type": "",
-        "description": "魔力 200，575 範圍 425 萬{physical|物理傷害}＋425 萬{important|固定傷害}，並{control|暈眩 2.75 秒}。自身衛星在 3 秒內共回復 90 魔力，與其他再生技能互斥。",
-        "description_en": "Costs 200 mana. Deals 4,250,000 {physical|physical damage} plus 4,250,000 {important|fixed damage} in a radius of 575 and {control|stuns for 2.75 seconds}. This unit’s satellites recover 90 mana in total over 3 seconds. Does not stack with other regeneration skills."
+        "description": "人工操控氣候以阻礙對手行動的發明。\n\n◎基本效果 : 使 825 範圍內敵人移動速度降低 40%",
+        "description_en": "An invention that artificially manipulates the climate to hinder the opponent's movements.\n\n◎Basic Effect: Reduces enemy movement speed by 40% in an 825 range"
       },
       {
-        "id": "skill-10-2-e576ab92d4",
-        "name": "龐克紀錄",
-        "name_en": "Punk Records",
+        "id": "A06K",
+        "name": "母火種・貝加龐克",
+        "name_en": "Mother Flame · Vegapunk",
         "type": "",
-        "description": "消耗資源建立各一名衛星，衛星數影響路線怪經驗收益。",
-        "description_en": "Consumes resources to create one of each satellite. The number of satellites affects the experience earned from lane monsters."
+        "description": "釋放無限能源「母火種」的能量殲滅敵人。\n\n◎觸發條件：200 魔力\n◎範圍：575\n◎傷害：{physical|4.25 million 物理傷害} + {important|4.25 million 固定傷害}\n◎基本效果：區域暈眩 2.75 秒\n◎回復：3 秒內為自身「衛星」回復 90 魔力\n　▶ 不能與其他回復技能疊加",
+        "description_en": "Unleash the energy of the infinite power source 'Mother Flame' to annihilate enemies.\n\n◎Activation Condition: 200 Mana\n◎Range: 575\n◎Damage: 4.25 million {physical|Physical Damage} + 4.25 million {important|Fixed Damage}\n◎Basic Effect: Stuns the area for 2.75 seconds\n◎Regeneration: Restores 90 mana to your 'Satellites' for 3 seconds\n　▶ Cannot stack with other regeneration skills"
       },
       {
-        "id": "skill-10-2-be800e2574",
-        "name": "莉莉絲",
-        "name_en": "Lilith",
+        "id": "A14N",
+        "name": "放克唱片",
+        "name_en": "Funk Records",
         "type": "",
-        "description": "800 範圍{control|降防 40}，普攻對 375 範圍造成 50% 濺射傷害。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
-        "description_en": "Reduces defense by 40 within 800 range. Basic attacks deal 50% splash damage in a radius of 375. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
+        "description": "龐克紀錄是保存貝加龐克無限膨脹大腦的本體。\n\n◎基本效果：從路線怪獲得的經驗值依衛星數量比例增加。\n◎使用效果：消耗資源製造衛星。\n　▶ 每個衛星僅可召喚一個。",
+        "description_en": "Punk Records is the true body that preserves Vegapunk's endlessly bloated brain.\n\n◎Basic Effect: Experience gained from lane monsters increases in proportion to the number of satellites.\n◎Use Effect: Consumes resources to create a satellite.\n　▶ You can only summon one satellite per satellite."
       },
       {
-        "id": "skill-10-2-d96328b34a",
-        "name": "阿特拉斯",
-        "name_en": "Atlas",
+        "id": "A14U",
+        "name": "屬性強化・PUNK-006",
+        "name_en": "Attribute Enhancement · PUNK-006",
         "type": "",
-        "description": "普攻造成 400 範圍目前攻擊力 45% 的{explosive|爆發型傷害}，25% 機率觸發 2.5 倍暴擊及暈眩 1 秒。魔力 110，施法 1 秒後對 625 範圍造成 200 萬＋力量 ×目標最大生命 0.1% 的{important|固定傷害}。攻擊時 15% 進入暴走 2.25 秒，自身攻速 +45%，期間每擊對 450 範圍造成 40 萬＋力量 ×4,000 的{magic|魔法傷害}。",
-        "description_en": "Basic attacks deal {explosive|explosive damage} equal to 45% of current attack damage in a radius of 400 and have a {chance|25% chance} to land a 2.5× critical hit and {control|stun for 1 second}. For 110 mana, after a 1-second cast, deals 2,000,000 plus Strength × 0.1% of the target’s max HP as {important|fixed damage} in a radius of 625. Attacks have a {chance|15% chance} to enter a frenzy for 2.25 seconds, gaining 45% attack speed. In this state each attack deals 400,000 plus 4,000 per point of Strength as {magic|magic damage} in a radius of 450."
+        "description": "召喚看似別有用心的衛星「約克」。\n\n◎基本效果 : 召喚具有範圍暈眩能力的衛星「約克」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Calling Satellite 'York', who appears to have ulterior motives.\n\n◎Basic Effect: Summon a satellite with area stun ability 'York'\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-2-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0RC",
+        "name": "泡泡射線・莉莉絲",
+        "name_en": "Bubble Ray · Lilith",
         "type": "",
-        "description": "投入 4 點天賦可召喚約克。約克攻擊時 10% 對 575 範圍造成 37.5 萬物理＋37.5 萬魔法傷害，依智力增加傷害並暈眩 2.75 秒。魔力 100，施法 1.25 秒後，在 575 範圍造成同等基礎傷害共 6 次，依智力提高傷害，並{control|暈眩 3.75 秒}。",
-        "description_en": "Spend 4 Awakening Points to summon York. York’s attacks have a {chance|10% chance} to deal 375,000 physical and 375,000 {magic|magic damage} in a radius of 575, scaling with Intelligence, and {control|stun for 2.75 seconds}. For 100 mana, after a 1.25-second cast, York deals the same base damage 6 times in a radius of 575, scaling with Intelligence, and {control|stuns for 3.75 seconds}."
+        "description": "以最大功率發射泡泡槍，使敵人完全無防備。\n\n◎發動條件：90 魔力\n◎範圍：500\n◎傷害：{physical|2.2 百萬 + (敏捷 x 22000) 物理傷害}\n　▶ 單一敵人 {important|(敏捷 x 總生命值 0.2%) 額外真實傷害}",
+        "description_en": "Fires the bubble gun at maximum power to render the enemy completely defenseless.\n\n◎Activation Condition: 90 Mana\n◎Range: 500\n◎Damage: 2.2 million + (Dexterity x 22000) {physical|Physical Damage}\n　▶ Single enemy (Dexterity x 0.2% of total health) additional {important|true damage}"
+      },
+      {
+        "id": "A034",
+        "name": "資訊處理・莉莉絲",
+        "name_en": "Information Processing · Lilith",
+        "type": "",
+        "description": "以莉莉絲的資料分析能力識別敵人弱點。\n\n◎基本效果：降低 800 範圍內敵人 40 點防禦\n◎額外效果：普通攻擊造成 375 範圍 50% 濺射傷害",
+        "description_en": "Reduces enemy defense by 40 within 800 range. Basic attacks deal 50% splash damage within 375 range."
+      },
+      {
+        "id": "A033",
+        "name": "泡泡槍・莉莉絲",
+        "name_en": "Bubble Gun · Lilith",
+        "type": "",
+        "description": "發射使能力者無力化的泡泡。\n\n◎發動條件：攻擊時 22% 機率\n◎傷害：{physical|220,000 物理傷害}\n◎額外效果：暈眩單一敵人 0.75 秒（無視抗性）\n\n泡泡監獄\n◎發動條件：攻擊時 11% 機率\n◎範圍：475\n◎傷害：{magic|220,000 魔法傷害 }\n　▶ BOSS：單一敵人 {magic|總生命值 2% 額外魔法傷害}\n　▶ 狂暴：單一敵人 {magic|總生命值 4.4% 額外魔法傷害}",
+        "description_en": "Fires a bubble that incapacitates the ability user.\n\n◎Activation Condition: 22% chance on attack\n◎Damage: 220,000 {physical|Physical Damage}\n◎Additional Effect: Stuns a single enemy for 0.75 seconds (ignores resistance)\n\nbubble prison\n◎Activation Condition: 11% chance on attack\n◎Range: 475\n◎Damage: 220,000 {magic|magic damage}\n　▶ Boss: Single Enemy 2% of Total Health Bonus {magic|Magic Damage}\n　▶ Berserk: Single enemy 4.4% of total health bonus {magic|magic damage}"
+      },
+      {
+        "id": "A047",
+        "name": "超級強力拳・阿特拉斯",
+        "name_en": "Ultra Mighty Punch · Atlas",
+        "type": "",
+        "description": "阿特拉斯在巨大拳頭中蓄力，揮出毀滅性一擊。\n\n◎發動條件 : 110 魔力\n◎施放時間 : 1 秒\n◎範圍 : 625\n◎傷害 : {important|2 million +（力量 x 總生命 0.1%）固定傷害}",
+        "description_en": "Atlas gathers power in his massive fist and unleashes a devastating blow.\n\n◎Activation Condition: 110 Mana\n◎Cast Time: 1 second\n◎Range: 625\n◎Damage: 2 million + (Strength x Total HP 0.1%) {important|Fixed Damage}"
+      },
+      {
+        "id": "A044",
+        "name": "暴走・阿特拉斯",
+        "name_en": "Rampage · Atlas",
+        "type": "",
+        "description": "憤怒的阿特拉斯開始暴走。\n\n◎基本效果：攻擊時 15% 機率獲得「暴走」增益，持續 2.25 秒\n◎範圍：450\n◎傷害：增益期間攻擊時 {magic|400,000 +（力量 x 4000）魔法傷害}\n◎額外效果：增益持續期間自身攻擊速度增加 45%",
+        "description_en": "The enraged Atlas begins to rampage.\n\n◎Basic Effect: 15% chance on attack to gain 'Rampage' buff for 2.25 seconds\n◎Range: 450\n◎Damage: When attacking while buffed 400,000 + (Strength x 4000) {magic|Magic Damage}\n◎Additional Effect: Increases your attack speed by 45% for the duration of the buff"
+      },
+      {
+        "id": "A0FK",
+        "name": "貝加拳・阿特拉斯",
+        "name_en": "Vega Punch · Atlas",
+        "type": "",
+        "description": "擁有衛星中最強戰鬥力的阿特拉斯之拳相當辛辣。\n\n◎基本效果 : 超越升級變更如下。\n　▶ 攻擊力成長提高至6000▲\n　▶ 基礎攻擊速度成長降至75%▼，攻擊速度成長提高至7%▲\n◎發動條件 : 基本攻擊時\n◎範圍 : 400\n◎傷害 : {explosive|目前攻擊力 45% 的爆炸傷害}\n◎追加效果 2 : 攻擊時 25% 機率造成 2.5 倍暴擊傷害並暈眩 1 秒",
+        "description_en": "Atlas's punch, boasting the strongest combat power in the satellite, is quite spicy.\n\n◎Basic Effect: Transcendence upgrade is changed as follows.\n　▶ Attack power increase raised to 6000▲\n　▶ Base attack speed increase decreased to 75%▼, Attack speed increase increased to 7%▲\n◎Activation Condition: When performing a basic attack\n◎Range: 400\n◎Damage: 45% of current attack power as {explosive|explosive damage}\n◎Additional Effect 2: 25% chance on attack to deal 2.5x critical damage and stun for 1 second"
+      },
+      {
+        "id": "A0RA",
+        "name": "PUNK-霰彈槍・約克",
+        "name_en": "PUNK-Shotgun · York",
+        "type": "",
+        "description": "造成足以一擊轟掉人造人腦袋的強大傷害。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：575\n◎傷害：{physical|375,000 物理傷害} + {magic|375,000 魔法傷害}\n　▶  技能傷害依約克的智力等比例提高 3750。\n◎額外效果：影響區域內暈眩 2.75 秒",
+        "description_en": "Deals damage powerful enough to blow off an android's head in one shot.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 575\n◎Damage: 375,000 {physical|Physical Damage} + 375,000 {magic|Magical Damage}\n　▶  Skill damage increases by 3750 in proportion to York's Intelligence.\n◎Additional Effect: 2.75 second stun in the affected area"
+      },
+      {
+        "id": "A0D7",
+        "name": "PUNK-火箭・約克",
+        "name_en": "PUNK-Rocket · York",
+        "type": "",
+        "description": "每次射擊釋放如雨般的致命特殊火箭。\n\n◎發動條件：100 魔力\n◎施放時間：1.25 秒\n◎範圍：575\n◎傷害：{physical|375,000 物理傷害} + {magic|375,000 魔法傷害}  (6 次)\n　▶  技能傷害依約克的智力等比例提高 12,500。\n◎額外效果：影響區域內暈眩 3.75 秒",
+        "description_en": "Each shot unleashes a shower of deadly special rockets.\n\n◎Activation Condition: 100 Mana\n◎Cast Time: 1.25 seconds\n◎Range: 575\n◎Damage: 375,000 {physical|Physical Damage} + 375,000 {magic|Magical Damage}  (6 times)\n　▶  Skill damage increases by 12,500 in proportion to York's Intelligence.\n◎Additional Effect: 3.75 second stun in the affected area"
       }
     ]
   },
@@ -9520,52 +9666,108 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-3-3938825943",
-        "name": "共通支援效果",
-        "name_en": "Shared Support Effects",
-        "type": "passive",
-        "description": "825 範圍內的友軍{buff|攻擊與攻速各 +40%}，範圍內敵人{control|緩速 40%}。",
-        "description_en": "Allies within 825 range gain 40% attack damage and attack speed. Enemies in the area are slowed by 40%."
+        "id": "A05M",
+        "name": "萬能吸收轉換器・貝加龐克",
+        "name_en": "Universal Absorption Transformer · Vegapunk",
+        "type": "",
+        "description": "吸收周圍能量並轉換成其他能量來幫助友軍的裝置。\n\n◎基本效果 : 使 825 範圍內友軍攻擊力提高 40%\n◎追加效果 : 使 825 範圍內友軍攻擊速度提高 40%",
+        "description_en": "A device that absorbs surrounding energy and converts it into other energy to help allies.\n\n◎Basic Effect: Increases the attack power of allies in an 825 range by 40%\n◎Additional Effect: Increases attack speed of allies in an 825 range by 40%"
       },
       {
-        "id": "skill-10-3-c635e1e0c7",
-        "name": "魔力衝擊",
-        "name_en": "Mana Impact",
+        "id": "A05G",
+        "name": "島嶼空調・貝加龐克",
+        "name_en": "Island Air Conditioner · Vegapunk",
         "type": "",
-        "description": "魔力 200，575 範圍 425 萬{physical|物理傷害}＋425 萬{important|固定傷害}，並{control|暈眩 2.75 秒}。自身衛星在 3 秒內共回復 90 魔力，與其他再生技能互斥。",
-        "description_en": "Costs 200 mana. Deals 4,250,000 {physical|physical damage} plus 4,250,000 {important|fixed damage} in a radius of 575 and {control|stuns for 2.75 seconds}. This unit’s satellites recover 90 mana in total over 3 seconds. Does not stack with other regeneration skills."
+        "description": "人工操控氣候以阻礙對手行動的發明。\n\n◎基本效果 : 使 825 範圍內敵人移動速度降低 40%",
+        "description_en": "An invention that artificially manipulates the climate to hinder the opponent's movements.\n\n◎Basic Effect: Reduces enemy movement speed by 40% in an 825 range"
       },
       {
-        "id": "skill-10-3-e576ab92d4",
-        "name": "龐克紀錄",
-        "name_en": "Punk Records",
+        "id": "A06K",
+        "name": "母火種・貝加龐克",
+        "name_en": "Mother Flame · Vegapunk",
         "type": "",
-        "description": "消耗資源建立各一名衛星，衛星數影響路線怪經驗收益。",
-        "description_en": "Consumes resources to create one of each satellite. The number of satellites affects the experience earned from lane monsters."
+        "description": "釋放無限能源「母火種」的能量殲滅敵人。\n\n◎觸發條件：200 魔力\n◎範圍：575\n◎傷害：{physical|4.25 million 物理傷害} + {important|4.25 million 固定傷害}\n◎基本效果：區域暈眩 2.75 秒\n◎回復：3 秒內為自身「衛星」回復 90 魔力\n　▶ 不能與其他回復技能疊加",
+        "description_en": "Unleash the energy of the infinite power source 'Mother Flame' to annihilate enemies.\n\n◎Activation Condition: 200 Mana\n◎Range: 575\n◎Damage: 4.25 million {physical|Physical Damage} + 4.25 million {important|Fixed Damage}\n◎Basic Effect: Stuns the area for 2.75 seconds\n◎Regeneration: Restores 90 mana to your 'Satellites' for 3 seconds\n　▶ Cannot stack with other regeneration skills"
       },
       {
-        "id": "skill-10-3-be800e2574",
-        "name": "莉莉絲",
-        "name_en": "Lilith",
+        "id": "A14N",
+        "name": "放克唱片",
+        "name_en": "Funk Records",
         "type": "",
-        "description": "800 範圍{control|降防 40}，普攻對 375 範圍造成 50% 濺射傷害。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
-        "description_en": "Reduces defense by 40 within 800 range. Basic attacks deal 50% splash damage in a radius of 375. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
+        "description": "龐克紀錄是保存貝加龐克無限膨脹大腦的本體。\n\n◎基本效果：從路線怪獲得的經驗值依衛星數量比例增加。\n◎使用效果：消耗資源製造衛星。\n　▶ 每個衛星僅可召喚一個。",
+        "description_en": "Punk Records is the true body that preserves Vegapunk's endlessly bloated brain.\n\n◎Basic Effect: Experience gained from lane monsters increases in proportion to the number of satellites.\n◎Use Effect: Consumes resources to create a satellite.\n　▶ You can only summon one satellite per satellite."
       },
       {
-        "id": "skill-10-3-d96328b34a",
-        "name": "阿特拉斯",
-        "name_en": "Atlas",
+        "id": "A14U",
+        "name": "屬性強化・PUNK-006",
+        "name_en": "Attribute Enhancement · PUNK-006",
         "type": "",
-        "description": "普攻造成 400 範圍目前攻擊力 45% 的{explosive|爆發型傷害}，25% 機率觸發 2.5 倍暴擊及暈眩 1 秒。魔力 110，施法 1 秒後對 625 範圍造成 200 萬＋力量 ×目標最大生命 0.1% 的{important|固定傷害}。攻擊時 15% 進入暴走 2.25 秒，自身攻速 +45%，期間每擊對 450 範圍造成 40 萬＋力量 ×4,000 的{magic|魔法傷害}。",
-        "description_en": "Basic attacks deal {explosive|explosive damage} equal to 45% of current attack damage in a radius of 400 and have a {chance|25% chance} to land a 2.5× critical hit and {control|stun for 1 second}. For 110 mana, after a 1-second cast, deals 2,000,000 plus Strength × 0.1% of the target’s max HP as {important|fixed damage} in a radius of 625. Attacks have a {chance|15% chance} to enter a frenzy for 2.25 seconds, gaining 45% attack speed. In this state each attack deals 400,000 plus 4,000 per point of Strength as {magic|magic damage} in a radius of 450."
+        "description": "召喚看似別有用心的衛星「約克」。\n\n◎基本效果 : 召喚具有範圍暈眩能力的衛星「約克」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Calling Satellite 'York', who appears to have ulterior motives.\n\n◎Basic Effect: Summon a satellite with area stun ability 'York'\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-3-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0RC",
+        "name": "泡泡射線・莉莉絲",
+        "name_en": "Bubble Ray · Lilith",
         "type": "",
-        "description": "投入 4 點天賦可召喚約克。約克攻擊時 10% 對 575 範圍造成 37.5 萬物理＋37.5 萬魔法傷害，依智力增加傷害並暈眩 2.75 秒。魔力 100，施法 1.25 秒後，在 575 範圍造成同等基礎傷害共 6 次，依智力提高傷害，並{control|暈眩 3.75 秒}。",
-        "description_en": "Spend 4 Awakening Points to summon York. York’s attacks have a {chance|10% chance} to deal 375,000 physical and 375,000 {magic|magic damage} in a radius of 575, scaling with Intelligence, and {control|stun for 2.75 seconds}. For 100 mana, after a 1.25-second cast, York deals the same base damage 6 times in a radius of 575, scaling with Intelligence, and {control|stuns for 3.75 seconds}."
+        "description": "以最大功率發射泡泡槍，使敵人完全無防備。\n\n◎發動條件：90 魔力\n◎範圍：500\n◎傷害：{physical|2.2 百萬 + (敏捷 x 22000) 物理傷害}\n　▶ 單一敵人 {important|(敏捷 x 總生命值 0.2%) 額外真實傷害}",
+        "description_en": "Fires the bubble gun at maximum power to render the enemy completely defenseless.\n\n◎Activation Condition: 90 Mana\n◎Range: 500\n◎Damage: 2.2 million + (Dexterity x 22000) {physical|Physical Damage}\n　▶ Single enemy (Dexterity x 0.2% of total health) additional {important|true damage}"
+      },
+      {
+        "id": "A034",
+        "name": "資訊處理・莉莉絲",
+        "name_en": "Information Processing · Lilith",
+        "type": "",
+        "description": "以莉莉絲的資料分析能力識別敵人弱點。\n\n◎基本效果：降低 800 範圍內敵人 40 點防禦\n◎額外效果：普通攻擊造成 375 範圍 50% 濺射傷害",
+        "description_en": "Reduces enemy defense by 40 within 800 range. Basic attacks deal 50% splash damage within 375 range."
+      },
+      {
+        "id": "A033",
+        "name": "泡泡槍・莉莉絲",
+        "name_en": "Bubble Gun · Lilith",
+        "type": "",
+        "description": "發射使能力者無力化的泡泡。\n\n◎發動條件：攻擊時 22% 機率\n◎傷害：{physical|220,000 物理傷害}\n◎額外效果：暈眩單一敵人 0.75 秒（無視抗性）\n\n泡泡監獄\n◎發動條件：攻擊時 11% 機率\n◎範圍：475\n◎傷害：{magic|220,000 魔法傷害 }\n　▶ BOSS：單一敵人 {magic|總生命值 2% 額外魔法傷害}\n　▶ 狂暴：單一敵人 {magic|總生命值 4.4% 額外魔法傷害}",
+        "description_en": "Fires a bubble that incapacitates the ability user.\n\n◎Activation Condition: 22% chance on attack\n◎Damage: 220,000 {physical|Physical Damage}\n◎Additional Effect: Stuns a single enemy for 0.75 seconds (ignores resistance)\n\nbubble prison\n◎Activation Condition: 11% chance on attack\n◎Range: 475\n◎Damage: 220,000 {magic|magic damage}\n　▶ Boss: Single Enemy 2% of Total Health Bonus {magic|Magic Damage}\n　▶ Berserk: Single enemy 4.4% of total health bonus {magic|magic damage}"
+      },
+      {
+        "id": "A047",
+        "name": "超級強力拳・阿特拉斯",
+        "name_en": "Ultra Mighty Punch · Atlas",
+        "type": "",
+        "description": "阿特拉斯在巨大拳頭中蓄力，揮出毀滅性一擊。\n\n◎發動條件 : 110 魔力\n◎施放時間 : 1 秒\n◎範圍 : 625\n◎傷害 : {important|2 million +（力量 x 總生命 0.1%）固定傷害}",
+        "description_en": "Atlas gathers power in his massive fist and unleashes a devastating blow.\n\n◎Activation Condition: 110 Mana\n◎Cast Time: 1 second\n◎Range: 625\n◎Damage: 2 million + (Strength x Total HP 0.1%) {important|Fixed Damage}"
+      },
+      {
+        "id": "A044",
+        "name": "暴走・阿特拉斯",
+        "name_en": "Rampage · Atlas",
+        "type": "",
+        "description": "憤怒的阿特拉斯開始暴走。\n\n◎基本效果：攻擊時 15% 機率獲得「暴走」增益，持續 2.25 秒\n◎範圍：450\n◎傷害：增益期間攻擊時 {magic|400,000 +（力量 x 4000）魔法傷害}\n◎額外效果：增益持續期間自身攻擊速度增加 45%",
+        "description_en": "The enraged Atlas begins to rampage.\n\n◎Basic Effect: 15% chance on attack to gain 'Rampage' buff for 2.25 seconds\n◎Range: 450\n◎Damage: When attacking while buffed 400,000 + (Strength x 4000) {magic|Magic Damage}\n◎Additional Effect: Increases your attack speed by 45% for the duration of the buff"
+      },
+      {
+        "id": "A0FK",
+        "name": "貝加拳・阿特拉斯",
+        "name_en": "Vega Punch · Atlas",
+        "type": "",
+        "description": "擁有衛星中最強戰鬥力的阿特拉斯之拳相當辛辣。\n\n◎基本效果 : 超越升級變更如下。\n　▶ 攻擊力成長提高至6000▲\n　▶ 基礎攻擊速度成長降至75%▼，攻擊速度成長提高至7%▲\n◎發動條件 : 基本攻擊時\n◎範圍 : 400\n◎傷害 : {explosive|目前攻擊力 45% 的爆炸傷害}\n◎追加效果 2 : 攻擊時 25% 機率造成 2.5 倍暴擊傷害並暈眩 1 秒",
+        "description_en": "Atlas's punch, boasting the strongest combat power in the satellite, is quite spicy.\n\n◎Basic Effect: Transcendence upgrade is changed as follows.\n　▶ Attack power increase raised to 6000▲\n　▶ Base attack speed increase decreased to 75%▼, Attack speed increase increased to 7%▲\n◎Activation Condition: When performing a basic attack\n◎Range: 400\n◎Damage: 45% of current attack power as {explosive|explosive damage}\n◎Additional Effect 2: 25% chance on attack to deal 2.5x critical damage and stun for 1 second"
+      },
+      {
+        "id": "A0RA",
+        "name": "PUNK-霰彈槍・約克",
+        "name_en": "PUNK-Shotgun · York",
+        "type": "",
+        "description": "造成足以一擊轟掉人造人腦袋的強大傷害。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：575\n◎傷害：{physical|375,000 物理傷害} + {magic|375,000 魔法傷害}\n　▶  技能傷害依約克的智力等比例提高 3750。\n◎額外效果：影響區域內暈眩 2.75 秒",
+        "description_en": "Deals damage powerful enough to blow off an android's head in one shot.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 575\n◎Damage: 375,000 {physical|Physical Damage} + 375,000 {magic|Magical Damage}\n　▶  Skill damage increases by 3750 in proportion to York's Intelligence.\n◎Additional Effect: 2.75 second stun in the affected area"
+      },
+      {
+        "id": "A0D7",
+        "name": "PUNK-火箭・約克",
+        "name_en": "PUNK-Rocket · York",
+        "type": "",
+        "description": "每次射擊釋放如雨般的致命特殊火箭。\n\n◎發動條件：100 魔力\n◎施放時間：1.25 秒\n◎範圍：575\n◎傷害：{physical|375,000 物理傷害} + {magic|375,000 魔法傷害}  (6 次)\n　▶  技能傷害依約克的智力等比例提高 12,500。\n◎額外效果：影響區域內暈眩 3.75 秒",
+        "description_en": "Each shot unleashes a shower of deadly special rockets.\n\n◎Activation Condition: 100 Mana\n◎Cast Time: 1.25 seconds\n◎Range: 575\n◎Damage: 375,000 {physical|Physical Damage} + 375,000 {magic|Magical Damage}  (6 times)\n　▶  Skill damage increases by 12,500 in proportion to York's Intelligence.\n◎Additional Effect: 3.75 second stun in the affected area"
       }
     ]
   },
@@ -9650,52 +9852,108 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-4-3938825943",
-        "name": "共通支援效果",
-        "name_en": "Shared Support Effects",
-        "type": "passive",
-        "description": "825 範圍內的友軍{buff|攻擊與攻速各 +40%}，範圍內敵人{control|緩速 40%}。",
-        "description_en": "Allies within 825 range gain 40% attack damage and attack speed. Enemies in the area are slowed by 40%."
+        "id": "A05M",
+        "name": "萬能吸收轉換器・貝加龐克",
+        "name_en": "Universal Absorption Transformer · Vegapunk",
+        "type": "",
+        "description": "吸收周圍能量並轉換成其他能量來幫助友軍的裝置。\n\n◎基本效果 : 使 825 範圍內友軍攻擊力提高 40%\n◎追加效果 : 使 825 範圍內友軍攻擊速度提高 40%",
+        "description_en": "A device that absorbs surrounding energy and converts it into other energy to help allies.\n\n◎Basic Effect: Increases the attack power of allies in an 825 range by 40%\n◎Additional Effect: Increases attack speed of allies in an 825 range by 40%"
       },
       {
-        "id": "skill-10-4-c635e1e0c7",
-        "name": "魔力衝擊",
-        "name_en": "Mana Impact",
+        "id": "A05G",
+        "name": "島嶼空調・貝加龐克",
+        "name_en": "Island Air Conditioner · Vegapunk",
         "type": "",
-        "description": "魔力 200，575 範圍 425 萬{physical|物理傷害}＋425 萬{important|固定傷害}，並{control|暈眩 2.75 秒}。自身衛星在 3 秒內共回復 90 魔力，與其他再生技能互斥。",
-        "description_en": "Costs 200 mana. Deals 4,250,000 {physical|physical damage} plus 4,250,000 {important|fixed damage} in a radius of 575 and {control|stuns for 2.75 seconds}. This unit’s satellites recover 90 mana in total over 3 seconds. Does not stack with other regeneration skills."
+        "description": "人工操控氣候以阻礙對手行動的發明。\n\n◎基本效果 : 使 825 範圍內敵人移動速度降低 40%",
+        "description_en": "An invention that artificially manipulates the climate to hinder the opponent's movements.\n\n◎Basic Effect: Reduces enemy movement speed by 40% in an 825 range"
       },
       {
-        "id": "skill-10-4-e576ab92d4",
-        "name": "龐克紀錄",
-        "name_en": "Punk Records",
+        "id": "A06K",
+        "name": "母火種・貝加龐克",
+        "name_en": "Mother Flame · Vegapunk",
         "type": "",
-        "description": "消耗資源建立各一名衛星，衛星數影響路線怪經驗收益。",
-        "description_en": "Consumes resources to create one of each satellite. The number of satellites affects the experience earned from lane monsters."
+        "description": "釋放無限能源「母火種」的能量殲滅敵人。\n\n◎觸發條件：200 魔力\n◎範圍：575\n◎傷害：{physical|4.25 million 物理傷害} + {important|4.25 million 固定傷害}\n◎基本效果：區域暈眩 2.75 秒\n◎回復：3 秒內為自身「衛星」回復 90 魔力\n　▶ 不能與其他回復技能疊加",
+        "description_en": "Unleash the energy of the infinite power source 'Mother Flame' to annihilate enemies.\n\n◎Activation Condition: 200 Mana\n◎Range: 575\n◎Damage: 4.25 million {physical|Physical Damage} + 4.25 million {important|Fixed Damage}\n◎Basic Effect: Stuns the area for 2.75 seconds\n◎Regeneration: Restores 90 mana to your 'Satellites' for 3 seconds\n　▶ Cannot stack with other regeneration skills"
       },
       {
-        "id": "skill-10-4-be800e2574",
-        "name": "莉莉絲",
-        "name_en": "Lilith",
+        "id": "A14N",
+        "name": "放克唱片",
+        "name_en": "Funk Records",
         "type": "",
-        "description": "800 範圍{control|降防 40}，普攻對 375 範圍造成 50% 濺射傷害。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
-        "description_en": "Reduces defense by 40 within 800 range. Basic attacks deal 50% splash damage in a radius of 375. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
+        "description": "龐克紀錄是保存貝加龐克無限膨脹大腦的本體。\n\n◎基本效果：從路線怪獲得的經驗值依衛星數量比例增加。\n◎使用效果：消耗資源製造衛星。\n　▶ 每個衛星僅可召喚一個。",
+        "description_en": "Punk Records is the true body that preserves Vegapunk's endlessly bloated brain.\n\n◎Basic Effect: Experience gained from lane monsters increases in proportion to the number of satellites.\n◎Use Effect: Consumes resources to create a satellite.\n　▶ You can only summon one satellite per satellite."
       },
       {
-        "id": "skill-10-4-d96328b34a",
-        "name": "阿特拉斯",
-        "name_en": "Atlas",
+        "id": "A14U",
+        "name": "屬性強化・PUNK-006",
+        "name_en": "Attribute Enhancement · PUNK-006",
         "type": "",
-        "description": "普攻造成 400 範圍目前攻擊力 45% 的{explosive|爆發型傷害}，25% 機率觸發 2.5 倍暴擊及暈眩 1 秒。魔力 110，施法 1 秒後對 625 範圍造成 200 萬＋力量 ×目標最大生命 0.1% 的{important|固定傷害}。攻擊時 15% 進入暴走 2.25 秒，自身攻速 +45%，期間每擊對 450 範圍造成 40 萬＋力量 ×4,000 的{magic|魔法傷害}。",
-        "description_en": "Basic attacks deal {explosive|explosive damage} equal to 45% of current attack damage in a radius of 400 and have a {chance|25% chance} to land a 2.5× critical hit and {control|stun for 1 second}. For 110 mana, after a 1-second cast, deals 2,000,000 plus Strength × 0.1% of the target’s max HP as {important|fixed damage} in a radius of 625. Attacks have a {chance|15% chance} to enter a frenzy for 2.25 seconds, gaining 45% attack speed. In this state each attack deals 400,000 plus 4,000 per point of Strength as {magic|magic damage} in a radius of 450."
+        "description": "召喚看似別有用心的衛星「約克」。\n\n◎基本效果 : 召喚具有範圍暈眩能力的衛星「約克」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Calling Satellite 'York', who appears to have ulterior motives.\n\n◎Basic Effect: Summon a satellite with area stun ability 'York'\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-4-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0RC",
+        "name": "泡泡射線・莉莉絲",
+        "name_en": "Bubble Ray · Lilith",
         "type": "",
-        "description": "投入 4 點天賦可召喚約克。約克攻擊時 10% 對 575 範圍造成 37.5 萬物理＋37.5 萬魔法傷害，依智力增加傷害並暈眩 2.75 秒。魔力 100，施法 1.25 秒後，在 575 範圍造成同等基礎傷害共 6 次，依智力提高傷害，並{control|暈眩 3.75 秒}。",
-        "description_en": "Spend 4 Awakening Points to summon York. York’s attacks have a {chance|10% chance} to deal 375,000 physical and 375,000 {magic|magic damage} in a radius of 575, scaling with Intelligence, and {control|stun for 2.75 seconds}. For 100 mana, after a 1.25-second cast, York deals the same base damage 6 times in a radius of 575, scaling with Intelligence, and {control|stuns for 3.75 seconds}."
+        "description": "以最大功率發射泡泡槍，使敵人完全無防備。\n\n◎發動條件：90 魔力\n◎範圍：500\n◎傷害：{physical|2.2 百萬 + (敏捷 x 22000) 物理傷害}\n　▶ 單一敵人 {important|(敏捷 x 總生命值 0.2%) 額外真實傷害}",
+        "description_en": "Fires the bubble gun at maximum power to render the enemy completely defenseless.\n\n◎Activation Condition: 90 Mana\n◎Range: 500\n◎Damage: 2.2 million + (Dexterity x 22000) {physical|Physical Damage}\n　▶ Single enemy (Dexterity x 0.2% of total health) additional {important|true damage}"
+      },
+      {
+        "id": "A034",
+        "name": "資訊處理・莉莉絲",
+        "name_en": "Information Processing · Lilith",
+        "type": "",
+        "description": "以莉莉絲的資料分析能力識別敵人弱點。\n\n◎基本效果：降低 800 範圍內敵人 40 點防禦\n◎額外效果：普通攻擊造成 375 範圍 50% 濺射傷害",
+        "description_en": "Reduces enemy defense by 40 within 800 range. Basic attacks deal 50% splash damage within 375 range."
+      },
+      {
+        "id": "A033",
+        "name": "泡泡槍・莉莉絲",
+        "name_en": "Bubble Gun · Lilith",
+        "type": "",
+        "description": "發射使能力者無力化的泡泡。\n\n◎發動條件：攻擊時 22% 機率\n◎傷害：{physical|220,000 物理傷害}\n◎額外效果：暈眩單一敵人 0.75 秒（無視抗性）\n\n泡泡監獄\n◎發動條件：攻擊時 11% 機率\n◎範圍：475\n◎傷害：{magic|220,000 魔法傷害 }\n　▶ BOSS：單一敵人 {magic|總生命值 2% 額外魔法傷害}\n　▶ 狂暴：單一敵人 {magic|總生命值 4.4% 額外魔法傷害}",
+        "description_en": "Fires a bubble that incapacitates the ability user.\n\n◎Activation Condition: 22% chance on attack\n◎Damage: 220,000 {physical|Physical Damage}\n◎Additional Effect: Stuns a single enemy for 0.75 seconds (ignores resistance)\n\nbubble prison\n◎Activation Condition: 11% chance on attack\n◎Range: 475\n◎Damage: 220,000 {magic|magic damage}\n　▶ Boss: Single Enemy 2% of Total Health Bonus {magic|Magic Damage}\n　▶ Berserk: Single enemy 4.4% of total health bonus {magic|magic damage}"
+      },
+      {
+        "id": "A047",
+        "name": "超級強力拳・阿特拉斯",
+        "name_en": "Ultra Mighty Punch · Atlas",
+        "type": "",
+        "description": "阿特拉斯在巨大拳頭中蓄力，揮出毀滅性一擊。\n\n◎發動條件 : 110 魔力\n◎施放時間 : 1 秒\n◎範圍 : 625\n◎傷害 : {important|2 million +（力量 x 總生命 0.1%）固定傷害}",
+        "description_en": "Atlas gathers power in his massive fist and unleashes a devastating blow.\n\n◎Activation Condition: 110 Mana\n◎Cast Time: 1 second\n◎Range: 625\n◎Damage: 2 million + (Strength x Total HP 0.1%) {important|Fixed Damage}"
+      },
+      {
+        "id": "A044",
+        "name": "暴走・阿特拉斯",
+        "name_en": "Rampage · Atlas",
+        "type": "",
+        "description": "憤怒的阿特拉斯開始暴走。\n\n◎基本效果：攻擊時 15% 機率獲得「暴走」增益，持續 2.25 秒\n◎範圍：450\n◎傷害：增益期間攻擊時 {magic|400,000 +（力量 x 4000）魔法傷害}\n◎額外效果：增益持續期間自身攻擊速度增加 45%",
+        "description_en": "The enraged Atlas begins to rampage.\n\n◎Basic Effect: 15% chance on attack to gain 'Rampage' buff for 2.25 seconds\n◎Range: 450\n◎Damage: When attacking while buffed 400,000 + (Strength x 4000) {magic|Magic Damage}\n◎Additional Effect: Increases your attack speed by 45% for the duration of the buff"
+      },
+      {
+        "id": "A0FK",
+        "name": "貝加拳・阿特拉斯",
+        "name_en": "Vega Punch · Atlas",
+        "type": "",
+        "description": "擁有衛星中最強戰鬥力的阿特拉斯之拳相當辛辣。\n\n◎基本效果 : 超越升級變更如下。\n　▶ 攻擊力成長提高至6000▲\n　▶ 基礎攻擊速度成長降至75%▼，攻擊速度成長提高至7%▲\n◎發動條件 : 基本攻擊時\n◎範圍 : 400\n◎傷害 : {explosive|目前攻擊力 45% 的爆炸傷害}\n◎追加效果 2 : 攻擊時 25% 機率造成 2.5 倍暴擊傷害並暈眩 1 秒",
+        "description_en": "Atlas's punch, boasting the strongest combat power in the satellite, is quite spicy.\n\n◎Basic Effect: Transcendence upgrade is changed as follows.\n　▶ Attack power increase raised to 6000▲\n　▶ Base attack speed increase decreased to 75%▼, Attack speed increase increased to 7%▲\n◎Activation Condition: When performing a basic attack\n◎Range: 400\n◎Damage: 45% of current attack power as {explosive|explosive damage}\n◎Additional Effect 2: 25% chance on attack to deal 2.5x critical damage and stun for 1 second"
+      },
+      {
+        "id": "A0RA",
+        "name": "PUNK-霰彈槍・約克",
+        "name_en": "PUNK-Shotgun · York",
+        "type": "",
+        "description": "造成足以一擊轟掉人造人腦袋的強大傷害。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：575\n◎傷害：{physical|375,000 物理傷害} + {magic|375,000 魔法傷害}\n　▶  技能傷害依約克的智力等比例提高 3750。\n◎額外效果：影響區域內暈眩 2.75 秒",
+        "description_en": "Deals damage powerful enough to blow off an android's head in one shot.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 575\n◎Damage: 375,000 {physical|Physical Damage} + 375,000 {magic|Magical Damage}\n　▶  Skill damage increases by 3750 in proportion to York's Intelligence.\n◎Additional Effect: 2.75 second stun in the affected area"
+      },
+      {
+        "id": "A0D7",
+        "name": "PUNK-火箭・約克",
+        "name_en": "PUNK-Rocket · York",
+        "type": "",
+        "description": "每次射擊釋放如雨般的致命特殊火箭。\n\n◎發動條件：100 魔力\n◎施放時間：1.25 秒\n◎範圍：575\n◎傷害：{physical|375,000 物理傷害} + {magic|375,000 魔法傷害}  (6 次)\n　▶  技能傷害依約克的智力等比例提高 12,500。\n◎額外效果：影響區域內暈眩 3.75 秒",
+        "description_en": "Each shot unleashes a shower of deadly special rockets.\n\n◎Activation Condition: 100 Mana\n◎Cast Time: 1.25 seconds\n◎Range: 575\n◎Damage: 375,000 {physical|Physical Damage} + 375,000 {magic|Magical Damage}  (6 times)\n　▶  Skill damage increases by 12,500 in proportion to York's Intelligence.\n◎Additional Effect: 3.75 second stun in the affected area"
       }
     ]
   },
@@ -9780,52 +10038,108 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-6-3938825943",
-        "name": "共通支援效果",
-        "name_en": "Shared Support Effects",
-        "type": "passive",
-        "description": "825 範圍內的友軍{buff|攻擊與攻速各 +40%}，範圍內敵人{control|緩速 40%}。",
-        "description_en": "Allies within 825 range gain 40% attack damage and attack speed. Enemies in the area are slowed by 40%."
+        "id": "A05M",
+        "name": "萬能吸收轉換器・貝加龐克",
+        "name_en": "Universal Absorption Transformer · Vegapunk",
+        "type": "",
+        "description": "吸收周圍能量並轉換成其他能量來幫助友軍的裝置。\n\n◎基本效果 : 使 825 範圍內友軍攻擊力提高 40%\n◎追加效果 : 使 825 範圍內友軍攻擊速度提高 40%",
+        "description_en": "A device that absorbs surrounding energy and converts it into other energy to help allies.\n\n◎Basic Effect: Increases the attack power of allies in an 825 range by 40%\n◎Additional Effect: Increases attack speed of allies in an 825 range by 40%"
       },
       {
-        "id": "skill-10-6-c635e1e0c7",
-        "name": "魔力衝擊",
-        "name_en": "Mana Impact",
+        "id": "A05G",
+        "name": "島嶼空調・貝加龐克",
+        "name_en": "Island Air Conditioner · Vegapunk",
         "type": "",
-        "description": "魔力 200，575 範圍 425 萬{physical|物理傷害}＋425 萬{important|固定傷害}，並{control|暈眩 2.75 秒}。自身衛星在 3 秒內共回復 90 魔力，與其他再生技能互斥。",
-        "description_en": "Costs 200 mana. Deals 4,250,000 {physical|physical damage} plus 4,250,000 {important|fixed damage} in a radius of 575 and {control|stuns for 2.75 seconds}. This unit’s satellites recover 90 mana in total over 3 seconds. Does not stack with other regeneration skills."
+        "description": "人工操控氣候以阻礙對手行動的發明。\n\n◎基本效果 : 使 825 範圍內敵人移動速度降低 40%",
+        "description_en": "An invention that artificially manipulates the climate to hinder the opponent's movements.\n\n◎Basic Effect: Reduces enemy movement speed by 40% in an 825 range"
       },
       {
-        "id": "skill-10-6-e576ab92d4",
-        "name": "龐克紀錄",
-        "name_en": "Punk Records",
+        "id": "A06K",
+        "name": "母火種・貝加龐克",
+        "name_en": "Mother Flame · Vegapunk",
         "type": "",
-        "description": "消耗資源建立各一名衛星，衛星數影響路線怪經驗收益。",
-        "description_en": "Consumes resources to create one of each satellite. The number of satellites affects the experience earned from lane monsters."
+        "description": "釋放無限能源「母火種」的能量殲滅敵人。\n\n◎觸發條件：200 魔力\n◎範圍：575\n◎傷害：{physical|4.25 million 物理傷害} + {important|4.25 million 固定傷害}\n◎基本效果：區域暈眩 2.75 秒\n◎回復：3 秒內為自身「衛星」回復 90 魔力\n　▶ 不能與其他回復技能疊加",
+        "description_en": "Unleash the energy of the infinite power source 'Mother Flame' to annihilate enemies.\n\n◎Activation Condition: 200 Mana\n◎Range: 575\n◎Damage: 4.25 million {physical|Physical Damage} + 4.25 million {important|Fixed Damage}\n◎Basic Effect: Stuns the area for 2.75 seconds\n◎Regeneration: Restores 90 mana to your 'Satellites' for 3 seconds\n　▶ Cannot stack with other regeneration skills"
       },
       {
-        "id": "skill-10-6-be800e2574",
-        "name": "莉莉絲",
-        "name_en": "Lilith",
+        "id": "A14N",
+        "name": "放克唱片",
+        "name_en": "Funk Records",
         "type": "",
-        "description": "800 範圍{control|降防 40}，普攻對 375 範圍造成 50% 濺射傷害。魔力 90，500 範圍 220 萬＋敏捷 ×22,000 {physical|物理傷害}，單體另受敏捷 ×目標最大生命 0.2% 的固定傷害。攻擊時 22% 造成 22 萬物理及無視抗性的單體暈眩 0.75 秒，另有 11% 觸發 475 範圍 22 萬{magic|魔法傷害}，對 Boss／狂暴追加最大生命 2%／4.4% 的魔法傷害。",
-        "description_en": "Reduces defense by 40 within 800 range. Basic attacks deal 50% splash damage in a radius of 375. Costs 90 mana and deals 2,200,000 plus 22,000 per point of Agility as {physical|physical damage} in a radius of 500. One target also takes {important|fixed damage} equal to Agility × 0.2% of its max HP. Attacks have a {chance|22% chance} to deal 220,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance. A separate {chance|11% chance} deals 220,000 {magic|magic damage} in a radius of 475, plus {magic|magic damage} equal to 2% of max HP against Bosses or 4.4% against Berserk enemies."
+        "description": "龐克紀錄是保存貝加龐克無限膨脹大腦的本體。\n\n◎基本效果：從路線怪獲得的經驗值依衛星數量比例增加。\n◎使用效果：消耗資源製造衛星。\n　▶ 每個衛星僅可召喚一個。",
+        "description_en": "Punk Records is the true body that preserves Vegapunk's endlessly bloated brain.\n\n◎Basic Effect: Experience gained from lane monsters increases in proportion to the number of satellites.\n◎Use Effect: Consumes resources to create a satellite.\n　▶ You can only summon one satellite per satellite."
       },
       {
-        "id": "skill-10-6-d96328b34a",
-        "name": "阿特拉斯",
-        "name_en": "Atlas",
+        "id": "A14U",
+        "name": "屬性強化・PUNK-006",
+        "name_en": "Attribute Enhancement · PUNK-006",
         "type": "",
-        "description": "普攻造成 400 範圍目前攻擊力 45% 的{explosive|爆發型傷害}，25% 機率觸發 2.5 倍暴擊及暈眩 1 秒。魔力 110，施法 1 秒後對 625 範圍造成 200 萬＋力量 ×目標最大生命 0.1% 的{important|固定傷害}。攻擊時 15% 進入暴走 2.25 秒，自身攻速 +45%，期間每擊對 450 範圍造成 40 萬＋力量 ×4,000 的{magic|魔法傷害}。",
-        "description_en": "Basic attacks deal {explosive|explosive damage} equal to 45% of current attack damage in a radius of 400 and have a {chance|25% chance} to land a 2.5× critical hit and {control|stun for 1 second}. For 110 mana, after a 1-second cast, deals 2,000,000 plus Strength × 0.1% of the target’s max HP as {important|fixed damage} in a radius of 625. Attacks have a {chance|15% chance} to enter a frenzy for 2.25 seconds, gaining 45% attack speed. In this state each attack deals 400,000 plus 4,000 per point of Strength as {magic|magic damage} in a radius of 450."
+        "description": "召喚看似別有用心的衛星「約克」。\n\n◎基本效果 : 召喚具有範圍暈眩能力的衛星「約克」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Calling Satellite 'York', who appears to have ulterior motives.\n\n◎Basic Effect: Summon a satellite with area stun ability 'York'\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-6-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0RC",
+        "name": "泡泡射線・莉莉絲",
+        "name_en": "Bubble Ray · Lilith",
         "type": "",
-        "description": "投入 4 點天賦可召喚約克。約克攻擊時 10% 對 575 範圍造成 37.5 萬物理＋37.5 萬魔法傷害，依智力增加傷害並暈眩 2.75 秒。魔力 100，施法 1.25 秒後，在 575 範圍造成同等基礎傷害共 6 次，依智力提高傷害，並{control|暈眩 3.75 秒}。",
-        "description_en": "Spend 4 Awakening Points to summon York. York’s attacks have a {chance|10% chance} to deal 375,000 physical and 375,000 {magic|magic damage} in a radius of 575, scaling with Intelligence, and {control|stun for 2.75 seconds}. For 100 mana, after a 1.25-second cast, York deals the same base damage 6 times in a radius of 575, scaling with Intelligence, and {control|stuns for 3.75 seconds}."
+        "description": "以最大功率發射泡泡槍，使敵人完全無防備。\n\n◎發動條件：90 魔力\n◎範圍：500\n◎傷害：{physical|2.2 百萬 + (敏捷 x 22000) 物理傷害}\n　▶ 單一敵人 {important|(敏捷 x 總生命值 0.2%) 額外真實傷害}",
+        "description_en": "Fires the bubble gun at maximum power to render the enemy completely defenseless.\n\n◎Activation Condition: 90 Mana\n◎Range: 500\n◎Damage: 2.2 million + (Dexterity x 22000) {physical|Physical Damage}\n　▶ Single enemy (Dexterity x 0.2% of total health) additional {important|true damage}"
+      },
+      {
+        "id": "A034",
+        "name": "資訊處理・莉莉絲",
+        "name_en": "Information Processing · Lilith",
+        "type": "",
+        "description": "以莉莉絲的資料分析能力識別敵人弱點。\n\n◎基本效果：降低 800 範圍內敵人 40 點防禦\n◎額外效果：普通攻擊造成 375 範圍 50% 濺射傷害",
+        "description_en": "Reduces enemy defense by 40 within 800 range. Basic attacks deal 50% splash damage within 375 range."
+      },
+      {
+        "id": "A033",
+        "name": "泡泡槍・莉莉絲",
+        "name_en": "Bubble Gun · Lilith",
+        "type": "",
+        "description": "發射使能力者無力化的泡泡。\n\n◎發動條件：攻擊時 22% 機率\n◎傷害：{physical|220,000 物理傷害}\n◎額外效果：暈眩單一敵人 0.75 秒（無視抗性）\n\n泡泡監獄\n◎發動條件：攻擊時 11% 機率\n◎範圍：475\n◎傷害：{magic|220,000 魔法傷害 }\n　▶ BOSS：單一敵人 {magic|總生命值 2% 額外魔法傷害}\n　▶ 狂暴：單一敵人 {magic|總生命值 4.4% 額外魔法傷害}",
+        "description_en": "Fires a bubble that incapacitates the ability user.\n\n◎Activation Condition: 22% chance on attack\n◎Damage: 220,000 {physical|Physical Damage}\n◎Additional Effect: Stuns a single enemy for 0.75 seconds (ignores resistance)\n\nbubble prison\n◎Activation Condition: 11% chance on attack\n◎Range: 475\n◎Damage: 220,000 {magic|magic damage}\n　▶ Boss: Single Enemy 2% of Total Health Bonus {magic|Magic Damage}\n　▶ Berserk: Single enemy 4.4% of total health bonus {magic|magic damage}"
+      },
+      {
+        "id": "A047",
+        "name": "超級強力拳・阿特拉斯",
+        "name_en": "Ultra Mighty Punch · Atlas",
+        "type": "",
+        "description": "阿特拉斯在巨大拳頭中蓄力，揮出毀滅性一擊。\n\n◎發動條件 : 110 魔力\n◎施放時間 : 1 秒\n◎範圍 : 625\n◎傷害 : {important|2 million +（力量 x 總生命 0.1%）固定傷害}",
+        "description_en": "Atlas gathers power in his massive fist and unleashes a devastating blow.\n\n◎Activation Condition: 110 Mana\n◎Cast Time: 1 second\n◎Range: 625\n◎Damage: 2 million + (Strength x Total HP 0.1%) {important|Fixed Damage}"
+      },
+      {
+        "id": "A044",
+        "name": "暴走・阿特拉斯",
+        "name_en": "Rampage · Atlas",
+        "type": "",
+        "description": "憤怒的阿特拉斯開始暴走。\n\n◎基本效果：攻擊時 15% 機率獲得「暴走」增益，持續 2.25 秒\n◎範圍：450\n◎傷害：增益期間攻擊時 {magic|400,000 +（力量 x 4000）魔法傷害}\n◎額外效果：增益持續期間自身攻擊速度增加 45%",
+        "description_en": "The enraged Atlas begins to rampage.\n\n◎Basic Effect: 15% chance on attack to gain 'Rampage' buff for 2.25 seconds\n◎Range: 450\n◎Damage: When attacking while buffed 400,000 + (Strength x 4000) {magic|Magic Damage}\n◎Additional Effect: Increases your attack speed by 45% for the duration of the buff"
+      },
+      {
+        "id": "A0FK",
+        "name": "貝加拳・阿特拉斯",
+        "name_en": "Vega Punch · Atlas",
+        "type": "",
+        "description": "擁有衛星中最強戰鬥力的阿特拉斯之拳相當辛辣。\n\n◎基本效果 : 超越升級變更如下。\n　▶ 攻擊力成長提高至6000▲\n　▶ 基礎攻擊速度成長降至75%▼，攻擊速度成長提高至7%▲\n◎發動條件 : 基本攻擊時\n◎範圍 : 400\n◎傷害 : {explosive|目前攻擊力 45% 的爆炸傷害}\n◎追加效果 2 : 攻擊時 25% 機率造成 2.5 倍暴擊傷害並暈眩 1 秒",
+        "description_en": "Atlas's punch, boasting the strongest combat power in the satellite, is quite spicy.\n\n◎Basic Effect: Transcendence upgrade is changed as follows.\n　▶ Attack power increase raised to 6000▲\n　▶ Base attack speed increase decreased to 75%▼, Attack speed increase increased to 7%▲\n◎Activation Condition: When performing a basic attack\n◎Range: 400\n◎Damage: 45% of current attack power as {explosive|explosive damage}\n◎Additional Effect 2: 25% chance on attack to deal 2.5x critical damage and stun for 1 second"
+      },
+      {
+        "id": "A0RA",
+        "name": "PUNK-霰彈槍・約克",
+        "name_en": "PUNK-Shotgun · York",
+        "type": "",
+        "description": "造成足以一擊轟掉人造人腦袋的強大傷害。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：575\n◎傷害：{physical|375,000 物理傷害} + {magic|375,000 魔法傷害}\n　▶  技能傷害依約克的智力等比例提高 3750。\n◎額外效果：影響區域內暈眩 2.75 秒",
+        "description_en": "Deals damage powerful enough to blow off an android's head in one shot.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 575\n◎Damage: 375,000 {physical|Physical Damage} + 375,000 {magic|Magical Damage}\n　▶  Skill damage increases by 3750 in proportion to York's Intelligence.\n◎Additional Effect: 2.75 second stun in the affected area"
+      },
+      {
+        "id": "A0D7",
+        "name": "PUNK-火箭・約克",
+        "name_en": "PUNK-Rocket · York",
+        "type": "",
+        "description": "每次射擊釋放如雨般的致命特殊火箭。\n\n◎發動條件：100 魔力\n◎施放時間：1.25 秒\n◎範圍：575\n◎傷害：{physical|375,000 物理傷害} + {magic|375,000 魔法傷害}  (6 次)\n　▶  技能傷害依約克的智力等比例提高 12,500。\n◎額外效果：影響區域內暈眩 3.75 秒",
+        "description_en": "Each shot unleashes a shower of deadly special rockets.\n\n◎Activation Condition: 100 Mana\n◎Cast Time: 1.25 seconds\n◎Range: 575\n◎Damage: 375,000 {physical|Physical Damage} + 375,000 {magic|Magical Damage}  (6 times)\n　▶  Skill damage increases by 12,500 in proportion to York's Intelligence.\n◎Additional Effect: 3.75 second stun in the affected area"
       }
     ]
   },
@@ -9882,60 +10196,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-7-c53d5b6163",
-        "name": "尼卡般的未來",
-        "name_en": "Nika-like Future",
+        "id": "A0SV",
+        "name": "自由的未來",
+        "name_en": "A Freed Future",
         "type": "",
-        "description": "變身尼卡 7.5 秒，提高普攻速度並切換技能。「自由的未來」需 150 魔力，變身持續 8.5 秒。變身瞬間對 600 範圍造成 300 萬{magic|魔法傷害}＋目標年齡操控層數 ×25 萬{physical|物理傷害}，並{control|暈眩 1.5 秒}。「自由的未來」另在 2.5 秒內每 0.1 秒造成 10 萬魔法傷害並疊加 1 層年齡操控。",
-        "description_en": "Transforms into Nika for 7.5 seconds, increasing attack speed and switching skills. A Free Future costs 150 mana and lasts 8.5 seconds. On transforming, deals 3,000,000 {magic|magic damage} plus 250,000 {physical|physical damage} per Age Manipulation stack on the target in a radius of 600 and stuns for 1.5 seconds. A Free Future also deals 100,000 magic damage and applies 1 Age Manipulation stack every 0.1 seconds for 2.5 seconds."
+        "description": "【等級 1】\n將原本不可能存在的未來姿態在現實中實現。\n- 「其實我想三個人一起生活。如果只能孤單一人，我甚至想過乾脆死掉！」\n\n◎基本效果：變身為尼卡，普通攻擊速度提升並變更技能\n　▶ 臨死體驗：變更為尼卡拳\n　▶ 油壓震擊：變更為特大尼卡拳\n◎持續時間：7.5 秒\n\n解放的尼卡拳\n◎發動條件：變身為尼卡的瞬間\n◎範圍：600\n◎傷害：{magic|3,000,000 魔法傷害} + {physical|(「年齡操控疊加」x 250,000) 物理傷害}\n◎追加效果：該範圍暈眩 1.5 秒\n\n【等級 2】\n受到魯夫的鼓勵，實現完整的尼卡。\n- 「其實我想三個人一起生活。如果只能孤單一人，我甚至想過乾脆死掉！」\n\n◎發動條件：魔力 150\n◎基本效果：變身為尼卡，普通攻擊速度提升並變更技能\n　▶ 臨死體驗：變更為尼卡拳\n　▶ 油壓震擊：變更為特大尼卡拳\n◎持續時間：8.5 秒\n\n解放的尼卡拳\n◎發動條件：變身為尼卡的瞬間\n◎範圍：600\n◎傷害：{magic|3,000,000 魔法傷害} + {physical|(「年齡操控疊加」x 250,000) 物理傷害}\n　▶ 2.5 秒內每 0.1 秒 {magic|100,000 魔法傷害} 及 年齡操控 +1\n◎追加效果：該範圍暈眩 1.5 秒",
+        "description_en": "【Level 1】\nBonney becomes Nika for 7.5 seconds, attacks faster and replaces Near-Death Experience and Oil Shock with Nika Punch and Giant Nika Punch. On transformation, Liberated Nika Punch deals 3,000,000 {magic|magic damage} plus 250,000 {physical|physical damage} per Age Manipulation stack within 600 range and stuns for 1.5 seconds.\n\n【Level 2】\nAt 150 mana, transforms for 8.5 seconds with the same skill changes. The opening punch deals 3,000,000 {magic|magic damage} plus 250,000 {physical|physical damage} per stack within 600 range and stuns for 1.5 seconds. For 2.5 seconds, deals 100,000 {magic|magic damage} and adds 1 Age Manipulation stack every 0.1 seconds."
       },
       {
-        "id": "skill-10-7-312a6878f6",
-        "name": "年齡操控",
-        "name_en": "Age Manipulation",
+        "id": "A0V9",
+        "name": "油衝擊::尼卡《強化》",
+        "name_en": "Oil Shock · Nika (Enhanced)",
         "type": "",
-        "description": "命中敵人時疊加 10 層年齡操控，每層{control|降低防禦 1}，最多 40 層。滿層進入時間穿透狀態，造成 50 萬＋目標目前生命 8% 的{magic|魔法傷害}。路線怪另縮小 40% 並固定在原地。",
-        "description_en": "Hits apply 10 Age Manipulation stacks. Each stack reduces defense by 1, up to 40 stacks. At 40 stacks, the target enters the Time Pierce state and takes 500,000 plus 8% of its current HP as {magic|magic damage}. Lane monsters also shrink by 40% and are rooted."
+        "description": "【等級 1】\n使對手老化並瞬間摧毀的技巧\n\n◎發動條件 : 攻擊時 15% 機率\n◎範圍 : 320\n◎傷害 : {magic|400,000 魔法傷害}\n◎追加效果 : 技能目標 年齡操控 +3\n\n瀕死體驗\n◎發動條件 : 攻擊時 30% 機率\n◎傷害 : 單體敵人{physical|750k 物理傷害}\n　▶ 若目標為「時間穿透」狀態，造成{magic|目前生命 10% 追加魔法傷害}\n◎追加效果 : 使目標年齡操控 +20\n\n【等級 2】\n◎發動條件：攻擊時 30% 機率\n　▶ 技能發動時使波妮的魔力減少 2\n◎範圍：320\n◎傷害：{magic|400,000 魔法傷害}\n　▶ 對處於「時間穿透」狀態的敵人造成{physical|額外 150% 物理傷害}\n　▶ 若「時間穿透」狀態的目標是線路怪，單體敵人承受{physical|總生命 30% 的額外物理傷害}\n◎額外效果：使目標的年齡操控增加 2\n\n瀕死體驗\n◎發動條件：攻擊時 50% 機率\n　▶ 技能發動時使波妮的魔力減少 4\n◎傷害：單體敵人{physical|750k 物理傷害}\n　▶ 處於「時間穿透」狀態的單體敵人承受{physical|總生命 10% 的額外物理傷害}\n◎額外效果：使目標的年齡操控增加 20\n\n【等級 3】\n◎發動條件：攻擊時 30% 機率\n　▶ 技能發動時波妮魔力減少 3\n◎範圍：320\n◎傷害：{magic|400,000 魔法傷害}\n　▶ 對「歲月貫通」狀態的敵人造成 {physical|300% 追加物理傷害}\n　▶ 若「歲月貫通」狀態的對象為路線怪，對單體敵人造成 {physical|總生命 70% 追加物理傷害}\n◎追加效果：對對象追加 年齡操控 2\n\n臨死體驗\n◎發動條件：攻擊時 50% 機率\n　▶ 技能發動時波妮魔力減少 6\n◎傷害：單體敵人 {physical|1,500,000 物理傷害}\n　▶ 若「歲月貫通」狀態的對象為路線怪，造成 {physical|總生命 30% 追加物理傷害}\n◎追加效果：對對象追加 年齡操控 20",
+        "description_en": "【Level 1】\nOil Shock has a 15% chance on attack to deal 400,000 {magic|magic damage} within 320 range and add 3 Age Manipulation stacks. Near-Death Experience has a 30% chance to deal 750,000 {physical|physical damage} to one enemy and add 20 stacks. Time Piercing adds {magic|magic damage} equal to 10% of current HP.\n\n【Level 2】\nOil Shock has a 30% chance to consume 2 mana, deal 400,000 {magic|magic damage} within 320 range and add 2 stacks. Time Piercing adds 150% {physical|physical damage} and another 30% of maximum HP as {physical|physical damage} to a targeted lane monster. Near-Death Experience has a 50% chance to consume 4 mana, deal 750,000 {physical|physical damage} to one enemy and add 20 stacks. Time Piercing adds {physical|physical damage} equal to 10% of maximum HP.\n\n【Level 3】\nOil Shock has a 30% chance to consume 3 mana, deal 400,000 {magic|magic damage} within 320 range and add 2 stacks. Time Piercing adds 300% {physical|physical damage} and another 70% of maximum HP as {physical|physical damage} to a targeted lane monster. Near-Death Experience has a 50% chance to consume 6 mana, deal 1,500,000 {physical|physical damage} to one enemy and add 20 stacks. Lane monsters with Time Piercing take additional {physical|physical damage} equal to 30% of maximum HP."
       },
       {
-        "id": "skill-10-7-a655c75553",
-        "name": "油擊／瀕死體驗",
-        "name_en": "Oil Shock and Near-Death Experience",
+        "id": "A0VB",
+        "name": "奈奈果實",
+        "name_en": "The Nainai Fruit",
         "type": "",
-        "description": "通常形態的油擊有{chance|15% 機率}觸發，對 320 範圍造成 40 萬{magic|魔法傷害}並疊加 3 層年齡操控。瀕死體驗有{chance|30% 機率}觸發，對單體造成 75 萬{physical|物理傷害}並疊加 20 層。時間穿透目標另受目前生命 10% 魔法傷害。尼卡版油擊有 30% 機率消耗 2 魔力，維持 320 範圍 40 萬魔法傷害並疊加 2 層。時間穿透目標另受 150% 物理傷害，若為路線怪，再受最大生命 30% 物理傷害。尼卡版瀕死體驗有 50% 機率消耗 4 魔力，造成 75 萬單體物理傷害並疊加 20 層，時間穿透目標另受最大生命 10% 物理傷害。",
-        "description_en": "In normal form, Oil Shock has a {chance|15% chance} to deal 400,000 {magic|magic damage} in a radius of 320 and apply 3 Age Manipulation stacks. Near-Death Experience has a {chance|30% chance} to deal 750,000 {physical|physical damage} to one target and apply 20 stacks. If the target is in the Time Pierce state, it also takes 10% of its current HP as magic damage. The Nika version of Oil Shock has a 30% chance to spend 2 mana. It deals 400,000 magic damage in a radius of 320 and applies 2 stacks. Time Pierce targets take 150% additional physical damage, plus 30% of max HP if the target is a lane monster. The Nika version of Near-Death Experience has a 50% chance to spend 4 mana, deal 750,000 physical damage to one target, and apply 20 stacks. Time Pierce targets also take 10% of max HP as physical damage."
+        "description": "超人系惡魔果實，能自由操控自己與他人的身體年齡。\n\n◎基本效果：波妮命中敵人時，對該敵人疊加 10 層 「年齡操控」\n◎額外效果：敵人每有 1 層 年齡操控，防禦降低 1。（最多疊加 40 層）\n　▶ 達到最大層數的敵人將進入穿越時間狀態。\n\n穿越時間\n◎發動條件：「年齡操控」 達到 40 層時\n◎基本效果：{magic|500,000 + 目前生命 8% 魔法傷害}\n◎額外效果：若目標為路線怪，體型縮小 40% 並固定在原地。",
+        "description_en": "It is a Paramecia-type Devil Fruit that allows one to manipulate one's own and others' physical ages at will.\n\n◎Basic Effect: When Bonnie hits an enemy, 'Age Manipulation' 10 is added to that enemy\n◎Additional Effect: For every 1 stack of Age Manipulation applied to an enemy, the enemy's Defense decreases by 1. (Stacks up to 40)\n　▶ Enemies that reach maximum stacks become Time-piercing.\n\nTimePenetration\n◎Activation Condition: 'Age Manipulation' when 40 stacks\n◎Basic Effect: 500,000 + 8% of current health {magic|magic damage}\n◎Additional Effect: If the target is a lane monster, reduce its size by 40% and fix it in place."
       },
       {
-        "id": "skill-10-7-a2a1098881",
-        "name": "大胃王",
-        "name_en": "Big Eater",
+        "id": "A0VC",
+        "name": "和平主義者階級・第0位",
+        "name_en": "Pacifista Command Hierarchy · Rank 0",
         "type": "",
-        "description": "生命 ≤10 時停止行動，直到回復 150 生命，並回復 45 魔力。另有攻擊時 12% 造成 265 萬＋目前生命 4% 的魔法傷害，並暈眩 1.05 秒。{important|絕對冷卻 15 秒}。",
-        "description_en": "At 10 HP or less, stops acting until 150 HP has been recovered and restores 45 mana. Attacks also have a {chance|12% chance} to deal 2,650,000 plus 4% of current HP as {magic|magic damage} and {control|stun for 1.05 seconds}. {important|Absolute cooldown: 15 seconds}."
+        "description": "波妮是世界政府人類兵器和平主義者的最高指揮官，並能操控它們。\n\n◎發動條件 : 普攻時\n◎範圍 : 600\n◎傷害 : {magic|2,250,000 + 目前生命 1% 魔法傷害}\n◎追加效果 : 受影響區域暈眩 1.5 秒\n◎絕對冷卻 : 7.5 秒",
+        "description_en": "On basic attack, deals {magic|magic damage} equal to 2,250,000 + 1% of current HP within 600 range and stuns for 1.5 seconds. Absolute cooldown is 7.5 seconds."
       },
       {
-        "id": "skill-10-7-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0VH",
+        "name": "屬性強化・解放的未來",
+        "name_en": "Attribute Enhancement · A Freed Future",
         "type": "",
-        "description": "投入 4 點天賦強化尼卡版油擊與瀕死體驗。油擊有{chance|30% 機率}消耗 3 魔力，對 320 範圍造成 40 萬{magic|魔法傷害}並疊加 2 層年齡操控。時間穿透目標另受 300% 物理傷害，若主目標為路線怪，再受最大生命 70% 物理傷害。瀕死體驗有{chance|50% 機率}消耗 6 魔力，對單體造成 150 萬{physical|物理傷害}並疊加 20 層。時間穿透的路線目標另受最大生命 30% 物理傷害。",
-        "description_en": "Spend 4 Awakening Points to enhance the Nika versions of Oil Shock and Near-Death Experience. Oil Shock has a {chance|30% chance} to spend 3 mana, deal 400,000 {magic|magic damage} in a radius of 320, and apply 2 Age Manipulation stacks. Time Pierce targets take 300% additional physical damage, plus 70% of max HP if the primary target is a lane monster. Near-Death Experience has a {chance|50% chance} to spend 6 mana, deal 1,500,000 {physical|physical damage} to one target, and apply 20 stacks. Lane monsters in the Time Pierce state take an additional 30% of max HP as physical damage."
+        "description": "波妮更自由地使用她的力量。\n\n◎基本效果 : 尼卡形態技能「油衝擊」、「瀕死體驗」強化\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Bonnie uses her powers more freely.\n\n◎Basic Effect: Nika Form Skill 'Oil Shock', 'Near Death Experience' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-7-nika-punch",
-        "name": "尼卡拳／特大尼卡拳",
-        "name_en": "Nika Punch / Giant Nika Punch",
-        "type": "passive",
-        "description": "尼卡拳在普攻時對 320 範圍造成 40 萬{magic|魔法傷害}＋年齡操控層數 ×25,000{physical|物理傷害}。特大尼卡拳有{chance|30% 機率}觸發，對 450 範圍造成 75 萬物理傷害，並對攻擊目標疊加 20 層年齡操控。時間穿透目標另受最大生命 1% 物理傷害，若主目標也處於該狀態，另受目前生命 12% 魔法傷害。",
-        "description_en": "Nika Punch deals 400,000 {magic|magic damage} plus 25,000 {physical|physical damage} per Age Manipulation stack in a radius of 320 on basic attacks. Giant Nika Punch has a {chance|30% chance} to deal 750,000 physical damage in a radius of 450 and apply 20 stacks to the attack target. Time Pierce targets take 1% of max HP as additional physical damage. If the primary target is in that state, it also takes 12% of current HP as magic damage."
-      },
-      {
-        "id": "skill-10-7-pacifista-command",
-        "name": "和平主義者階級・第 0 位",
-        "name_en": "Pacifista Command: Rank 0",
-        "type": "passive",
-        "description": "普攻觸發，對 600 範圍造成 225 萬＋目標目前生命 1% 的{magic|魔法傷害}並{control|暈眩 1.5 秒}。{important|絕對冷卻 7.5 秒}。",
-        "description_en": "Triggers on a basic attack, dealing 2,250,000 plus 1% of the target’s current HP as {magic|magic damage} in a radius of 600 and stunning for 1.5 seconds. {important|Absolute cooldown: 7.5 seconds}."
+        "id": "A0WH",
+        "name": "尼卡拳",
+        "name_en": "Nika Punch",
+        "type": "",
+        "description": "這是蘊含熟熟果實力量的拳頭。\n\n◎基本效果：普攻時對 320 範圍造成 {magic|400,000 魔法傷害} + {physical|（「年齡操控層數」 x 25,000）物理傷害}\n\n特大尼卡拳\n◎發動條件：攻擊時 30% 機率\n◎範圍：450\n◎傷害：{physical|750,000 物理傷害}\n　▶ 對「時間穿透」狀態的敵人造成 {physical|總生命 1% 追加物理傷害}\n◎追加效果：攻擊目標 年齡操控 +20\n　▶ 若攻擊目標為「時間穿透」狀態，對單體敵人造成 {magic|目前生命 12% 追加魔法傷害}",
+        "description_en": "Basic attacks deal 400,000 {magic|magic damage} plus 25,000 {physical|physical damage} per Age Manipulation stack within 320 range.\n\nGiant Nika Punch\nAttacks have a 30% chance to deal 750,000 {physical|physical damage} within 450 range and add 20 Age Manipulation stacks to the target. Enemies affected by Time Piercing take additional {physical|physical damage} equal to 1% of maximum HP. A primary target with Time Piercing also takes {magic|magic damage} equal to 12% of current HP."
       }
     ]
   },
@@ -9997,44 +10303,68 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-8-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "鬼氣在 815 範圍降低敵方防禦及移速。基礎為{control|降防 30、緩速 30%}，進階效果依階段提高至 35／35% 或 42／42%。",
-        "description_en": "The ghostly energy reduces the enemy’s defense and movement speed within the range of 815 units. The base effect involves a 30% reduction in defense and a 30% slowdown. The advanced effects increase this value to 35/35% or 42/42%, depending on the stage."
+        "id": "A0Q8",
+        "name": "屬性強化・精神修練",
+        "name_en": "Attribute Enhancement · Spirit Training",
+        "type": "",
+        "description": "透過霸氣修練強化能力。\n\n◎基本效果：技能 「鬼氣」、「獅子歌歌」 強化\n◎額外效果：技能 「一千八十煩惱鳳」 → 「三千世界」 變更\n◎消耗：需要 4 屬性點數",
+        "description_en": "Enhances abilities through Haki training.\n\n◎Basic Effect: Skill 'Demonic Spirit', 'Song of the Lion' Enhancement\n◎Additional Effect: Skill '1080 Suffering Peak' → 'Three Thousand Great Worlds' Change\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-8-b1ef293098",
-        "name": "一千零八十煩惱鳳",
-        "name_en": "108-Pound Phoenix",
+        "id": "A0Q9",
+        "name": "這強大的魅力",
+        "name_en": "This powerful charm",
         "type": "",
-        "description": "魔力 145，525 範圍 200 萬 ×1～2.5 {magic|魔法}，另在 1.15 秒內每 0.1 秒造成 12 萬{physical|物理傷害}，{control|暈 3 秒}、{control|無視抗性}。",
-        "description_en": "Costs 145 mana. Deals 2,000,000 × 1–2.5 {magic|magic damage} in a radius of 525, then deals 120,000 {physical|physical damage} every 0.1 seconds for 1.15 seconds. {control|Stuns for 3 seconds}, ignoring resistance."
+        "description": "使用基於巨大力量的打擊。\n\n◎基本效果：攻擊時 25% 機率觸發 10 倍暴擊\n◎額外效果：暈眩單體敵人 3 秒 + {physical|200,000 額外物理傷害}",
+        "description_en": "Uses a strike based on immense power.\n\n◎Basic Effect: 25% chance to trigger a 10x critical hit on attack\n◎Additional Effect: Stun single enemy for 3 seconds + 200,000 bonus {physical|physical damage}"
       },
       {
-        "id": "skill-10-8-424a0b9ec1",
-        "name": "獅子歌歌 Lv.2",
-        "name_en": "Song of the Lion Lv. 2",
+        "id": "A0QA",
+        "name": "一刀流居合 - 獅子歌歌・Lv.3",
+        "name_en": "One-Sword Style Draw - Song of the Lion · Lv.3",
         "type": "",
-        "description": "17%，415 範圍 57.25 萬 ×1～1.5 {physical|物理}，單體另加 150%、{control|暈 2 秒}；每點力量增加 6,000 範圍與 60,000 單體傷害。",
-        "description_en": "During attacks, there is a {chance|17% chance} that enemies within a radius of 415 units will suffer {physical|physical damage} of 572,500 × 1–1.5. Additionally, each enemy unit can cause a {control|stun for 2 seconds}, with a maximum effect of 150% per point of strength. The range increases by 6,000 units, while the total damage per enemy unit increases by 60,000 units."
+        "description": "【等級 1】\n將全部力量灌注於一刀的致命劍術\n\n◎發動條件 : 攻擊時 17% 機率\n◎範圍 : 415\n◎傷害 : {physical|572,500(x1~1.5) 物理傷害}\n　▶ 對單體敵人造成{physical|150% 追加物理傷害}並暈眩 2 秒。\n　▶ 每 1 點力量使範圍傷害提高 6,000、單體傷害提高 60,000\n\n【等級 2】\n將全部力量灌注於一刀的致命劍術\n\n◎發動條件 : 攻擊時 17% 機率\n◎範圍 : 415\n◎傷害 : {physical|572,500(x1~1.5) 物理傷害}\n　▶ 對單體敵人造成{physical|150% 追加物理傷害}並暈眩 2 秒。\n　▶ 每 1 點力量使範圍傷害提高 7,500、單體傷害提高 75,000",
+        "description_en": "【Level 1】\nEach point of Strength adds 6,000 area damage and 60,000 single-target damage. Other effects match level 2.\n\n【Level 2】\nA deadly swordsmanship technique unleashed by pouring all one's power into a single blade\n\n◎Activation Condition: 17% chance on attack\n◎Range: 415\n◎Damage: 572,500(x1~1.5) {physical|Physical Damage}\n　▶ Deals 150% bonus {physical|physical damage} to a single enemy and stuns for 2 seconds.\n　▶ Increases area damage by 7,500 and single-target damage by 75,000 per 1 Strength"
       },
       {
-        "id": "skill-10-8-8ffab6b30f",
-        "name": "三刀流",
-        "name_en": "Three-Sword Style",
+        "id": "A0QB",
+        "name": "三刀流奧義・一大・三千・大千世界",
+        "name_en": "Three-Sword Style Secret Technique · Secret Strike: Three Thousand Great Worlds",
         "type": "",
-        "description": "7% 觸發，對 500 範圍造成三段{physical|物理傷害}，每段 40 萬 ×1～1.5；3% 造成 250 萬{physical|物理}、{control|暈 2.5 秒}。{chance|普攻 25%} 十倍暴擊、單體{control|暈 3 秒}並追加{physical|物理}。",
-        "description_en": "Has a {chance|7% chance} to hit 3 times in a radius of 500, each hit dealing 400,000 × 1–1.5 {physical|physical damage}. Has a separate {chance|3% chance} to deal 2,500,000 {physical|physical damage} and {control|stun for 2.5 seconds}. Basic attacks have a {chance|25% chance} to land a 10× critical hit, stun one target for 3 seconds, and deal additional {physical|physical damage}."
+        "description": "【等級 1】\n釋放強力螺旋斬擊。\n\n◎發動條件：魔力 145\n◎範圍：525\n◎傷害：{magic|200 萬(x1.0 ~ 2.5) 魔法傷害}\n　▶ 持續 1.15 秒，每 0.1 秒造成 {physical|120,000 物理傷害}\n◎額外效果：受影響區域暈眩 3 秒（無視抗性）\n\n【等級 2】\n施放三刀流終極奧義\n- 「九山八海無不可斬之物！」\n\n◎發動條件 : 145 魔力\n◎範圍 : 600\n◎傷害 : {magic|2 million(x1.0 ~ 2.5) 魔法傷害} + {physical|3.9 million(x1~1.5) 物理傷害}\n　▶ 1.15 秒內每 0.15 秒造成{physical|120,000 物理傷害}\n　▶ 每 1 點力量，{physical|45000(x1~1.5) 物理傷害}提高\n◎追加效果 : 受影響區域暈眩 3 秒（無視抗性）",
+        "description_en": "【Level 1】\nAt 145 mana, deals 2 million (×1.0–2.5) {magic|magic damage} within 525 range and 120,000 {physical|physical damage} every 0.1 seconds for 1.15 seconds. Stuns for 3 seconds regardless of resistance.\n\n【Level 2】\nCasting the Three-Sword Style Ultimate Secret Technique\n- \"There is nothing that the Nine Mountains and Eight Seas cannot cut together!\"\n\n◎Activation Condition: 145 Mana\n◎Range: 600\n◎Damage: 2 million(x1.0 ~ 2.5) {magic|Magic Damage} + 3.9 million(x1~1.5) {physical|Physical Damage}\n　▶ Deals 120,000 {physical|physical damage} every 0.15 seconds for 1.15 seconds\n　▶ Per 1 Strength, 45000(x1~1.5) {physical|Physical Damage} increase\n◎Additional Effect: 3-second stun in the affected area (ignores resistance)"
       },
       {
-        "id": "skill-10-8-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0QC",
+        "name": "魔神・霸王色霸氣",
+        "name_en": "Conqueror's Haki · Demon Aura",
         "type": "",
-        "description": "投入 4 點天賦強化鬼氣及獅子歌歌。獅子歌歌每點力量增加 7,500 範圍與 75,000 單體傷害。煩惱鳳改為三千大千世界，範圍提高至 600，保留 200 萬 ×1～2.5 魔法並追加 390 萬 ×1～1.5 {physical|物理傷害}，另在 1.15 秒內每 0.15 秒造成 12 萬物理傷害，每點力量提高 45,000 ×1～1.5 物理傷害。",
-        "description_en": "Spend 4 Awakening Points to enhance Demonic Spirit and Song of the Lion. Each point of Strength adds 7,500 area damage and 75,000 single-target damage to Song of the Lion. Pound Phoenix is replaced by Three Thousand Great Worlds, expanding the radius to 600. It retains 2,000,000 × 1–2.5 {magic|magic damage}, adds 3,900,000 × 1–1.5 {physical|physical damage}, and deals 120,000 {physical|physical damage} every 0.15 seconds for 1.15 seconds. Each point of Strength adds 45,000 × 1–1.5 {physical|physical damage}."
+        "description": "【等級 1】\n超越殺意的殺意；以魔性之氣用壓倒性恐懼制服敵人。\n\n◎基本效果 : 使 815 範圍內敵人防禦降低 30\n◎追加效果 : 815 範圍內移動速度降低 30%\n\n【等級 2】\n超越殺意的殺意；以蘊含猛烈氣勢的魔性氣息，用壓倒性恐懼制服敵人。\n\n◎基本效果 : 使 815 範圍內敵人防禦降低 35\n◎追加效果 : 815 範圍內移動速度降低 35%\n\n【等級 3】\n以霸王色霸氣覺醒的魔性能量，以壓倒性恐懼壓制敵人。\n\n◎基本效果：降低 815 範圍內敵人 42 點防禦\n◎額外效果：815 範圍內移動速度降低 42%",
+        "description_en": "Reduces enemy defense and movement speed within 815 range.\n\n【Level 1】 Defense −30, movement speed −30%.\n【Level 2】 Defense −35, movement speed −35%.\n【Level 3】 Defense −42, movement speed −42%."
+      },
+      {
+        "id": "A0QE",
+        "name": "地獄之王・三刀流",
+        "name_en": "King of Hell · Three-Sword Style",
+        "type": "",
+        "description": "【等級 1】\n雙手與口中各持一把刀、共持三刀的戰鬥技巧\n\n三刀流・鴉魔狩\n　▶ 攻擊時 7% 機率對以目標為中心 500 範圍內的敵人造成{physical|350,000 x 3 物理傷害}\n\n三刀流・極虎狩\n　▶ 攻擊時 3% 機率對 500 範圍造成{physical|2.5 million 物理傷害}\n　▶ 受影響區域暈眩 2.5 秒\n\n◎追加效果 : 每 1 點力量使三刀技能傷害提高 2%\n\n【等級 2】\n雙手與口中各持一把刀、共持三刀的戰鬥技巧\n\n三刀流・鴉魔狩\n　▶ 攻擊時 7% 機率對以目標為中心 500 範圍內的敵人造成{physical|350,000 x 3 物理傷害}\n\n三刀流・極虎狩\n　▶ 攻擊時 3% 機率對 500 範圍造成{physical|2.5 million 物理傷害}\n　▶ 受影響區域暈眩 2.5 秒\n\n◎追加效果 : 每 1 點力量使三刀技能傷害提高 2%\n\n【等級 3】\n以纏繞霸王色霸氣的三刀流展現龐大力量。\n\n鬼氣九刀流・亡者戲\n　▶ 攻擊時 7% 機率對中心 500 範圍內的敵人造成 {physical|400,000(x1~1.5) x 3 物理傷害}\n\n三刀流・極・虎狩\n　▶ 攻擊時 3% 機率對 500 範圍造成 {physical|250 萬物理傷害}\n　▶ 受影響區域暈眩 2.5 秒\n◎額外效果：每 1 點力量使三刀流技能傷害增加 2%",
+        "description_en": "【Levels 1–2】\nCrow Hunt has a 7% chance on attack to deal 350,000 {physical|physical damage} × 3 within 500 range of the target. Tiger Hunt has a 3% chance to deal 2.5 million {physical|physical damage} within 500 range and stun for 2.5 seconds. Each point of Strength increases Three-Sword Style damage by 2%.\n\n【Level 3】\nPossesses immense power with the Three-Sword Style wrapped in Conqueror's Haki.\n\nGudoryu-Mockery of the Dead\n　▶ 7% chance on attack to deal 400,000(x1~1.5) x 3 {physical|physical damage} to enemies within a 500 radius of the center\n\nSanto-ryu - Extreme Tiger Hunt\n　▶ 3% chance on attack 500 range 2.5 million {physical|physical damage}\n　▶ 2.5-second stun in the affected area\n◎Additional Effect: Increases Three-Wielding Skill Damage by 2% per 1 Strength"
+      },
+      {
+        "id": "A15Z",
+        "name": "閻魔",
+        "name_en": "Enma",
+        "type": "",
+        "description": "唯一曾傷及凱多的傳說之刀。大快刀二十一工之一\n\n◎基本效果：攻擊時 25% 機率觸發 11 倍暴擊\n◎額外效果：暈眩單體敵人 3 秒 + {physical|200,000 額外物理傷害}",
+        "description_en": "The legendary sword that is the only one to have wounded Kaido. One of the 21 legendary swords\n\n◎Basic Effect: 25% chance to trigger an 11x critical hit on attack\n◎Additional Effect: Stun single enemy for 3 seconds + 200,000 bonus {physical|physical damage}"
+      },
+      {
+        "id": "A15Y",
+        "name": "一刀流・飛龍火焰",
+        "name_en": "One-Sword Style · Flying Dragon Flame",
+        "type": "",
+        "description": "高速移動斬擊並點燃斬擊部位。\n\n◎發動條件：攻擊時 17% 機率\n◎範圍：415\n◎傷害：{physical|652,500(x1~1.5) 物理傷害}\n◎額外效果：對單體敵人造成 {physical|150% 追加物理傷害} 並暈眩 2 秒。\n　▶ 每 1 點力量使範圍傷害增加 8,000、單體傷害增加 80,000",
+        "description_en": "Moves at high speed to cut and ignites the cut area.\n\n◎Activation Condition: 17% chance on attack\n◎Range: 415\n◎Damage: 652,500(x1~1.5) {physical|Physical Damage}\n◎Additional Effect: Deals 150% bonus {physical|physical damage} to a single enemy and stuns for 2 seconds.\n　▶ Increases area damage by 8,000 and single-target damage by 80,000 per 1 Strength"
       }
     ]
   },
@@ -10094,44 +10424,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-10-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍的敵人{control|緩速 35%}，自身{buff|攻擊 +5 萬}。每次普攻造成 215 範圍 4 萬魔法傷害，另有 35% 機率對單體追加 36 萬物理傷害並暈眩 1.5 秒。",
-        "description_en": "Enemies within range of 850 units experience a 35% reduction in speed. Your own attack damage increases by 50,000. Each basic attack causes {magic|magic damage} to enemies within a radius of 215 units, totaling 40,000 {magic|magic damage}. Additionally, there is a {chance|35% chance} that individual enemies will receive {physical|physical damage} of 360,000 units, resulting in a {control|stun for 1.5 seconds}."
+        "id": "A12I",
+        "name": "屬性強化・指派",
+        "name_en": "Attribute Enhancement · Assign",
+        "type": "",
+        "description": "使用經果實覺醒進一步強化的能力。\n\n◎基本效果：技能 「斥力」 → 「電磁砲」 變更\n◎額外效果：技能 「龐克吉普生」 → 「龐克崩壞」 變更\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses abilities further enhanced through fruit awakening.\n\n◎Basic Effect: Skill 'Repel' → 'Damnedpunk' Change\n◎Additional Effect: Skill 'Punk Gibson' → 'Punk Crash' Change\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-10-069d07d577",
-        "name": "龐克吉普賽",
-        "name_en": "Punk Gibson",
+        "id": "A10F",
+        "name": "龐克重擊",
+        "name_en": "Punk Crash",
         "type": "",
-        "description": "生命能量 40，施法 0.5 秒，500 範圍 444 萬{magic|魔法傷害}，中心 250 範圍追加 50%，每點力量增傷 5 萬，並{control|暈眩 2.2 秒}。",
-        "description_en": "Consumes 40 points of life energy. The effect lasts for 0.5 seconds. Enemies within a radius of 500 units suffer 4,440,000 {magic|magic damage}. Within a radius of 250 units at the center of the effect, damage is increased by 50%. Every additional point of strength increases the damage by 50,000. The effect also causes a {control|stun for 2.2 seconds}."
+        "description": "【等級 1】\n製造巨大的鋼鐵之手，抓住並壓碎敵人。\n\n◎發動條件 : 生命 40（基礎治療 0.2 / 攻擊時 +1）\n◎施放時間 : 0.5 秒\n◎範圍 : 500\n◎傷害 : {magic|4,440,000 魔法傷害}\n　▶ 對中心 250 半徑內的敵人造成{magic|50% 追加魔法傷害}\n　▶ 每 1 點力量使傷害提高 50,000\n◎追加效果 : 受影響區域暈眩 2.2 秒\n\n【等級 2】\n製造更強大、更巨大的鋼鐵之手，抓住並壓碎敵人。\n\n◎發動條件 : 生命 40（基礎治療 0.2 / 攻擊時 +1）\n◎施放時間 : 0.5 秒\n◎範圍 : 650\n◎傷害 : {magic|2 million x 3 魔法傷害}\n　▶ 對中心 325 半徑內的敵人造成{magic|50% 追加魔法傷害}\n　▶ 每 1 點力量使傷害提高 60,000\n◎追加效果 : 使目標區域暈眩 2.85 秒 x 2 次",
+        "description_en": "【Level 1】\nAt 40 HP (base regeneration 0.2, +1 per attack), casts for 0.5 seconds. Deals 4,440,000 {magic|magic damage} within 500 range and 50% more within the central 250 radius. Each point of Strength adds 50,000 damage. Stuns for 2.2 seconds.\n\n【Level 2】\nCreate an even more powerful and massive steel hand to grab and crush your enemies.\n\n◎Activation Condition: Health 40 (Base HP regeneration 0.2 / +1 on attack)\n◎Cast Time: 0.5 seconds\n◎Range: 650\n◎Damage: 2 million x 3 {magic|magic damage}\n　▶ Deals 50% additional {magic|magic damage} to enemies within a 325 radius of the center\n　▶ Damage increases by 60,000 per 1 Strength\n◎Additional Effect: Stuns the target area for 2.85 seconds x 2 times"
       },
       {
-        "id": "skill-10-10-8a8f1a0cf7",
-        "name": "反射",
-        "name_en": "Reflection",
+        "id": "A10E",
+        "name": "該死的龐克",
+        "name_en": "Damned Punk",
         "type": "",
-        "description": "{chance|攻擊 10%}，直線／爆炸各 30 萬{magic|魔法}；中心至少 15 敵再爆一次。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 300,000 {magic|magic damage} along a line and another 300,000 in the explosion area. If at least 15 enemies are in the center, the explosion repeats once."
+        "description": "【等級 1】\n運用磁力如砲彈般射出磁性物體。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：直線 350 範圍 + 爆炸 450 範圍\n◎傷害：直線 {magic|300,000 魔法傷害} + 爆炸{magic|300,000 魔法傷害}\n◎額外效果：若爆炸中心 250 範圍內有 15 名以上敵人，再爆炸一次。\n\n【等級 2】\n吸引大型磁性物體並發射電磁砲。\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 直線 450 範圍 + 爆炸 450 範圍\n◎傷害 : 直線{magic|600,000 魔法傷害}\n◎追加傷害 : 爆炸半徑{magic|450,000 魔法傷害}\n　▶ 使單體敵人暈眩 3 秒並造成{magic|200% 追加魔法傷害}。\n◎追加效果 : 爆炸半徑內每個單位使爆炸傷害提高 1%",
+        "description_en": "【Level 1】\nAttacks have a 10% chance to deal 300,000 {magic|magic damage} in a line over 350 range and another 300,000 {magic|magic damage} in a 450-range explosion. Explodes again if at least 15 enemies are within 250 of the center.\n\n【Level 2】\nAttracts large magnetic objects and fires a railgun.\n\n◎Activation Condition: 10% chance on attack\n◎Range: Straight line 450 range + Explosion 450 range\n◎Damage: Straight line 600,000 {magic|magic damage}\n◎Bonus Damage: Explosion Radius 450,000 {magic|Magic Damage}\n　▶ Stuns a single enemy for 3 seconds and deals 200% additional {magic|magic damage}.\n◎Additional Effect: Explosion damage increases by 1% for each unit in the explosion radius"
       },
       {
-        "id": "skill-10-10-e81ebd0708",
-        "name": "磁性物體",
-        "name_en": "Magnetic Objects",
+        "id": "A10D",
+        "name": "磁磁果實・Lv.3",
+        "name_en": "Jagijagi Fruit · Lv.3",
         "type": "",
-        "description": "6.5%，500 範圍 50 萬{magic|魔法}，單體追加 200%、{control|暈 3 秒}；集滿 5 次後以 +20% 傷害三連發。範圍敵數每名增傷 0.25%。",
-        "description_en": "Has a {chance|6.5% chance} to deal 500,000 {magic|magic damage} in a radius of 500. One target takes 200% additional damage and is stunned for 3 seconds. After 5 triggers, fires three shots with 20% more damage. Each enemy in range increases damage by 0.25%."
+        "description": "使用我我果實能力吸引附近單位妨礙移動，距離越近傷害越大。\n\n◎基本效果：850 範圍內敵人移動速度降低 35%\n◎額外效果：技能觸發時，技能範圍內每名敵人使傷害增加 0.25%。",
+        "description_en": "Uses the ability of the Self-Self Fruit to pull nearby units in, hindering their movement, and deals greater damage the closer they are to you.\n\n◎Basic Effect: Reduces enemy movement speed by 35% within an 850 range\n◎Additional Effect: When the skill is activated, damage increases by 0.25% for each enemy within the skill's range."
       },
       {
-        "id": "skill-10-10-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A103",
+        "name": "龐克虎鉗",
+        "name_en": "Punk Vice",
         "type": "",
-        "description": "投入 4 點天賦後，龐克吉普賽改為龐克衝壓。生命能量 40，施法 0.5 秒，650 範圍 200 萬{magic|魔法傷害} ×3，中心 325 範圍追加 50%，每點力量增傷 6 萬，並暈眩 2.85 秒 ×2。反射改為電磁砲，直線與爆炸範圍皆為 450，分別造成 60 萬及 45 萬魔法傷害，爆炸範圍每名敵人使爆炸傷害 +1%，單體追加 200% 魔法傷害並暈眩 3 秒。",
-        "description_en": "Spend 4 Awakening Points to replace Punk Gibson with Punk Crash. Costs 40 Life Energy and takes 0.5 seconds to cast. Deals 2,000,000 {magic|magic damage} 3 times in a radius of 650, with 50% additional damage within the central radius of 325. Each point of Strength adds 60,000 damage, and the attack applies a 2.85-second stun twice. Reflection is replaced by Railgun. The line and explosion each have a range of 450 and deal 600,000 and 450,000 {magic|magic damage}, respectively. Each enemy in the explosion area increases the {explosive|explosive damage} by 1%. One target takes 200% additional {magic|magic damage} and is stunned for 3 seconds."
+        "description": "收集磁性物體製造巨手並使其墜落，壓碎敵人。\n\n◎發動條件 : 攻擊時 6.5% 機率\n◎範圍 : 500\n◎傷害 : {magic|500,000 魔法傷害}\n　▶ 使單體敵人暈眩 3 秒並造成{magic|200% 追加魔法傷害}。\n　▶ 每 1 點力量使傷害提高 5000\n◎追加效果 : 此技能發動時獲得 1 個磁性物體；收集 5 個磁性物體時，以提高 20% 的傷害連續施放此技能 3 次。",
+        "description_en": "Collect magnetic objects to create a giant hand and drop it to crush enemies.\n\n◎Activation Condition: 6.5% chance on attack\n◎Range: 500\n◎Damage: 500,000 {magic|magic damage}\n　▶ Stuns a single enemy for 3 seconds and deals 200% additional {magic|magic damage}.\n　▶ Damage increases by 5000 per 1 Strength\n◎Additional Effect: When this skill is activated, gain a Magnetic Object once; when 5 Magnetic Objects are collected, cast this skill 3 times consecutively with 20% increased damage."
+      },
+      {
+        "id": "A102",
+        "name": "磁力手臂・Lv.2",
+        "name_en": "Magnet Arm · Lv.2",
+        "type": "",
+        "description": "基德運用磁氣果實之力聚集空間中的物體，附著於手臂上攻擊。\n\n◎基本效果：自身攻擊力增加 50,000\n◎額外效果：每次普通攻擊對 215 範圍造成 {magic|40,000 魔法傷害}\n◎額外效果 2：35% 機率對單體敵人造成 {physical|360,000 追加物理傷害} 並暈眩 1.5 秒",
+        "description_en": "Kid uses the power of the Magnet-Magnet Fruit to gather objects in space and attach them to his arm to attack.\n\n◎Basic Effect: Increases own Attack Power by 50,000\n◎Additional Effect: Deals 215 range {magic|magic damage} on every basic attack 40,000 {magic|magic damage}\n◎Additional Effect 2: 35% chance to deal 360,000 additional {physical|physical damage} to a single enemy and stun for 1.5 seconds"
       }
     ]
   },
@@ -10194,44 +10532,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-11-b7038dbedd",
-        "name": "眼鏡王蛇",
-        "name_en": "King Cobra",
+        "id": "A186",
+        "name": "屬性強化・九頭蛇",
+        "name_en": "Attribute Enhancement · Nine-Headed Serpent",
         "type": "",
-        "description": "魔力 85，500 範圍 350 萬 ×1～1.5 {magic|魔法傷害}，單體另受 50% 魔法傷害及{control|暈眩 2 秒}。",
-        "description_en": "Consumes 85 points of mana. Enemies within a radius of 500 units receive a {magic|magic damage} of 3,500,000 × 1–1.5. Individual enemies also suffer a 50% reduction in magic resistance, along with a {control|stun for 2 seconds}."
+        "description": "以纏繞霸王色霸氣的拳頭對敵人連續猛擊。\n\n◎基本效果：附加 0.5 秒單體暈眩（無視抗性）\n◎額外效果：額外技能 「九頭蛇」\n◎消耗：需要 4 屬性點數",
+        "description_en": "Delivers a barrage of blows to the enemy with a fist wrapped in Conqueror's Haki.\n\n◎Basic Effect: Adds 0.5 second single stun (ignores resistance)\n◎Additional Effect: Skill 'Hydra' Additional\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-11-31c41778db",
+        "id": "A1BE",
+        "name": "高強度彈性",
+        "name_en": "High-strength elasticity",
+        "type": "",
+        "description": "彈性大幅強化，對快速敵人更有效。\n\n◎基本效果：可空中移動\n◎基本效果 2：自身攻擊速度增加 15% 的光環\n◎額外效果：敵方單位移動速度越快，技能傷害越高\n　▶ 橡膠果實爆炸傷害：最多增加 100%\n　▶ 武裝色霸氣追加傷害：最多增加 150%\n　▶ 大蛇砲：最多增加 200%\n　▶ 眼鏡王蛇：最多增加 50%",
+        "description_en": "Resilience is greatly enhanced, making it more effective against fast enemies.\n\n◎Basic Effect: Allows aerial movement\n◎Basic Effect 2: Aura that increases own attack speed by 15%\n◎Additional Effect: Skill damage increases as enemy unit movement speed increases\n　▶ Gum-Gum Fruit {explosive|Explosive Damage}: Max 100% Increase\n　▶ Armament Haki Bonus Damage: Max 150% Increase\n　▶ Culverin: Up to 200% increase\n　▶ King Cobra: Up to 50% increase"
+      },
+      {
+        "id": "A0XI",
+        "name": "橡膠・眼鏡王蛇",
+        "name_en": "Gum Gum · King Cobra",
+        "type": "",
+        "description": "以眼鏡王蛇形狀的拳頭制伏敵人。\n\n◎發動條件：魔力 85\n◎範圍：500\n◎傷害：{magic|350 萬(x1~1.5) 魔法傷害 }\n　▶ 單體敵人承受 {magic|50% 追加魔法傷害} 並暈眩 2 秒",
+        "description_en": "Subdue enemies with a fist shaped like a king cobra.\n\n◎Activation Condition: 85 Mana\n◎Range: 500\n◎Damage: 3.5 million(x1~1.5) {magic|Magic Damage}\n　▶ Single enemy 50% bonus {magic|magic damage} and 2-second stun"
+      },
+      {
+        "id": "A0XH",
         "name": "黑曼巴",
         "name_en": "Black Mamba",
         "type": "",
-        "description": "攻擊進入黑曼巴狀態時持續 2.5 秒，自身{buff|攻擊 +12,500}，基礎攻擊間隔減少 0.03 秒，橡膠大蛇發動機率提高。{important|冷卻 8.5 秒}。",
-        "description_en": "When an attack triggers Black Mamba, the state lasts 2.5 seconds, grants 12,500 attack damage, reduces the base attack interval by 0.03 seconds, and increases the trigger chance of Gum-Gum Python. {important|Cooldown: 8.5 seconds}."
+        "description": "以驚人速度發動猛烈攻擊。\n\n◎冷卻時間：8.5 秒\n　▶ 攻擊力增加 12,500\n　▶ 基礎攻擊速度減少 0.03 秒\n　▶ 大蛇砲發動機率增加 20%\n　▶ 持續 2.5 秒",
+        "description_en": "Launches a fierce attack of tremendous speed.\n\n◎Cooldown: 8.5 seconds\n　▶ Attack power increased by 12,500\n　▶ Reduces base attack speed by 0.03 seconds\n　▶ Increases Culverin proc chance by 20%\n　▶ Duration 2.5 seconds"
       },
       {
-        "id": "skill-10-11-71c8ae7dbf",
-        "name": "武裝色／橡膠大蛇",
-        "name_en": "Armament Haki and Gum-Gum Python",
+        "id": "A0F2",
+        "name": "武裝色霸氣 Ver. 蛇人",
+        "name_en": "Armament Haki Ver. Snake Man",
         "type": "",
-        "description": "武裝色有 35% 機率對 400 範圍造成 7 萬 ×1～2 {physical|物理傷害}，黑曼巴期間觸發率提高至 70%、傷害 ×1.5。橡膠大蛇有 7.5% 機率對 475 範圍造成 30 萬 ×1～1.5 {magic|魔法傷害}及單體追擊，黑曼巴期間觸發率提高。",
-        "description_en": "The Armed Color has a {chance|35% chance} of causing 70,000 × 1–2 {physical|physical damage} to targets within a range of 400 units. During the Black Mamba phase, this chance increases to 70%, and the damage amount increases to 300,000 × 1–1.5 {magic|magic damage}. The Rubber Snake has a {chance|7.5% chance} of causing 300,000 × 1–1.5 {magic|magic damage} to targets within a range of 475 units. This chance also increases during the Black Mamba phase."
+        "description": "以武裝色霸氣強化。\n\n◎發動條件：攻擊時 35% 機率\n◎範圍：400\n◎傷害：{physical|70,000 (x1~2) 額外物理傷害}\n　▶ 黑色曼巴形態時，機率提高至 70%，傷害提高為 1.5 倍\n\n橡膠橡膠 JET 大蛇炮\n◎發動條件：攻擊時 7.5% 機率\n◎範圍：475\n◎傷害：{magic|300,000(x1~1.5) 魔法傷害 }\n　▶ 對單一敵人造成 {magic|300,000 (x1~1.5) 額外魔法傷害}\n　▶ 黑色曼巴狀態時機率提高 20%",
+        "description_en": "Enhanced with Armament Haki.\n\n◎Activation Condition: 35% chance on attack\n◎Range: 400\n◎Damage: 70,000 (x1~2) additional {physical|physical damage}\n　▶ In Black Mamba form, chance increases to 70% and damage increases by 1.5x\n\nGumGum Jet Culverine\n◎Activation Condition: 7.5% chance on attack\n◎Range: 475\n◎Damage: 300,000(x1~1.5) {magic|Magic Damage}\n　▶ Deals 300,000 (x1~1.5) additional {magic|magic damage} to a single enemy\n　▶ Increases chance by 20% when in Black Mamba state"
       },
       {
-        "id": "skill-10-11-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0X4",
+        "name": "橡膠果實・九頭蛇",
+        "name_en": "Gum-Gum Fruit · Hydra",
         "type": "",
-        "description": "普攻對 525 範圍造成自身目前攻擊力 50% 的{explosive|爆發型傷害}。20% 機率觸發 3 倍暴擊及單體暈眩 0.5 秒。敵人移速越高，部分技能增傷越高。自身{buff|攻速 +15%}，可空中移動。",
-        "description_en": "Basic attacks deal {explosive|explosive damage} equal to 50% of the player’s current attack power to targets within a range of 525 units. There is a {chance|20% chance} that the attack will trigger a triple damage effect, causing a {control|stun for 0.5 seconds} for each target. The higher the enemy’s movement speed, the greater the damage inflicted by certain skills. The player’s own attack speed increases by 15%; the ability to move in the air is also available."
-      },
-      {
-        "id": "skill-10-11-hydra",
-        "name": "天賦強化・九頭蛇",
-        "name_en": "Awakening: Hydra",
-        "type": "passive",
-        "description": "投入 4 點天賦後，普攻暴擊分支的單體暈眩延長至 1 秒並無視抗性。攻擊時{chance|8%} 發動九頭蛇，共 9 段，每段 8.5 萬 ×1～1.5 {magic|魔法傷害}。Boss 另受最大生命 0.85% 魔法傷害，狂暴承受兩倍的這項追加傷害。",
-        "description_en": "Spend 4 Awakening Points to extend the single-target stun from basic attack critical hits to 1 second and make it {control|ignore resistance}. Attacks have an {chance|8% chance} to trigger Hydra, dealing 85,000 × 1–1.5 {magic|magic damage} per hit over 9 hits. Bosses take additional {magic|magic damage} equal to 0.85% of max HP. Berserk enemies take twice that additional damage."
+        "description": "【等級 1】\n使用橡膠果實之力對敵人施展強力攻擊。\n\n◎觸發條件：普攻時\n◎範圍：525\n◎傷害：{explosive|目前攻擊力 50% 爆炸傷害}\n◎額外效果：普攻時 20% 機率三倍暴擊並暈眩單體敵人 0.5 秒\n\n【等級 2】\n使用橡膠果實之力對敵人施展強力攻擊。\n\n◎觸發條件：普攻時\n◎範圍：525\n◎傷害：{explosive|目前攻擊力 50% 爆炸傷害}\n◎額外效果：普攻時 20% 機率三倍暴擊並暈眩單體敵人 1 秒（無視抗性）\n\n九頭蛇\n◎基本效果：攻擊時 8% 機率\n◎命中次數：9 次\n◎傷害：{magic|每擊 85,000 (x1~1.5) 魔法傷害}\n　▶ 對 BOSS 追加 {magic|總生命 0.85% 魔法傷害}（對狂暴單位雙倍傷害）",
+        "description_en": "【Level 1】\nBasic attacks deal 50% of current attack power as {explosive|explosive damage} within 525 range. A 20% chance to land a triple critical hit also stuns one enemy for 0.5 seconds.\n\n【Level 2】\nUses the power of the Gum-Gum Fruit to deliver a powerful attack to the enemy.\n\n◎Activation Condition: When performing a basic attack\n◎Range: 525\n◎Damage: 50% of current attack power as {explosive|explosive damage}\n◎Additional Effect: 20% chance on basic attack to triple critical hit and stun a single enemy for 1 second (ignores resistance)\n\nHydra\n◎Basic Effect: 8% chance on attack\n◎Hit Count: 9 times\n◎Damage: 85,000 (x1~1.5) {magic|Magic Damage} per hit\n　▶ Additional damage to bosses 0.85% of total HP {magic|magic damage} (Double damage to enraged units)"
       }
     ]
   },
@@ -10301,60 +10647,68 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-12-2a8fe55484",
-        "name": "普攻控制",
-        "name_en": "Basic Attack Control",
-        "type": "passive",
-        "description": "25%，單體 50 萬{physical|物理}、{control|暈 2 秒}。",
-        "description_en": "Has a {chance|25% chance} to deal 500,000 {physical|physical damage} and stun one target for 2 seconds."
-      },
-      {
-        "id": "skill-10-12-988aecbd7e",
-        "name": "嵐腳",
-        "name_en": "Tempest Kick",
+        "id": "A129",
+        "name": "屬性強化・果實覺醒",
+        "name_en": "Attribute Enhancement · Fruit Awakening",
         "type": "",
-        "description": "{chance|攻擊時 7.25%}，495 範圍 90 萬{magic|魔法傷害}。路線主目標另受最大生命 4% 的{important|固定傷害}。",
-        "description_en": "During attacks, there is a {chance|7.25% chance} that enemies within a radius of 495 units will suffer 900,000 {magic|magic damage}. The main targets of these routes also incur {important|fixed damage} equal to 4% of their max HP."
+        "description": "喚醒果實能力。\n\n◎基本效果 : 追加技能「覺醒」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Awakens the Fruit ability.\n\n◎Basic Effect: Skill 'Awakening' Additional\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-12-5b6007f73a",
-        "name": "指槍",
-        "name_en": "Finger Pistol",
+        "id": "A0RB",
+        "name": "潛行(Q)",
+        "name_en": "Stealth(Q)",
         "type": "",
-        "description": "18%，單體 50 萬＋目前生命 23% {magic|魔法}；Boss／故事比例部分改 50 萬{magic|魔法}。",
-        "description_en": "During attacks, there is a {chance|18% chance} to deal 23% {magic|magic damage} to targets with a current HP of 500,000 or more. For bosses/Story enemies, the damage amount increases to 500,000 {magic|magic damage}."
+        "description": "CP.0 可出現在任何位置。\n\n◎基本效果 : 無限範圍傳送\n◎冷卻時間 : 4.5 秒",
+        "description_en": "CP.0 may appear in any location.\n\n◎Basic Effect: Unlimited range teleportation\n◎Cooldown: 4.5 seconds"
       },
       {
-        "id": "skill-10-12-a2182d59f3",
-        "name": "六王槍",
-        "name_en": "Six King Gun",
+        "id": "A0R5",
+        "name": "肉食 Ver. CP.0 路基",
+        "name_en": "Six Powers · CP0 Lucci",
         "type": "",
-        "description": "5.25% 起，400 範圍 90 萬{explosive|爆發}；單體 200 萬{magic|魔法}，路線怪另受目前生命 40% {magic|魔法}。",
-        "description_en": "Starting at a {chance|5.25% chance}, deals 900,000 {explosive|explosive damage} in a radius of 400 and 2,000,000 {magic|magic damage} to one target. A lane monster takes additional {magic|magic damage} equal to 40% of current HP."
+        "description": "這是諜報機關最強者 CP0 的武術。\n\n◎觸發條件：攻擊時 25% 機率\n◎傷害：單體敵人 {physical|500,000 物理傷害}\n◎額外效果：暈眩單體敵人 2 秒",
+        "description_en": "This is the martial arts of CP0, the strongest of the Cyberpol.\n\n◎Activation Condition: 25% chance on attack\n◎Damage: Single enemy 500,000 {physical|physical damage}\n◎Additional Effect: Stun single enemy for 2 seconds"
       },
       {
-        "id": "skill-10-12-b9ae4bccba",
-        "name": "通關成長",
-        "name_en": "Clear-Based Scaling",
-        "type": "passive",
-        "description": "依通關次數成長，至多計 300 次。每次通關使指槍傷害 +0.04%，嵐腳與六王槍的觸發機率各增加 0.0025 個百分點。對路線怪的{explosive|爆發型傷害} +10%，忽略新世界狂暴目標的單體傷害懲罰。",
-        "description_en": "Scales with clears, up to 300. Each clear increases Finger Pistol damage by 0.04% and raises the trigger chances for Tempest Kick and Six King Gun by 0.0025 percentage points each. Deals 10% more {explosive|explosive damage} to lane monsters and ignores the single-target damage penalty against New World Berserk enemies."
+        "id": "A0R4",
+        "name": "Cyberpol Aegis Zero Ver. CP.0",
+        "name_en": "Cipher Pol Aigis Zero · CP0",
+        "type": "",
+        "description": "身為天龍人旗下最強情報機關，其表現正是該機關存在的理由。\n\n◎基本效果 : 使{explosive|對路線怪物的爆炸傷害提高 10%}\n　▶ 無視對新世界狂暴單位的單體傷害懲罰\n◎追加效果 : 技能表現依通關次數提高（最多 300 次）\n　▶ 指槍：傷害依通關次數提高 0.04%（300 次通關時提高 12%）\n　▶ Ramgaku：發動機率依通關次數 x 0.0025% 提高（300 次通關時提高 0.75%）\n　▶ 六王劍：發動機率依通關次數 x 0.0025% 提高（300 次通關時提高 0.75%）",
+        "description_en": "Increases {explosive|explosive damage} to lane monsters by 10% and ignores the single-target penalty against New World Berserk units. Bonuses scale up to 300 clears.\n\nFinger Pistol gains 0.04% damage per clear (12% at 300). Tempest Kick and Six King Gun each gain 0.0025% activation chance per clear (0.75% at 300)."
       },
       {
-        "id": "skill-10-12-blink",
-        "name": "潛行 Q",
-        "name_en": "Stealth (Q)",
-        "type": "active",
-        "description": "可無距離限制瞬移。{important|冷卻 4.5 秒}。",
-        "description_en": "Teleports with unlimited range. {important|Cooldown: 4.5 seconds}."
+        "id": "A0R2",
+        "name": "Ramgak改良",
+        "name_en": "Ramgak Modification",
+        "type": "",
+        "description": "使用更精煉強大的嵐腳。\n\n◎觸發條件：攻擊時 7.25% 機率\n◎範圍：495\n◎傷害：{magic|900,000 魔法傷害}\n◎額外效果：若為線路小怪，單體目標 {important|總生命 4% 固定傷害}\n\n指槍（鼻）\n◎觸發條件：攻擊時 18% 機率\n◎傷害：單體目標 {magic|500,000 + 目前生命 23% 魔法傷害}\n　▶ BOSS 與故事傷害改為 {magic|500,000 額外魔法傷害，而非目前生命比例}",
+        "description_en": "Uses a more refined and powerful Rankyaku.\n\n◎Activation Condition: 7.25% chance on attack\n◎Range: 495\n◎Damage: 900,000 {magic|Magic Damage}\n◎Additional Effect: If it is a lane monster, single target 4% of total HP {important|fixed damage}\n\nJigeon(Bi)\n◎Activation Condition: 18% chance on attack\n◎Damage: Single target 500,000 + 23% of current HP {magic|magic damage}\n　▶ Bosses and story damage is 500,000 additional {magic|magic damage} instead of proportional to current HP"
       },
       {
-        "id": "skill-10-12-awakening",
-        "name": "覺醒 F",
-        "name_en": "Awakening (F)",
-        "type": "active",
-        "description": "投入 4 點天賦取得。使用後覺醒 15 秒，停用嵐腳，指槍改為攻擊時 20% 對單體造成 50 萬＋目前生命 25% 的{magic|魔法傷害}，對 Boss／故事以額外 50 萬取代比例項。另有攻擊時 6.25% 觸發黃蓮，在 0.45 秒內每次攻擊對主目標施放覺醒指槍。{important|冷卻 50 秒}。",
-        "description_en": "Unlocked with 4 Awakening Points. Activating the skill awakens Lucci for 15 seconds and disables Tempest Kick. Finger Pistol gains a {chance|20% chance on attack} to deal 500,000 plus 25% of current HP as {magic|magic damage} to one target. Bosses and Story enemies take an additional 500,000 in place of the HP-based damage. Attacks also have a {chance|6.25% chance} to trigger Madara, causing every attack for 0.45 seconds to use Awakened Finger Pistol against the primary target. {important|Cooldown: 50 seconds}."
+        "id": "A0R3",
+        "name": "Yukwanggeon・Lv.2",
+        "name_en": "Yukwanggeon · Lv.2",
+        "type": "",
+        "description": "CP9 以終極技巧六王劍打擊敵人。\n\n◎發動條件 : 攻擊時 5.25% 機率\n◎範圍 : 400\n◎傷害 : {explosive|900k 爆炸傷害}\n　▶ {magic|對單體敵人 2 million 魔法傷害} + {magic|對路線怪物目前生命 40% 魔法傷害}",
+        "description_en": "CP9 Strikes the enemy with the ultimate technique, the Six Kings' Sword.\n\n◎Activation Condition: 5.25% chance on attack\n◎Range: 400\n◎Damage: 900k {explosive|Explosive Damage}\n　▶ 2 million {magic|magic damage} to a single enemy + 40% of current health {magic|magic damage} to lane monsters"
+      },
+      {
+        "id": "A1CE",
+        "name": "覺醒(F)",
+        "name_en": "Awakening(F)",
+        "type": "",
+        "description": "覺醒果實，進行強力變身。\n\n◎發動條件 : 按 F 鍵使用（冷卻 50 秒）\n　▶ 移除 Ramgaku 技能\n　▶ 技能由指槍（雨）變更為毛巾\n　▶ 毛巾 - 新增黃蓮技能\n　▶ 持續 15 秒",
+        "description_en": "Awakens the fruit to undergo a powerful transformation.\n\n◎Activation Condition: Use by pressing the F key (Cooldown 50 seconds)\n　▶ Remove Ramgaku skill\n　▶ Change skill from Finger Gun (Rain) to Towel\n　▶ Towel - Added Huanglian skill\n　▶ Duration 15 seconds"
+      },
+      {
+        "id": "A1CG",
+        "name": "毛巾",
+        "name_en": "Towel",
+        "type": "",
+        "description": "以整隻手如單根指槍般刺穿對手。\n\n◎發動條件：攻擊時 20% 機率\n◎傷害：單體目標承受 {magic|500,000 + 目前生命 25% 魔法傷害}\n　▶ BOSS 與故事不依目前生命比例，改為承受 {magic|500,000 追加魔法傷害}\n\n毛巾・黃連\n◎發動條件：攻擊時 6.25% 機率\n◎持續時間：0.45 秒\n◎基本效果：每次攻擊對目標施放毛巾",
+        "description_en": "Stabs the opponent with the entire hand like a single finger gun to penetrate.\n\n◎Activation Condition: 20% chance on attack\n◎Damage: Single target 500,000 + 25% of current HP {magic|magic damage}\n　▶ Bosses and story damage is 500,000 additional {magic|magic damage} instead of proportional to current HP\n\nTowel - Coptis\n◎Activation Condition: 6.25% chance on attack\n◎Duration: 0.45 seconds\n◎Basic Effect: Casts a towel on the target with every attack"
       }
     ]
   },
@@ -10420,44 +10774,76 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-13-d8957cc196",
-        "name": "覺醒",
-        "name_en": "Awakening",
+        "id": "A0BM",
+        "name": "覺醒・鳥籠",
+        "name_en": "Awakening · Cage",
         "type": "",
-        "description": "魔力 150 觸發覺醒 4.5 秒，攻擊類型改為霸氣、基礎攻擊間隔減少 0.03 秒，多重切割的發動機率提高 20%。五色線與蜘蛛網替換為凶彈及海原白波，期間普攻不回魔。發動時使 850 範圍敵人{control|降防 60}，持續 7.5 秒。",
-        "description_en": "Costs 150 mana to awaken for 4.5 seconds. Changes the attack type to Haki, reduces the base attack interval by 0.03 seconds, and increases the chance of Multiple Cuts by 20%. Five-Colored Threads and Spiderweb are replaced by Bullet String and White Wave. Basic attacks do not restore mana while awakened. On activation, reduces enemy defense in a radius of 850 by 60 for 7.5 seconds."
+        "description": "【等級 1】\n覺醒果實以使用更強大的能力。\n\n◎發動條件 : 魔力達 150 時覺醒 4.5 秒\n　▶ 攻擊類型變更為連射，基礎攻擊速度減少 0.03 秒\n　▶ 技能由線線果實 - 彩虹線 → 致命子彈變更\n　▶ 線線果實 - 蜘蛛之巢 → 變更為海原白蛇\n　▶ 多重切割技能發動機率提高 20%\n　▶ 使 850 半徑內敵人護甲降低 60，持續 7.5 秒\n◎懲罰 : 移除基本攻擊的魔力回復\n\n【等級 2】\n覺醒果實以使用更強大的能力。\n\n◎發動條件 : 魔力達 150 時覺醒 6 秒\n　▶ 攻擊類型變更為連射，基礎攻擊速度減少 0.03 秒\n　▶ 技能由線線果實 - 彩虹線 → 致命子彈變更\n　▶ 線線果實 - 蜘蛛之巢 → 變更為海原白蛇\n　▶ 多重切割技能發動機率提高 20%\n　▶ 發動鳥籠，在 6 秒內聚集 850 範圍內的敵人\n　▶ 使 850 半徑內敵人護甲降低 60，持續 7.5 秒\n◎懲罰 : 移除基本攻擊的魔力回復",
+        "description_en": "【Level 1】\nAwakens at 150 mana for 4.5 seconds. The enemy-gathering effect unlocks at level 2. Other effects are shared.\n\n【Level 2】\nAwaken the fruit to use even more powerful abilities.\n\n◎Activation Condition: Awaken for 6 seconds when mana reaches 150\n　▶ Change attack type to Barrage and reduce base attack speed by 0.03 seconds\n　▶ Change skill from String-String Fruit - Rainbow Thread → Deadly Bullet\n　▶ String String Fruit - Spiderweb → Changed to Haewon White Snake\n　▶ Increase Multi-Slice skill activation chance by 20%\n　▶ Activates cage that gathers enemies within an 850 range over 6 seconds\n　▶ Reduces enemy armor by 60 in an 850 radius for 7.5 seconds\n◎Penalty: Removes mana recovery on basic attacks"
       },
       {
-        "id": "skill-10-13-244786fd03",
-        "name": "基本輸出",
-        "name_en": "Basic Damage",
+        "id": "A0CB",
+        "name": "天空幽靈",
+        "name_en": "Sky Ghost",
         "type": "",
-        "description": "多重切割有 12.5% 機率對 525 範圍造成 75 萬{physical|物理傷害}，每點力量另加 10,000 傷害。另有 10% 機率對 400 範圍造成 20 萬{magic|魔法}，另造成目前生命 0.7% 的{explosive|爆發型傷害}，Boss、劇情與狂暴化目標承受一半。",
-        "description_en": "Multiple Cuts has a {chance|12.5% chance} to deal 750,000 {physical|physical damage} in a radius of 525, plus 10,000 damage per point of Strength. A separate {chance|10% chance} deals 200,000 {magic|magic damage} in a radius of 400, plus {explosive|explosive damage} equal to 0.7% of current HP. Bosses, Story targets, and Berserk enemies take half of the explosive damage."
+        "description": "線線果實能力者多佛朗明哥將線連接至雲朵，在空中移動。\n\n◎基本效果：可於空中移動",
+        "description_en": "Doflamingo, the user of the String-String Fruit, moves through the air by connecting strings to clouds.\n\n◎Basic Effect: Allows air movement"
       },
       {
-        "id": "skill-10-13-6e21a25fd9",
-        "name": "普攻追加",
-        "name_en": "Bonus Basic Attack Damage",
-        "type": "passive",
-        "description": "普通狀態每擊對 325 範圍造成普攻傷害 75%＋7.5 萬的{physical|物理傷害}。覺醒時五色線替換為凶彈。",
-        "description_en": "In normal form, each attack deals 75% of basic attack damage plus 75,000 as {physical|physical damage} in a radius of 325. While awakened, Bullet String replaces Five-Colored Threads."
-      },
-      {
-        "id": "skill-10-13-7bb27ac5ff",
-        "name": "控制／覺醒技",
-        "name_en": "Control and Awakening",
+        "id": "A0CC",
+        "name": "多重斬擊",
+        "name_en": "Multiple Cuts",
         "type": "",
-        "description": "普通狀態攻擊時 18% 觸發蜘蛛網，造成 20.5 萬{magic|魔法傷害}及強緩速。覺醒時改為海原白波，攻擊時 20% 造成 40 萬 ×1～1.5 物理傷害＋15 萬及目前生命 1% 的魔法傷害。可空中移動。",
-        "description_en": "In normal form, attacks have an {chance|18% chance} to trigger Spiderweb, dealing 205,000 {magic|magic damage} and applying a strong slow. While awakened, White Wave replaces it and has a {chance|20% chance on attack} to deal 400,000 × 1–1.5 {physical|physical damage} plus 150,000 and 1% of current HP as {magic|magic damage}. This unit can fly."
+        "description": "線線果實能力者多佛朗明哥在手中生成多條線攻擊敵人。\n「正義必勝？！那是當然的。正義只屬於勝利者！」\n\n◎發動條件：攻擊時 12.5% 機率\n◎範圍：525\n◎傷害：{physical|750,000 物理傷害}\n　▶ 每 1 點力量使傷害提高 10,000",
+        "description_en": "Doflamingo, the user of the String-String Fruit, attacks the enemy by generating multiple strings in his hands.\n\"Justice prevails?! Of course it does. Justice belongs only to the winner!\"\n\n◎Activation Condition: 12.5% chance on attack\n◎Range: 525\n◎Damage: 750,000 {physical|Physical Damage}\n　▶ Damage increases by 10,000 per 1 Strength"
       },
       {
-        "id": "skill-10-13-birdcage",
-        "name": "天賦強化・鳥籠",
-        "name_en": "Awakening: Birdcage",
-        "type": "passive",
-        "description": "投入 4 點天賦，覺醒延長至 6 秒，並在 6 秒內收攏 850 範圍的敵人。期間凶彈每擊對 400 範圍造成普攻傷害 105%＋10.5 萬物理傷害，另有 30% 觸發 3 倍暴擊。海原白波為 525 範圍，命中敵人緩速 250% 持續 4.5 秒，範圍另有 75% 緩速持續 2 秒。",
-        "description_en": "Spend 4 Awakening Points to extend Awakening to 6 seconds and pull enemies within 850 range inward over 6 seconds. During this time, each Bullet String hit deals 105% of basic attack damage plus 105,000 as {physical|physical damage} in a radius of 400, with a {chance|30% chance} to land a 3× critical hit. White Wave has a radius of 525 and slows enemies hit by 250% for 4.5 seconds, with a separate 75% slow in the area for 2 seconds."
+        "id": "A0CD",
+        "name": "過熱・Lv.2",
+        "name_en": "Overheat · Lv.2",
+        "type": "",
+        "description": "發射如高溫鞭子般的貫穿彈。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：400\n◎傷害：{magic|200,000 魔法傷害}\n◎額外效果：受影響區域 {explosive|額外造成目前生命值 0.7% 爆炸傷害}\n　▶ 對 BOSS、故事、狂暴僅適用一半傷害。",
+        "description_en": "Attacks have a 10% chance to deal 200,000 {magic|magic damage} plus {explosive|explosive damage} equal to 0.7% of current HP within 400 range. The bonus is halved against Boss, Story and Berserk enemies."
+      },
+      {
+        "id": "A0CG",
+        "name": "線線果實「五色線」",
+        "name_en": "Silsil fruit 'Five-colored thread'",
+        "type": "",
+        "description": "旋出長長的多彩絲線攻擊大範圍。\n\n◎基本效果：每次攻擊造成 {physical|基礎攻擊傷害 75% + 75000 物理傷害}\n◎範圍：325\n◎額外效果：覺醒時變更為 「子彈」",
+        "description_en": "Spins out a long, multicolored thread to attack a wide area.\n\n◎Basic Effect: On every attack 75% of basic attack damage + 75000 {physical|physical damage}\n◎Range: 325\n◎Additional Effect: Changes to 'Bullet' when awakened"
+      },
+      {
+        "id": "A0CJ",
+        "name": "線線果實「蜘蛛之巢」:: Lv.3",
+        "name_en": "Silsil Fruit 'Spiderweb' · Lv.3",
+        "type": "",
+        "description": "運用線線果實之力制伏敵人。\n\n◎基本效果：攻擊時 18% 機率\n◎範圍：525\n◎傷害：{magic|205000 魔法傷害}\n◎暈眩：降低被技能命中的敵人 250% 移動速度，持續 4.5 秒。\n◎餘波：降低受影響區域 75% 移動速度，持續 2 秒\n◎額外效果：覺醒狀態時變更為 「海原白波」",
+        "description_en": "Subdues enemies with the power of the String-String Fruit.\n\n◎Basic Effect: 18% chance on attack\n◎Range: 525\n◎Damage: 205000 {magic|Magic Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 250% for 4.5 seconds.\n◎Aftershock: Reduces movement speed by 75% for 2 seconds within the affected area\n◎Additional Effect: Changes to 'Haewonbaeksa' when in Awakened state"
+      },
+      {
+        "id": "A0CK",
+        "name": "屬性強化・鳥籠",
+        "name_en": "Attribute Enhancement · Cage",
+        "type": "",
+        "description": "將能力發揮至極限，將敵人困在籠中。\n\n◎基本效果：技能 「覺醒」 持續時間增加 1.5 秒\n◎額外效果：技能 「覺醒」 持續期間，技能 「鳥籠」 發動\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Maximize your abilities and trap enemies in a cage.\n\n◎Basic Effect: Skill 'Awakening' Increases duration by 1.5 seconds\n◎Additional Effect: During the duration of Skill 'Awakening', Skill 'Cage' activates\n◎Cost: Requires 4 Attribute Points"
+      },
+      {
+        "id": "A0IV",
+        "name": "16發神聖致命彈",
+        "name_en": "16 Holy Deadly Bullets",
+        "type": "",
+        "description": "以自稱神之武器的最強絲線貫穿敵人。\n\n◎基本效果：普通攻擊對 400 範圍內敵人造成 {physical|基礎攻擊傷害 105% + 105,000 物理傷害}\n◎額外效果：普通攻擊時 30% 機率造成 3 倍暴擊",
+        "description_en": "Pierces the enemy with the strongest thread, which calls itself the weapon of God.\n\n◎Basic Effect: Basic attacks deal 105% of basic attack damage + 105,000 {physical|physical damage} to enemies within a 400 range\n◎Additional Effect: 30% chance of 3x critical on basic attack"
+      },
+      {
+        "id": "A0CF",
+        "name": "海原百蛇",
+        "name_en": "Haewonbaeksa",
+        "type": "",
+        "description": "◎發動條件：攻擊時 20% 機率\n◎範圍：525\n◎傷害：{physical|400k（x1~1.5）物理傷害}及{magic|150,000 + 目前生命 1% 魔法傷害}\n◎暈眩：使被技能命中的敵人移動速度降低 250%，持續 4.5 秒。\n◎餘震：使受影響區域內移動速度降低 75%，持續 2 秒",
+        "description_en": "◎Activation Condition: 20% chance on attack\n◎Range: 525\n◎Damage: 400k(x1~1.5) {physical|Physical Damage} and 150,000 + 1% of Current Health {magic|Magic Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 250% for 4.5 seconds.\n◎Aftershock: Reduces movement speed by 75% for 2 seconds within the affected area"
       }
     ]
   },
@@ -10519,44 +10905,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-14-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|緩速 55%}。普攻對 350 範圍追加普攻傷害 80% 的{physical|物理傷害}。",
-        "description_en": "Enemies within the range of 900 will experience a 55% reduction in speed. The {physical|physical damage} caused by basic attacks increases by 80% when applied to enemies within a range of 350."
-      },
-      {
-        "id": "skill-10-14-ab2c4645f8",
-        "name": "天坑",
-        "name_en": "Sinkhole",
+        "id": "A11X",
+        "name": "屬性強化・流星雨",
+        "name_en": "Attribute Enhancement · Meteor Shower",
         "type": "",
-        "description": "魔力 140，施法 1.8 秒。對 650 範圍造成 625 萬{magic|魔法傷害}並{control|暈眩 2.6 秒}。天賦強化後傷害改為 250 萬＋目標破甲值 ×10 萬的{physical|物理傷害}，其餘條件相同。",
-        "description_en": "Consumes 140 points of mana. Duration: 1.8 seconds. Causes 6,250,000 {magic|magic damage} to targets within a range of 650 units, and induces a {control|stun for 2.6 seconds}. After being enhanced by talent, the damage is transformed into 2,500,000 + target’s armor value × 100,000 {physical|physical damage}. All other conditions remain the same."
+        "description": "使用重力墜落巨大隕石，造成大量傷害。\n\n◎基本效果：獲得技能 「流星雨」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses gravity to drop a giant meteorite, dealing massive damage.\n\n◎Basic Effect: Skill 'Meteor Shower' Acquire\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-14-3d8d642af2",
-        "name": "重力場／重力刀",
-        "name_en": "Gravity Field and Gravity Sword",
+        "id": "A0CM",
+        "name": "高密度重力：天坑・Lv.2",
+        "name_en": "High-Density Gravity : Sinkhole · Lv.2",
         "type": "",
-        "description": "重力場於{chance|攻擊時 4.5%} 觸發，475 範圍普攻傷害 ×5＋45 萬物理，天賦後固定項提高至 55 萬。重力刀猛虎於{chance|攻擊時 15%} 觸發，475 範圍普攻傷害 ×2.5＋25 萬物理，單體另受 35 萬魔法傷害。兩招均使範圍敵人{control|暈眩 2.5 秒}。",
-        "description_en": "Attacks have a {chance|4.5% chance} to trigger Gravity Field, dealing 5× basic attack damage plus 450,000 as {physical|physical damage} in a radius of 475. The Awakening enhancement raises the flat damage to 550,000. Attacks also have a {chance|15% chance} to trigger Raging Tiger, dealing 2.5× basic attack damage plus 250,000 as {physical|physical damage} in a radius of 475 and 350,000 additional {magic|magic damage} to one target. The two skills stun enemies in the area for 2.5 seconds."
+        "description": "【等級 1】\n以密度驚人的重力製造天坑。\n「比起敵人的數量，不是應該先考慮要保護的人數嗎？」\n\n◎發動條件：140 魔力\n◎施放時間：1.8 秒\n◎範圍：650\n◎傷害：{magic|6,250,000 魔法傷害}\n◎額外效果：影響區域內暈眩 2.6 秒\n\n【等級 2】\n以密度驚人的重力製造天坑。\n「比起敵人的數量，不是應該先考慮要保護的人數嗎？」\n\n◎發動條件：140 魔力\n◎施放時間：1.8 秒\n◎範圍：650\n◎傷害：{physical|2.5 百萬 + ( 破甲 x 100,000 ) 物理傷害}\n◎額外效果：影響區域內暈眩 2.6 秒",
+        "description_en": "【Level 1】\nAt 140 mana, casts for 1.8 seconds, deals 6,250,000 {magic|magic damage} within 650 range and stuns for 2.6 seconds.\n\n【Level 2】\nCreates a sinkhole through gravity of tremendous density.\n\"Isn't the number of people to protect what needs to be considered first, rather than the number of enemies?\"\n\n◎Activation Condition: 140 Mana\n◎Cast Time: 1.8 seconds\n◎Range: 650\n◎Damage: 2.5 million + ( Armor Break x 100,000 ) {physical|Physical Damage}\n◎Additional Effect: 2.6 second stun in the affected area"
       },
       {
-        "id": "skill-10-14-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0CL",
+        "name": "重力場 Lv.2",
+        "name_en": "Gravity Field Lv.2",
         "type": "",
-        "description": "投入 4 點天賦強化天坑、重力場並取得隕石落下。攻擊破甲至少 40 的目標時，隕石對 675 範圍造成 12 萬{magic|魔法傷害} ×5＋100 萬{physical|物理傷害}，自身攻速 +100% 持續 5 秒。{important|絕對冷卻 5 秒}。",
-        "description_en": "Spend 4 Awakening Points to upgrade Sinkhole and Gravity Field and unlock Falling Meteor. Attacking a target with at least 40 {control|Armor Break} stacks causes the meteor to hit in a radius of 675 for 120,000 {magic|magic damage} 5 times plus 1,000,000 {physical|physical damage}. This unit gains 100% attack speed for 5 seconds. {important|Absolute cooldown: 5 seconds}."
+        "description": "【等級 1】\n以重力碾壓該點。\n\n◎發動條件：攻擊時 4.5% 機率\n◎範圍：475\n◎傷害：{physical|5 倍基礎攻擊傷害 + 450,000 物理傷害}\n◎額外效果：影響區域內暈眩 2.5 秒\n\n【等級 2】\n以重力碾壓該點。\n\n◎發動條件：攻擊時 4.5% 機率\n◎範圍：475\n◎傷害：{physical|5 倍基礎攻擊傷害 + 550,000 物理傷害}\n◎額外效果：影響區域內暈眩 2.5 秒\n\n隕石墜落\n◎發動條件：目標 破甲 達 40 以上\n◎範圍：675\n◎傷害：{magic|120,000 魔法傷害} * 5 次 + {physical|1 百萬 物理傷害}\n◎額外效果：自身攻擊速度提高 100%，持續 5 秒\n◎絕對冷卻：5 秒",
+        "description_en": "【Level 1】\nAttacks have a 4.5% chance to deal 5× base attack damage + 450,000 {physical|physical damage} within 475 range and stun for 2.5 seconds.\n\n【Level 2】\nCrushes the  point with the force of gravity.\n\n◎Activation Condition: 4.5% chance on attack\n◎Range: 475\n◎Damage: 5 times base attack damage + 550,000 {physical|physical damage}\n◎Additional Effect: 2.5 second stun in the affected area\n\nMeteorite Fall\n◎Activation Condition: Target's Armor Break 40 or higher\n◎Range: 675\n◎Damage: 120,000 {magic|Magic Damage} * 5 times + 1 million {physical|Physical Damage}\n◎Additional Effect: Increases your attack speed by 100% for 5 seconds\n◎Absolute Cooldown: 5 seconds"
       },
       {
-        "id": "skill-10-14-pressure",
+        "id": "A0CN",
+        "name": "重重果實・Lv.2",
+        "name_en": "Gravity Gravity Fruit · Lv.2",
+        "type": "",
+        "description": "以重重果實之力碾壓周圍敵人。\n\n◎基本效果：降低 900 範圍內敵人 55% 移動速度",
+        "description_en": "Crushes surrounding enemies with the power of the Gravity Gravity Fruit.\n\n◎Basic Effect: Reduces enemy movement speed by 55% within a 900 range"
+      },
+      {
+        "id": "A0CO",
+        "name": "重力刀・Lv.2",
+        "name_en": "Gravity Sword · Lv.2",
+        "type": "",
+        "description": "將重力加諸於劍上。\n\n◎基本效果 : 基本攻擊時對 350 範圍造成{physical|基本攻擊傷害 80% 的追加物理傷害}\n◎追加效果 : 超越升級時攻擊力成長提高至6000▲\n　▶ 基礎攻擊速度成長降至75%▼，攻擊速度成長提高至7%▲\n\n重力劍 :: 猛虎\n◎發動條件 : 攻擊時 15% 機率\n◎範圍 : 475\n◎傷害 : {physical|基礎攻擊傷害 2.5 倍 + 250,000 物理傷害}\n　▶ 對單體敵人追加{magic|350,000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 2.5 秒",
+        "description_en": "Adds the force of gravity to the sword.\n\n◎Basic Effect: On basic attack, 350 range 80% of basic attack damage additional {physical|physical damage}\n◎Additional Effect: Attack power increase upon Transcendence upgrade rises to 6000▲\n　▶ Base attack speed increase decreased to 75%▼, Attack speed increase increased to 7%▲\n\nGravity Sword :: Fierce Tiger\n◎Activation Condition: 15% chance on attack\n◎Range: 475\n◎Damage: 2.5 times base attack damage + 250,000 {physical|physical damage}\n　▶ Additional 350,000 {magic|magic damage} to a single enemy\n◎Additional Effect: 2.5 second stun in the affected area"
+      },
+      {
+        "id": "A0CP",
         "name": "重壓",
-        "name_en": "Heavy Pressure",
-        "type": "passive",
-        "description": "重力刀猛虎、重力場、天坑命中時，分別對範圍內敵人施加{control|破甲 2、3、9}，最多累積至 75。",
-        "description_en": "Raging Tiger, Gravity Field, and Sinkhole apply 2, 3, and 9 stacks of {control|Armor Break}, respectively, to enemies in their areas on hit. Caps at 75 stacks."
+        "name_en": "Heavy pressure",
+        "type": "",
+        "description": "被攻擊的敵人將承受越來越重的壓力。\n\n◎基本效果：技能每次命中時，對指定範圍施加 破甲（最多疊加 75 層）\n　▶ 重力刀・虎：防禦降低 2\n　▶ 重力場：防禦降低 3\n　▶ 沉陷：防禦降低 9",
+        "description_en": "The attacked enemy will be subjected to increasingly heavy pressure.\n\n◎Basic Effect: Each time a skill hits, break the armor within the specified range Armor Break (Stacks up to 75)\n　▶ Gravity Sword Tiger: Defense reduced by 2\n　▶ Gravity Field: Defense reduced by 3\n　▶ Sinkhole: Defense reduced by 9"
       }
     ]
   },
@@ -10620,44 +11014,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-15-757fcdbb6c",
-        "name": "能量技能",
-        "name_en": "Energy Skill",
+        "id": "A13N",
+        "name": "屬性強化・地震與人力強化",
+        "name_en": "Attribute Enhancement · Earthquake and Manpower Enhancement",
         "type": "",
-        "description": "生命能量 85，對自身周圍 925 範圍造成 175 萬＋目前生命 2.5% 的{magic|魔法傷害}，每點力量使傷害增加 6 萬。",
-        "description_en": "Consumes 85 points of health energy. Causes {magic|magic damage} to all entities within a range of 925 units, with the amount of damage being 1,750,000 plus 2.5% of the target’s current HP. The damage increases by 60,000 points for each additional point of strength."
+        "description": "強化  果實的能力。\n\n◎基本效果：技能 「地震」 發動機率提高\n◎額外效果：技能 「烏鴉」 發動機率與 「全傷害增幅率」 提高\n◎消耗：需要 4 屬性點數",
+        "description_en": "Enhances the abilities of the  Fruit.\n\n◎Basic Effect: Skill 'Earthquake' Increases activation probability\n◎Additional Effect: Skill 'Crows' activation probability and 'All Damage Amplification Rate' increase\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-15-5279f6fc3b",
-        "name": "震震果實",
-        "name_en": "Tremor-Tremor Fruit",
+        "id": "A0HS",
+        "name": "烏鴉・Lv.Max",
+        "name_en": "Crows · Lv.Max",
         "type": "",
-        "description": "10%，650 範圍 40 萬{magic|魔法}、{control|緩速 75%} 共 3 秒，再留 10% {control|緩速 2} 秒；發動後 17% 追加自身 700 範圍 65 萬＋力量 ×5,000 {magic|魔法}及{control|緩速}。",
-        "description_en": "Has a {chance|10% chance} to deal 400,000 {magic|magic damage} in a radius of 650 and slow enemies by 75% for 3 seconds, followed by a 10% slow for 2 seconds. On activation, has a {chance|17% chance} to deal additional {magic|magic damage} equal to 650,000 plus 5,000 per point of Strength in a radius of 700 around this unit and slow enemies hit."
+        "description": "【等級 1】\n以暗暗果實之力將敵人吸過來。\n\n◎發動條件：攻擊時 17.5% 機率\n◎快速發動： 對 BOSS 與狂暴單位 無視條件發動 1 次\n　▶ 不與其他快速發動效果重疊。\n◎傷害：{magic|對單體敵人造成 200 萬魔法傷害} + 魔法傷害增幅 10% + 全傷害增幅 10%\n　▶ 移除狂暴單位所有有益增益並造成 {magic|400 萬追加魔法傷害}\n◎額外效果：將單位拉至自身身邊\n　▶ 故事敵人承受 {magic|300 萬魔法傷害} 且不會被拉動\n◎額外效果 2：單體敵人暈眩 1.5 秒（無視抗性）\n\n【等級 2】\n以暗暗果實之力將敵人吸過來。\n\n◎發動條件：攻擊時 22.5% 機率\n◎快速發動： 對 BOSS 與狂暴單位 無視條件發動 1 次\n　▶ 不與其他快速發動效果重疊。\n◎傷害：{magic|對單體敵人造成 200 萬魔法傷害} + 魔法傷害增幅 10% + 全傷害增幅 25%\n　▶ 移除狂暴單位所有有益增益並造成 {magic|400 萬追加魔法傷害}\n◎額外效果：將單位拉至自身身邊\n　▶ 故事敵人承受 {magic|300 萬魔法傷害} 且不會被拉動\n◎額外效果 2：單體敵人暈眩 1.5 秒（無視抗性）",
+        "description_en": "【Level 1】\nAttacks have a 17.5% chance to pull one enemy in, deal 2 million {magic|magic damage}, amplify {magic|magic damage} by 10% and all damage by 10%, and stun for 1.5 seconds regardless of resistance.\n\n【Level 2】\nThe chance increases to 22.5%. {magic|Magic damage} amplification remains 10% and all damage amplification rises to 25%.\n\nBoth levels strip beneficial buffs from Berserk units and deal 4 million additional {magic|magic damage} to them. Story targets take 3 million {magic|magic damage} and cannot be pulled. Against Boss and Berserk units, triggers once without the usual condition. Does not stack with other quick activations."
       },
       {
-        "id": "skill-10-15-e28b522312",
-        "name": "直線技能",
-        "name_en": "Line Attack",
+        "id": "A0HU",
+        "name": "暗暗果實・解放",
+        "name_en": "Dark-Dark Fruit · Liberation",
         "type": "",
-        "description": "{chance|攻擊時 4%}，直線 415 範圍 62.5 萬＋力量 ×5,000 的{magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|4% chance} that enemies within a radius of 415 units will receive a {magic|magic damage} value of 625,000 + force × 5,000."
+        "description": "我是暗暗果實能力者。\n\n◎基本效果：攻擊時 4% 機率發射暗波\n◎範圍：直線 415 範圍\n◎傷害：{magic|625000 魔法傷害}\n　▶ 每 1 點力量使傷害提高 5000",
+        "description_en": "I am a user of the Dark-Dark Fruit.\n\n◎Basic Effect: 4% chance to fire a dark wave on attack\n◎Range: Straight line 415 range\n◎Damage: 625000 {magic|Magic Damage}\n　▶ Damage increases by 5000 per 1 Strength"
       },
       {
-        "id": "skill-10-15-b9a6d31bee",
-        "name": "暗水追擊",
-        "name_en": "Dark Water Follow-Up",
+        "id": "A0GX",
+        "name": "暗暗果實・黑洞",
+        "name_en": "Dark-Dark Fruit · Black Gu",
         "type": "",
-        "description": "{chance|攻擊時 17.5%}，單體 200 萬{magic|魔法傷害}，魔法易傷及全傷易傷各 10%，拉近並暈眩 1.5 秒（無視抗性）。狂暴另清除有益效果並追加 400 萬魔法傷害，故事承受 300 萬魔法傷害且不被拉動。Boss／狂暴可各無視條件發動一次，與其他速攻互斥。",
-        "description_en": "Attacks have a {chance|17.5% chance} to deal 2,000,000 {magic|magic damage} to one target, increase {magic|magic damage} and all damage taken by 10% each, pull it in, and stun it for 1.5 seconds, ignoring resistance. Berserk enemies also lose their buffs and take 4,000,000 additional {magic|magic damage}. Story enemies take 3,000,000 {magic|magic damage} and are immune to the pull. The skill can trigger once each against Bosses and Berserk enemies without meeting the usual condition. Does not stack with other quick attack effects."
+        "description": "以足以壓制大炎帝艾斯太陽的黑暗打擊敵人。\n\n◎發動條件：生命 85（基礎回復 0.5／攻擊 +1）\n◎範圍：自身周圍 925 範圍\n◎傷害：{magic|1,750,000 + 目前生命 2.5% 魔法傷害}\n　▶ 每 1 點力量使傷害增加 60,000",
+        "description_en": "Strikes the enemy with darkness strong enough to subdue the Sun of Ace, the Great Flame Emperor.\n\n◎Activation Condition: Health 85 (Base HP regeneration 0.5 / +1 on attack)\n◎Range: 925 range around itself\n◎Damage: 1,750,000 + 2.5% of current HP {magic|Magic Damage}\n　▶ Damage increases by 60,000 per 1 Strength"
       },
       {
-        "id": "skill-10-15-quake-mastery",
-        "name": "天賦強化・地震與引力",
-        "name_en": "Awakening: Earthquake and Gravity",
-        "type": "passive",
-        "description": "投入 4 點天賦後，震震果實觸發強震的機率由 17% 提高至 33%。暗水觸發率由 17.5% 提高至 22.5%，全傷易傷由 10% 提高至 25%，魔法易傷維持 10%。",
-        "description_en": "After investing 4 points in skills, the probability of triggering a strong earthquake has increased from 17% to 33%. The probability of triggering dark water phenomena has increased from 17.5% to 22.5%. The probability of causing minor damage has increased from 10% to 25%, while the probability of causing major damage remains unchanged at 10%."
+        "id": "A0D0",
+        "name": "震震果實 Ver. 黑鬍子 《強化》",
+        "name_en": "Tremor-Tremor Fruit Ver. Blackbeard (Enhanced)",
+        "type": "",
+        "description": "【等級 1】\n使用從白鬍子奪來的震震果實力量引發地震。\n\n◎基本效果 : 攻擊時 10% 機率\n◎範圍 : 自身周圍 650\n◎傷害 : {magic|400,000 魔法傷害}\n◎暈眩 : 使被技能命中的敵人移動速度降低 75%，持續 3 秒。\n◎餘震 : 技能發動後，受影響區域內移動速度降低 10%，持續 2 秒。\n\n強震\n◎基本效果 : 震震果實發動時 17% 機率\n◎範圍 : 自身周圍 700 範圍\n◎傷害 : {magic|650,000 + 力量 x 5000 魔法傷害}\n◎暈眩 : 使被技能命中的敵人移動速度降低 75%，持續 3 秒\n◎餘震 : 技能發動後，受影響區域內移動速度降低 10%，持續 2 秒。\n\n【等級 2】\n使用從白鬍子奪來的震震果實力量引發地震。\n\n◎基本效果 : 攻擊時 10% 機率\n◎範圍 : 自身周圍 650\n◎傷害 : {magic|400,000 魔法傷害}\n◎追加效果 : 使被技能命中的敵人移動速度降低 75%，持續 3 秒。\n◎餘震 : 技能發動後，受影響區域內移動速度降低 10%，持續 2 秒。\n\n強震\n◎基本效果 : 震震果實發動時 33% 機率\n◎範圍 : 自身周圍 700 範圍\n◎傷害 : {magic|650,000 + 力量 x 5000 魔法傷害}\n◎追加效果 : 使被技能命中的敵人移動速度降低 75%，持續 3 秒\n◎餘震 : 技能發動後，受影響區域內移動速度降低 10%，持續 2 秒。",
+        "description_en": "【Level 1】\nThe stronger quake has a 17% chance to trigger when the Tremor-Tremor Fruit activates. All other values match level 2.\n\n【Level 2】\nCauses an earthquake using the power of the Tremor-Tremor Fruit stolen from Whitebeard.\n\n◎Basic Effect: 10% chance on attack\n◎Range: 650 around itself\n◎Damage: 400,000 {magic|Magic Damage}\n◎Additional Effect: Reduces the movement speed of enemies hit by the skill by 75% for 3 seconds.\n◎Aftershock: After skill activation, movement speed within the affected area is reduced by 10% for 2 seconds.\n\nGangjin\n◎Basic Effect: 33% chance when Tremor-Tremor Fruit activates\n◎Range: 700 range around itself\n◎Damage: 650,000 + Strength x 5000 {magic|Magic Damage}\n◎Additional Effect: Reduces the movement speed of enemies hit by the skill by 75% for 3 seconds\n◎Aftershock: After skill activation, movement speed within the affected area is reduced by 10% for 2 seconds."
       }
     ]
   },
@@ -10726,52 +11120,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-16-5a19636627",
-        "name": "火拳槍",
-        "name_en": "Red Hawk",
+        "id": "A04C",
+        "name": "橡膠果實・Lv.5",
+        "name_en": "Gum-Gum Fruit · Lv.5",
         "type": "",
-        "description": "魔力 160，施法 0.625 秒，對 600 範圍造成 225 萬 ×1～1.5 {physical|物理傷害}＋425 萬 ×1～1.5 及最大生命 1.5% 的{magic|魔法傷害}。單體另受 200% 魔法傷害，每點力量使基礎傷害增加 3 萬，並使範圍敵人暈眩 2.5 秒及破甲 7。",
-        "description_en": "Costs 160 mana and takes 0.625 seconds to cast. Deals 2,250,000 × 1–1.5 {physical|physical damage} plus 4,250,000 × 1–1.5 and 1.5% of max HP as {magic|magic damage} in a radius of 600. One target takes 200% additional {magic|magic damage}. Each point of Strength adds 30,000 base damage. Stuns enemies in the area for 2.5 seconds and applies 7 stacks of {control|Armor Break}."
+        "description": "使用橡膠果實之力對敵人施展強力攻擊。\n\n◎基本效果：攻擊時對 345 範圍造成普攻傷害 80% + {physical|25,000 額外物理傷害}\n◎額外效果：攻擊時 18% 機率觸發 5 倍暴擊\n\n噴射手槍 2 連發\n◎觸發條件：攻擊時 17.5% 機率\n◎範圍：425\n◎傷害：{magic|32,500 魔法傷害} + {physical|（普攻傷害 250% + 32,500 物理傷害）}\n　▶ 單體目標 {important|基礎攻擊傷害 250% + 32,500 額外真實傷害}\n◎暈眩：被技能命中的敵人移動速度降低 33%，持續 2 秒",
+        "description_en": "Uses the power of the Gum-Gum Fruit to deliver a powerful attack to the enemy.\n\n◎Basic Effect: On attack, 80% of basic attack damage in a 345 range + 25,000 bonus {physical|physical damage}\n◎Additional Effect: 18% chance to trigger a 5x critical hit on attack\n\nJet Pistol 2-shot\n◎Activation Condition: 17.5% chance on attack\n◎Range: 425\n◎Damage: 32,500 {magic|Magic Damage} + (250% of Basic Attack Damage + 32,500 {physical|Physical Damage})\n　▶ Single target 250% of base attack damage + 32,500 bonus {important|true damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 33% for 2 seconds"
       },
       {
-        "id": "skill-10-16-975b0214b4",
-        "name": "機率追擊",
-        "name_en": "Chance-Based Follow-Up",
+        "id": "A04B",
+        "name": "橡膠果實・鷹機關槍",
+        "name_en": "Gum-Gum Fruit · Hawk Gatling",
         "type": "",
-        "description": "17.5%，425 範圍 32,500 {magic|魔法}＋普攻傷害 250%＋32,500 {physical|物理}；單體另加{important|固定傷害}，{control|緩速 33%} 共 2 秒。",
-        "description_en": "During attacks, there is a {chance|17.5% chance} that enemies within a radius of 425 will suffer 32,500 {magic|magic damage}, plus an additional 250% {physical|physical damage} from basic attacks. Each enemy also incurs a {important|fixed damage} value. This effect lasts for 2 seconds at a reduced speed of 33%."
+        "description": "【等級 1】\n使用三檔以巨人之拳反覆打擊對手\n\n◎觸發條件：攻擊時 1.25% 機率\n◎範圍：450\n◎傷害：每拳 {magic|49,400 魔法傷害}（2 秒內共 {magic|1,235,000 魔法傷害}）\n◎額外效果：每拳使受影響區域暈眩 0.75 秒\n　▶ 共召喚 25 個拳頭\n　▶ 絕對冷卻 1.75 秒\n\n【等級 2】\n纏繞武裝色霸氣，以更強破壞力施展連續拳擊\n\n◎觸發條件：攻擊時 2.5% 機率\n◎範圍：500\n◎基本效果：啟用以下額外效果，持續 3.5 秒\n　▶ 自身攻擊力增加 70,000\n　▶ 每次攻擊 12.5% 機率造成 {magic|102,500 魔法傷害} 並暈眩區域敵人 1.5 秒\n　▶ 絕對冷卻 1.75 秒",
+        "description_en": "【Level 1】\nAttacks have a 1.25% chance to summon 25 fists within 450 range. Each fist deals 49,400 {magic|magic damage} and stuns for 0.75 seconds, for 1,235,000 {magic|magic damage} over 2 seconds. Absolute cooldown is 1.75 seconds.\n\n【Level 2】\nWraps in Armament Haki to deliver a barrage of punches with even greater destructive power\n\n◎Activation Condition: 2.5% chance on attack\n◎Range: 500\n◎Basic Effect: Activates the following additional effects for 3.5 seconds\n　▶ Increases your attack power by 70,000\n　▶ 12.5% chance on every attack to deal 102,500 {magic|magic damage} and stun enemies in area for 1.5 seconds\n　▶ 1.75 second absolute cooldown"
       },
       {
-        "id": "skill-10-16-6a5a54dc01",
-        "name": "巨人機關槍",
-        "name_en": "Giant Gatling",
+        "id": "A04A",
+        "name": "技巧之魂・Lv.2",
+        "name_en": "Skilled Spirit · Lv.2",
         "type": "",
-        "description": "1.25%，450 範圍 25 拳、每拳 49,400 {magic|魔法}，2 秒合計 123.5 萬；{control|暈 0.75 秒}，{important|絕對冷卻 1.75 秒}。",
-        "description_en": "Has a {chance|1.25% chance} to launch 25 punches over 2 seconds in a radius of 450, each dealing 49,400 {magic|magic damage} for 1,235,000 total. {control|Stuns for 0.75 seconds}. {important|Absolute cooldown: 1.75 seconds}."
+        "description": "以老練氣勢依情況制伏敵人\n\n◎基本效果：自身攻擊力增加 12,750\n\n象槍\n◎基本效果：攻擊時 6.25% 機率對單體敵人造成 {physical|625,000 物理傷害} 並暈眩 2 秒。\n　▶ 對狂暴與 BOSS 的發動機率及傷害增加 70%（10.6% 機率與 {physical|1,062,500 物理傷害}）",
+        "description_en": "Subdue enemies according to the situation with seasoned spirit\n\n◎Basic Effect: Increases own Attack by 12,750\n\nElephant Gun\n◎Basic Effect: 6.25% chance on attack to 625,000 {physical|Physical Damage} to a single enemy and stun for 2 seconds.\n　▶ Berserk and increases proc chance and damage against bosses by 70% (10.6% chance and 1,062,500 {physical|physical damage})"
       },
       {
-        "id": "skill-10-16-rubber-fruit",
-        "name": "橡膠果實 Lv.5",
-        "name_en": "Gum-Gum Fruit Lv. 5",
-        "type": "passive",
-        "description": "普攻對 345 範圍追加普攻傷害 80%＋25,000 的{physical|物理傷害}，另有 18% 觸發 5 倍暴擊。",
-        "description_en": "Basic attacks deal additional {physical|physical damage} equal to 80% of basic attack damage plus 25,000 in a radius of 345. They also have an {chance|18% chance} to land a 5× critical hit."
+        "id": "A048",
+        "name": "火拳銃",
+        "name_en": "Redhawk",
+        "type": "",
+        "description": "以武裝色霸氣纏繞自身後，用高速摩擦產生的火焰包覆自己，揮出強力拳擊。\n- 「我不會再失去任何人了！」\n\n◎發動條件 : 160 魔力\n◎施放時間 : 0.625 秒\n◎範圍 : 600\n◎傷害 : {physical|2.25 million (x1~1.5) 物理傷害} + {magic|4.25 million (x1~1.5) + 總生命 1.5% 魔法傷害}\n　▶ 對單體目標造成{magic|傷害加追加魔法傷害 200%}\n　▶ 每 1 點力量使火拳銃基礎傷害提高 30,000\n◎追加效果 : 受影響區域暈眩 2.5 秒\n◎追加效果 2 : 破甲 7",
+        "description_en": "After wrapping himself in Armament Haki, he surrounds himself with flames generated by high-speed friction to deliver a powerful punch.\n- \"I won't lose anyone again!\"\n\n◎Activation Condition: 160 Mana\n◎Cast Time: 0.625 seconds\n◎Range: 600\n◎Damage: 2.25 million (x1~1.5) {physical|physical damage} + 4.25 million (x1~1.5) + 1.5% of total HP {magic|magical damage}\n　▶ Deals damage plus 200% of bonus {magic|magic damage} to a single target\n　▶ Increases Redhawk base damage by 30,000 per 1 Strength\n◎Additional Effect: 2.5 second stun in the affected area\n◎Additional Effect 2: 7's Armor Break"
       },
       {
-        "id": "skill-10-16-elephant-gun",
-        "name": "象槍",
-        "name_en": "Elephant Gun",
-        "type": "passive",
-        "description": "{chance|攻擊時 6.25%}，單體 62.5 萬{physical|物理傷害}並暈眩 2 秒。對 Boss／狂暴，機率與傷害提高 70%，約為 10.6% 與 106.25 萬物理傷害。",
-        "description_en": "Attacks have a {chance|6.25% chance} to deal 625,000 {physical|physical damage} to one target and stun it for 2 seconds. Against Bosses and Berserk enemies, the chance and damage increase by 70%, to about 10.6% and 1,062,500 {physical|physical damage}."
-      },
-      {
-        "id": "skill-10-16-hawk-gatling",
-        "name": "天賦強化・鷹機關槍",
-        "name_en": "Awakening: Hawk Gatling",
-        "type": "passive",
-        "description": "投入 4 點天賦，以鷹機關槍替換巨人機關槍。攻擊時 2.5% 觸發，持續 3.5 秒，自身攻擊 +7 萬。期間攻擊時另有 12.5% 對 500 範圍造成 102,500 魔法傷害並暈眩 1.5 秒。{important|絕對冷卻 1.75 秒}。",
-        "description_en": "Invest 4 points of talent to replace the giant machine gun with an eagle machine gun. When attacking, there is a {chance|2.5% chance} of triggering this ability, which lasts for 3.5 seconds. This ability grants +70,000 to your own attack damage. Additionally, during the attack, there is a {chance|12.5% chance} to deal 102,500 {magic|magic damage} to targets within a range of 500 units, causing a {control|stun for 1.5 seconds}. The Cooldown is 1.75 seconds."
+        "id": "A04E",
+        "name": "屬性強化・機關槍強化",
+        "name_en": "Attribute Enhancement · Gatling Enhancement",
+        "type": "",
+        "description": "強化機關槍能力。\n\n◎基本效果：技能 「巨人機關槍」 → 「鷹機關槍」 變更\n◎消耗：需要 4 屬性點數",
+        "description_en": "Enhances Gatling capabilities.\n\n◎Basic Effect: Skill 'Gigant Gatling' → 'Hawk Gatling' Change\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -10833,44 +11219,60 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-17-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 25}。依目標身上的增益與減益總數，每項使自身技能傷害 +8%。{chance|攻擊時 25%} 使單體暈眩 1 秒。",
-        "description_en": "Reduces enemy defense by 25 within 850 range. This unit’s skill damage increases by 8% per buff or debuff on the target. Attacks have a {chance|25% chance} to stun one target for 1 second."
-      },
-      {
-        "id": "skill-10-17-b5f676534d",
-        "name": "資源技能",
-        "name_en": "Resource Skill",
+        "id": "A0PJ",
+        "name": "斯特勞曼的詛咒",
+        "name_en": "The Curse of Strowman",
         "type": "",
-        "description": "生命能量 40，500 範圍每次 15 萬{physical|物理}，基本 4 次＋減益數 50% 額外次數；魔力 100，800 範圍 200 萬 ×1～1.5 {magic|魔法}＋135 萬 ×1～1.5 {physical|物理}、{control|暈 3 秒}。",
-        "description_en": "Consumes 40 points of health energy. Causes 150,000 {physical|physical damage} per attack within a range of 500 units. Typically, this ability is used 4 times, with an additional 50% reduction in effectiveness. Consumes 100 points of mana. Enemies within a radius of 800 units suffer 2,000,000 × 1–1.5 {magic|magic damage}, plus 1,350,000 × 1–1.5 {physical|physical damage}. Also causes a {control|stun for 3 seconds}."
+        "description": "無人能逃離稻草人的詛咒。\n\n◎發動條件：生命 40（基礎回復 0.33／攻擊 +1）\n◎範圍：500\n◎傷害：每次命中造成 {physical|150,000 物理傷害}\n◎命中次數：基礎 4 次 + 減益數量 50%",
+        "description_en": "No one can escape the Curse of Strowman.\n\n◎Activation Condition: Health 40 (Base HP regeneration 0.33 / +1 on attack)\n◎Range: 500\n◎Damage: Deals 150,000 {physical|physical damage} on every hit\n◎Hit Count: Base 4 hits + 50% of debuff count added"
       },
       {
-        "id": "skill-10-17-db4956a6c7",
-        "name": "機率技能",
-        "name_en": "Chance-Based Skills",
+        "id": "A0PE",
+        "name": "指向(F)",
+        "name_en": "Pointing(F)",
         "type": "",
-        "description": "{chance|攻擊時 7%} 觸發命運之牌，造成 16.25 萬{magic|魔法傷害} ×3。另有 14% 觸發海樓石釘，450 範圍 18.75 萬{physical|物理傷害} ×3，並使單體暈眩 2 秒。",
-        "description_en": "Attacks have a {chance|7% chance} to trigger Cards of Fate, dealing 162,500 {magic|magic damage} 3 times. A separate {chance|14% chance} triggers Seastone Nails, dealing 187,500 {physical|physical damage} 3 times in a radius of 450 and stunning one target for 2 seconds."
+        "description": "查看今日運勢。\n-「幸運女神正對我微笑。」\n\n◎基本效果：獲得隨機小精靈，選擇小精靈與超越小精靈除外。\n◎冷卻時間：88 秒\n  ▶ 33% 機率重置冷卻時間",
+        "description_en": "Read today's fortune.\n- \"The goddess of fortune is smiling upon me.\"\n\n◎Basic Effect: Obtain a random wisp, excluding Selected Wisp and Transcendence Wisp.\n◎Cooldown: 88 seconds\n  ▶ 33% chance to reset cooldown"
       },
       {
-        "id": "skill-10-17-696fd835fb",
-        "name": "占卜 F",
-        "name_en": "Divination (F)",
-        "type": "active",
-        "description": "取得一個隨機精靈，排除自選與超越精靈。使用時有 33% 機率重置冷卻。{important|冷卻 88 秒}。",
-        "description_en": "Grants a random spirit, excluding selectable and Transcend spirits. Has a {chance|33% chance} to reset the cooldown on use. {important|Cooldown: 88 seconds}."
+        "id": "A0PI",
+        "name": "小丑",
+        "name_en": "Joker",
+        "type": "",
+        "description": "打出所有卡牌，對周遭發動強力攻擊。\n-「那麼，開始遊戲吧？」\n\n◎發動條件：魔力 100\n◎範圍：以自身為中心 800 範圍\n◎傷害：{magic|200 萬(x1~1.5) 魔法傷害} + {physical|135 萬(x1~1.5) 物理傷害}\n◎額外效果：目標區域暈眩 3 秒",
+        "description_en": "Play all cards to unleash a powerful attack on the surroundings.\n- \"Then, shall we start the game?\"\n\n◎Activation Condition: 100 Mana\n◎Range: Self-centered 800 range\n◎Damage: 2 million(x1~1.5) {magic|Magic Damage} + 1.35 million(x1~1.5) {physical|Physical Damage}\n◎Additional Effect: 3-second stun in the targeted area"
       },
       {
-        "id": "skill-10-17-mini-strawman",
-        "name": "天賦強化・迷你稻草人",
-        "name_en": "Awakening: Mini Strawman",
-        "type": "passive",
-        "description": "投入 4 點天賦後，自身攻速 +7%，召喚迷你稻草人並將占卜移交給它。稻草人使 800 範圍敵人緩速 7%、850 範圍敵人降防 7，普攻對單體每秒造成 77,777 魔法傷害並緩速 7% 持續 7 秒。",
-        "description_en": "After investing 4 points in talent, your attack speed increases by 7%. You can summon a minion called “Scarecrow” and assign it the task of casting divination spells. The Scarecrow can slow down enemies within a range of 800 units by 7%, and reduce their defense by 7% for enemies within a range of 850 units. Its basic attacks deal 77,777 {magic|magic damage} per second, and the effect lasts for 7 seconds."
+        "id": "A0PK",
+        "name": "藁藁果實・Lv.3",
+        "name_en": "Straw Straw Fruit · Lv.3",
+        "type": "",
+        "description": "以寄宿他人生命的稻草人偶施咒弱化敵人。\n\n◎基本效果：850 範圍內敵人防禦降低 25\n◎額外效果：攻擊時 25% 機率暈眩單體敵人 1 秒。\n◎額外效果 2：自身技能傷害增加 所有增益 + 對敵人施加的減益 x 8%",
+        "description_en": "Weakens enemies by casting a curse with a straw doll imbued with the life of another.\n\n◎Basic Effect: Reduces enemy defense by 25 in an 850 range\n◎Additional Effect: 25% chance on attack to stun a single enemy for 1 second.\n◎Additional Effect 2: Your skill damage increases by all buffs + debuffs applied to enemies x 8%"
+      },
+      {
+        "id": "A0PH",
+        "name": "卡牌・命運",
+        "name_en": "Card · Destiny",
+        "type": "",
+        "description": "擲出魔法卡牌撕裂敵人。\n\n◎觸發條件：攻擊時 7% 機率\n◎範圍：500\n◎傷害：{magic|162,500 魔法傷害} * 3 次",
+        "description_en": "Throw a magic card to shred the enemy.\n\n◎Activation Condition: 7% chance on attack\n◎Range: 500\n◎Damage: 162,500 {magic|Magic Damage} * 3 times"
+      },
+      {
+        "id": "A0PG",
+        "name": "海樓石池",
+        "name_en": "Seastone Pond",
+        "type": "",
+        "description": "擲出以海樓石精製的釘子。\n\n◎觸發條件：攻擊時 14% 機率\n◎範圍：450\n◎傷害：{physical|187,500 物理傷害} * 3 次\n◎額外效果：暈眩單體敵人 2 秒",
+        "description_en": "Throws a nail refined from sea prism stone.\n\n◎Activation Condition: 14% chance on attack\n◎Range: 450\n◎Damage: 187,500 {physical|Physical Damage} * 3 times\n◎Additional Effect: Stun single enemy for 2 seconds"
+      },
+      {
+        "id": "A0PF",
+        "name": "屬性強化・迷你稻草人",
+        "name_en": "Attribute Enhancement · Mini Strawman",
+        "type": "",
+        "description": "召喚迷你稻草人協助詛咒。\n\n◎基本效果：自身攻擊速度增加 7%\n◎額外效果：召喚 「迷你稻草人」\n　▶ 「定點打擊」 技能轉移給迷你稻草人。\n◎消耗：需要 4 點天賦點數",
+        "description_en": "Summons a Mini Strowman to aid in the curse.\n\n◎Basic Effect: Increases your attack speed by 7%\n◎Additional Effect: 'Mini Strowman' Summon\n　▶ 'Point Strike' The skill is transferred to Mini Strowman.\n◎Cost: Requires 4 trait points"
       }
     ]
   },
@@ -10953,52 +11355,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-18-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "750 範圍內的敵人{control|緩速 15%}，另有全圖敵人緩速 5%。自身路線怪{control|魔防降低 3%}。",
-        "description_en": "Enemies within 750 units experience a 15% slowdown. Enemies across the entire map also suffer a 5% slowdown. The defense of monsters along my path is reduced by 3%."
-      },
-      {
-        "id": "skill-10-18-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0VO",
+        "name": "屬性強化・幼年拉布",
+        "name_en": "Attribute Enhancement · Baby Laboon",
         "type": "",
-        "description": "魔力 115，525 範圍 300 萬{magic|魔法}、{control|暈 3 秒}，命中目標{magic|魔法}增傷 10%。",
-        "description_en": "Consumes 115 points of magic energy. Enemies within a radius of 525 units suffer 3,000,000 {magic|magic damage}, experience a {control|stun for 3 seconds}, and the {magic|magic damage} dealt to targets increases by 10%."
+        "description": "倫巴海賊團的吉祥物小拉布跨越時代歸來。\n\n◎基本效果 : 召喚「小拉布」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Baby Laboon, the mascot of the Rumbar Pirates, returns across the ages.\n\n◎Basic Effect: 'Baby Laboon' Summon\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-18-821ce3a460",
-        "name": "範圍技能",
-        "name_en": "Area Skill",
+        "id": "A0Q7",
+        "name": "搖籃曲・弗蘭",
+        "name_en": "Lullaby · Flam",
         "type": "",
-        "description": "14%，360 範圍 35 萬 ×1～1.5 {magic|魔法}；其中 40% 再發動。",
-        "description_en": "During attacks, there is a {chance|14% chance} that enemies within a radius of 360 units will receive 350,000 × 1–1.5 points of {magic|magic damage}; this effect is further enhanced by a further 40% of enemies."
+        "description": "以睡眠之歌 Fram 持續使敵人入睡。\n\n◎基本效果 : 使自身路線怪物魔法防禦降低 3%\n◎追加效果 : 使 750 範圍內敵人移動速度降低 15%\n　▶ 使地圖上所有敵方單位移動速度降低 5%",
+        "description_en": "Continuously puts enemies to sleep with Song of Sleep Flam.\n\n◎Basic Effect: Reduces your lane monsters' Magic Defense by 3%\n◎Additional Effect: Reduces enemy movement speed by 15% within a 750 range\n　▶ Reduces the movement speed of all enemy units on the map by 5%"
       },
       {
-        "id": "skill-10-18-dc92183342",
-        "name": "突刺",
-        "name_en": "Thrust",
+        "id": "A0LT",
+        "name": "派對音樂・Kint Pias幻想曲",
+        "name_en": "Party Music · Kint Pias Fantasia",
         "type": "",
-        "description": "4.2%，持續 0.85 秒，自身{buff|攻速 +100%}、普攻追加 80 萬{physical|物理}；每次攻擊單體最大生命 6% {explosive|爆發}，Boss／故事改 75,000 {magic|魔法}。",
-        "description_en": "Has a {chance|4.2% chance} to gain 100% attack speed and add 800,000 {physical|physical damage} to basic attacks for 0.85 seconds. During this time, each attack also deals {explosive|explosive damage} equal to 6% of max HP to one target, or 75,000 {magic|magic damage} against Bosses and Story targets."
+        "description": "對沉醉於派對音樂而鬆懈的敵人發出強力一擊。\n- 「是的，我已經斬了。」\n\n◎發動條件：魔力 115\n◎範圍：525\n◎傷害：{magic|3 百萬 魔法傷害 }\n◎額外效果：目標區域暈眩 3 秒\n　▶ 被金特·皮亞斯幻想曲命中的敵人 魔法傷害增幅 10%",
+        "description_en": "Delivers a powerful blow to enemies who let their guard down, lulled into a corner by party music.\n- \"Yes, I have already cut it.\"\n\n◎Activation Condition: Mana 115\n◎Range: 525\n◎Damage: 3 million {magic|magic damage}\n◎Additional Effect: 3-second stun in the targeted area\n　▶ Enemies hit by Kint Pias Fantasia {magic|Magic damage} amplified by 10%"
       },
       {
-        "id": "skill-10-18-4f51d0285e",
-        "name": "控制",
-        "name_en": "Control",
+        "id": "A0SR",
+        "name": "黎明歌・庫德羅伊",
+        "name_en": "Aubade Coup de Rois",
         "type": "",
-        "description": "17.5%，單體{control|暈 1.75 秒}。",
-        "description_en": "During attacks, there is a {chance|17.5% chance} that the individual will experience a {control|stun for 1.75 seconds}."
+        "description": "放出強力突刺產生的劍風。\n\n◎發動條件：攻擊時 14% 機率\n◎範圍：以敵人為中心 360 度範圍\n◎傷害：{magic|350,000(x1~1.5) 魔法傷害 }\n◎額外效果：技能發動時 40% 機率觸發額外效果",
+        "description_en": "Sends out a sword wind generated by a powerful thrust.\n\n◎Activation Condition: 14% chance on attack\n◎Range: 360-degree range centered on the enemy\n◎Damage: 350,000(x1~1.5) {magic|Magic Damage}\n◎Additional Effect: 40% chance to trigger an additional effect when skill is activated"
       },
       {
-        "id": "skill-10-18-laboon",
-        "name": "天賦強化・小拉布",
-        "name_en": "Awakening: Little Laboon",
-        "type": "passive",
-        "description": "投入 4 點天賦召喚小拉布，固定每秒攻擊一次、不受攻速增益，並使 800 範圍敵人緩速 7%。每第 9 擊唱歌 6 秒，800 範圍友軍攻速 +25% 並回魔 5。超越布魯克在範圍內時，歌曲開始及結束各觸發一次突刺。",
-        "description_en": "Spend 4 Awakening Points to summon Little Laboon. It attacks once per second regardless of attack speed buffs and slows enemies within 800 range by 7%. Every 9th hit, it sings for 6 seconds, granting allies within 800 range 25% attack speed and restoring 5 mana. If Transcend Brook is in range, he triggers a thrust at both the start and end of the song."
+        "id": "A0LU",
+        "name": "靈魂之劍",
+        "name_en": "Soul Solid",
+        "type": "",
+        "description": "以冰冷靈魂波使敵人暈眩。\n\n◎發動條件：攻擊時 17.5% 機率\n◎額外效果：單體敵人暈眩 1.75 秒",
+        "description_en": "Stuns enemies with cold soul waves.\n\n◎Activation Condition: 17.5% chance on attack\n◎Additional Effect: Stuns a single enemy for 1.75 seconds"
+      },
+      {
+        "id": "A0AU",
+        "name": "前奏",
+        "name_en": "Prelude",
+        "type": "",
+        "description": "進行連續突刺。\n\n◎發動條件：攻擊時 4.2% 機率\n◎持續時間：0.85 秒\n◎基本效果：持續期間自身攻擊速度增加 100% + 普通攻擊附加 {physical|800,000 追加物理傷害}\n◎額外效果：每次攻擊時，單體敵人承受 {explosive|總生命 6% 爆炸傷害}（對 BOSS、故事為 {magic|75,000 魔法傷害}）",
+        "description_en": "Performs a series of thrusts.\n\n◎Activation Condition: 4.2% chance on attack\n◎Duration: 0.85 sec\n◎Basic Effect: Increases your attack speed by 100% for duration + adds 800,000 additional {physical|physical damage} to basic attacks\n◎Additional Effect: On every attack, single enemy takes 6% of total HP {explosive|explosive damage} (75,000 {magic|magic damage} vs. Boss, Story)"
       }
     ]
   },
@@ -11060,44 +11462,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-19-7605732260",
-        "name": "蘭香蝶",
-        "name_en": "Orchid Butterfly",
+        "id": "A0KL",
+        "name": "屬性強化・修練",
+        "name_en": "Attribute Enhancement · Training",
         "type": "",
-        "description": "魔力 135，800 範圍 14 次，每次 36 萬＋力量 ×4,000 {magic|魔法}；路線怪另受最大生命 10% {magic|魔法}。",
-        "description_en": "Costs 135 mana and hits 14 times in a radius of 800. Each hit deals 360,000 plus 4,000 per point of Strength as {magic|magic damage}. Lane monsters also take {magic|magic damage} equal to 10% of max HP."
+        "description": "你透過訓練變得更強。\n\n◎基本效果：技能 「飛舞蝴蝶」、「身體」 強化\n◎額外效果：獲得 3000 經驗值\n◎消耗：需要 4 點屬性點數",
+        "description_en": "You become stronger through training.\n\n◎Basic Effect: Skill 'Fluttering Butterfly', 'Body' Enhancement\n◎Additional Effect: Gain 3000 Experience\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-19-57808aa556",
-        "name": "薄霧",
-        "name_en": "Mist",
+        "id": "A0JH",
+        "name": "Park Mu",
+        "name_en": "Park Mu",
         "type": "",
-        "description": "{chance|攻擊時 10%}，550 範圍 85 萬＋力量 ×6,000＋普攻傷害 900% 的{magic|魔法傷害}，並施加破甲 5，上限 75。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 550 units will suffer {magic|magic damage} equivalent to 850,000 + force × 6,000 + 900% of base attack damage. Additionally, armor penetration of 5 is applied, with a maximum value of 75."
+        "description": "達絲琪瞬間逼近並斬擊敵人的獨特技巧\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：以敵人為中心 550 範圍\n◎傷害：{magic|850,000 + 力量 x 6000 + 基礎攻擊傷害 900% 魔法傷害}\n◎額外效果：對應範圍破甲 5（最多疊加 75 層）",
+        "description_en": "Tashigi's unique technique of closing in instantly and slashing through enemies\n\n◎Activation Condition: 10% chance on attack\n◎Range: 550 range centered on the enemy\n◎Damage: 850,000 + Strength x 6000 + 900% of base attack damage as {magic|magic damage}\n◎Additional Effect: Armor Break of the corresponding range 5 (Stacks up to 75)"
       },
       {
-        "id": "skill-10-19-2be4aac01c",
-        "name": "六式・剃",
-        "name_en": "Six Powers: Shave",
+        "id": "A0JG",
+        "name": "Nanhyangjeop《強化》",
+        "name_en": "Nanhyangjeop (Enhanced)",
         "type": "",
-        "description": "17%，450 範圍 35 萬＋力量 ×2,500＋普攻傷害 600% {magic|魔法}。",
-        "description_en": "During attacks, there is a {chance|17% chance} that enemies within a radius of 450 units will receive damage equal to 350,000 multiplied by the attacker’s strength, plus an additional 600% {physical|physical damage}. Additionally, the attacker also deals 2,500 units of {magic|magic damage}."
+        "description": "【等級 1】\n快到被誤認為分身的斬殺敵人劍術\n-「用自己的眼睛辨認敵人！」\n\n◎發動條件：魔力 135\n◎範圍：800\n◎傷害：每次命中 {magic|360,000 + 力量 x 4000 魔法傷害}\n◎攻擊次數：14 次\n◎額外效果：技能發動時，對路線怪造成 {magic|總生命 10% 魔法傷害}\n\n【等級 2】\n快到被誤認為分身的斬殺敵人劍術\n-「用自己的眼睛辨認敵人！」\n\n◎發動條件：魔力 135\n◎範圍：800\n◎傷害：每次命中 {magic|360,000 + 力量 x 4000 魔法傷害}\n◎攻擊次數：16 次\n◎額外效果：技能發動時，對路線怪造成 {magic|總生命 10% 魔法傷害}\n　▶ 對 BOSS、狂暴造成 {magic|總生命 3% 魔法傷害}",
+        "description_en": "【Level 1】\nAt 135 mana, strikes 14 times within 800 range. Each hit deals 360,000 + Strength × 4,000 {magic|magic damage}. On activation, lane monsters take 10% of maximum HP as {magic|magic damage}.\n\n【Level 2】\nSwordsmanship that cuts down enemies so fast they are mistaken for clones\n- \"Discern the enemy with your own eyes!\"\n\n◎Activation Condition: 135 Mana\n◎Range: 800\n◎Damage: Per hit 360,000 + Strength x 4000 {magic|Magic Damage}\n◎Attack Count: 16 times\n◎Additional Effect: When skill is activated, 10% of total HP {magic|magic damage} to lane monsters\n　▶ Bosses, against Enraged, 3% of total HP {magic|magic damage}"
       },
       {
-        "id": "skill-10-19-6690884d6c",
-        "name": "追擊／成長",
-        "name_en": "Follow-Up and Scaling",
-        "type": "passive",
-        "description": "普攻與技能 25% 造成 50 萬{magic|魔法}、單體{control|暈 2 秒}；技能觸發另加 50 萬。升級屬性雙倍。",
-        "description_en": "Basic attacks and skills have a {chance|25% chance} to deal 500,000 {magic|magic damage} and stun one target for 2 seconds. If triggered by a skill, deals another 500,000 {magic|magic damage}. Doubles attribute gains from upgrades."
+        "id": "A0JI",
+        "name": "新人",
+        "name_en": "Rookie",
+        "type": "",
+        "description": "迅速成長的海軍新人。所有屬性成長遠高於其他超越單位。\n\n◎基本效果 : 升級時所有屬性加倍",
+        "description_en": "A rapidly growing Navy rookie. The increase in all stats is significantly higher than other Transcendence units.\n\n◎Basic Effect: All stats double upon leveling up"
       },
       {
-        "id": "skill-10-19-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0JJ",
+        "name": "Yegeom 時雨",
+        "name_en": "Yegeom Shigure",
         "type": "",
-        "description": "投入 4 點天賦，獲得 3,000 經驗。蘭香蝶提高至 16 擊，對 Boss／狂暴另有最大生命 3% 魔法傷害。六式改為兩段，每段造成 40 萬＋力量 ×3,500＋普攻傷害 375% 的魔法傷害。",
-        "description_en": "Spend 4 Awakening Points to gain 3,000 XP. Orchid Butterfly increases to 16 hits and deals additional {magic|magic damage} equal to 3% of max HP against Bosses and Berserk enemies. Six Powers now hits twice, each hit dealing 400,000 plus 3,500 per point of Strength plus 375% of basic attack damage as {magic|magic damage}."
+        "description": "達斯琪使用的儀式刀，刀名意為秋雨\n\n◎基本效果：升級至超越時，攻擊力提升至 5250▲\n　▶ 基礎攻擊速度提升降至 165%▼，攻擊速度提升增加至 7%▲\n◎觸發條件：普攻及技能觸發時 25% 機率\n◎傷害：{magic|500,000 魔法傷害}\n　▶ 以技能觸發此技能時，對單體敵人追加 {magic|500,000 魔法傷害}\n◎額外效果：暈眩單體敵人 2 秒",
+        "description_en": "The ceremonial sword used by Tashigi, the meaning of the name is autumn rain\n\n◎Basic Effect: When upgrading to Transcendence, the attack power increase rises to 5250▲\n　▶ Base attack speed increase decreased to 165%▼, Attack speed increase increased to 7%▲\n◎Activation Condition: 25% chance on basic attack and skill activation\n◎Damage: 500,000 {magic|magic damage}\n　▶ When this skill is triggered with a skill, deal an additional 500,000 {magic|magic damage} to a single enemy\n◎Additional Effect: Stun single enemy for 2 seconds"
+      },
+      {
+        "id": "A0C8",
+        "name": "肉食體型・達絲琪・Lv.2",
+        "name_en": "Six Powers · Tashigi Lv.2",
+        "type": "",
+        "description": "【等級 1】\n以極快速度瞬間斬穿敵人的技巧\n\n◎發動條件 : 攻擊時 17% 機率\n◎範圍 : 450\n◎傷害 : {magic|350,000 + 力量 x 2500 + 基礎攻擊傷害 600% 的魔法傷害}\n\n【等級 2】\n以極快速度瞬間斬穿敵人的技巧\n\n◎發動條件 : 攻擊時 17% 機率\n◎範圍 : 450\n◎傷害 : {magic|(400,000 + 力量 x 3500 + 基礎攻擊傷害 375% 的魔法傷害)} x 2 次",
+        "description_en": "【Level 1】\nAttacks have a 17% chance to deal 350,000 + Strength × 2,500 + 600% of base attack damage as {magic|magic damage} within 450 range.\n\n【Level 2】\nA technique of instantly slashing through enemies very quickly\n\n◎Activation Condition: 17% chance on attack\n◎Range: 450\n◎Damage: (400,000 + Strength x 3500 + 375% of base attack damage as {magic|magic damage}) x 2 times"
       }
     ]
   },
@@ -11173,44 +11583,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-20-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 35、緩速 35%}。",
-        "description_en": "Reduces the defense and movement speed of enemies within 850 range by 35 and 35%, respectively."
-      },
-      {
-        "id": "skill-10-20-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0MI",
+        "name": "屬性強化・羈絆之拳",
+        "name_en": "Attribute Enhancement · Fist of Bonds",
         "type": "",
-        "description": "魔力 125，500 範圍 375 萬 ×1～2＋最大生命 1% {physical|物理}，{control|暈 1.25 秒}、{control|無視抗性}。",
-        "description_en": "Costs 125 mana. Deals 3,750,000 × 1–2 plus 1% of max HP as {physical|physical damage} and {control|stuns for 1.25 seconds} in a radius of 500, ignoring resistance."
+        "description": "使用與艾斯深厚羈絆形成的火拳。\n\n◎基本效果：追加技能 「羈絆之拳」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses a fire fist formed by a strong bond with Ace.\n\n◎Basic Effect: Skill 'Fist of Bonds' Add\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-20-975b0214b4",
-        "name": "機率追擊",
-        "name_en": "Chance-Based Follow-Up",
+        "id": "A0M4",
+        "name": "龍之吐息",
+        "name_en": "Dragon's Breath",
         "type": "",
-        "description": "攻擊時 20% 對 415 範圍造成 50 萬 ×1～1.5 物理傷害。單體另受 50 萬＋自身增益數 ×5 萬魔法傷害、最大生命 4% 物理傷害（Boss 1%），並暈眩 1.85 秒。另有攻擊時 10% 造成 115 萬物理傷害並使受擊敵人緩速 30% 持續 2 秒。",
-        "description_en": "Attacks have a {chance|20% chance} to deal 500,000 × 1–1.5 {physical|physical damage} in a radius of 415. One target also takes {magic|magic damage} equal to 500,000 plus 50,000 per buff on this unit and {physical|physical damage} equal to 4% of max HP, reduced to 1% against Bosses, and is stunned for 1.85 seconds. A separate {chance|10% chance on attack} deals 1,150,000 {physical|physical damage} and slows enemies hit by 30% for 2 seconds."
+        "description": "將衝擊傳至萬物核心、造成巨大傷害的技術\n\n◎發動條件 : 125 魔力\n◎範圍 : 500\n◎傷害 : {physical|3.75 million(x1~2) + 總生命 1% 物理傷害}\n◎追加效果 : 受影響區域暈眩 1.25 秒（無視抗性）",
+        "description_en": "A technology that delivers a shock to the core of all things to inflict massive damage\n\n◎Activation Condition: 125 Mana\n◎Range: 500\n◎Damage: 3.75 million(x1~2) + 1% of total HP {physical|Physical Damage}\n◎Additional Effect: 1.25 second stun in the affected area (ignores resistance)"
       },
       {
-        "id": "skill-10-20-fa32cd641b",
+        "id": "A0M3",
+        "name": "龍爪拳・Lv.2",
+        "name_en": "Dragon Claw Fist · Lv.2",
+        "type": "",
+        "description": "一手化為龍爪並以武裝色霸氣硬化攻擊的技巧\n\n◎基本效果 : 基本攻擊 15% 機率發動 4 倍暴擊\n◎發動條件 : 攻擊時 20% 機率\n◎範圍 : 415\n◎傷害 : {physical|500,000(x1~1.5) 物理傷害}\n　▶ 對單體敵人造成{magic|500,000 +（增益數量 x 50,000）魔法傷害}與{physical|總生命 4% 的物理傷害（對 BOSS 為 1%）}\n◎追加效果 : 使單體敵人暈眩 1.85 秒",
+        "description_en": "A technique where one hand is shaped like a dragon's claw and hardened with Armament Haki to attack\n\n◎Basic Effect: 15% chance to trigger a 4x critical hit on basic attacks\n◎Activation Condition: 20% chance on attack\n◎Range: 415\n◎Damage: 500,000(x1~1.5) {physical|physical damage}\n　▶ Deals 500,000 + (Number of buffs x 50,000) {magic|magic damage} to a single enemy and 4% of total HP {physical|physical damage} (1% against bosses)\n◎Additional Effect: Stuns a single enemy for 1.85 seconds"
+      },
+      {
+        "id": "A0M1",
+        "name": "燒燒果實 Ver. 薩波",
+        "name_en": "Flame-Flame Fruit Ver. Sabo",
+        "type": "",
+        "description": "他是繼艾斯之後第二位燒燒果實能力者。\n\n◎基本效果：普通攻擊 300 範圍濺射\n◎額外效果：超越升級時攻擊力提升增至 5000▲\n　▶ 基礎攻擊速度提升降至 77%▼，攻擊速度提升增至 9%▲\n\n火拳\n◎發動條件：攻擊時 10% 機率\n◎範圍：415\n◎傷害：{physical|1,150,000 物理傷害}\n◎暈眩：降低被技能命中的敵人 30% 移動速度，持續 2 秒",
+        "description_en": "He is the second user of the Mera Mera no Mi, succeeding Ace.\n\n◎Basic Effect: Basic attack 300 range splash\n◎Additional Effect: Attack power increase upon Transcendence upgrade rises to 5000▲\n　▶ Base attack speed increase decreased to 77%▼, Attack speed increase increased to 9%▲\n\nHwagwon\n◎Activation Condition: 10% chance on attack\n◎Range: 415\n◎Damage: 1,150,000 {physical|Physical Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 30% for 2 seconds"
+      },
+      {
+        "id": "A0M5",
+        "name": "Pv・Lv.2",
+        "name_en": "Pv · Lv.2",
+        "type": "",
+        "description": "革命軍二把手散發的強烈鬥志\n\n◎基本效果：850 範圍內敵人防禦降低 35\n◎額外效果：850 範圍內敵人移動速度降低 35%",
+        "description_en": "The intense fighting spirit emanating from the Revolutionary Army's second-in-command\n\n◎Basic Effect: Reduces enemy defense by 35 within an 850 range\n◎Additional Effect: Reduces enemy movement speed by 35% in an 850 range"
+      },
+      {
+        "id": "A0M2",
         "name": "火焰龍王",
         "name_en": "Flame Dragon King",
         "type": "",
-        "description": "每 12.5 秒由攻擊觸發，475 範圍 325 萬魔法＋100 萬物理，每個自身增益追加 100 萬物理。單體另受 425 萬固定傷害，每點力量使物理傷害 +15,000。範圍敵人暈眩 2.5 秒並無視 50% 抗性。普攻具 300 範圍濺射，另有 15% 觸發 4 倍暴擊。",
-        "description_en": "Triggers on attack every 12.5 seconds, dealing 3,250,000 {magic|magic damage} plus 1,000,000 {physical|physical damage} in a radius of 475. Each buff on this unit adds 1,000,000 {physical|physical damage}. One target also takes 4,250,000 {important|fixed damage}. Each point of Strength adds 15,000 {physical|physical damage}. Stuns enemies in the area for 2.5 seconds, ignoring 50% of resistance. Basic attacks have a splash radius of 300 and a {chance|15% chance} to land a 4× critical hit."
-      },
-      {
-        "id": "skill-10-20-fire-fist",
-        "name": "天賦強化・羈絆火拳",
-        "name_en": "Awakening: Bonded Fire Fist",
-        "type": "passive",
-        "description": "投入 4 點天賦取得。生命能量 145，對 700 範圍造成 100 萬物理傷害，提升範圍內攻速 20% 並使範圍敵人緩速 30%。效果持續 3 秒，每個增益再延長 1 秒。",
-        "description_en": "It requires 4 points of talent to activate. Consumes 145 points of health energy. It causes 1,000,000 {physical|physical damage} to enemies within a range of 700 units. Additionally, it increases the attack speed of enemies in the range by 20%, and slows down enemy movements by 30%. The effect lasts for 3 seconds, with each buff extending the duration by another 1 second."
+        "description": "融合燒燒果實之力與龍之爪拳，發出爆炸性一擊。\n\n◎發動條件：攻擊時每 12.5 秒發動\n◎範圍：475\n◎傷害：{magic|3,250,000 魔法傷害} + {physical|1 百萬 物理傷害}\n　▶ {physical|自身增益數量 x 1,000,000 額外物理傷害}\n　▶ 對單一敵人造成 {important|4,250,000 額外固定傷害}\n　▶ 每 1 點力量使炎龍王的物理傷害提高 15,000\n◎額外效果：影響區域內暈眩 2.5 秒（無視 50% 抗性）",
+        "description_en": "Delivers an explosive blow by fusing the power of the Flame-Flame Fruit with the Dragon Claw Fist.\n\n◎Activation Condition: Activates every 12.5 seconds upon attack\n◎Range: 475\n◎Damage: 3,250,000 {magic|Magic Damage} + 1 million {physical|Physical Damage}\n　▶ Number of buffs on yourself x 1,000,000 additional {physical|physical damage}\n　▶ Deals 4,250,000 additional {important|fixed damage} to a single enemy\n　▶ Increases Flame Dragon King's {physical|physical damage} by 15,000 per 1 Strength\n◎Additional Effect: 2.5 second stun in the affected area (ignores 50% resistance)"
       }
     ]
   },
@@ -11279,52 +11697,60 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-21-958bdd3241",
+        "id": "A04S",
+        "name": "黑足《強化》",
+        "name_en": "Black Leg (Enhanced)",
+        "type": "",
+        "description": "【等級 1】\n他擁有耀眼的踢技，綽號「黑足」。\n\n◎發動條件：攻擊時 20% 機率\n◎基本效果：暈眩單一敵人 0.25 秒\n◎額外效果：流星蕎麥麵踢、火焰光譜或無痛射擊發動時，對單一敵人造成 {magic|450,000 (x1 ~ 1.5) 魔法傷害}\n\n魔神風腳\n◎發動條件：每次攻擊時若目標為線路怪物\n◎傷害：{magic|目前生命值 3.7% 額外魔法傷害}\n\n【等級 2】\n他擁有耀眼的踢技，綽號「黑足」。\n\n◎發動條件：攻擊時 22.5% 機率\n◎基本效果：暈眩單一敵人 0.25 秒\n◎額外效果：流星蕎麥麵踢、火焰光譜或無痛射擊發動時，對單一敵人造成 {magic|450,000 (x1 ~ 1.5) 魔法傷害}\n\n魔神風腳\n◎發動條件：每次攻擊時若目標為線路怪物\n◎傷害：{magic|目前生命值 3.7% 額外魔法傷害}",
+        "description_en": "【Level 1】\nActivation chance is 20% on attack. Other effects match level 2.\n\n【Level 2】\nHe possesses dazzling kicking skills and is nicknamed \"Black Leg.\"\n\n◎Activation Condition: 22.5% chance on attack\n◎Basic Effect: Stuns a single enemy for 0.25 seconds\n◎Additional Effect: When Meteor Soba Kick, Flame Spectrum, or Painless Shot is activated, deals 450,000 (x1 ~ 1.5) {magic|magic damage} to a single enemy\n\nIfrit Zamb\n◎Activation Condition: If the target is a lane monster on every attack\n◎Damage: 3.7% of current health bonus {magic|magic damage}"
+      },
+      {
+        "id": "A04V",
         "name": "流星蕎麥踢",
         "name_en": "Meteor Soba Kick",
         "type": "",
-        "description": "魔力 115，600 範圍 333 萬{magic|魔法}，單體另加 200 萬。",
-        "description_en": "Consuming 115 points of magic energy, enemies within a radius of 600 units sustain a {magic|magic damage} of 3,330,000. Each individual enemy further suffers an additional damage of 2,000,000."
+        "description": "香吉士在惡魔風腳狀態下對敵人施展流星般的踢擊。\n-「我的熱情！！！超越火焰的溫度！」\n\n◎發動條件：魔力 115\n◎傷害：{magic|對 600 範圍造成 3,330,000 魔法傷害}\n　▶ 對單體敵人造成 {magic|200 萬追加魔法傷害}",
+        "description_en": "Sanji delivers a meteor-like kick to the enemy while in Diable Jambe.\n- \"My passion!!! surpasses the temperature of the flame!\"\n\n◎Activation Condition: Mana 115\n◎Damage: 3,330,000 {magic|magic damage} in a 600 range\n　▶ Deals 2 million additional {magic|magic damage} to a single enemy"
       },
       {
-        "id": "skill-10-21-96ed115f1a",
-        "name": "黑足／普攻",
-        "name_en": "Black Leg and Basic Attacks",
-        "type": "passive",
-        "description": "20% 單體{control|暈 0.25 秒}；指定技能發動時單體 45 萬 ×1～1.5 {magic|魔法}。每次攻擊一般路線怪追加目前生命 3.7% {magic|魔法}。",
-        "description_en": "Has a {chance|20% chance} to stun one target for 0.25 seconds. When the specified skills trigger, deals 450,000 × 1–1.5 {magic|magic damage} to one target. Each attack deals additional {magic|magic damage} equal to 3.7% of current HP to regular lane monsters."
-      },
-      {
-        "id": "skill-10-21-eb24c6e25d",
-        "name": "火焰光譜",
-        "name_en": "Flame Spectrum",
+        "id": "A04U",
+        "name": "惡魔風腳・無痛射擊《強化》",
+        "name_en": "Diable Jambe · Painless Shot (Enhanced)",
         "type": "",
-        "description": "15%，475 範圍 55.25 萬{magic|魔法}。",
-        "description_en": "During attacks, there is a {chance|15% chance} that enemies within a radius of 475 units will suffer 552,500 {magic|magic damage}."
+        "description": "【等級 1】\n於惡魔風腳狀態發出強力踢擊。\n◎發動條件：攻擊時 5% 機率\n◎範圍：500\n◎傷害：{magic|800,000 魔法傷害}\n◎暈眩：降低被技能命中的敵人 50% 移動速度，持續 3.5 秒。\n\n【等級 2】\n於惡魔風腳狀態發出強力踢擊。\n◎發動條件：攻擊時 5.5% 機率\n◎範圍：500\n◎傷害：{magic|800,000 魔法傷害}\n◎暈眩：降低被技能命中的敵人 50% 移動速度，持續 3.5 秒。",
+        "description_en": "【Level 1】\nActivation chance is 5% on attack. Other effects match level 2.\n\n【Level 2】\nDelivers a powerful kick while in Diablo Jambe state.\n◎Activation Condition: 5.5% chance on attack\n◎Range: 500\n◎Damage: 800,000 {magic|Magic Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 50% for 3.5 seconds."
       },
       {
-        "id": "skill-10-21-2db4c14cca",
-        "name": "羊肉踢",
-        "name_en": "Mutton Shot",
+        "id": "A04T",
+        "name": "惡魔風腳・火焰光譜《強化》",
+        "name_en": "Diable Jambe · Flame Spectrum (Enhanced)",
         "type": "",
-        "description": "{chance|攻擊時 5%}，500 範圍 80 萬{magic|魔法傷害}並緩速 50%，持續 3.5 秒。",
-        "description_en": "During attacks, there is a {chance|5% chance} that enemies within a radius of 500 units will suffer 800,000 {magic|magic damage}, and their movement speed will be reduced by 50% for 3.5 seconds."
+        "description": "【等級 1】\n以高速旋轉摩擦雙腿施展惡魔風腳。\n\n◎觸發條件：攻擊時 15% 機率\n◎範圍：475\n◎傷害：{magic|552,500 魔法傷害}\n\n【等級 2】\n以高速旋轉摩擦雙腿施展惡魔風腳。\n\n◎觸發條件：攻擊時 16% 機率\n◎範圍：475\n◎傷害：{magic|552,500 魔法傷害}",
+        "description_en": "【Level 1】\nActivation chance is 15% on attack. Other effects match level 2.\n\n【Level 2】\nUses Diable Jambe by rubbing the legs with rapid rotation.\n\n◎Activation Condition: 16% chance on attack\n◎Range: 475\n◎Damage: 552,500 {magic|Magic Damage}"
       },
       {
-        "id": "skill-10-21-moonwalk",
-        "name": "月步 Q",
+        "id": "A04W",
+        "name": "月報(Q)",
         "name_en": "Moonwalk (Q)",
-        "type": "active",
-        "description": "可在 600 範圍內瞬移，並可空中移動。",
-        "description_en": "Teleports up to 600 units and can fly."
+        "type": "",
+        "description": "高速移動一小段距離。\n\n◎基本效果：傳送至 600 範圍內\n◎額外效果：空中移動",
+        "description_en": "Moves a short distance at high speed.\n\n◎Basic Effect: Teleport within 600 range\n◎Additional Effect: Air Movement"
       },
       {
-        "id": "skill-10-21-germa-black",
-        "name": "天賦強化・傑爾馬黑",
-        "name_en": "Awakening: Germa Black",
-        "type": "passive",
-        "description": "投入 4 點天賦變身傑爾馬黑。黑足／火焰光譜／羊肉踢的觸發率提高至 22.5%／16%／5.5%。900 範圍友軍攻速 +15%，自身攻擊間隔降低 8%、攻速達最高、基礎攻擊力 +12%、技能發動率 +12.5%，每秒額外回魔 1.25。",
-        "description_en": "Spend 4 Awakening Points to transform into Germa Black. Black Leg, Flame Spectrum, and Mutton Shot have their trigger chances increased to 22.5%, 16%, and 5.5%, respectively. Allies within 900 range gain 15% attack speed. This unit’s attack interval is reduced by 8%, attack speed reaches its maximum, base attack damage increases by 12%, skill trigger chance increases by 12.5%, and it regenerates an additional 1.25 mana per second."
+        "id": "A04X",
+        "name": "屬性強化・傑爾馬黑",
+        "name_en": "Attribute Enhancement · Germa Black",
+        "type": "",
+        "description": "變身為傑爾馬黑。\n\n◎基本效果：單位變更為 「傑爾馬黑」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Transforms into Germa Black.\n\n◎Basic Effect: Change unit to 'Zerma Black'\n◎Cost: Requires 4 Attribute Points"
+      },
+      {
+        "id": "A050",
+        "name": "廚師之路",
+        "name_en": "The Path of a Chef",
+        "type": "",
+        "description": "我是一名熱情的色情廚師。\n\n◎基本效果：提高友方單位 15% 攻擊速度\n◎範圍：900\n◎額外效果：提高自身屬性\n　▶ 攻擊冷卻降低 8%，攻擊速度達到最大\n　▶ 基礎攻擊傷害提高 12%\n　▶ 技能發動機率提高 12.5%\n　▶ 魔力回復每秒提高 1.25",
+        "description_en": "I am a passionate erotic chef.\n\n◎Basic Effect: Increases friendly unit attack speed by 15%\n◎Range: 900\n◎Additional Effect: Increases your stats\n　▶ Attack cooldown reduced by 8% and attack speed at maximum\n　▶ Increases base attack damage by 12%\n　▶ Skill activation probability increased by 12.5%\n　▶ Increase mana regeneration by 1.25 per second"
       }
     ]
   },
@@ -11391,36 +11817,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-22-ac36ac7f4f",
-        "name": "範圍霸氣",
-        "name_en": "Area Haki",
+        "id": "A0S2",
+        "name": "屬性強化・神避",
+        "name_en": "Attribute Enhancement · Kamusari",
         "type": "",
-        "description": "魔力 35 或每 14.25 秒自動發動，1,100 範圍 150 萬{magic|魔法傷害}並{control|暈眩 3 秒}，無視抗性。另對自身周圍 1,050 範圍每 0.5 秒造成 15 萬魔法傷害。",
-        "description_en": "Consumes 35 points of mana. It automatically activates every 14.25 seconds. Enemies within a radius of 1,100 units suffer 1,500,000 {magic|magic damage}, resulting in a {control|stun for 3 seconds}. Resistance to this damage is ignored. Additionally, a radius of 1,050 units around the weapon deals 150,000 {magic|magic damage} every 0.5 seconds."
+        "description": "使用更強大的霸王色霸氣。\n\n◎基本效果：獲得技能 「神避」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses a more powerful Conqueror's Haki.\n\n◎Basic Effect: Skill 'Kamusari' Acquire\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-22-fb1168cb2d",
-        "name": "接近觸發",
-        "name_en": "Proximity Trigger",
+        "id": "A0I2",
+        "name": "霸王色霸氣 - 傑克・Lv.2",
+        "name_en": "Conqueror's Haki - Shanks · Lv.2",
         "type": "",
-        "description": "1,050 範圍，單體最大生命 3% {magic|魔法}、{control|暈 0.625 秒}，並使目標承受的{magic|魔法傷害}增加 10%。發動時另有 16% 機率追加最大生命 3%＋100 萬{magic|魔法傷害}，以及 7.25% 機率追加最大生命 6%＋100 萬{magic|魔法傷害}並{control|暈眩 3 秒}。每個目標僅觸發一次，Boss／狂暴無視條件全部發動。",
-        "description_en": "Within 1,050 range, deals {magic|magic damage} equal to 3% of max HP to one target and stuns it for 0.625 seconds and increases the {magic|magic damage} it takes by 10%. On activation, has a {chance|16% chance} to add 3% of max HP plus 1,000,000 {magic|magic damage}, and a {chance|7.25% chance} to add 6% of max HP plus 1,000,000 {magic|magic damage} and {control|stun for 3 seconds}. Can trigger once per target. All effects trigger against Bosses and Berserk enemies regardless of the usual conditions."
+        "description": "強大的霸王色霸氣，光是靠近就足以令人窒息。\n\n◎基本效果：每 0.5 秒對自身周圍 1050 範圍內的敵人造成 {magic|150,000 魔法傷害}。\n◎霸氣：敵人接近自身周圍 1050 範圍時發動\n◎傷害：單體敵人承受 {magic|總生命 3% 魔法傷害} + 暈眩 0.625 秒\n　▶ 發動時 16% 機率造成 {magic|總生命 3% + 100 萬追加魔法傷害}\n　▶ 發動時 7.25% 機率額外造成 {magic|總生命 6% + 100 萬魔法傷害} 並暈眩 3 秒\n　▶ 所有效果皆對 BOSS 與狂暴敵人生效\n　▶ 霸氣對每個單位僅發動一次，且不與其他霸氣疊加。\n◎額外效果：對目標造成 魔法傷害增幅 10%",
+        "description_en": "It is a powerful Conqueror's Haki strong enough to suffocate you just by getting close.\n\n◎Basic Effect: Deals 150,000 {magic|magic damage} to enemies within a 1050 radius around yourself every 0.5 seconds.\n◎Haki: Activates when an enemy approaches within a 1050 radius around yourself\n◎Damage: Single enemy 3% of total HP {magic|magic damage} + 0.625 second stun\n　▶ 16% chance on trigger 3% of total health + 1 million bonus {magic|magic damage}\n　▶ When triggered, 7.25% chance to deal an additional 6% of total health + 1 million {magic|magic damage} and stun for 3 seconds\n　▶ All effects trigger on bosses and enraged enemies\n　▶ Haki activates only once per entity and does not stack with other Haki.\n◎Additional Effect: Increases {magic|magic damage} taken by the target by 10%."
       },
       {
-        "id": "skill-10-22-fa39a444bb",
-        "name": "普攻分支",
-        "name_en": "Basic Attack Effects",
-        "type": "passive",
-        "description": "{chance|攻擊時 9%／11%} 對目標周圍 800 範圍分別造成 42.5 萬／35 萬{magic|魔法傷害}並暈眩 2／2.25 秒，無視 50% 抗性。{chance|攻擊時 12%} 對單體觸發 10 倍暴擊、追加 50 萬物理傷害並暈眩 3 秒。",
-        "description_en": "Attacks have separate 9% and 11% chances to deal 425,000 and 350,000 {magic|magic damage}, respectively, in a radius of 800 around the target. These effects stun for 2 and 2.25 seconds, respectively, ignoring 50% of resistance. Attacks also have a {chance|12% chance} to land a 10× critical hit against one target, deal 500,000 additional {physical|physical damage}, and {control|stun for 3 seconds}."
+        "id": "A0I1",
+        "name": "魅力",
+        "name_en": "Charisma",
+        "type": "",
+        "description": "身為紅髮海賊團船長與四皇之一，擁有驚人的魅力。\n- 「傷疤不重要。重要的是教訓。」\n\n◎基本效果 : 自身攻擊速度提高 20%",
+        "description_en": "As the captain of the Red Hair Pirates and one of the Four Emperors, he possesses tremendous charisma.\n- \"The scar isn't important. The important thing is the lesson.\"\n\n◎Basic Effect: Increases your attack speed by 20%"
       },
       {
-        "id": "skill-10-22-divine-departure",
-        "name": "天賦強化・神避",
-        "name_en": "Awakening: Divine Departure",
-        "type": "active",
-        "description": "投入 4 點天賦取得，限對 Boss／故事使用。施法 2.7 秒，指定點 800 範圍 400 萬{important|固定傷害}。路線怪另受最大生命 15%，Boss 另受目前生命 10%，故事另受最大生命 10% 的固定傷害。範圍暈眩 2 秒並無視 50% 抗性，緩速 99% 持續 3 秒。{important|冷卻 150 秒}。",
-        "description_en": "Unlocked with 4 Awakening Points. Can only be cast against Bosses and Story targets. After a 2.7-second cast, deals 4,000,000 {important|fixed damage} in a radius of 800 around the target point. Lane monsters, Bosses, and Story targets take additional {important|fixed damage} equal to 15% of max HP, 10% of current HP, and 10% of max HP, respectively. Stuns enemies in the area for 2 seconds, ignoring 50% of resistance, and slows them by 99% for 3 seconds. {important|Cooldown: 150 seconds}."
+        "id": "A0I0",
+        "name": "撕裂天空的氣魄",
+        "name_en": "Sky-tearing spirit",
+        "type": "",
+        "description": "使用足以撕裂天空的氣魄。\n\n◎觸發條件：普攻時 9% 機率\n◎範圍：敵人周圍 800 範圍\n◎傷害：{magic|425000 魔法傷害}\n◎額外效果：受影響區域暈眩 2 秒（無視 50% 抗性）",
+        "description_en": "Uses a spirit strong enough to tear the sky apart.\n\n◎Activation Condition: 9% chance on basic attack\n◎Range: 800 range around enemies\n◎Damage: 425000 {magic|Magic Damage}\n◎Additional Effect: Stuns for 2 seconds in the affected area (ignores 50% resistance)"
+      },
+      {
+        "id": "A0DE",
+        "name": "勇氣劍術・Lv.3",
+        "name_en": "Swordsmanship of Valor · Lv.3",
+        "type": "",
+        "description": "將霸氣注入斬擊，造成強力傷害。\n\n◎發動條件：普通攻擊時 12% 機率造成 10 倍爆擊傷害 + {physical|500,000 物理傷害}\n◎額外效果：暈眩單一敵人 3 秒\n\n霸王色霸氣\n◎發動條件：普通攻擊時 11% 機率\n◎範圍：敵人周圍 800 範圍\n◎傷害：{magic|350,000 魔法傷害}\n◎額外效果：影響區域內暈眩 2.25 秒（無視 50% 抗性）",
+        "description_en": "Infuses sword strikes with Haki to inflict powerful damage.\n\n◎Activation Condition: 12% chance on basic attack to deal 10x critical damage + 500,000 {physical|physical damage}\n◎Additional Effect: Stun single enemy for 3 seconds\n\nHaki of the Conqueror\n◎Activation Condition: 11% chance on basic attack\n◎Range: 800 range around enemies\n◎Damage: 350,000 {magic|Magic Damage}\n◎Additional Effect: 2.25 second stun in the affected area (ignores 50% resistance)"
+      },
+      {
+        "id": "A0XO",
+        "name": "精神顯現",
+        "name_en": "Manifestation of Spirit",
+        "type": "",
+        "description": "展現龐大力量。\n\n◎發動條件：每 14.25 秒自動發動\n　▶ 魔力集滿 35 時發動（基礎回復 1.35）\n◎範圍：1100\n◎傷害：{magic|1,500,000 魔法傷害}\n◎額外效果：受影響區域暈眩 3 秒（無視抗性）",
+        "description_en": "Manifests immense power.\n\n◎Activation Condition: Automatically activates every 14.25 seconds\n　▶ Activates when 35 mana is filled (Base HP regeneration 1.35)\n◎Range: 1100\n◎Damage: 1,500,000 {magic|Magic Damage}\n◎Additional Effect: Stun for 3 seconds in the affected area (ignores resistance)"
       }
     ]
   },
@@ -11479,44 +11921,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-23-9d59940465",
-        "name": "海王類俯衝",
-        "name_en": "Sea King Dive",
+        "id": "A0RS",
+        "name": "屬性強化・海王類統治者",
+        "name_en": "Attribute Enhancement · Ruler of the Sea Kings",
         "type": "",
-        "description": "魔力 120，800 範圍 335 萬＋已損失生命 6% ×1～1.5 {magic|魔法}，{control|暈 3 秒}、{control|無視抗性}。",
-        "description_en": "Consumes 120 points of mana. Enemies within a radius of 800 units receive a {magic|magic damage} of 3,350,000 plus 6% of their lost health multiplied by 1 to 1.5. Enemies also experience a {control|stun for 3 seconds}, and their resistance to this damage is ignored."
+        "description": "沉睡的力量覺醒，展現古代兵器波塞頓的權威。\n\n◎基本效果：獲得技能 「海王類之王」\n◎額外效果：每完成一個「航海目標」獲得 270 EXP\n◎消耗：需要 4 點屬性點數",
+        "description_en": "The slumbering power awakens and reveals the authority of the ancient weapon Poseidon.\n\n◎Basic Effect: Skill 'Ruler of the Sea Kings' Acquire\n◎Additional Effect: Gain 270 EXP for each 'Sailing Objective' cleared\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-23-26a3198889",
-        "name": "古代兵器波塞頓",
-        "name_en": "Ancient Weapon Poseidon",
+        "id": "A0KZ",
+        "name": "海王類潛水・Lv.2",
+        "name_en": "Sea King Dive · Lv.2",
         "type": "",
-        "description": "4%，1,000 範圍每 0.25 秒 45 萬 ×1～1.5 {magic|魔法}，共 2.5 秒；{important|絕對冷卻 5 秒}。",
-        "description_en": "Has a {chance|4% chance} to deal 450,000 × 1–1.5 {magic|magic damage} every 0.25 seconds for 2.5 seconds in a radius of 1,000. {important|Absolute cooldown: 5 seconds}."
+        "description": "【等級 1】\n海王類以龐大身軀潛入，造成驚人傷害。\n\n◎發動條件：魔力 120\n◎範圍：800\n◎傷害：{magic|3,350,000 + 已損失生命 6%(x1~1.5) 魔法傷害}\n　▶ 敵人目前生命越低，傷害越強。\n◎額外效果：受影響區域暈眩 3 秒（無視抗性）\n\n【等級 2】\n海王類以龐大身軀潛入，造成巨大傷害。\n\n◎發動條件：魔力 120\n◎範圍：800\n◎傷害：{magic|4,500,000 + 已損失生命 8%(x1~1.5) 魔法傷害}\n　▶ 敵人目前生命越低，傷害越強。\n◎額外效果：受影響區域暈眩 3 秒（無視抗性）",
+        "description_en": "【Level 1】\nAt 120 mana, deals 3,350,000 + 6% of missing HP (×1–1.5) as {magic|magic damage} within 800 range. Stuns for 3 seconds regardless of resistance.\n\n【Level 2】\nThe Sea King dives with its massive body and inflicts massive damage.\n\n◎Activation Condition: 120 Mana\n◎Range: 800\n◎Damage: 4,500,000 + 8% of missing health(x1~1.5) {magic|magic damage}\n　▶ Deals more powerful damage the lower the enemy's current health.\n◎Additional Effect: 3-second stun in the affected area (ignores resistance)"
       },
       {
-        "id": "skill-10-23-6713a4285f",
-        "name": "海流調整",
-        "name_en": "Current Control",
+        "id": "A0L1",
+        "name": "古代兵器波塞頓・Lv.2",
+        "name_en": "Ancient Weapon Poseidon · Lv.2",
         "type": "",
-        "description": "{chance|攻擊時 12%}，600 範圍 38 萬{magic|魔法傷害}並暈眩 2.35 秒，無視抗性。普攻具有 300 範圍濺射，另有 17% 造成 300 範圍 25 萬物理傷害及 3 倍暴擊。可空中移動。",
-        "description_en": "Attacks have a {chance|12% chance} to deal 380,000 {magic|magic damage} and {control|stun for 2.35 seconds} in a radius of 600, ignoring resistance. Basic attacks have a splash radius of 300. A separate {chance|17% chance} deals 250,000 {physical|physical damage} in a radius of 300 and triggers a 3× critical hit. This unit can fly."
+        "description": "【等級 1】\n統治海王類的人魚公主白星，是「古代兵器波賽頓」。\n\n海王類波浪攻擊\n◎發動條件：攻擊時 4% 機率\n◎範圍：以敵人為中心 1000 範圍\n◎傷害：每 0.25 秒 {magic|450,000(x1~1.5) 魔法傷害}\n◎持續時間：2.5 秒\n◎絕對冷卻：5 秒\n\n【等級 2】\n統治海王類的人魚公主白星，是「古代兵器波賽頓」。\n\n海王類波浪大襲擊\n◎發動條件：攻擊時 4% 機率\n◎範圍：以敵人為中心 1000 範圍\n◎傷害：每 0.25 秒 {magic|450,000(x1~1.5) 魔法傷害}\n◎持續時間：2.5 秒\n◎絕對冷卻：5 秒\n\n海王出現\n◎基本效果：攻擊時 5% 機率召喚海王\n　▶ 海王會攻擊白星攻擊的對象。\n◎咬擊：海王攻擊時發動\n　▶ 500 範圍 {magic|150,000 魔法傷害}\n◎撕臂：海王攻擊時 25% 機率發動\n　▶ 575 範圍 {magic|200,000 + 已損失生命 1% 魔法傷害}\n◎追加效果：白星力量每 1 點，傷害增加 10,000\n◎持續時間：15 秒\n◎絕對冷卻：20 秒",
+        "description_en": "【Level 1】\nSea King Wave Attack has a 4% chance on attack to deal 450,000 (×1–1.5) {magic|magic damage} every 0.25 seconds for 2.5 seconds within 1,000 range of the enemy. Absolute cooldown is 5 seconds.\n\n【Level 2】\nShirahoshi, the mermaid princess who rules over the sea kings, is the 'Ancient Weapon Poseidon'.\n\nSea King Wave Attack\n◎Activation Condition: 4% chance on attack\n◎Range: 1000 range centered on the enemy\n◎Damage: Every 0.25 seconds 450,000(x1~1.5) {magic|magic damage}\n◎Duration: 2.5 seconds\n◎Absolute Cooldown: 5 seconds\n\nAppearance of the Sea King\n◎Basic Effect: 5% chance to summon Sea King on attack\n　▶ The Sea King attacks the target that Shirahoshi attacks.\n◎Bite: Activates when Sea King attacks\n　▶ 500 range 150,000 {magic|magic damage}\n◎Arm Tear: 25% chance to activate when Sea King attacks\n　▶ 575 Range 200,000 + 1% of missing HP {magic|Magic Damage}\n◎Additional Effect: Damage increases by 10,000 for every 1 point of Shirahoshi's Power\n◎Duration: 15 seconds\n◎Absolute Cooldown: 20 seconds"
       },
       {
-        "id": "skill-10-23-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0L0",
+        "name": "小美人魚",
+        "name_en": "The Little Mermaid",
         "type": "",
-        "description": "投入 4 點天賦後，每完成一個航海目標獲得 270 經驗。16 級強化波塞頓並解鎖海王，20 級全屬性 +10，24 級強化海王類俯衝為 450 萬＋已損失生命 8% ×1～1.5 的魔法傷害。",
-        "description_en": "After spending 4 Awakening Points, completing a voyage objective grants 270 XP. Level 16 upgrades Poseidon and unlocks the Sea King. Level 20 grants 10 to all attributes. Level 24 upgrades the Sea King’s dive to deal 4,500,000 plus 8% of missing HP × 1–1.5 as {magic|magic damage}."
+        "description": "這是在人魚中也格外巨大的美人魚公主。\n- 「這次我想去更遠的地方。去海面上陸地那個叫真正森林的地方……」\n\n◎基本效果：普攻 300 範圍濺射\n◎額外效果：攻擊時 17% 機率對 300 範圍造成額外物理傷害 {physical|250,000 + 3 倍暴擊}\n◎額外效果 2：可在空中移動",
+        "description_en": "This is a giant mermaid princess, even among mermaids.\n- \"This time, I want to go even further. To a place called a real forest on land above the sea...\"\n\n◎Basic Effect: Basic attack 300 range splash\n◎Additional Effect: 17% chance on attack to deal additional {physical|physical damage} in a 300 range 250,000 + 3x critical hit\n◎Additional Effect 2: Air movement possible"
       },
       {
-        "id": "skill-10-23-sea-king",
-        "name": "海王召喚",
-        "name_en": "Sea King Summon",
-        "type": "passive",
-        "description": "達到天賦的 16 級門檻後，攻擊時 5% 召喚海王 15 秒。海王攻擊白星的目標，每擊對 500 範圍造成 15 萬魔法，另有 25% 對 575 範圍造成 20 萬＋已損失生命 1% 魔法，每點白星力量使後者提高 1 萬。{important|絕對冷卻 20 秒}。",
-        "description_en": "After reaching the Awakening level threshold of 16, attacks have a {chance|5% chance} to summon a Sea King for 15 seconds. It attacks Shirahoshi’s target, dealing 150,000 {magic|magic damage} per hit in a radius of 500. It also has a {chance|25% chance} to deal 200,000 plus 1% of missing HP as {magic|magic damage} in a radius of 575. Each point of Shirahoshi’s Strength adds 10,000 to the latter effect. {important|Absolute cooldown: 20 seconds}."
+        "id": "A0L7",
+        "name": "海流調節",
+        "name_en": "Ocean Current Adjustment",
+        "type": "",
+        "description": "使用白星操縱洋流的能力擾亂敵人。\n\n◎觸發條件：攻擊時 12% 機率\n◎範圍：600\n◎傷害：{magic|380,000 魔法傷害}\n◎額外效果：受影響區域暈眩 2.35 秒（無視抗性）",
+        "description_en": "Use Shirahoshi's ability to manipulate ocean currents to confuse the enemy.\n\n◎Activation Condition: 12% chance on attack\n◎Range: 600\n◎Damage: 380,000 {magic|Magic Damage}\n◎Additional Effect: 2.35 second stun in the affected area (ignores resistance)"
       }
     ]
   },
@@ -11575,52 +12017,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-24-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|防禦降低 35}。普攻使單體緩速 85%，每秒受到 85 萬{magic|魔法傷害}，持續 5 秒。",
-        "description_en": "Reduces enemy defense by 35 within 850 range. Basic attacks slow one target by 85% and deal 850,000 {magic|magic damage} per second for 5 seconds."
-      },
-      {
-        "id": "skill-10-24-2bae030087",
-        "name": "森林人",
-        "name_en": "Forest Man",
+        "id": "A11Y",
+        "name": "屬性強化・樹葬",
+        "name_en": "Attribute Enhancement · Tree Burial",
         "type": "",
-        "description": "魔力 130 {important|變身} 7 秒、400 範圍濺射，獲養分 1 層；相關持續攻擊每秒 145 萬 ×1～1.5 {physical|物理}共 3 秒，依智力及養分成長。",
-        "description_en": "Costs 130 mana. Transforms for 7 seconds, granting splash damage in a radius of 400 and 1 Nutrient stack. The associated damage over time deals 1,450,000 × 1–1.5 {physical|physical damage} per second for 3 seconds and scales with Intelligence and Nutrients."
+        "description": "以覆蓋地面的無數樹藤綑綁制伏敵人。\n\n◎基本效果：獲得技能 「樹葬」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Subdue enemies by binding them with countless tree vines that cover the ground.\n\n◎Basic Effect: Skill 'Tree Burial' Acquire\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-24-821ce3a460",
-        "name": "範圍技能",
-        "name_en": "Area Skill",
-        "type": "",
-        "description": "5%，自身 950 範圍 75 萬 ×1～1.5 {physical|物理}，其中 10% 加養分。",
-        "description_en": "During attacks, there is a {chance|5% chance} that enemies within a radius of 950 units from the attacker will receive 750,000 × 1–1.5 points of {physical|physical damage}. Additionally, 10% of this damage can be converted into nourishment."
-      },
-      {
-        "id": "skill-10-24-e1dec0d8af",
+        "id": "A0SY",
         "name": "培育森林",
         "name_en": "Forestation",
         "type": "",
-        "description": "{chance|攻擊時 14%}，500 範圍 55 萬 ×1～1.5 {physical|物理傷害}＋25 萬{magic|魔法傷害}，並{control|緩速 25%、降防 15}，持續 3 秒。",
-        "description_en": "Attacks have a {chance|14% chance} to deal 550,000 × 1–1.5 {physical|physical damage} plus 250,000 {magic|magic damage} in a radius of 500. Affected enemies are slowed by 25% and lose 15 defense for 3 seconds."
+        "description": "使其周圍森林化，逐漸化為巨大森林並變得強大。\n\n◎基本效果：隨著 養分疊加 累積，自身體型與技能傷害提高\n　▶ 每 10 層，森林人形態傷害提高 7,000（最高 56,000）\n　▶ 每 10 層，森林人形態體型變大，攻擊速度提高 7%（最高 56%）\n　▶ 最高 80 層",
+        "description_en": "It forests its surroundings, gradually taking on the form of a massive forest and becoming powerful.\n\n◎Basic Effect: As Nutrient Stacks accumulate, your size and skill damage increase\n　▶ Forest Man form damage increases by 7,000 (max 56,000) for every 10 stacks\n　▶ For every 10 stacks, Forest Man form grows in size and increases attack speed by 7% (max 56%)\n　▶ Max 80 stacks"
       },
       {
-        "id": "skill-10-24-aa6dcdf688",
-        "name": "成長",
-        "name_en": "Scaling",
+        "id": "A15F",
+        "name": "金證森林",
+        "name_en": "Geumjeung Forest",
         "type": "",
-        "description": "養分最多 80 層；每 10 層提升{important|變身}攻擊與攻速，最高 +56,000／+56%。",
-        "description_en": "It contains up to 80 layers of nutrients. With each layer added, the attack power and attack speed increase by 10 units. The maximum increase can reach +56,000 / +56%."
+        "description": "巨大森林化為人形，迅速將周圍自然變成森林。\n\n◎發動條件 : 魔力 130（基礎回復 0.25 / 攻擊時 +1）\n◎基本效果 : 變身為森林人並施放森林化\n◎追加效果 : 基礎攻擊傷害、攻擊速度改變\n　▶ 基本攻擊 400 範圍濺射\n　▶ 持續 7 秒\n◎追加效果 2 : 發動時獲得 1 層養分\n\n林業\n◎範圍 : 以自身為中心 600 範圍 + 直線 405 範圍\n◎傷害 : 每 1 秒{physical|1.45 million (x1~1.5) 物理傷害/秒}\n　▶ 持續 3 秒\n　▶ 每 1 點智力使傷害提高 14,500 / 每層養分使傷害提高 10,000",
+        "description_en": "A giant forest takes on a human form and rapidly transforms the surrounding nature into a forest.\n\n◎Activation Condition: Mana 130 (Base recovery 0.25 / +1 on attack)\n◎Basic Effect: Transform into a forest human and cast Forest Transformation\n◎Additional Effect: Base Attack Damage, Attack Speed Change\n　▶ Basic attack 400 range splash\n　▶ Duration 7 seconds\n◎Additional Effect 2: When triggered Gain 1 stack of Nutrient\n\nForestry\n◎Range: Self-centered 600 range + straight line 405 range\n◎Damage: Every 1 second 1.45 million (x1~1.5) {physical|physical damage} per second\n　▶ Duration 3 seconds\n　▶ Damage increased by 14,500 per 1 Intelligence / Damage increased by 10,000 per Nutrient stack"
       },
       {
-        "id": "skill-10-24-tree-burial",
-        "name": "天賦強化・樹葬",
-        "name_en": "Awakening: Tree Burial",
-        "type": "passive",
-        "description": "投入 4 點天賦後，自身周圍 875 範圍每 2 秒造成 35 萬 ×1～1.5 {physical|物理傷害}並施加破甲 1，上限 75。對範圍內破甲至少 40 的敵人發動霸氣，使其受到的所有傷害增加 50% 並束縛至死亡。每個目標只發動一次，且與其他霸氣互斥。",
-        "description_en": "Spend 4 Awakening Points to deal 350,000 × 1–1.5 {physical|physical damage} and apply 1 {control|Armor Break} stack every 2 seconds in a radius of 875 around this unit, up to 75 stacks. Haki triggers against enemies in range with at least 40 {control|Armor Break} stacks, increasing all damage taken by 50% and rooting them until death. Triggers once per target and does not stack with other Haki."
+        "id": "A15G",
+        "name": "森森果實・Lv.2",
+        "name_en": "Forest Forest Fruit · Lv.2",
+        "type": "",
+        "description": "使用森森果實之力改變地面，破壞敵人架勢。\n\n◎基本效果：850 範圍內敵人防禦降低 35\n◎額外效果：森林化觸發時，受影響區域內敵人防禦降低 15，持續 3 秒。\n◎餘震：技能觸發時，受影響區域內移動速度降低 25%，持續 3 秒。",
+        "description_en": "Uses the power of the Forest Forest Fruit to transform the ground and break the enemy's stance.\n\n◎Basic Effect: Reduces enemy defense by 35 within an 850 range\n◎Additional Effect: When Foresting is activated, reduce enemy defense by 15 for 3 seconds within the affected area.\n◎Aftershock: When the skill is activated, movement speed within the affected area is reduced by 25% for 3 seconds."
+      },
+      {
+        "id": "A15I",
+        "name": "養分吸收",
+        "name_en": "Nutrient Absorption",
+        "type": "",
+        "description": "每次攻擊都吸收敵人養分。\n- 「就算殺掉數千人，我也要抵達草帽魯夫身邊！！」\n\n◎基本效果 : 基本攻擊使單體目標移動速度降低 85%，持續 5 秒，並造成{magic|850,000 魔法傷害/秒}\n\n全方位吸收\n◎發動條件 : 攻擊時 5% 機率\n◎範圍 : 自身周圍 950 範圍\n◎傷害 : 750k(x1~1.5) 物理傷害\n　▶ 10% 機率獲得 1 層養分\n　▶ 每層養分使傷害提高 1825\n◎追加效果 : 全方位吸收發動時回復 5 魔力\n◎追加效果 2 : 黃金森林狀態下發動機率加倍，傷害提高 25%。",
+        "description_en": "Absorbs enemy nutrients with every attack.\n- \"I will reach Straw Hat Luffy even if I have to kill thousands of people!!\"\n\n◎Basic Effect: Basic attacks reduce the movement speed of a single target by 85% for 5 seconds and deal 850,000 {magic|magic damage} per second\n\nOmnidirectional absorption\n◎Activation Condition: 5% chance on attack\n◎Range: 950 range around itself\n◎Damage: 750k(x1~1.5) {physical|Physical Damage}\n　▶ 10% chance to gain 1 Nutrient stack\n　▶ Damage increases by 1825 per Nutrient stack\n◎Additional Effect: Restores 5 Mana when All-Around Absorption is activated\n◎Additional Effect 2: Activation probability doubles and damage increases by 25% while in the Golden Forest state."
+      },
+      {
+        "id": "A15J",
+        "name": "森林培育 Lv.2",
+        "name_en": "Forest Cultivation · Lv.2",
+        "type": "",
+        "description": "【等級 1】\n快速生長樹木傷害敵人並阻礙周遭移動。\n\n◎發動條件：攻擊時 14% 機率\n◎範圍：500\n◎傷害：{physical|550k(x1~1.5) 物理傷害} + {magic|250,000 魔法傷害}\n◎暈眩：降低被技能命中的敵人 25% 移動速度，持續 3 秒\n\n【等級 2】\n快速生長樹木傷害敵人並阻礙周遭移動。\n\n◎發動條件：攻擊時 14% 機率\n◎範圍：500\n◎傷害：{physical|550k(x1~1.5) 物理傷害} + {magic|250,000 魔法傷害}\n◎暈眩：降低被技能命中的敵人 25% 移動速度，持續 3 秒\n\n樹葬\n◎基本效果：每 2 秒對自身周圍 875 範圍內的敵人造成 {physical|350,000(x1~1.5) 物理傷害}\n◎額外效果：1 層破甲（最多疊加 75 層）\n◎霸氣：對自身周圍 875 範圍內 破甲 40 層以上的敵人發動\n　▶ 觸發時 全傷害增幅 50% 並束縛至死亡\n　▶ 霸氣對每個單位僅發動一次，且不與其他霸氣疊加。",
+        "description_en": "【Level 1】\nAttacks have a 14% chance to deal 550,000 (×1–1.5) {physical|physical damage} and 250,000 {magic|magic damage} within 500 range. Slows enemies hit by 25% for 3 seconds.\n\n【Level 2】\nRapidly grows a tree to damage enemies and hinder movement in the surrounding area.\n\n◎Activation Condition: 14% chance on attack\n◎Range: 500\n◎Damage: 550k(x1~1.5) {physical|Physical Damage} + 250,000 {magic|Magic Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 25% for 3 seconds\n\ntree burial\n◎Basic Effect: Deals 350,000(x1~1.5) {physical|Physical Damage} to enemies within an 875 radius around yourself every 2 seconds\n◎Additional Effect: 1's Armor Break (Stacks up to 75)\n◎Haki: Activates on enemies within an 875 radius around yourself with Armor Break 40 or higher\n　▶ When triggered All damage amplified by 50% and bind until death\n　▶ Haki activates only once per entity and does not stack with other Haki."
       }
     ]
   },
@@ -11679,44 +12121,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-25-aafc705bc6",
-        "name": "流星火山",
-        "name_en": "Meteor Volcano",
-        "type": "",
-        "description": "魔力 135，7 顆隕石，各 465 範圍 999,999 {magic|魔法}。",
-        "description_en": "Consuming 135 points of magic energy, 7 meteorites were deployed. Enemies within a radius of 465 units from each meteorite suffered 999,999 {magic|magic damage}."
-      },
-      {
-        "id": "skill-10-25-c77276bdb5",
-        "name": "冥狗",
-        "name_en": "Hell Hound",
-        "type": "",
-        "description": "{chance|攻擊時 7.5%}，600 範圍 72.5 萬魔法傷害，單體另受 725 萬魔法傷害及暈眩 3 秒，無視抗性。每點力量提高 5,000 範圍傷害、5 萬單體傷害。狂暴另受最大生命 18% 的固定傷害。",
-        "description_en": "During attacks, there is a {chance|7.5% chance} that enemies within a radius of 600 units will suffer 725,000 {magic|magic damage}. Individual enemies also incur 7,250,000 {magic|magic damage}, along with a {control|stun for 3 seconds}. Resistance to this damage is ignored. Each additional point of strength increases the damage dealt by 5,000 units, and total damage per unit increases by 50,000 units. The Furious state also inflicts a {important|fixed damage} equal to 18% of the target’s max HP."
-      },
-      {
-        "id": "skill-10-25-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "攻擊時 10% 觸發大噴火，475 範圍 42.5 萬魔法傷害並使單體暈眩 2.6 秒。使用技能後，700 範圍在 2 秒內每 0.2 秒受到 15 萬魔法傷害，並緩速 12% 持續 2 秒。",
-        "description_en": "During an attack, there is a {chance|10% chance} of triggering a massive firestorm. Enemies within a radius of 475 units will suffer 425,000 {magic|magic damage}, causing them to become dizzy for 2.6 seconds. After using this skill, the area with a radius of 700 units will receive 150,000 {magic|magic damage} every 0.2 seconds over a period of 2 seconds. Additionally, the movement speed of enemies in this area will be reduced by 12% for 2 seconds."
-      },
-      {
-        "id": "skill-10-25-2309c749a1",
-        "name": "徹底正義",
+        "id": "A0YQ",
+        "name": "徹底的正義",
         "name_en": "Thorough Justice",
         "type": "",
-        "description": "攻擊 Boss／狂暴每 3.5 秒立即冥狗，同目標每次傷害 +100%。",
-        "description_en": "When attacking a Boss or in a violent state, the Minion is immediately summoned every 3.5 seconds. The damage per hit for the same target increases by 100%."
+        "description": "激進且殘酷徹底的正義感完全消除風險因素。\n- 「不容許名為海賊的『邪惡』！」\n\n◎發動條件 : 命中 BOSS 或狂暴敵人時每 3.5 秒發動\n◎基本效果 : 立即對目標施放名言\n◎追加效果 : 由「嚴格正義」發動的「死亡球」每次命中同一目標時傷害提高 100%。",
+        "description_en": "A radical and brutally thorough sense of justice completely eliminates risk factors.\n- \"Do not tolerate the 'evil' called pirates!\"\n\n◎Activation Condition: Activates every 3.5 seconds upon hitting a boss or enraged enemy\n◎Basic Effect: Instantly cast a famous line on the target\n◎Additional Effect: 'Death Sphere' triggered by 'Strict Justice' deals 100% more damage each time it hits the same target."
       },
       {
-        "id": "skill-10-25-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0LO",
+        "name": "屬性強化・流星火山轟擊",
+        "name_en": "Attribute Enhancement · Meteor Volcano Bombardment",
         "type": "",
-        "description": "投入 4 點天賦後，流星火山增加至八顆隕石、集中於攻擊目標。每顆傷害為 999,999＋力量 ×5 萬的魔法傷害，單體另受 200 萬魔法傷害。",
-        "description_en": "After spending 4 Awakening Points, Meteor Volcano fires 8 meteors concentrated around the attack target. Each deals 999,999 plus 50,000 per point of Strength as {magic|magic damage}. One target also takes 2,000,000 {magic|magic damage}."
+        "description": "徹底摧毀敵人。\n\n◎基本效果：技能 「流星火山」 集中於單一目標\n◎額外效果：依力量造成額外傷害，流星數量 +1\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Thoroughly destroy the enemy.\n\n◎Basic Effect: Skill 'Meteor Volcano' is focused on a single target\n◎Additional Effect: Additional damage proportional to Strength and increase Meteor count by 1\n◎Cost: Requires 4 Attribute Points"
+      },
+      {
+        "id": "A0HG",
+        "name": "岩漿果實・流星火山轟炸",
+        "name_en": "Lava Lava Fruit · Meteor Volcano Bombardment",
+        "type": "",
+        "description": "【等級 1】\n從空中降下拳頭形狀的岩漿雨傷害敵人。\n\n◎發動條件：魔力 135\n◎範圍：落點範圍 465\n◎傷害：{magic|999999 魔法傷害}\n◎流星數量：7\n\n【等級 2】\n從空中降下拳頭形狀的岩漿雨傷害敵人。\n\n◎發動條件：魔力 135\n◎範圍：465 範圍\n　▶ 集中落在被攻擊目標身上。\n◎傷害：{magic|999999 + 力量 x 50,000 魔法傷害}\n　▶ 單體敵人承受 {magic|200 萬追加魔法傷害}\n◎流星數量：8",
+        "description_en": "【Level 1】\nAt 135 mana, drops 7 meteors. Each deals 999,999 {magic|magic damage} within 465 range of impact.\n\n【Level 2】\nStorms fist-shaped magma from the air to deal damage to enemies.\n\n◎Activation Condition: 135 Mana\n◎Range: 465 range\n　▶ Drops concentrated on the attacked target.\n◎Damage: 999999 + Strength x 50,000 {magic|Magic Damage}\n　▶ Single enemy 2 million bonus {magic|magic damage}\n◎Number of meteors: 8"
+      },
+      {
+        "id": "A0HB",
+        "name": "岩漿果實－名言・Lv.2",
+        "name_en": "Lava Lava Fruit - Famous · Lv.2",
+        "type": "",
+        "description": "以蘊含熔岩之力的拳頭貫穿敵人身體。\n\n◎發動條件：攻擊時 7.5% 機率\n◎範圍：600\n◎傷害：{magic|725000 魔法傷害}\n　▶ 對單一敵人額外造成 {magic|7,250,000 魔法傷害} 並暈眩 3 秒（無視抗性）\n　▶ 每 1 點力量使範圍傷害提高 5,000、單體傷害提高 50,000\n　▶ 對狂暴單位造成 {important|總生命值 18% 的額外真實傷害}",
+        "description_en": "Delivers a punch imbued with the power of lava to the enemy, piercing their body.\n\n◎Activation Condition: 7.5% chance on attack\n◎Range: 600\n◎Damage: 725000 {magic|Magic Damage}\n　▶ Deals an additional 7,250,000 {magic|magic damage} to a single enemy and stuns for 3 seconds (ignores resistance)\n　▶ Increases area damage by 5,000 and single-target damage by 50,000 per 1 Strength\n　▶ Deals 18% of total health as additional {important|true damage} to enraged units"
+      },
+      {
+        "id": "A0E8",
+        "name": "融化大地的熱度・Lv.2",
+        "name_en": "Heat That Melts the Earth · Lv.2",
+        "type": "",
+        "description": "熔岩開始影響周圍區域。\n\n◎基本效果：使用技能時，在 700 半徑內持續造成傷害 2 秒。\n◎傷害：每 0.2 秒 {magic|150,000 魔法傷害}\n◎餘震：受影響區域內移動速度降低 12%，持續 2 秒。",
+        "description_en": "The lava begins to affect the surrounding area.\n\n◎Basic Effect: When using the skill, deals continuous damage in a 700 radius for 2 seconds.\n◎Damage: Every 0.2 seconds 150,000 {magic|magic damage}\n◎Aftershock: Reduces movement speed by 12% for 2 seconds within the affected area."
+      },
+      {
+        "id": "A06S",
+        "name": "岩漿果實・大噴火",
+        "name_en": "Lava Lava Fruit · Great Eruption",
+        "type": "",
+        "description": "將岩漿果實的力量發揮至極限。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：475\n◎傷害：{magic|425000 魔法傷害} 並使單體敵人暈眩 2.6 秒",
+        "description_en": "Maximizes the power of the Lava Lava Fruit.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 475\n◎Damage: 425000 {magic|Magic Damage} and stun a single enemy for 2.6 seconds"
       }
     ]
   },
@@ -11786,52 +12236,60 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-26-cc822dc164",
-        "name": "人獸化",
-        "name_en": "Hybrid Form",
+        "id": "A12Z",
+        "name": "屬性強化・白沙丘",
+        "name_en": "Attribute Enhancement · White Sand Dune",
         "type": "",
-        "description": "能量 95，3.5 秒{buff|攻擊 +75,000}、基礎攻擊冷卻 -0.07 秒，霸王纏繞率升至 25%、每擊魔幻刃。",
-        "description_en": "Energy: 95. Attack duration: 3.5 seconds. +75,000 damage. Basic attack cooldown reduced by 0.07 seconds. The rate at which magical blades are generated increases to 25% per attack."
+        "description": "蘊含冰凍能量的打擊化為白蛇形態。\n\n◎基本效果 : 技能「冰牙」 → 「神聖白沙爪」變更\n◎追加效果 : 技能「通緝令」強化\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "A strike imbued with frozen energy takes the form of a white snake.\n\n◎Basic Effect: Skill 'Ice Fang' → 'Divine White Sand Claw' Change\n◎Additional Effect: Skill 'Wanted Order' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-26-253ddb666e",
-        "name": "霸王色纏繞",
-        "name_en": "Conqueror's Haki Infusion",
+        "id": "A12H",
+        "name": "霸王色霸氣纏繞",
+        "name_en": "Conqueror's Haki Wrap",
         "type": "",
-        "description": "17% 機率進入霸王色纏繞，持續 1.25 秒。期間攻速達最高，普攻傷害範圍 +100，每擊追加普攻傷害 20%＋15,000 的{important|固定傷害}。",
-        "description_en": "There is a {chance|17% chance} of entering the state of overwhelming encirclement, which lasts for 1.25 seconds. During this time, attack speed reaches its maximum level, and the damage range of regular attacks increases by 100. Additionally, each attack adds a {important|fixed damage} boost of 20% + 15,000."
+        "description": "使用只有少數強者能將霸王色霸氣纏繞自身的霸氣。\n\n◎觸發條件：攻擊時 17% 機率啟用霸王色霸氣增益\n◎傷害：每次命中追加 {important|基礎攻擊傷害 20% + 15,000 固定傷害}\n　▶ 持續 1.25 秒\n　▶ 持續期間攻擊速度達到最高 + 普攻傷害範圍增加 100\n\n黃金狼牙棒\n◎觸發條件：攻擊時 30% 機率\n◎傷害：{physical|50,000 物理傷害}\n◎額外效果：暈眩單體敵人 0.45 秒（無視抗性）",
+        "description_en": "Uses Haki that can only be used by a select few powerful individuals who wrap themselves in Conqueror's Haki.\n\n◎Activation Condition: 17% chance to activate Conqueror's Haki buff on attack\n◎Damage: On every hit, 20% of base attack damage + 15,000 {important|fixed damage} added\n　▶ Duration 1.25 seconds\n　▶ Increases maximum attack speed + basic attack damage range by 100 for duration\n\nGold Mace\n◎Activation Condition: 30% chance on attack\n◎Damage: 50,000 {physical|Physical Damage}\n◎Additional Effect: Stuns a single enemy for 0.45 seconds (ignores resistance)"
       },
       {
-        "id": "skill-10-26-a7bae4b61e",
-        "name": "輸出／控制",
-        "name_en": "Damage and Control",
+        "id": "A12G",
+        "name": "雷鳴八卦 Ver. 大和",
+        "name_en": "Thunderclap Eight Trigrams Ver. Yamato",
         "type": "",
-        "description": "15% 範圍普攻傷害 375%＋35 萬{important|固定}，敵人越慢增傷最高 88%；另有 30% 機率對單體造成 5 萬{physical|物理傷害}並{control|暈眩 0.45 秒、無視抗性}。魔幻刃有範圍{magic|魔法}與單體追加。",
-        "description_en": "Has a {chance|15% chance} to deal 375% of basic attack damage plus 350,000 as area {important|fixed damage}. Slower enemies take up to 88% additional damage. A separate {chance|30% chance} deals 50,000 {physical|physical damage} and stuns one target for 0.45 seconds, ignoring resistance. Phantom Blade deals area {magic|magic damage} with an additional single-target hit."
+        "description": "◎發動條件：攻擊時 15% 機率\n◎範圍：525\n◎傷害：{important|普通攻擊傷害 375% + 350,000 真實傷害}\n　▶ 敵人移動速度越低，傷害最多提升 88%。",
+        "description_en": "◎Activation Condition: 15% chance on attack\n◎Range: 525\n◎Damage: 375% of basic attack damage + 350,000 {important|true damage}\n　▶ Damage increases by up to 88% as the enemy's movement speed decreases."
       },
       {
-        "id": "skill-10-26-3ee8bb448d",
-        "name": "變身首擊",
-        "name_en": "First Hit After Transformation",
+        "id": "A12B",
+        "name": "人獸型態《強化》",
+        "name_en": "Human-Beast Form (Enhanced)",
         "type": "",
-        "description": "人獸化後首次攻擊對目標周圍 800 範圍造成 215 萬 ×0.8～1.5 {magic|魔法傷害}，後續 9 段各 70 萬 ×0.8～1.5 {physical|物理傷害}，並暈眩 2.25 秒、無視抗性。敵人移速提高 10% 的減益生效時，對最低移速 89 的敵人攻擊有 33% 機率發動魔幻刃。",
-        "description_en": "The first attack after entering hybrid form deals 2,150,000 × 0.8–1.5 {magic|magic damage} in a radius of 800 around the target, followed by 9 hits of 700,000 × 0.8–1.5 {physical|physical damage} each. {control|Stuns for 2.25 seconds}, ignoring resistance. While the debuff that raises enemy movement speed by 10% is active, attacking an enemy at the minimum movement speed of 89 has a {chance|33% chance} to trigger Phantom Blade."
+        "description": "【等級 1】\n以果實能力變身。\n\n◎觸發條件：生命 95（基礎回復 0.33／攻擊時 +1）\n　▶ 攻擊力增加 75000\n　▶ 普攻冷卻減少 0.07 秒\n　▶ 帝王纏繞觸發機率提高至 25%\n　▶ 每次命中啟用魔法封印\n　▶ 持續 3.5 秒\n\n蟲冰河\n◎觸發條件：化身首次攻擊時施展蟲冰河\n◎範圍：以敵人為中心 800\n◎首擊傷害：{magic|2,150,000(x0.8~1.5) 魔法傷害}\n◎後續傷害：{physical|700,000(x0.8~1.5) x 9 物理傷害}\n◎額外效果：受影響區域暈眩 2.25 秒（無視抗性）\n◎施展時間：0.9 秒\n\n【等級 2】\n以果實能力變身。\n\n◎觸發條件：生命 95（基礎回復 0.33／攻擊時 +1）\n　▶ 攻擊力增加 75000\n　▶ 普攻冷卻減少 0.07 秒\n　▶ 帝王纏繞觸發機率提高至 25%\n　▶ 每次命中啟用魔法封印\n　▶ 持續 3.5 秒\n\n神族白砂洞\n◎觸發條件：化身首次攻擊時施展神聖白砂球\n◎範圍：以敵人為中心 800 範圍\n◎首擊傷害：{magic|2.5 million(x1~2) 魔法傷害}\n◎後續傷害：{physical|800,000(x1~2) x 9 物理傷害}\n◎額外效果：受影響區域暈眩 2.25 秒（無視抗性）\n◎施展時間：0.8 秒",
+        "description_en": "【Level 1】\nAt 95 HP (base regeneration 0.33, +1 per attack), transforms for 3.5 seconds. Gains 75,000 attack power, reduces basic attack cooldown by 0.07 seconds, raises Conqueror's Coating chance to 25% and triggers Magic Seal on every hit. The first attack casts Ice Glacier in 0.9 seconds within 800 range of the target. Deals 2,150,000 (×0.8–1.5) {magic|magic damage} followed by 9 hits of 700,000 (×0.8–1.5) {physical|physical damage}. Stuns for 2.25 seconds regardless of resistance.\n\n【Level 2】\nTransforms using the fruit's ability.\n\n◎Activation Condition: Health 95 (Base HP regeneration 0.33 / +1 on attack)\n　▶ Increase Attack Power by 75000\n　▶ Reduces basic attack cooldown by 0.07 seconds\n　▶ Increased the activation chance of Imperial Wrap to 25%\n　▶ Activate Magic Seal on every hit\n　▶ Duration 3.5 seconds\n\nDivine Tribe White Sand Cave\n◎Activation Condition: Cast Divine White Sandball on first attack of Incarnation\n◎Range: 800 range centered on the enemy\n◎First Hit Damage: 2.5 million(x1~2) {magic|Magic Damage}\n◎Follow-up Damage: 800,000(x1~2) x 9 {physical|Physical Damage}\n◎Additional Effect: 2.25 second stun in the affected area (ignores resistance)\n◎Cast Time: 0.8 seconds"
       },
       {
-        "id": "skill-10-26-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A12A",
+        "name": "通緝令《強化》",
+        "name_en": "Wanted Order (Enhanced)",
         "type": "",
-        "description": "投入 4 點天賦後，變身首擊改為神足白蛇驅。範圍和暈眩不變，首擊為 250 萬 ×1～2 {magic|魔法傷害}，後續 9 段各 80 萬 ×1～2 {physical|物理傷害}。最低移速觸發魔幻刃的機率提高至 35%。",
-        "description_en": "Spend 4 Awakening Points to replace the first attack after transforming with Divine Step: White Snake Rush. Its range and stun are the same. The first hit deals 2,500,000 × 1–2 {magic|magic damage}, followed by 9 hits of 800,000 × 1–2 {physical|physical damage} each. The chance to trigger Phantom Blade against enemies at minimum movement speed rises to 35%."
+        "description": "【等級 1】\n正抵擋奉命追捕他的成員。\n- 「我也要！！我想出海冒險！！！我想像御田那樣自由地活著！！！」\n\n◎基本效果：施加使敵人移動速度提升 10% 的減益。\n◎額外效果：敵人移動速度降至最低（89）時，攻擊有 33% 機率發動魔法封印。\n\n摩訶無量\n◎範圍：400\n◎傷害：普通攻擊傷害 115% + 215000 魔法傷害\n　▶ 單體敵人承受額外 125% 傷害。\n\n【等級 2】\n正抵擋奉命追捕他的成員。\n- 「我也要！！我想出海冒險！！！我想像御田那樣自由地活著！！！」\n\n◎基本效果：施加使敵人移動速度提升 10% 的減益。\n◎額外效果：敵人移動速度降至最低（89）時，攻擊有 35% 機率發動魔法封印。\n\n摩訶無量\n◎範圍：400\n◎傷害：普通攻擊傷害 130% + 250000 魔法傷害\n　▶ 單體敵人承受額外 130% 傷害。",
+        "description_en": "【Level 1】\nIncreases enemy movement speed by 10%. At minimum movement speed (89), attacks have a 33% chance to trigger Magic Seal. Deals 115% of basic attack damage + 215,000 {magic|magic damage} within 400 range and 125% extra damage to one enemy.\n\n【Level 2】\nis fending off the members who received orders to pursue him.\n- \"Me too!! I want to go out to sea and have an adventure!!! I want to live freely like Oden!!!\"\n\n◎Basic Effect: Inflicts a debuff that increases enemy movement speed by 10%.\n◎Additional Effect: When the enemy's movement speed is at its lowest (89), there is a 35% chance that Magic Seal will activate when attacking.\n\nMahwanin\n◎Range: 400\n◎Damage: 130% of basic attack damage + 250000 {magic|magic damage}\n　▶ A single enemy takes 130% additional damage."
       },
       {
-        "id": "skill-10-26-basic-attacks",
-        "name": "普攻與光環",
-        "name_en": "Basic Attacks and Aura",
-        "type": "passive",
-        "description": "普攻對 325 範圍追加普攻傷害 75%＋15,000 的{physical|物理傷害}。900 範圍敵人{control|防禦降低 25}。",
-        "description_en": "Basic attacks deal additional {physical|physical damage} equal to 75% of basic attack damage plus 15,000 in a radius of 325. Reduces enemy defense by 25 within 900 range."
+        "id": "A12P",
+        "name": "犬犬果實・大口真神",
+        "name_en": "Dog-Dog Fruit · Ooguchi Makami",
+        "type": "",
+        "description": "擁有幻獸種大口真神果實的強大速度與冰之能力。\n\n◎基本效果：升級時敏捷成長額外增加 25%\n◎額外效果：普通攻擊對 325 範圍造成 {physical|基礎攻擊傷害 75% + 15,000 物理傷害}\n◎額外效果 2：降低 900 範圍內敵人 25 點防禦\n◎額外效果 3：超越升級時攻擊力增加提升至 4250▲\n　▶ 基礎攻擊速度增加降至 160%▼，攻擊速度增加降至 5%▼",
+        "description_en": "Possesses the powerful speed and ice abilities of the Wolf God Ooguchi Makami, a Mythical Zoan Fruit.\n\n◎Basic Effect: Increases Agility gain by an additional 25% upon leveling up\n◎Additional Effect: Basic attack with a 325 range 75% of basic attack damage + 15,000 {physical|physical damage}\n◎Additional Effect 2: Reduces enemy defense by 25 within a 900 range\n◎Additional Effect 3: Attack power increase upon Transcendence upgrade rises to 4250▲\n　▶ Base attack speed increase reduced to 160%▼, Attack speed increase reduced to 5%▼"
+      },
+      {
+        "id": "A0OC",
+        "name": "人獸型態《強化》",
+        "name_en": "Human-Beast Form (Enhanced)",
+        "type": "",
+        "description": "【等級 1】\n以果實能力變身。\n\n◎觸發條件：生命 95（基礎回復 0.33／攻擊時 +1）\n　▶ 攻擊力增加 75000\n　▶ 普攻冷卻減少 0.07 秒\n　▶ 帝王纏繞觸發機率提高至 25%\n　▶ 每次命中啟用魔法封印\n　▶ 持續 3.5 秒\n\n蟲冰河\n◎觸發條件：化身首次攻擊時施展蟲冰河\n◎範圍：以敵人為中心 800\n◎首擊傷害：{magic|2,150,000(x0.8~1.5) 魔法傷害}\n◎後續傷害：{physical|700,000(x0.8~1.5) x 9 物理傷害}\n◎額外效果：受影響區域暈眩 2.25 秒（無視抗性）\n◎施展時間：0.9 秒\n\n【等級 2】\n以果實能力變身。\n\n◎觸發條件：生命 95（基礎回復 0.33／攻擊時 +1）\n　▶ 攻擊力增加 75000\n　▶ 普攻冷卻減少 0.07 秒\n　▶ 帝王纏繞觸發機率提高至 25%\n　▶ 每次命中啟用魔法封印\n　▶ 持續 3.5 秒\n\n神族白砂洞\n◎觸發條件：化身首次攻擊時施展神聖白砂球\n◎範圍：以敵人為中心 800 範圍\n◎首擊傷害：{magic|2.5 million(x1~2) 魔法傷害}\n◎後續傷害：{physical|800,000(x1~2) x 9 物理傷害}\n◎額外效果：受影響區域暈眩 2.25 秒（無視抗性）\n◎施展時間：0.8 秒",
+        "description_en": "【Level 1】\nAt 95 HP (base regeneration 0.33, +1 per attack), transforms for 3.5 seconds. Gains 75,000 attack power, reduces basic attack cooldown by 0.07 seconds, raises Conqueror's Coating chance to 25% and triggers Magic Seal on every hit. The first attack casts Ice Glacier in 0.9 seconds within 800 range of the target. Deals 2,150,000 (×0.8–1.5) {magic|magic damage} followed by 9 hits of 700,000 (×0.8–1.5) {physical|physical damage}. Stuns for 2.25 seconds regardless of resistance.\n\n【Level 2】\nTransforms using the fruit's ability.\n\n◎Activation Condition: Health 95 (Base HP regeneration 0.33 / +1 on attack)\n　▶ Increase Attack Power by 75000\n　▶ Reduces basic attack cooldown by 0.07 seconds\n　▶ Increased the activation chance of Imperial Wrap to 25%\n　▶ Activate Magic Seal on every hit\n　▶ Duration 3.5 seconds\n\nDivine Tribe White Sand Cave\n◎Activation Condition: Cast Divine White Sandball on first attack of Incarnation\n◎Range: 800 range centered on the enemy\n◎First Hit Damage: 2.5 million(x1~2) {magic|Magic Damage}\n◎Follow-up Damage: 800,000(x1~2) x 9 {physical|Physical Damage}\n◎Additional Effect: 2.25 second stun in the affected area (ignores resistance)\n◎Cast Time: 0.8 seconds"
       }
     ]
   },
@@ -11903,52 +12361,68 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-27-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "1,085 範圍內的敵人{control|降防 22}，另有全圖{control|降防 8}。",
-        "description_en": "Reduces enemy defense by 22 within 1,085 range and by an additional 8 across the map."
+        "id": "A0OT",
+        "name": "屬性強化・可疑的種子盒",
+        "name_en": "Attribute Enhancement · Suspicious Seed Box",
+        "type": "",
+        "description": "熟悉的植物擋在殭屍前方阻擋敵人。\n\n◎基本效果：獲得技能 「可疑的種子盒」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Plants that look familiar stand in the way of zombies to block the enemy.\n\n◎Basic Effect: Skill 'Suspicious Seed Box' Acquire\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-27-baa34162b5",
+        "id": "A0OW",
         "name": "火鳥星",
         "name_en": "Firebird Star",
         "type": "",
-        "description": "魔力 140，600 範圍 225 萬{magic|魔法}＋100 萬及最大生命 2% {physical|物理}，{control|暈 3 秒}。",
-        "description_en": "Consumes 140 points of magic energy. Enemies within a radius of 600 units suffer 2,250,000 {magic|magic damage}, plus 1,000,000 {physical|physical damage}. They also experience a 3-second a stun effect due to 2% of their max HP being damaged."
+        "description": "騙人布射出鳳凰形狀火球，對敵人造成大量傷害。\n\n◎觸發條件：140 魔力\n◎範圍：600\n◎傷害：{magic|2.25 million 魔法傷害} + {physical|1 million + 總生命 2% 物理傷害}\n◎額外效果：目標區域暈眩 3 秒",
+        "description_en": "Usopp fires a fireball shaped like a phoenix, dealing massive damage to enemies.\n\n◎Activation Condition: 140 Mana\n◎Range: 600\n◎Damage: 2.25 million {magic|Magic Damage} + 1 million + 2% of Total Health {physical|Physical Damage}\n◎Additional Effect: 3-second stun in the targeted area"
       },
       {
-        "id": "skill-10-27-61e2f01af5",
-        "name": "狙擊",
-        "name_en": "Snipe",
+        "id": "A0OY",
+        "name": "騙人布鐵鎚",
+        "name_en": "Usopp Hammer",
         "type": "",
-        "description": "{chance|攻擊時 14%}，400 範圍 25 萬{physical|物理傷害}。攻擊特殊目標時機率提高至 20% 並發動兩次。Boss 追加技能傷害 100%＋最大生命 3%，狂暴追加 200%＋最大生命 12%，故事追加技能傷害 140% 的{important|固定傷害}。",
-        "description_en": "Attacks have a {chance|14% chance} to deal 250,000 {physical|physical damage} in a radius of 400. Against special targets, the chance increases to 20% and the effect triggers twice. Bosses take additional {important|fixed damage} equal to 100% of skill damage plus 3% of max HP, Berserk enemies take 200% plus 12% of max HP, and Story enemies take 140% of skill damage."
+        "description": "使用騙人布鐵鎚。\n\n◎基本效果：變更基礎攻擊力、攻擊速度與暴擊倍率\n　▶ 普攻變更為 400 範圍濺射。\n　▶ 持續 5 秒\n　▶ 冷卻 45 秒\n　▶ 移除持續期間無法使用火焰或火鳥星及攻擊回復魔力的限制",
+        "description_en": "Uses Usopp's Hammer.\n\n◎Basic Effect: Changes to base attack power, attack speed, and critical multiplier\n　▶ Changed basic attack to a 400 range splash.\n　▶ Duration 5 seconds\n　▶ Cooldown 45 seconds\n　▶ Removed inability to use Flame or Fire Bird Star during duration, and mana recovery on attack"
       },
       {
-        "id": "skill-10-27-c9f9ef910e",
-        "name": "火炎星",
-        "name_en": "Fire Star",
+        "id": "A0OU",
+        "name": "狙擊王",
+        "name_en": "Sniper King",
         "type": "",
-        "description": "11% 機率對 420 範圍造成 60 萬 ×1～1.5 {physical|物理傷害}，單體追加 60 萬{magic|魔法傷害}，對 Boss／故事的追加倍率為 125%／150%。{physical|物理}轉貫穿類型，另有暴擊、濺射。",
-        "description_en": "Has an {chance|11% chance} to deal 600,000 × 1–1.5 {physical|physical damage} in a radius of 420 and 600,000 additional {magic|magic damage} to one target. The additional damage is multiplied by 125% against Bosses and 150% against Story targets. Physical attacks change to piercing and gain critical hits and splash damage."
+        "description": "憑藉卓越射擊技術，以完美準度對敵人造成暴擊。\n- 「我的名字是狙擊王！」\n\n◎基本效果：普攻濺射傷害範圍 300\n◎額外效果：普攻時 15% 機率觸發 3.5 倍暴擊\n\n狙擊手\n◎觸發條件：攻擊時 14% 機率\n◎範圍：400\n◎傷害：{physical|250,000 物理傷害}\n◎額外效果：攻擊特殊單位時，狙擊觸發機率提高至 20%，狙擊觸發 2 次。\n　▶ BOSS：{important|技能傷害 100% + 總生命 3% 額外固定傷害}\n　▶ 狂暴：{important|技能傷害 200% + 總生命 12% 額外真實傷害}\n　▶ 故事：{important|技能傷害 140% 追加固定傷害}",
+        "description_en": "With superior marksmanship, you inflict critical hits on enemies with perfect accuracy.\n- \"My name is Sniper King!\"\n\n◎Basic Effect: Basic attack splash damage with a 300 range\n◎Additional Effect: 15% chance to trigger a 3.5x critical hit on basic attacks\n\nsniper\n◎Activation Condition: 14% chance on attack\n◎Range: 400\n◎Damage: 250,000 {physical|Physical Damage}\n◎Additional Effect: When attacking a special unit, the chance of Snipe activating increases to 20% and Snipe activates 2 times.\n　▶ Boss: 100% of skill damage + 3% of total HP additional {important|fixed damage}\n　▶ Berserk: 200% of skill damage + 12% of total HP additional {important|true damage}\n　▶ Story: 140% of skill damage added as {important|fixed damage}"
       },
       {
-        "id": "skill-10-27-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0OS",
+        "name": "誇張",
+        "name_en": "Exaggeration",
         "type": "",
-        "description": "投入 4 點天賦取得種子箱，同時最多種 3 株。豌豆有濺射、白雪豆有範圍暈眩、向日葵每 120 秒產 1 木材、食人花每 20 秒最多處決一名路線怪。依序消耗 6／5／4／4 木材。",
-        "description_en": "Spend 4 Awakening Points to unlock the Seed Box. Up to 3 plants can be active at once. Peashooter deals splash damage, Snow Pea stuns in an area, Sunflower produces 1 Wood every 120 seconds, and Chomper can execute up to one lane monster every 20 seconds. Their costs are 6, 5, 4, and 4 Wood, respectively."
+        "description": "逐漸成真的虛張聲勢使敵人混亂。尤其對強大勢力效果出乎意料地優秀。\n\n◎基本效果 : 全地圖防禦降低 8\n◎追加效果 : 攻擊時 100% 機率使 BOSS 暈眩 1 秒。",
+        "description_en": "Bluff that begins to become reality confuses the enemy. It shows surprisingly excellent effects, especially against strong forces.\n\n◎Basic Effect: Reduces map-wide defense by 8\n◎Additional Effect: 100% chance to stun boss for 1 second when attacking."
       },
       {
-        "id": "skill-10-27-sniper-form",
-        "name": "狙擊王變身",
-        "name_en": "Sniper King Transformation",
-        "type": "passive",
-        "description": "變身 5 秒，改變基礎攻擊、攻速及暴擊倍率，普攻變為 400 範圍濺射。期間停用火炎星、火鳥星及普攻回魔。{important|冷卻 45 秒}。",
-        "description_en": "Transforms for 5 seconds, changing base attack damage, attack speed, and the critical damage multiplier. Basic attacks gain splash damage in a radius of 400. Fire Star, Firebird Star, and mana recovery on basic attacks are disabled during the transformation. {important|Cooldown: 45 seconds}."
+        "id": "A0OX",
+        "name": "火焰要塞",
+        "name_en": "Flame Fortress",
+        "type": "",
+        "description": "使用燃燒彈。\n\n◎觸發條件：攻擊時 11% 機率\n◎範圍：420\n◎傷害：{physical|600,000(x1~1.5) 物理傷害}\n　▶ 對單體敵人造成 {magic|600,000 額外魔法傷害}（BOSS 125%／故事 150%）",
+        "description_en": "Uses incendiary rounds.\n\n◎Activation Condition: 11% chance on attack\n◎Range: 420\n◎Damage: 600,000(x1~1.5) {physical|Physical Damage}\n　▶ Deals 600,000 additional {magic|magic damage} to a single enemy (Boss 125% / Story 150%)"
+      },
+      {
+        "id": "A0OR",
+        "name": "G.OD 騙人布",
+        "name_en": "G.OD Usopp",
+        "type": "",
+        "description": "自稱 GOD 騙人布的他，開始成為真正的存在。\n\n◎基本效果：降低 1085 範圍內敵人 22 點防禦\n◎額外效果：騙人布造成的所有物理傷害轉換為穿刺型物理傷害",
+        "description_en": "He, who called himself GOD Usopp, is starting to become the real thing.\n\n◎Basic Effect: Reduces enemy defense by 22 in a range of 1085\n◎Additional Effect: All {physical|physical damage} dealt by Usopp is converted to piercing type {physical|physical damage}"
+      },
+      {
+        "id": "A0OZ",
+        "name": "10噸鐵鎚",
+        "name_en": "10-ton hammer",
+        "type": "",
+        "description": "無人懷疑其重達 10 噸的超強力鐵鎚。\n\n◎基本效果：普通攻擊造成 400 範圍濺射 並使單體敵人暈眩 1 秒\n◎額外效果：普通攻擊時 15% 機率觸發 5.5 倍暴擊",
+        "description_en": "It is a super-powerful hammer that no one doubts is 10 tons.\n\n◎Basic Effect: Basic attack splashes with a 400 range and single enemy 1 second stun\n◎Additional Effect: 15% chance to trigger a 5.5x critical hit on basic attacks"
       }
     ]
   },
@@ -12022,44 +12496,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-28-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的友軍{buff|攻速 +20%、每秒回復 3 魔力}。目標每有 1 點破甲，自身對其技能傷害提高 1%。",
-        "description_en": "In the range of 850 units, friendly units will have an attack speed increase of 20%. Additionally, they can restore 3 units of mana per second. For every point of armor penetration that the target gains, the damage caused by my skills decreases by 1%."
-      },
-      {
-        "id": "skill-10-28-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A11Q",
+        "name": "屬性強化・幽靈技巧與直拳",
+        "name_en": "Attribute Enhancement · Ghost Techniques and Straight Punches",
         "type": "",
-        "description": "魔力 90，600 範圍 250 萬{physical|物理傷害}、{control|暈眩 2.4 秒、破甲 3}。",
-        "description_en": "Costs 90 mana. Deals 2,500,000 {physical|physical damage}, {control|stuns for 2.4 seconds}, and applies 3 {control|Armor Break} stacks in a radius of 600."
+        "description": "運用衝擊波震撼內部。\n\n◎基本效果：獲得技能 「鬼與直拳」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Shakes the interior using shock waves.\n\n◎Basic Effect: Skill 'Ghost and Straight Punch' Acquire\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-28-1e92af841e",
-        "name": "範圍追擊",
-        "name_en": "Area Follow-Up",
+        "id": "A0P3",
+        "name": "我是中學生",
+        "name_en": "I Am a Middle Schooler",
         "type": "",
-        "description": "{chance|攻擊時 7%} 觸發海流過肩摔，625 範圍 45 萬魔法＋180 萬物理，對單體追加 500 萬固定傷害，另施加破甲 3、緩速 50% 共 3 秒。攻擊時另有 14.25% 觸發震腳，450 範圍 125 萬＋力量 ×17,500 物理傷害並施加破甲 1，破甲上限 75。",
-        "description_en": "Attacks have a {chance|7% chance} to trigger Ocean Current Shoulder Throw, dealing 450,000 {magic|magic damage} plus 1,800,000 {physical|physical damage} in a radius of 625. One target takes 5,000,000 additional {important|fixed damage}. Applies 3 stacks of {control|Armor Break} and a 50% slow for 3 seconds. A separate {chance|14.25% chance} triggers a stomp that deals 1,250,000 plus 17,500 per point of Strength as {physical|physical damage} in a radius of 450 and applies 1 {control|Armor Break} stack. The {control|Armor Break} cap is 75."
+        "description": "以重擊震撼內部。\n\n◎基本效果：超越升級時，攻擊力增加率提升至 3500▲\n　▶ 基礎攻擊速度增加降至 150%▼\n◎額外效果：敵人 破甲 每降低 1 點護甲，技能傷害增加 1%",
+        "description_en": "Transcendence upgrades raise the attack power gain to 3,500 and reduce the base attack speed gain to 150%. Each 1 point of armor removed by armor break increases skill damage by 1%."
       },
       {
-        "id": "skill-10-28-8b79df27ba",
-        "name": "普攻",
-        "name_en": "Basic Attacks",
-        "type": "passive",
-        "description": "40% 單體{control|暈 1.5 秒}，25% 追加 100 萬{physical|物理}。",
-        "description_en": "40% of units experience a {control|stun for 1.5 seconds}. 25% of units receive 1,000,000 {physical|physical damage} points."
-      },
-      {
-        "id": "skill-10-28-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0P4",
+        "name": "海流一本背負・Lv.2",
+        "name_en": "Ocean Current Shoulder Throw · Lv.2",
         "type": "",
-        "description": "投入 4 點天賦取得鬼瓦正拳。攻擊破甲至少 40 的目標時，625 範圍 50 萬魔法＋75 萬物理傷害，並施加破甲 3、緩速 50% 共 3 秒。破甲達 75 的路線怪另受最大生命 2% 的固定傷害。{important|絕對冷卻 4 秒}。",
-        "description_en": "Spend 4 Awakening Points to unlock Onigawara Seiken. Attacking a target with at least 40 {control|Armor Break} stacks deals 500,000 {magic|magic damage} plus 750,000 {physical|physical damage} in a radius of 625. Applies 3 {control|Armor Break} stacks and slows by 50% for 3 seconds. Lane monsters at 75 stacks take additional {important|fixed damage} equal to 2% of max HP. {important|Absolute cooldown: 4 seconds}."
+        "description": "汲取海水製造巨浪，對敵人造成傷害\n\n◎發動條件：攻擊時 7% 機率\n◎範圍：625\n◎傷害：{magic|450,000 魔法傷害} + {physical|1.8 百萬物理傷害}\n　▶ 對單一敵人造成 {important|5,000,000 追加固定傷害}\n◎額外效果：3 破甲（最多疊加 75 層）\n◎暈眩：降低被技能命中的敵人 50% 移動速度，持續 3 秒",
+        "description_en": "Attacks have a 7% chance to deal 450,000 {magic|magic damage} and 1.8 million {physical|physical damage} within 625 range, plus 5,000,000 {important|fixed damage} to one enemy. Applies 3 armor break stacks, up to 75, and slows enemies hit by 50% for 3 seconds."
+      },
+      {
+        "id": "A0P5",
+        "name": "韓國醫學協會",
+        "name_en": "Korean Medical Association",
+        "type": "",
+        "description": "他因實踐仁義與合作而受眾人尊敬。\n- 「痛苦的是……未能守住仁義的我的心！」\n\n◎範圍：850\n◎基本效果：盟友魔力每秒提高 3，攻擊速度提高 20%",
+        "description_en": "He is respected by many for practicing righteousness and cooperation.\n- \"What hurts is... my heart that failed to uphold benevolence and righteousness!\"\n\n◎Range: 850\n◎Basic Effect: Increases allies' mana by 3 per second and attack speed by 20%"
+      },
+      {
+        "id": "A0P6",
+        "name": "魚人空手道",
+        "name_en": "Fishman Karate",
+        "type": "",
+        "description": "魚人族領袖、太陽海賊團船長吉貝爾，擁有卓越的身體能力。\n\n◎基本效果：普通攻擊 315 範圍濺射\n◎發動條件與效果：普通攻擊時發動以下效果\n　▶ 攻擊時 40% 機率使單體敵人暈眩 1.5 秒\n　▶ 攻擊時 25% 機率對單體敵人造成 {physical|100 萬追加物理傷害}\n\n甚格\n◎發動條件：攻擊時 14.25% 機率\n◎範圍：450\n◎傷害：{physical|1,250,000 物理傷害}\n　▶ 每 1 點力量使真覺醒基礎傷害增加 17,500\n◎額外效果：1 層破甲（最多疊加 75 層）",
+        "description_en": "Jinbe, the leader of the Fishman tribe and captain of the Sun Pirates, possesses exceptional physical abilities.\n\n◎Basic Effect: Basic attack 315 range splash\n◎Activation Conditions and Effects: Activates the following effects upon basic attack\n　▶ 40% chance on attack to stun a single enemy for 1.5 seconds\n　▶ 25% chance on attack to deal 1 million additional {physical|physical damage} to a single enemy\n\nJin-gak\n◎Activation Condition: 14.25% chance on attack\n◎Range: 450\n◎Damage: 1,250,000 {physical|physical damage}\n　▶ Increases the base damage of True Awakening by 17,500 per 1 Strength\n◎Additional Effect: 1's Armor Break (Stacks up to 75)"
+      },
+      {
+        "id": "A0P7",
+        "name": "魚人空手道奧義・流氓殿",
+        "name_en": "Fish-Man Karate Secret Art · Vagabond Drill",
+        "type": "",
+        "description": "使用魚人空手道奧義，浪子之門。\n\n◎觸發條件：90 魔力\n◎範圍：600\n◎傷害：{physical|2.5 million 物理傷害 }\n◎額外效果：受影響區域暈眩 2.4 秒並 3 破甲",
+        "description_en": "At 90 mana, deals 2.5 million {physical|physical damage} within 600 range, stuns for 2.4 seconds and applies 3 armor break stacks."
       }
     ]
   },
@@ -12118,28 +12600,60 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-29-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內友軍{buff|攻擊及攻速各 +40%}，同範圍敵人降防 50。醫療用品另使 825 範圍其他友軍攻擊 +40%。",
-        "description_en": "Within 825 range, increases allied attack damage and attack speed by 40% each and reduces enemy defense by 50. Medical Supplies separately grants 40% attack damage to other allies within 825 range."
+        "id": "A0OO",
+        "name": "屬性強化・強化藍波球",
+        "name_en": "Attribute Enhancement · Enhanced Rumbleball",
+        "type": "",
+        "description": "服用在凱撒・克朗協助下強化的藍波球。\n\n◎基本效果 : 永久變身為怪物強化形態。\n◎追加效果 : 移除技能「醫療用品」，新增技能「蹄掌」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Consume a Rumble Ball enhanced with the help of Caesar Crown.\n\n◎Basic Effect: Permanently transforms into a Monster Point form.\n◎Additional Effect: Skill 'Medical Supplies' removed and Skill 'Hoof Palm' added\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-29-e3d4c5dc27",
+        "id": "A0ON",
         "name": "藍波球暴走",
-        "name_en": "Rumble Ball Frenzy",
+        "name_en": "Rumble Ball Rampage",
         "type": "",
-        "description": "魔力 150，{important|變身} 4 秒，攻速降低、攻擊提高，400 範圍濺射。",
-        "description_en": "Costs 150 mana to transform for 4 seconds. Lowers attack speed, raises attack damage, and grants a splash radius of 400."
+        "description": "藍波球進入狂暴狀態。\n\n◎發動條件：魔力 150\n◎基本效果：變身為喬巴怪物強化形態\n　▶ 攻擊速度降低且攻擊力提高\n　▶ 普通攻擊 400 範圍濺射\n　▶ 持續 4 秒",
+        "description_en": "Rumble Ball enters berserk state.\n\n◎Activation Condition: 150 Mana\n◎Basic Effect: Transforms into Chopper Monster Point state\n　▶ Attack speed reduction and attack power increase\n　▶ Basic attack 400 range splash\n　▶ Duration 4 seconds"
       },
       {
-        "id": "skill-10-29-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0OK",
+        "name": "草帽海賊團船醫",
+        "name_en": "Straw Hat Pirates' Doctor",
         "type": "",
-        "description": "投入 4 點天賦後永久維持怪物形態，移除醫療用品並取得刻蹄掌。攻擊時 10% 觸發，施法 0.7 秒，對 800 範圍造成普攻傷害 165%＋165 萬物理傷害，單體另受技能傷害 165% 的固定傷害（故事 50%）。",
-        "description_en": "After investing 4 points in talent, the monster’s form will be maintained permanently. Medical supplies are removed, and Hoofed Palm is obtained. This ability has a {chance|10% chance} to activate during attacks. It takes effect for 0.7 seconds and causes a base damage of 165% + 1,650,000 {physical|physical damage} to targets within a range of 800 units. Additionally, individual targets suffer a {important|fixed damage} of 165% due to the skill’s effects (story: 50%)."
+        "description": "以草帽海賊團的善意照顧附近單位。\n- 「……醫生，我想成為醫生！教我如何成為醫生！」\n\n◎基本效果 : 使 825 範圍內友軍攻擊力提高 40%",
+        "description_en": "Cares for nearby units with the Straw Hat Pirates' goodwill.\n- \"...Doctor, I want to become a doctor! Teach me how to become a doctor!\"\n\n◎Basic Effect: Increases the attack power of allies in an 825 range by 40%"
+      },
+      {
+        "id": "A0OJ",
+        "name": "速度點數",
+        "name_en": "Speed Points",
+        "type": "",
+        "description": "以藍波球提升附近單位速度。\n\n◎基本效果 : 使 825 範圍內友軍單位攻擊速度提高 40%",
+        "description_en": "Boosts the speed of nearby units with a rumble ball.\n\n◎Basic Effect: Increases the attack speed of allied units in an 825 range by 40%"
+      },
+      {
+        "id": "A0OI",
+        "name": "診斷 Lv.2",
+        "name_en": "Diagnosis Lv.2",
+        "type": "",
+        "description": "無需接觸便分析鑽石形蹄子之外的敵人，找出弱點。\n\n◎基本效果 : 使 825 範圍內敵人防禦降低 50",
+        "description_en": "Analyzes enemies beyond the diamond-shaped hooves to find weaknesses without touching them.\n\n◎Basic Effect: Reduces enemy defense by 50 in an 825 range"
+      },
+      {
+        "id": "A0OL",
+        "name": "醫療用品",
+        "name_en": "Medical Supplies",
+        "type": "",
+        "description": "喬巴運用醫術製造治療物品並提供給友軍。\n\n◎基本效果 : 使 825 範圍內友軍單位（自身除外）攻擊力提高 40%",
+        "description_en": "Chopper uses his medical skills to create healing items and provide them to allies.\n\n◎Basic Effect: Increases the attack power of allied units in an 825 range (excluding yourself) by 40%"
+      },
+      {
+        "id": "A12X",
+        "name": "怪物強化",
+        "name_en": "Monster Point",
+        "type": "",
+        "description": "不失去理智，持續處於狂暴狀態。\n\n◎基本效果 : 基本攻擊 400 範圍濺射\n\n蹄掌\n◎發動條件 : 攻擊時 10% 機率\n◎施放時間 : 0.7 秒\n◎範圍 : 800\n◎傷害 : {physical|基礎攻擊傷害 165% + 1.65 million 物理傷害}\n◎追加效果 : 單體敵人{important|技能傷害 165% 固定傷害}（故事 50%）",
+        "description_en": "Basic attacks splash within 400 range.\n\nHoof Palm\nAttacks have a 10% chance to start a 0.7-second cast. Deals {physical|physical damage} equal to 165% of base attack damage + 1.65 million within 800 range. One enemy takes 165% of skill damage as {important|fixed damage} (50% against Story targets)."
       }
     ]
   },
@@ -12207,52 +12721,60 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-30-c1faf91ef1",
-        "name": "誠實衝擊",
-        "name_en": "Honesty Impact",
+        "id": "A1CS",
+        "name": "海軍英雄",
+        "name_en": "Hero of the Navy",
         "type": "",
-        "description": "能量 150，700 範圍 355 萬{magic|魔法}；六式 17%，450 範圍 20 萬{magic|魔法}。",
-        "description_en": "Honesty Impact uses 150 Energy and deals 3,550,000 {magic|magic damage} in a radius of 700. Six Powers has a {chance|17% chance} to deal 200,000 {magic|magic damage} in a radius of 450."
+        "description": "他擁有足以被稱為海軍本部新英雄的領導能力。不過，他仍有一些不足之處。\n\n◎基本效果：提高 550 範圍內盟軍單位（自身除外）10% 攻擊速度\n◎額外效果：超越升級時攻擊力提升增至 6000▲\n　▶ 基礎攻擊速度提升降至 75%▼，攻擊速度提升增至 7%▲\n\n魯莽\n◎懲罰：自身線路區域爆炸傷害降低 10%",
+        "description_en": "He possesses leadership skills worthy of being called the new hero of Navy Headquarters. However, he still has some areas where he is lacking.\n\n◎Basic Effect: Increases the attack speed of allied units within a 550 range (excluding yourself) by 10%\n◎Additional Effect: Attack power increase upon Transcendence upgrade rises to 6000▲\n　▶ Base attack speed increase decreased to 75%▼, Attack speed increase increased to 7%▲\n\nrecklessness\n◎Penalty: Reduces your lane zone {explosive|explosive damage} by 10%"
       },
       {
-        "id": "skill-10-30-042be58e0d",
-        "name": "連攜攻擊",
-        "name_en": "Coordinated Attack",
-        "type": "",
-        "description": "5% 召喚 5 秒分身，繼承基礎攻擊與攻速，受傳說升級影響；分身攻擊 400 範圍攻擊力 60% {explosive|爆發}、單體 6 萬{magic|魔法}。",
-        "description_en": "Has a {chance|5% chance} to summon a clone for 5 seconds. The clone inherits base attack damage and attack speed and benefits from Legend upgrades. Its attacks deal 60% of attack damage as {explosive|explosive damage} in a radius of 400 and 60,000 {magic|magic damage} to one target."
-      },
-      {
-        "id": "skill-10-30-98e4758939",
-        "name": "增益連動",
-        "name_en": "Buff Interactions",
-        "type": "passive",
-        "description": "每個自身增益使普攻對 325 範圍追加 1 萬{important|固定傷害}，六式傷害 +25%，分身觸發機率 +0.25%，誠實衝擊傷害 +2.5%。普攻使單體{control|暈眩 0.1 秒}，無視抗性。",
-        "description_en": "Each buff on this unit adds 10,000 {important|fixed damage} to basic attacks in a radius of 325, increases Six Powers damage by 25%, increases the clone trigger chance by 0.25%, and increases Honesty Impact damage by 2.5%. Basic attacks stun one target for 0.1 seconds, ignoring resistance."
-      },
-      {
-        "id": "skill-10-30-21bcb658ed",
-        "name": "成長／限制",
-        "name_en": "Scaling and Restrictions",
-        "type": "passive",
-        "description": "每 5 回合提高自身攻速，最多 6 級；550 範圍內其他友軍{buff|攻速 +10%}，自身路線區{explosive|爆發傷害} -10%。",
-        "description_en": "Increases this unit’s attack speed every 5 rounds, up to level 6. Other allies within 550 range gain 10% attack speed. {explosive|Explosive damage} in this unit’s lane is reduced by 10%."
-      },
-      {
-        "id": "skill-10-30-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
-        "type": "",
-        "description": "投入 4 點天賦後，誠實衝擊維持 355 萬{magic|魔法傷害}，另造成目標最大生命 0.4% ×自身增益數的魔法傷害。",
-        "description_en": "After investing 4 points in skills, the honest attack generates 3,550,000 {magic|magic damage} points. Additionally, it causes a {magic|magic damage} value equal to 0.4% of the target’s max HP multiplied by the player’s own buff level."
-      },
-      {
-        "id": "skill-10-30-moonwalk",
-        "name": "月步 Q",
+        "id": "A1CQ",
+        "name": "月報(Q)",
         "name_en": "Moonwalk (Q)",
-        "type": "active",
-        "description": "可在 600 範圍內瞬移，並可空中移動。",
-        "description_en": "Teleports up to 600 units and can fly."
+        "type": "",
+        "description": "你可以使用非常熟練的月步在空中飛行。\n\n◎基本效果：傳送至 600 範圍內\n　▶  可在空中移動",
+        "description_en": "You can fly through the air using very skillful Moonwalk.\n\n◎Basic Effect: Teleport within a range of 600\n　▶  Air movement possible"
+      },
+      {
+        "id": "A1CT",
+        "name": "英雄的繼承者",
+        "name_en": "The Hero's Successor",
+        "type": "",
+        "description": "我是海軍英雄卡普的繼承者。\n\n◎基本效果：325 範圍增益 x {important|每次攻擊 10,000 固定傷害}\n　▶  暈眩單一敵人 0.1 秒（無視抗性）\n◎額外效果：技能效果依增益數量等比例提高\n　▶  肉食型。克比：傷害依增益數量 x 25% 提高\n　▶  組合攻擊：發動機率依增益數量 x 0.25% 提高\n　▶  誠實衝擊：傷害依增益數量提高 2.5%\n\n肉食型。克比\n◎發動條件：攻擊時 17% 機率\n◎範圍：450\n◎傷害：{magic|200,000 魔法傷害}",
+        "description_en": "Each attack deals 10,000 {important|fixed damage} per buff within 325 range and stuns one enemy for 0.1 seconds regardless of resistance. Each buff increases Koby's Six Powers damage by 25%, Combination Attack chance by 0.25% and Honesty Impact damage by 2.5%.\n\nSix Powers · Koby\nAttacks have a 17% chance to deal 200,000 {magic|magic damage} within 450 range."
+      },
+      {
+        "id": "A1CR",
+        "name": "組合攻擊",
+        "name_en": "Combination Attack",
+        "type": "",
+        "description": "運用分身進行協同攻擊。\n\n◎發動條件：攻擊時 5% 機率召喚分身\n◎持續時間：分身持續 5 秒。\n◎傷害：分身每次攻擊時，對 400 範圍內敵人造成 {explosive|分身攻擊力 60% 的爆炸傷害}\n　▶ 分身攻擊時對單體敵人造成 {magic|60,000 魔法傷害}\n　▶ 分身擁有與本體相同的基礎攻擊傷害與基礎攻擊速度，並接受傳說升級。\n◎額外效果：分身接受技能 「戰艦百式」 及其他攻擊速度與攻擊力增加光環的效果。",
+        "description_en": "Attacks have a 5% chance to summon a clone for 5 seconds. Each clone attack deals {explosive|explosive damage} equal to 60% of the clone's attack power within 400 range and 60,000 {magic|magic damage} to one enemy.\n\nThe clone inherits Koby's base attack damage and base attack speed. It benefits from Legend upgrades, Warship Training and attack speed and attack power auras."
+      },
+      {
+        "id": "A1CU",
+        "name": "軍艦白・Lv.6",
+        "name_en": "Warship Training · Lv.6",
+        "type": "",
+        "description": "持續訓練終極訓練「軍艦百」。\n\n◎基本效果 : 克比的攻擊速度每 5 回合提高\n　▶  等級 x 7% 提高\n　▶  最多成長至 6 級。",
+        "description_en": "Koby gains a level every 5 rounds. Attack speed increases by 7% per level, up to level 6."
+      },
+      {
+        "id": "A1CV",
+        "name": "誠實衝擊《強化》",
+        "name_en": "Honesty Impact (Enhanced)",
+        "type": "",
+        "description": "【等級 1】\n釋放纏繞武裝色霸氣的強力衝擊波消滅敵人。\n\n◎觸發條件：生命 150（攻擊時 +1）\n◎範圍：700\n◎傷害：{magic|3,550,000 魔法傷害}\n\n【等級 2】\n釋放纏繞武裝色霸氣的強力衝擊波消滅敵人。\n\n◎觸發條件：生命 150（攻擊時 +1）\n◎範圍：700\n◎傷害：{magic|3,550,000 魔法傷害}\n　▶  {magic|總生命 0.4% x 增益數量額外魔法傷害}",
+        "description_en": "【Level 1】\nAt 150 HP (+1 per attack), deals 3,550,000 {magic|magic damage} within 700 range.\n\n【Level 2】\nUnleashes a powerful shockwave enveloped in Armament Haki to obliterate the enemy.\n\n◎Activation Condition: Health 150 (+1 on attack)\n◎Range: 700\n◎Damage: 3,550,000 {magic|Magic Damage}\n　▶  Total Health 0.4% x Buff Count Additional {magic|Magic Damage}"
+      },
+      {
+        "id": "A1CW",
+        "name": "屬性強化・英雄的弟子",
+        "name_en": "Attribute Enhancement · Hero's Disciple",
+        "type": "",
+        "description": "發出更強力的一擊。\n\n◎基本效果：技能 「誠實衝擊」 強化\n◎消耗：需要 4 屬性點數",
+        "description_en": "Delivers an even more powerful blow.\n\n◎Basic Effect: Skill 'Honesty Impact' Enhancement\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -12315,36 +12837,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-31-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 70%}。自身路線區的敵人承受{explosive|爆發型傷害} +10%，與隱藏青雉的同類效果互斥。",
-        "description_en": "Enemies within 800 units experience a 70% reduction in speed. Enemies located along your path suffer a 10% increase in {explosive|explosive damage}. This effect overlaps with the effects of hidden blue stegosaurs."
+        "id": "A0SU",
+        "name": "屬性強化・霜凍步伐",
+        "name_en": "Attribute Enhancement · Frost Step",
+        "type": "",
+        "description": "凍結地面以自由移動。\n\n◎基本效果：在海中與空中移動，並額外獲得每秒 0.33 魔力回復\n◎額外效果：技能 「冰河時代」 強化\n◎額外效果 2：技能 「冰河世紀」 強化\n◎消耗：需要 4 屬性點數",
+        "description_en": "Freeze the ground to allow free movement.\n\n◎Basic Effect: Moves in the sea and air, and gains an additional 0.33 mana regeneration per second\n◎Additional Effect: Skill 'Ice Time' Enhancement\n◎Additional Effect 2: Skill 'Ice Age' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-31-30ca4579c3",
-        "name": "冰河時代",
-        "name_en": "Ice Age",
+        "id": "A0ZG",
+        "name": "冰河時代・Lv.2",
+        "name_en": "Ice Age · Lv.2",
         "type": "",
-        "description": "{chance|攻擊 12.5%}、魔力至少 50，耗魔 40；700 範圍 225 萬{magic|魔法}、施法 0.5 秒、{control|暈 3 秒}。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} of damage. The minimum magic level required is 50, and the energy consumed is 40. Enemies within a radius of 700 units will suffer 2,250,000 {magic|magic damage}. The effect lasts for 0.5 seconds, and causes a {control|stun for 3 seconds}."
+        "description": "【等級 1】\n凍結周圍，將其化為廣闊冰原。\n\n◎發動條件：攻擊時 12.5% 機率\n◎發動條件 2：魔力達 50 以上時消耗 40 魔力\n◎施放時間：0.5 秒\n◎範圍：以敵人為中心 700 範圍\n◎傷害：{magic|2,250,000 魔法傷害}\n◎額外效果：目標區域暈眩 3 秒\n\n【等級 2】\n凍結周圍，將其化為廣闊冰原。\n\n◎發動條件：攻擊時 12.5% 機率\n◎發動條件 2：魔力達 50 以上時消耗 40 魔力\n◎施放時間：0.5 秒\n◎範圍：以敵人為中心 700 範圍\n◎傷害：{explosive|2,250,000 爆炸傷害}\n◎額外效果：目標區域暈眩 3 秒 並 {explosive|爆炸傷害增幅 5%}\n◎額外效果 2：自身獲得「冰手套」增益，持續 2 秒\n\n冰手套\n◎發動條件：「冰手套」增益期間攻擊時\n◎範圍：475\n◎傷害：{explosive|47,500 爆炸傷害}",
+        "description_en": "【Level 1】\nAttacks have a 12.5% chance to spend 40 mana when at least 50 mana is available. After a 0.5-second cast, deals 2,250,000 {magic|magic damage} within 700 range of the enemy and stuns for 3 seconds.\n\n【Level 2】\nFreezes the surroundings, turning them into a vast land of ice.\n\n◎Activation Condition: 12.5% chance on attack\n◎Activation Condition 2: Consumes 40 mana when mana is 50 or more\n◎Cast Time: 0.5 seconds\n◎Range: 700 range centered on the enemy\n◎Damage: 2,250,000 {explosive|Explosive Damage}\n◎Additional Effect: 3-second stun in the affected area and {explosive|Explosive damage} amplified by 5%\n◎Additional Effect 2: 'Ice Glove' buff to yourself for 2 seconds\n\nIce Glove\n◎Activation Condition: When attacking while 'Ice Glove' buff active\n◎Range: 475\n◎Damage: 47,500 {explosive|Explosive Damage}"
       },
       {
-        "id": "skill-10-31-640742dde4",
-        "name": "冰冰果實",
-        "name_en": "Ice-Ice Fruit",
+        "id": "A0ZF",
+        "name": "冰軍刀・布拉克槍矛",
+        "name_en": "Ice Sabre · Bluck Partisan",
         "type": "",
-        "description": "攻擊時 10% 對 550 範圍造成 24 萬魔法 ×2 並暈眩 2.3 秒。另有 4% 對 700 範圍造成 12.5 萬魔法 ×3，以及 7% 對 450 範圍造成 32.5 萬魔法。普攻使目標緩速 20%。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 240,000 {magic|magic damage} twice in a radius of 550 and {control|stun for 2.3 seconds}. Separate chances are 4% to deal 125,000 {magic|magic damage} 3 times in a radius of 700 and 7% to deal 325,000 {magic|magic damage} in a radius of 450. Basic attacks slow the target by 20%."
+        "description": "召喚並使用冰製冷兵器。\n\n◎發動條件：攻擊時 7% 機率\n◎範圍：450\n◎傷害：{magic|325000 魔法傷害}\n◎凍傷：普通攻擊降低目標 20% 移動速度",
+        "description_en": "Summons and uses a cold weapon made of ice.\n\n◎Activation Condition: 7% chance on attack\n◎Range: 450\n◎Damage: 325000 {magic|Magic Damage}\n◎Frostbite: Reduces target's movement speed by 20% on basic attacks"
       },
       {
-        "id": "skill-10-31-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0FR",
+        "name": "冰凍時刻・Lv.3",
+        "name_en": "Ice Time · Lv.3",
         "type": "",
-        "description": "投入 4 點天賦後，800 範圍常駐緩速提高至 80%，可在水中及空中移動，自身每秒額外回魔 0.33。冰河時代改為 225 萬{explosive|爆發型傷害}，並使範圍敵人承受的{explosive|爆發型傷害} +5%。發動後獲得冰手套 2 秒，期間每次攻擊對 475 範圍造成 47,500 {explosive|爆發型傷害}。",
-        "description_en": "Spend 4 Awakening Points to raise the passive slow within 800 range to 80%, gain movement through water and air, and restore 0.33 additional mana per second. Ice Age changes to 2,250,000 {explosive|explosive damage} and increases the {explosive|explosive damage} taken by enemies in the area by 5%. On activation, grants Ice Gloves for 2 seconds, causing every attack to deal 47,500 {explosive|explosive damage} in a radius of 475."
+        "description": "【等級 1】\n運用冰凍果實之力降低附近單位移動速度。\n\n◎基本效果：降低 800 範圍內敵人 70% 移動速度\n◎額外效果：自身路線區域 {explosive|爆炸傷害增幅 10%}\n\n【等級 2】\n運用冰凍果實之力降低附近單位移動速度。\n\n◎基本效果：降低 800 範圍內敵人 80% 移動速度\n◎額外效果：提高 {explosive|自身路線敵方單位爆炸傷害 10%}",
+        "description_en": "【Level 1】\nSlows enemies within 800 range by 70% and amplifies {explosive|explosive damage} in your lane by 10%.\n\n【Level 2】\nReduces the movement speed of nearby units using the power of the Ice-Ice Fruit.\n\n◎Basic Effect: Reduces enemy movement speed by 80% within an 800 range\n◎Additional Effect: Increases the {explosive|Explosive damage} of enemy units in your lane by 10%"
+      },
+      {
+        "id": "A0G1",
+        "name": "平民袋",
+        "name_en": "Peasant Bag",
+        "type": "",
+        "description": "召喚冰鳥傷害敵人。\n\n◎發動條件：攻擊時 4% 機率\n◎範圍：700\n◎傷害：{magic|125000 魔法傷害} x 3 次",
+        "description_en": "Summon an ice bird to deal damage to enemies.\n\n◎Activation Condition: 4% chance on attack\n◎Range: 700\n◎Damage: 125000 {magic|Magic Damage} x 3 times"
+      },
+      {
+        "id": "A0D5",
+        "name": "冰凍果實・Lv.3",
+        "name_en": "Ice Ice Fruit · Lv.3",
+        "type": "",
+        "description": "以冰凍果實之力凍結敵人。\n- 「能讓開嗎？他是我的朋友……」\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：550\n◎傷害：{magic|240,000 魔法傷害} * 2 次\n◎額外效果：影響區域內暈眩 2.3 秒",
+        "description_en": "Freezes the enemy with the power of the Ice-Ice Fruit.\n- \"Could you move out of the way? He's my friend...\"\n\n◎Activation Condition: 10% chance on attack\n◎Range: 550\n◎Damage: 240,000 {magic|Magic Damage} * 2 times\n◎Additional Effect: 2.3 second stun in the affected area"
       }
     ]
   },
@@ -12414,68 +12952,60 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-32-ef7b9af90d",
-        "name": "魔力連擊",
-        "name_en": "Mana Combo",
+        "id": "A0DX",
+        "name": "屬性強化・天雲劍",
+        "name_en": "Attribute Enhancement · Heavenly Cloud Sword",
         "type": "",
-        "description": "{chance|攻擊時 6%}，魔力至少 75 時消耗 50，對 575 範圍造成 15 段魔法傷害，每段為 25 萬＋敏捷 ×2,500 ×1～1.5。",
-        "description_en": "During attacks, there is a {chance|6% chance} of damage. When magic power is at least 75, 50 units of magic energy are consumed. This effect causes 15 segments of {magic|magic damage} over a range of 575 units. Each segment of damage amounts to 250,000 + (Agility × 2,500) × 1–1.5."
+        "description": "鍛造光芒，製造具高斬切與貫穿力的劍。\n\n◎基本效果：額外技能 「天叢雲劍」、「狂亂」\n◎額外效果：技能 「八咫鏡」 強化\n◎消耗：需要 4 屬性點數",
+        "description_en": "Forges light to create a sword with high cutting and penetrating power.\n\n◎Basic Effect: Skill 'Heavenly Cloud Sword', 'Frenzy' Additional\n◎Additional Effect: Skill 'Eightfold Path' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-32-4f2cfc8dba",
+        "id": "A0P1",
         "name": "光柱",
         "name_en": "Pillar of Light",
         "type": "",
-        "description": "8.25%，500 範圍 40 萬{magic|魔法}、{control|暈 2.75 秒}。",
-        "description_en": "During attacks, there is a {chance|8.25% chance} that enemies within a radius of 500 units will suffer 400,000 {magic|magic damage}, causing a {control|stun for 2.75 seconds}."
+        "description": "以光柱攻擊敵人。\n\n◎發動條件 : 攻擊時 8.25% 機率\n◎範圍 : 500\n◎傷害 : {magic|400,000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 2.75 秒",
+        "description_en": "Attacks enemies with pillars of light.\n\n◎Activation Condition: 8.25% chance on attack\n◎Range: 500\n◎Damage: 400,000 {magic|Magic Damage}\n◎Additional Effect: 2.75 second stun in the affected area"
       },
       {
-        "id": "skill-10-32-bacf8694e4",
-        "name": "八咫鏡",
-        "name_en": "Yata Mirror",
+        "id": "A0MD",
+        "name": "Paljigyeong・斬大蛇",
+        "name_en": "Paljigyeong · Great Snake Severing",
         "type": "",
-        "description": "9%，475 範圍 3 次，每次 35 萬＋敏捷 ×3,500 {magic|魔法}，單體追加 325%。",
-        "description_en": "During attacks, there is a {chance|9% chance} that enemies within a radius of 475 units will receive 3 attacks, each causing {magic|magic damage} of 350,000 + agility × 3,500. Additionally, there is a 325% increase in damage per individual enemy."
+        "description": "【等級 1】\n以光速移動並踢擊敵人。\n-「速度就是『重量』。你被光速踢過嗎？」\n\n◎發動條件：攻擊時 9% 機率\n◎範圍：475\n◎傷害：每次命中魔法傷害 {magic|350,000 + 敏捷 x3500}\n　▶ 對單體敵人造成 {magic|325% 追加魔法傷害}\n◎命中次數：3 次\n\n【等級 2】\n以光速移動並斬擊敵人。\n-「真是丟臉。若不把你們的人頭帶回去……」\n\n◎發動條件：攻擊時 9% 機率\n◎範圍：475\n◎傷害：每次命中魔法傷害 {magic|190,000 + 敏捷 x1900}\n　▶ 對單體敵人造成 {magic|325% 追加魔法傷害}\n◎命中次數：「分身」層數（最多 10）",
+        "description_en": "【Level 1】\nAttacks have a 9% chance to strike 3 times within 475 range. Each hit deals 350,000 + Agility × 3,500 {magic|magic damage} and an extra 325% {magic|magic damage} to one enemy.\n\n【Level 2】\nMove at the speed of light and slash at enemies.\n- \"I am ashamed. If I don't take your heads back...\"\n\n◎Activation Condition: 9% chance on attack\n◎Range: 475\n◎Damage: {magic|Magic damage} per hit 190,000 + Dexterity x1900\n　▶ Deals 325% additional {magic|magic damage} to a single enemy\n◎Hit Count: 'Clone' stack count (max 10)"
       },
       {
-        "id": "skill-10-32-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0ME",
+        "name": "八尺瓊勾玉",
+        "name_en": "Eight-foot-tall curved jade",
         "type": "",
-        "description": "攻擊時有 15% 觸發 8.88 倍暴擊及單體暈眩 3 秒，另有 10% 對直線 310 範圍造成 50 萬魔法傷害。",
-        "description_en": "During attacks, there is a {chance|15% chance} to trigger an attack that causes 8.88 times the normal damage effect, along with a {control|stun for 3 seconds} on individual units. Additionally, a {chance|10% chance} of causing 500,000 {magic|magic damage} to targets within a range of 310 units along the line of attack."
+        "description": "發射大量光球消滅該區域。\n\n◎發動條件：攻擊時 6% 機率\n◎發動條件 2：魔力達 75 以上時消耗 50 魔力\n◎範圍：以敵人為中心 575 範圍\n◎傷害：每擊 {magic|250,000 + 敏捷 x2500(x1~1.5) 魔法傷害}\n◎命中次數：15 擊",
+        "description_en": "Fires a massive number of light spheres to obliterate the area.\n\n◎Activation Condition: 6% chance on attack\n◎Activation Condition 2: Consumes 50 mana if mana is 75 or higher\n◎Range: 575 range centered on the enemy\n◎Damage: 250,000 + Dexterity x2500(x1~1.5) {magic|Magic Damage} per hit\n◎Hit Count: 15 hits"
       },
       {
-        "id": "skill-10-32-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0MF",
+        "name": "八咫鏡(Q)",
+        "name_en": "Yata's Mirror(Q)",
         "type": "",
-        "description": "投入 4 點天賦後取得天叢雲劍與光分裂，強化八咫鏡。強化後仍為 475 範圍，每擊 19 萬＋敏捷 ×1,900 魔法傷害，單體另受 325% 魔法傷害，依分身層數決定段數，最多十段。",
-        "description_en": "Spend 4 Awakening Points to unlock Ama no Murakumo and Light Split and upgrade Yata Mirror. The upgraded skill has a radius of 475. Each hit deals 190,000 plus 1,900 per point of Agility as {magic|magic damage}, and one target takes 325% additional {magic|magic damage}. The number of hits depends on clone stacks, up to 10."
+        "description": "沿指定路徑以光速瞬間移動。\n\n◎基本效果：傳送至 3500 範圍內\n◎冷卻時間：2 秒",
+        "description_en": "Moves along the specified path at the speed of light in an instant.\n\n◎Basic Effect: Teleport within a range of 3500\n◎Cooldown: 2 seconds"
       },
       {
-        "id": "skill-10-32-sword",
-        "name": "天叢雲劍",
-        "name_en": "Ama no Murakumo",
-        "type": "passive",
-        "description": "普攻對 375 範圍造成 37,500 魔法傷害，分身每層另加 3,750。攻擊時有 10% 召喚分身攻擊，475 範圍每段 75,000 魔法傷害，段數等於分身層數，對 Boss／狂暴另有最大生命 0.375% 固定傷害。",
-        "description_en": "Basic attacks deal 37,500 {magic|magic damage} in a radius of 375 plus 3,750 per clone stack. Attacks have a {chance|10% chance} to summon a clone attack, dealing 75,000 {magic|magic damage} per hit in a radius of 475. The hit count equals the number of clone stacks. Bosses and Berserk enemies take additional {important|fixed damage} equal to 0.375% of max HP."
+        "id": "A0MG",
+        "name": "閃閃果實・Lv.2",
+        "name_en": "Light-Light Fruit · Lv.2",
+        "type": "",
+        "description": "以閃光果實之力有效攻擊敵人。\n\n◎基本效果：普通攻擊時 15% 機率造成 8.88 倍爆擊傷害並暈眩單一敵人 3 秒\n◎發動條件：攻擊時 10% 機率發動雷射攻擊\n◎範圍：直線 310 範圍\n◎傷害：{magic|500,000 魔法傷害}",
+        "description_en": "Effectively attacks enemies with the power of the Light-Light Fruit.\n\n◎Basic Effect: 15% chance on basic attack to deal 8.88x critical damage and stun a single enemy for 3 seconds\n◎Activation Condition: 10% chance to laser attack on attack\n◎Range: Straight line 310 range\n◎Damage: 500,000 {magic|magic damage}"
       },
       {
-        "id": "skill-10-32-split",
-        "name": "光分裂 W",
-        "name_en": "Light Split (W)",
-        "type": "active",
-        "description": "每使用一次消耗 1 點天賦並取得一層分身，顯示目前層數。",
-        "description_en": "Each use consumes 1 point of talent, and a new clone is created. The current level can be seen here."
-      },
-      {
-        "id": "skill-10-32-blink",
-        "name": "八咫之鏡 Q",
-        "name_en": "Yata Mirror (Q)",
-        "type": "active",
-        "description": "可在 3,500 範圍內瞬移。{important|冷卻 2 秒}。",
-        "description_en": "Teleports up to 3,500 units. {important|Cooldown: 2 seconds}."
+        "id": "A0FO",
+        "name": "Cheonchongun之劍",
+        "name_en": "Cheonchongun Sword",
+        "type": "",
+        "description": "與分身一同以光實體化成的劍斬擊敵人。\n\n◎基本效果：普通攻擊對 375 範圍造成 {magic|37,500 魔法傷害}\n　▶ {magic|每層「分身」追加 3750 魔法傷害}\n◎額外效果：攻擊時 10% 機率召喚分身攻擊\n◎範圍：475\n◎傷害：{magic|每次命中 75,000 魔法傷害}\n　▶ 對 BOSS 與狂暴敵人造成 {important|總生命 0.375% 追加固定傷害}\n◎命中次數：「分身」層數\n\n光分裂(W)\n◎使用效果：消耗 1 點天賦點數獲得 1 層「分身」。\n　▶ 使用技能時顯示目前「分身」層數。",
+        "description_en": "Slash through enemies with your clones using a sword made by materializing light.\n\n◎Basic Effect: Basic attack deals 375 range 37,500 {magic|magic damage}\n　▶ 3750 bonus {magic|magic damage} per 'Clone' stack\n◎Additional Effect: 10% chance to summon a clone to attack when attacking\n◎Range: 475\n◎Damage: 75,000 {magic|Magic Damage} per hit\n　▶ Deals 0.375% of total HP as additional {important|fixed damage} to bosses and enraged enemies\n◎Hit Count: 'Clone' stack count\n\nLight Splitting(W)\n◎Use Effect: Consumes 1 trait point to gain a 'Clone' stack.\n　▶ Displays the current 'Clone' stack when using the skill."
       }
     ]
   },
@@ -12543,44 +13073,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-33-577fba0b80",
-        "name": "ROOM",
-        "name_en": "ROOM",
+        "id": "A10T",
+        "name": "屬性強化・R-Room",
+        "name_en": "Attribute Enhancement · R-Room",
         "type": "",
-        "description": "魔力 135，自身 825 範圍，自身{buff|攻擊 +3} 萬、友軍{buff|攻擊 +20%} 共 9 秒；ROOM 持續 5 秒、回血、{control|緩速 45%}。能量 250 可在期間一次造成 600 範圍 250 萬{magic|魔法}。",
-        "description_en": "Costs 135 mana. Grants this unit 30,000 attack damage and allies within 825 range 20% attack damage for 9 seconds. ROOM lasts 5 seconds, restores HP, and slows enemies by 45%. At 250 Energy, can deal 2,500,000 {magic|magic damage} in a radius of 600 once during ROOM."
+        "description": "擲出領域球體包覆對手。\n\n◎基本效果：技能 「妖刀鬼哭」 → 變更為 「伽馬刀」\n◎額外效果：技能 「領域」 → 變更為 「R-領域」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Throws a sphere of room to envelop the opponent.\n\n◎Basic Effect: Skill 'Yodo Kikyoku' → Changed to 'Gamma Knife'\n◎Additional Effect: Skill 'Room' → Changed to 'R-Room'\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-33-7db0a87a6f",
-        "name": "普攻／追擊",
-        "name_en": "Basic Attacks and Follow-Up",
-        "type": "passive",
-        "description": "普攻對 415 範圍造成目前攻擊力 55% 的{explosive|爆發型傷害}。攻擊時 12.5% 觸發注射射擊，485 範圍 17.5 萬＋目前生命 0.4% 的魔法傷害。單體緩速 99% 共 3 秒，先僵直 1.25 秒，範圍受擊敵人緩速 40% 共 3 秒。狂暴另受目前生命 33% 的固定傷害。",
-        "description_en": "Basic attacks deal {explosive|explosive damage} equal to 55% of current attack damage in a radius of 415. Attacks have a {chance|12.5% chance} to trigger Injection Shot, dealing 175,000 plus 0.4% of current HP as {magic|magic damage} in a radius of 485. One target is slowed by 99% for 3 seconds and staggered for the first 1.25 seconds. Enemies hit in the area are slowed by 40% for 3 seconds. Berserk enemies also take {important|fixed damage} equal to 33% of current HP."
-      },
-      {
-        "id": "skill-10-33-1ebe9bdf49",
-        "name": "另一分支",
-        "name_en": "Alternate Effect",
+        "id": "A0IX",
+        "name": "手術果實「傳送」(Q)",
+        "name_en": "Surgery Surgery Fruit 'Warp'(Q)",
         "type": "",
-        "description": "{chance|攻擊時 5%} 觸發電波刀，575 範圍 15.5 萬魔法 ×2，另加 25.5 萬＋目前生命 1.25% 的固定傷害。單體緩速 99% 共 5 秒，先僵直 2.5 秒。狂暴另移除防禦增益並受到目前生命 50% 的固定傷害。",
-        "description_en": "Attacks have a {chance|5% chance} to trigger Radio Knife, dealing 155,000 {magic|magic damage} twice in a radius of 575, plus 255,000 and 1.25% of current HP as {important|fixed damage}. One target is slowed by 99% for 5 seconds, staggered for the first 2.5 seconds. Berserk enemies also lose defense buffs and take {important|fixed damage} equal to 50% of current HP."
+        "description": "以手術果實之力可長距離傳送。\n\n◎基本效果：無限範圍傳送\n◎冷卻時間：8 秒",
+        "description_en": "With the power of the Ope Ope no Mi, you can teleport long distances.\n\n◎Basic Effect: Unlimited range teleportation\n◎Cooldown: 8 seconds"
       },
       {
-        "id": "skill-10-33-warp",
-        "name": "手術果實・瞬移 Q",
-        "name_en": "Op-Op Fruit: Warp (Q)",
-        "type": "active",
-        "description": "可無距離限制瞬移。{important|冷卻 8 秒}。",
-        "description_en": "Teleports with unlimited range. {important|Cooldown: 8 seconds}."
+        "id": "A0J9",
+        "name": "手術果實・放射刀",
+        "name_en": "Surgery Surgery Fruit · Radio Knife",
+        "type": "",
+        "description": "以注入電流的刀刃切割並使敵人失去行動能力。\n\n◎發動條件：攻擊時 5% 機率\n◎範圍：575\n◎傷害：造成 {magic|155,000 魔法傷害} * 2 後，造成 {important|255,000 + 目標目前生命 1.25% 追加固定傷害}\n◎額外效果：降低單體敵人 99% 移動速度，持續 5 秒（初始暈眩 2.5 秒後移動速度逐漸恢復）\n　▶ 移除狂暴敵人的護甲增加效果並 {important|造成目前生命 50% 的追加固定傷害}",
+        "description_en": "Slices and incapacitates enemies with an electric-infused blade.\n\n◎Activation Condition: 5% chance on attack\n◎Range: 575\n◎Damage: After dealing 155,000 {magic|magic damage} * 2, 255,000 + 1.25% of target's current HP additional {important|fixed damage}\n◎Additional Effect: Reduces single enemy's movement speed by 99% for 5 seconds (Movement speed gradually increases after initial stun of 2.5 seconds)\n　▶ Removes armor increase effects against enraged enemies and deals additional {important|fixed damage} equal to 50% of current HP"
       },
       {
-        "id": "skill-10-33-r-room",
-        "name": "天賦強化・R-ROOM",
-        "name_en": "Awakening: R-ROOM",
-        "type": "passive",
-        "description": "投入 4 點天賦後，ROOM 改為以敵人為中心的 R-ROOM，期間技能發動率加倍，技能範圍調整為 825。鬼哭替換為伽馬刀，攻擊時 4% 觸發，原始範圍 530，共兩段，每段造成 20 萬＋目前生命 1% 的固定傷害。",
-        "description_en": "Spend 4 Awakening Points to replace ROOM with R-ROOM, centered on an enemy. During R-ROOM, skill trigger chances double and skill range changes to 825. Gamma Knife replaces Kikoku and has a {chance|4% chance} to trigger on attack, with a base radius of 530. It hits twice, each hit dealing 200,000 plus 1% of current HP as {important|fixed damage}."
+        "id": "A0DY",
+        "name": "妖刀・鬼哭",
+        "name_en": "yodo · kikoku",
+        "type": "",
+        "description": "這是托拉法爾加·羅的愛刀妖刀鬼哭。他以長刃在領域內斬殺敵人。\n\n◎觸發條件：普攻時\n◎範圍：415\n◎傷害：{explosive|目前攻擊力 55% 爆炸傷害}\n◎額外效果：攻擊時 20% 機率觸發 3.35 倍暴擊",
+        "description_en": "This is Trafalgar Law's beloved sword, the Demon Sword Kikoku. He slaughters enemies within the room using its long blade.\n\n◎Activation Condition: When performing a basic attack\n◎Range: 415\n◎Damage: 55% of current attack power as {explosive|explosive damage}\n◎Additional Effect: 20% chance to trigger a 3.35x critical hit on attack"
+      },
+      {
+        "id": "A0IZ",
+        "name": "手術果實・R-Room",
+        "name_en": "Op-Op Fruit · R-Room",
+        "type": "",
+        "description": "【等級 1】\n擲出領域球體包覆對手。\n- 「條件相同。贏家通吃！」\n\n◎觸發條件：135 魔力\n◎範圍：以自身為中心 825 範圍\n◎基本效果：自身攻擊增加 30,000 + 領域內所有我方單位攻擊增加 20%，持續 9 秒\n　▶ 領域持續 5 秒\n　▶ 領域啟用時生命持續回復\n◎餘震：受影響區域內移動速度降低 45%，持續 5 秒\n　▶ 不與伽馬刀的餘震重疊。\n\n斬切\n◎觸發條件：生命 250（領域啟用時回復 50）\n◎範圍：以敵人為中心 600 範圍\n◎傷害：{magic|2,500,000 魔法傷害}\n　▶ 領域持續期間僅觸發一次。\n\n【等級 2】\n擲出領域球體包覆對手。\n- 「條件相同。贏家通吃！」\n\n◎觸發條件：135 魔力\n◎範圍：以敵人為中心 825 範圍\n◎基本效果：持續期間技能觸發機率加倍\n◎額外效果：所有技能範圍提高至 825\n　▶ 領域持續 5 秒\n　▶ 領域啟用時生命持續回復\n◎餘震：受影響區域內移動速度降低 45%，持續 5 秒\n\n斬切\n◎觸發條件：生命 250（領域啟用時回復 50）\n◎範圍：以敵人為中心 600 範圍\n◎傷害：{magic|2,500,000 魔法傷害}\n　▶ 領域持續期間僅觸發一次。",
+        "description_en": "At 135 mana, creates a 5-second field that regenerates HP and slows enemies by 45% for 5 seconds.\n\n【Level 1】\nThe field extends 825 around the caster. Grants 30,000 attack power to the caster and 20% attack power to allies inside for 9 seconds. The aftershock does not stack with Gamma Knife.\n\n【Level 2】\nThe field extends 825 around the enemy. Doubles skill activation chances and increases all skill ranges to 825 while active.\n\nSlash\nTriggers at 250 HP (50 recovered while the field is active). Deals 2,500,000 {magic|magic damage} within 600 range of the enemy, once per field."
+      },
+      {
+        "id": "A0KD",
+        "name": "注射射擊・Lv.2",
+        "name_en": "Injection Shot · Lv.2",
+        "type": "",
+        "description": "造成由內部破裂的致命一擊。\n\n◎發動條件：攻擊時 12.5% 機率\n◎範圍：485\n◎傷害：{magic|,175,000 + 目標目前生命值 0.4% 魔法傷害}\n◎額外效果：降低單一敵人 99% 移動速度，持續 3 秒（初始暈眩 1.25 秒後移動速度逐漸提高）\n◎暈眩：降低被技能命中的敵人 40% 移動速度，持續 3 秒\n　▶ 對狂暴狀態敵人造成 {important|目前生命值 33% 的額外真實傷害}",
+        "description_en": "Delivers a fatal blow that ruptures from the inside.\n\n◎Activation Condition: 12.5% chance on attack\n◎Range: 485\n◎Damage: ,175,000 + 0.4% of target's current HP {magic|Magic Damage}\n◎Additional Effect: Reduces movement speed of a single enemy by 99% for 3 seconds (Movement speed gradually increases after initial stun of 1.25 seconds)\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 40% for 3 seconds\n　▶ Deals 33% of current health as bonus {important|true damage} to enemies in Berserk state"
       }
     ]
   },
@@ -12632,52 +13170,76 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-34-bf21aca9fc",
-        "name": "雷射光束",
-        "name_en": "Laser Beam",
+        "id": "A12D",
+        "name": "屬性強化・佛朗基將軍",
+        "name_en": "Attribute Enhancement · General Franky",
         "type": "",
-        "description": "魔力 150，直線 425 範圍造成 250 萬{magic|魔法傷害}。",
-        "description_en": "Consumes 150 points of mana. Causes 2,500,000 {magic|magic damage} within a range of 425 units."
+        "description": "搭乘由黑犀牛 FR-U 4 號與腕龍坦克 5 號合體形成的機器人。\n\n◎基本效果 : 新增技能「佛朗基將軍」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Board the robot formed by combining the Black Rhinoceros FR-U No. 4 and the Brachio Tank No. 5.\n\n◎Basic Effect: Skill 'General Franky' Add\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-34-96582a301a",
-        "name": "船匠 B",
-        "name_en": "Shipwright (B)",
-        "type": "active",
-        "description": "耗木材 8，施法 2 秒，製造兩艘千陽號。700 範圍內的其他友軍{buff|每秒回復 5 魔力}。",
-        "description_en": "Consumes 8 units of wood. Enables the spell for 2 seconds, creating two ships named “Qianyang”. Allies within a range of 700 units regain 5 units of mana per second."
-      },
-      {
-        "id": "skill-10-34-a25612f191",
-        "name": "風來砲",
-        "name_en": "Coup de Vent",
-        "type": "",
-        "description": "5%，400 範圍 40 萬 ×0.8～1.5 {magic|魔法}，單體另加 50%。",
-        "description_en": "During attacks, there is a {chance|5% chance} that enemies within a radius of 400 units will receive {magic|magic damage} equal to 400,000 × 0.8–1.5. Additionally, each individual enemy will incur an additional 50% damage."
-      },
-      {
-        "id": "skill-10-34-1c5cbcfc35",
-        "name": "佛朗基將軍",
-        "name_en": "General Franky",
-        "type": "",
-        "description": "將軍型態下，攻擊時 7.5% 觸發將軍光束，直線 425 範圍造成 50 萬＋最大生命 1% 的魔法傷害。將軍劍每次普攻對 300 範圍造成 20 萬魔法傷害，另有 33% 觸發 450 範圍 60 萬魔法傷害。",
-        "description_en": "In General Franky form, attacks have a {chance|7.5% chance} to fire General Beam, dealing 500,000 plus 1% of max HP as {magic|magic damage} in a line with a range of 425. General Sword basic attacks deal 200,000 {magic|magic damage} in a radius of 300 and have a {chance|33% chance} to deal 600,000 {magic|magic damage} in a radius of 450."
-      },
-      {
-        "id": "skill-10-34-4c039085f4",
-        "name": "士兵船塢",
+        "id": "A0E2",
+        "name": "士兵船塢系統",
         "name_en": "Soldier Dock System",
         "type": "",
-        "description": "750 範圍內有千陽號時，{chance|攻擊時 10%} 發射飛彈。基礎為兩枚，每艘千陽號再增加一枚，每枚對 400 範圍造成 20 萬 ×1～1.5 的{magic|魔法傷害}。",
-        "description_en": "When the Qianyang ship is within range of 750 units, there is a {chance|10% chance} of launching missiles during attacks. Initially, two missiles are launched per Qianyang ship; additionally, one more missile is launched per ship. Each missile causes {magic|magic damage} of 200,000 × 1–1.5 to targets within a range of 400 units."
+        "description": "造船工佛朗基啟動「士兵船塢系統」，這是結合貝加龐克科學力量與千陽號的戰鬥系統。\n\n◎發動條件：佛朗基周圍 750 範圍內存在「千陽號」\n◎基本效果：攻擊時 10% 機率發射飛彈，在 400 範圍內造成 {magic|200,000 (x1~1.5) 魔法傷害}。\n　▶ 基礎飛彈數量：2 / 每艘千陽號使飛彈數量增加 1",
+        "description_en": "Franky, a shipbuilder, activates the 'Soldier Dock System,' a combat system that links Vegapunk's scientific power with the Sunny.\n\n◎Activation Condition: 'Thousand Sunny' exists within a 750 range around Franky\n◎Basic Effect: 10% chance on attack to fire a missile dealing 200,000 (x1~1.5) {magic|magic damage} in a 400 range.\n　▶ Base missile count: 2 / Missile count increases by 1 for every Sunny"
       },
       {
-        "id": "skill-10-34-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0E3",
+        "name": "貝加龐克的知識",
+        "name_en": "Vegapunk's Knowledge",
         "type": "",
-        "description": "投入 4 點天賦後，魔力 150 觸發變身佛朗基將軍，持續 6 秒，立即發動 800 範圍 400 萬魔法傷害的將軍重壓。風來砲替換為將軍光束，並取得將軍劍。",
-        "description_en": "After investing 4 points of talent, 150 points of mana are consumed. This trigger activates the “General Frankey” transformation. The effect lasts for 6 seconds. During this time, enemies within a radius of 800 units will suffer 4,000,000 {magic|magic damage} from this powerful attack. The wind cannon is replaced by the General Beam, and the General Sword is acquired."
+        "description": "利用貝加龐克的知識提高效率。\n\n◎基本效果：附近盟軍單位（自身除外）魔力每秒提高 5。\n◎範圍：700",
+        "description_en": "Increases efficiency by utilizing Vegapunk's knowledge.\n\n◎Basic Effect: Increases the mana of nearby allied units (excluding yourself) by 5 per second.\n◎Range: 700"
+      },
+      {
+        "id": "A0E4",
+        "name": "風來爆破！",
+        "name_en": "Coup de Bang!",
+        "type": "",
+        "description": "◎發動條件：攻擊時 5% 機率發動\n◎範圍：命中點 400 範圍\n◎傷害：{magic|400,000（x0.8~1.5）魔法傷害}\n　▶ 對單體敵人造成{magic|額外 50% 魔法傷害}",
+        "description_en": "◎Activation Condition: 5% chance to activate on attack\n◎Range: Hit point 400 range\n◎Damage: 400,000(x0.8~1.5) {magic|Magic Damage}\n　▶ Deals 50% additional {magic|magic damage} to a single enemy"
+      },
+      {
+        "id": "A0G7",
+        "name": "造船匠",
+        "name_en": "Shipbuilder",
+        "type": "",
+        "description": "造船匠佛朗基能建造船隻。\n\n◎基本效果 : 製作 2 艘隱藏單位「千陽號」\n◎消耗 : 8 塊木材\n◎施放時間 : 2 秒",
+        "description_en": "A shipbuilder, Franky can build ships.\n\n◎Basic Effect: Hidden Unit 'Thousand Sunny' Craft 2\n◎Cost: 8 pieces of wood\n◎Cast Time: 2 seconds"
+      },
+      {
+        "id": "A0G6",
+        "name": "雷射光束",
+        "name_en": "Radical Beam",
+        "type": "",
+        "description": "佛朗基向前發射強力破壞光束。\n\n◎發動條件：150 魔力\n◎範圍：直線 425 範圍\n◎傷害：{magic|2,500,000 魔法傷害}",
+        "description_en": "Franky fires a powerful destructive beam forward.\n\n◎Activation Condition: 150 Mana\n◎Range: Straight line 425 range\n◎Damage: 2,500,000 {magic|Magic Damage}"
+      },
+      {
+        "id": "A188",
+        "name": "佛朗基將軍 BF-38",
+        "name_en": "General Franky BF-38",
+        "type": "",
+        "description": "變身為佛朗基將軍。\n\n◎觸發條件：150 魔力\n　▶ 持續 6 秒\n　▶ 新增將軍劍技能\n　▶ 風來砲！→ 變更為將軍光束技能\n\n將軍重壓\n◎觸發條件：佛朗基變身為將軍後立即觸發\n◎範圍：800\n◎傷害：{magic|4 million 魔法傷害}",
+        "description_en": "Transforms into Franky's general.\n\n◎Activation Condition: 150 Mana\n　▶ Duration 6 seconds\n　▶ General Sword Skill Added\n　▶ Cou de Vent! → General Beam Skill Change\n\nGeneral Press\n◎Activation Condition: Activates immediately after Franky transforms into General\n◎Range: 800\n◎Damage: 4 million {magic|magic damage}"
+      },
+      {
+        "id": "A187",
+        "name": "將軍光束",
+        "name_en": "General Beam",
+        "type": "",
+        "description": "以愛與正義之名！將軍光束！！！\n\n◎發動條件：攻擊時 7.5% 機率\n◎範圍：直線 425 範圍\n◎傷害：{magic|500,000 + 總生命值 1% 魔法傷害}",
+        "description_en": "In the name of love and justice! General Beam!!!\n\n◎Activation Condition: 7.5% chance on attack\n◎Range: Straight line 425 range\n◎Damage: 500,000 + 1% of total HP {magic|Magic Damage}"
+      },
+      {
+        "id": "A0NY",
+        "name": "將軍之劍",
+        "name_en": "General Sword",
+        "type": "",
+        "description": "以強力武器將軍劍懲罰敵人\n\n◎基本效果：普通攻擊對 300 範圍造成 200,000 魔法傷害 {magic| 範圍}\n　▶ 33% 機率施展強力一擊，對 450 範圍內敵人造成 {magic|600,000 魔法傷害}",
+        "description_en": "Punish the enemy with the powerful weapon, the General Sword\n\n◎Basic Effect: Basic attack deals 200,000 {magic|magic damage} in a 300 range  range\n　▶ 33% chance to cast a powerful strike dealing 600,000 {magic|magic damage} to enemies in a 450 range"
       }
     ]
   },
@@ -12729,52 +13291,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-35-3a5d113112",
-        "name": "週期天候",
-        "name_en": "Weather Cycle",
+        "id": "A0SO",
+        "name": "屬性強化・宙斯",
+        "name_en": "Attribute Enhancement · Zeus",
         "type": "",
-        "description": "每 3.5 秒對 600 範圍造成 67.5 萬{magic|魔法傷害} ×2，範圍敵人承受的魔法傷害增加 2%。另使 800 範圍的敵人{control|緩速 45%}，持續 2.5 秒，與連續落雷的緩速互斥。",
-        "description_en": "Every 3.5 seconds, a total of 675,000 {magic|magic damage} are inflicted on an area of 600 units. The amount of {magic|magic damage} received by enemies within this area increases by 2%. Additionally, enemies located in an area of 800 units experience a 45% reduction in movement speed for 2.5 seconds. This effect is mutually exclusive with the slow motion effects caused by continuous lightning strikes."
+        "description": "安撫宙斯。\n\n◎基本效果 : 追加技能「宙斯」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Appease Zeus.\n\n◎Basic Effect: Skill 'Zeus' Additional\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-10-35-c61e9902f9",
-        "name": "海市蜃樓節奏",
-        "name_en": "Mirage Tempo",
+        "id": "A0W0",
+        "name": "財務直覺・Lv.2",
+        "name_en": "Financial Sense · Lv.2",
         "type": "",
-        "description": "{chance|攻擊時 10%}，400 範圍 43 萬 ×1～1.5 {magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 430,000 × 1–1.5 {magic|magic damage} in a radius of 400."
+        "description": "憑藉出色理財感，總能在金錢上取得好成果。\n「但所有寶藏都是我的，不准覬覦！」\n\n◎基本效果：玩家回合擊殺單位獲得的金幣額外增加 20%\n◎觸發條件：攻擊時 1% 機率觸發偷竊\n　▶ 偷竊觸發時，100% 機率獲得100~200 隨機金幣\n　▶ 偷竊觸發時 5% 機率獲得1 木材",
+        "description_en": "With an excellent financial sense, you always achieve good results with money.\n\"But all the treasures are mine, do not covet them!\"\n\n◎Basic Effect: Increases gold gained from killing a unit in a player round by an additional 20%\n◎Activation Condition: 1% chance to activate Steal on attack\n　▶ When Steal is triggered, gain100~200 random gold with a 100% chance\n　▶ 5% chance to obtain1 Wood when Steal triggers"
       },
       {
-        "id": "skill-10-35-b010239509",
-        "name": "連續落雷",
-        "name_en": "Chain Lightning Strikes",
+        "id": "A0I4",
+        "name": "海市蜃樓天候《強化》",
+        "name_en": "Mirage Tempo (Enhanced)",
         "type": "",
-        "description": "4.15%，525 範圍 8 次，每次 30 萬＋智力 ×3,500 {magic|魔法}；另有 800 範圍{control|緩速 45%} 共 5 秒。",
-        "description_en": "Has a {chance|4.15% chance} to hit 8 times in a radius of 525. Each hit deals 300,000 plus 3,500 per point of Intelligence as {magic|magic damage}. Also slows enemies by 45% for 5 seconds in a radius of 800."
+        "description": "【等級 1】\n使用天候棒製造光學幻象並召喚分身攻擊。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：400\n◎傷害：{magic|430,000(x1~1.5) 魔法傷害}\n\n【等級 2】\n使用天候棒製造光學幻象並召喚分身攻擊。\n\n◎基本效果：攻擊時 10% 機率\n◎範圍：300\n◎傷害：{magic|400,000 魔法傷害}\n　▶ 額外對單體敵人造成 {magic|400,000 單體魔法傷害}\n\n雷電\n◎基本效果：幻影天候觸發時 32% 機率\n◎範圍：450\n◎傷害：{magic|800,000 魔法傷害}\n　▶ 額外對單體敵人造成 {magic|800,000 單體魔法傷害}",
+        "description_en": "【Level 1】\nAttacks have a 10% chance to deal 430,000 (×1–1.5) {magic|magic damage} within 400 range.\n\n【Level 2】\nUses Climatact to create an optical illusion and summons a clone to attack.\n\n◎Basic Effect: 10% chance on attack\n◎Range: 300\n◎Damage: 400,000 {magic|Magic Damage}\n　▶ Additional 400,000 single {magic|magic damage} to a single enemy\n\nLightning\n◎Basic Effect: 32% chance when Mirage Tempo activates\n◎Range: 450\n◎Damage: 800,000 {magic|Magic Damage}\n　▶ Additional 800,000 single {magic|magic damage} to a single enemy"
       },
       {
-        "id": "skill-10-35-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0I5",
+        "name": "天才航海士娜美",
+        "name_en": "Genius Navigator Nami",
         "type": "",
-        "description": "自身{buff|攻速 +12%}、尋寶範圍 +25%，成功尋寶 65% 機率取得雙倍獎勵。",
-        "description_en": "Own attack speed increases by 12%. The range for finding treasures also increases by 25%. If successful, there’s a {chance|65% chance} to receive double rewards."
+        "description": "我是娜美，擔任草帽海賊團航海士的天才航海士。\n\n◎基本效果：自身攻擊速度提高 12%\n◎額外效果：寶箱搜尋成功時 65% 機率給予雙倍獎勵\n◎額外效果 2：尋寶範圍提高 25%",
+        "description_en": "I am Nami, the genius navigator serving as the Straw Hat Pirates' navigator.\n\n◎Basic Effect: Increases own attack speed by 12%\n◎Additional Effect: 65% chance to grant double reward upon successful treasure chest search\n◎Additional Effect 2: Increases treasure hunt range by 25%"
       },
       {
-        "id": "skill-10-35-zeus",
-        "name": "天賦強化・宙斯",
-        "name_en": "Awakening: Zeus",
-        "type": "passive",
-        "description": "投入 4 點天賦後取得宙斯。自身攻速 +7%，天候操作額外產生 35 萬{magic|魔法傷害}的雷電，週期天候結束時追加一次傷害提高 50% 的落雷。強化版海市蜃樓改為對 300 範圍造成 40 萬{magic|魔法傷害}，主目標另受 40 萬魔法傷害。海市蜃樓發動時有 32% 機率觸發雷霆，造成 450 範圍 80 萬魔法傷害及單體再追加 80 萬。",
-        "description_en": "After investing 4 points in talent, one can obtain Zeus. The attack speed increases by 7%. Additionally, weather-based attacks generate 350,000 {magic|magic damage} from lightning. At the end of the weather cycle, there is another attack that increases damage by 50%. The enhanced version of the mirage ability causes 400,000 {magic|magic damage} to a range of 300 units. The main target also receives an additional 400,000 {magic|magic damage}. There’s a {chance|32% chance} that the mirage will trigger lightning attacks, causing 800,000 {magic|magic damage} within a radius of 450 units, with an additional 800,000 damage per unit."
+        "id": "A0I6",
+        "name": "雨雲 Ver. 維薩利亞",
+        "name_en": "Rain Cloud Ver. Weatheria",
+        "type": "",
+        "description": "使用以維薩利亞科技改良的天候棒製造雨雲。\n\n◎發動條件：攻擊時 4.15% 機率\n◎範圍：525\n◎傷害：每道閃電 {magic|300,000 + (智力 x 3500) 魔法傷害 }\n◎閃電次數：8 次\n　▶ 持續時間 2.2 秒至 5 秒\n◎餘震：降低 800 範圍內移動速度 45%，持續 5 秒\n　▶ 與技能 「維薩利亞的天候操控」 不疊加。",
+        "description_en": "Creates rain clouds using a Clima Tect modified with Weatheria's technology.\n\n◎Activation Condition: 4.15% chance on attack\n◎Range: 525\n◎Damage: Per Lightning Strike 300,000 + (Intelligence x 3500) {magic|Magic Damage}\n◎Number of Lightning Strikes: 8 times\n　▶ Duration 2.2 seconds to 5 seconds\n◎Aftershock: Reduces movement speed by 45% for 5 seconds within an 800 range\n　▶ Skill 'Weatheria's Weather Manipulation' Does not stack with."
       },
       {
-        "id": "skill-10-35-steal",
-        "name": "偷竊與金錢收益",
-        "name_en": "Theft and Gold Income",
-        "type": "passive",
-        "description": "擊殺玩家回合單位的金錢收益 +20%。{chance|攻擊時 1%} 觸發偷竊，取得 100～200 金幣，另有 5% 機率取得 1 木材。",
-        "description_en": "Increase the income from killing players by 20%. There is a {chance|1% chance} of triggering a theft mechanism during attacks, resulting in the acquisition of 100–200 gold coins. Additionally, there’s a {chance|5% chance} of obtaining 1 piece of wood as a reward."
+        "id": "A0I7",
+        "name": "維薩利亞的天氣操控",
+        "name_en": "Weatheria's Weather Manipulation",
+        "type": "",
+        "description": "以維薩利亞的技術操控天氣，引發自然災害。\n\n◎發動條件 : 每 3.5 秒發動\n◎範圍 : 600\n◎傷害 : {magic|675000 x 2 次魔法傷害}\n◎追加效果 : 受影響區域內的敵人受到2% 魔法傷害增幅\n◎餘震 : 使 800 範圍內移動速度降低 45%，持續 2.5 秒\n　▶ 技能「雨雲 Ver.維薩利亞」不疊加。",
+        "description_en": "Controls the weather with Weatheria's technology to cause natural disasters.\n\n◎Activation Condition: Activates every 3.5 seconds\n◎Range: 600\n◎Damage: 675000 x 2 times {magic|Magic Damage}\n◎Additional Effect: Enemies in the affected area take 2% {magic|Magic Damage} Amplification\n◎Aftershock: Reduces movement speed by 45% for 2.5 seconds in an 800 range\n　▶ Skill 'Rain Cloud Ver.Weatheria' does not stack."
       }
     ]
   },
@@ -12841,44 +13403,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-10-36-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 45}，同範圍友軍{buff|攻擊 +20,000}。",
-        "description_en": "Enemies within the range of 850 have their defense reduced by 45. Allies within the same range receive an additional attack boost of +20,000."
-      },
-      {
-        "id": "skill-10-36-757fcdbb6c",
-        "name": "能量技能",
-        "name_en": "Energy Skill",
+        "id": "A0B3",
+        "name": "千花巨人之手",
+        "name_en": "Mill Fleur Gigantesco Mano",
         "type": "",
-        "description": "生命能量 40，600 範圍 225 萬＋最大生命 1% 的{physical|物理傷害}，並{control|暈眩 1.15 秒}，無視抗性。",
-        "description_en": "Consumes 40 points of health energy. Enemies within a radius of 600 units receive 2,250,000 plus 1% of their max HP in {physical|physical damage}. The enemies also experience a {control|stun for 1.15 seconds}. Resistance to this effect is ignored."
+        "description": "羅賓以巨腳攻擊對手。\n-「我想……我體內的『惡魔』部分會稍微跑出來……！！」\n\n◎發動條件：生命 40（基礎回復 0.5／攻擊 +1）\n◎範圍：600\n◎傷害：{physical|225 萬 + 總生命 1% 物理傷害}\n◎額外效果：受影響區域暈眩 1.15 秒（無視抗性）",
+        "description_en": "Robin attacks the opponent with his giant foot.\n- \"I think... it's going to come out a little... the 'devil' part of me!!\"\n\n◎Activation Condition: Health 40 (Base HP regeneration 0.5 / +1 on attack)\n◎Range: 600\n◎Damage: 2.25 million + 1% of total HP {physical|physical damage}\n◎Additional Effect: 1.15 second stun in the affected area (ignores resistance)"
       },
       {
-        "id": "skill-10-36-8da1cc5591",
-        "name": "機率控制",
-        "name_en": "Chance-Based Control",
+        "id": "A0B2",
+        "name": "花花果實・Lv.3",
+        "name_en": "Flower-Flower Fruit · Lv.3",
         "type": "",
-        "description": "10%，525 範圍 40 萬{magic|魔法}、{control|暈 2.85 秒}；5%，400 範圍 60 萬{physical|物理}＋12 萬{magic|魔法}、單體{control|暈 3 秒}。",
-        "description_en": "Has a {chance|10% chance} to deal 400,000 {magic|magic damage} and {control|stun for 2.85 seconds} in a radius of 525. Has a separate {chance|5% chance} to deal 600,000 physical plus 120,000 {magic|magic damage} in a radius of 400 and stun one target for 3 seconds."
+        "description": "以花花果實的力量攻擊多名敵人。\n\n◎基本效果 : 同時攻擊 12 個目標\n◎追加效果 : 攻擊時 20% 機率對所有多重射擊目標造成{physical|基礎傷害 2.5 倍的物理傷害}",
+        "description_en": "Attacks 12 targets simultaneously. Attacks have a 20% chance to deal 2.5× base damage as {physical|physical damage} to all multishot targets."
       },
       {
-        "id": "skill-10-36-bf6908b1eb",
-        "name": "多重攻擊",
-        "name_en": "Multi-Attack",
+        "id": "A0B0",
+        "name": "巨人之手",
+        "name_en": "Manos Gigantes",
         "type": "",
-        "description": "同時攻擊 12 名敵人，{chance|攻擊時 20%}對全部多重攻擊目標造成基礎攻擊力 2.5 倍的{physical|物理傷害}。",
-        "description_en": "Attacks hit up to 12 targets, with a {chance|20% chance} to deal 2.5 times base attack damage as {physical|physical damage} to all targets hit."
+        "description": "羅賓以千隻手制伏對手。\n\n◎基本效果：降低 850 範圍內敵人 45 點防禦",
+        "description_en": "Robin subdues opponents with thousands of hands.\n\n◎Basic Effect: Reduces enemy defense by 45 within an 850 range"
       },
       {
-        "id": "skill-10-36-gigante",
-        "name": "天賦強化・巨人花 Q",
-        "name_en": "Awakening: Gigante Fleur (Q)",
-        "type": "active",
-        "description": "投入 4 點天賦取得。召喚分身 20 秒攻擊羅賓的目標，羅賓使用能量技能時延長 1 秒。分身離羅賓超過 650 範圍時停止作用。分身每擊對 400 範圍造成 10 萬 ×0.8～1.3 物理傷害，另有 5%／10% 的 600 範圍物理技能，分別造成 175 萬 ×1～1.5／30 萬物理傷害。{important|冷卻 60 秒}。",
-        "description_en": "Unlocked with 4 Awakening Points. Summons a clone for 20 seconds that attacks Robin’s target. Robin’s Energy skill extends the duration by 1 second on use. The clone stops functioning more than 650 units from Robin. Each hit deals 100,000 × 0.8–1.3 {physical|physical damage} in a radius of 400. Its skills have 5% and 10% chances to deal 1,750,000 × 1–1.5 and 300,000 {physical|physical damage}, respectively, in a radius of 600. {important|Cooldown: 60 seconds}."
+        "id": "A0B1",
+        "name": "千花",
+        "name_en": "Mil Fleur",
+        "type": "",
+        "description": "羅賓創造無數手臂使敵人無法行動。\n\n百花繚亂・大樹\n◎發動條件：攻擊時 10% 機率\n◎範圍：525\n◎傷害：{magic|400,000 魔法傷害}\n◎額外效果：受影響區域暈眩 2.85 秒\n\n勾爪\n◎發動條件：攻擊時 5% 機率\n◎範圍：400\n◎傷害：{physical|600,000 物理傷害} + {magic|120,000 魔法傷害}\n◎額外效果：單體敵人暈眩 3 秒",
+        "description_en": "Robin creates numerous hands to immobilize the enemy.\n\nCienfleur dos Mano\n◎Activation Condition: 10% chance on attack\n◎Range: 525\n◎Damage: 400,000 {magic|Magic Damage}\n◎Additional Effect: 2.85 second stun in the affected area\n\nclutch\n◎Activation Condition: 5% chance on attack\n◎Range: 400\n◎Damage: 600,000 {physical|Physical Damage} + 120,000 {magic|Magic Damage}\n◎Additional Effect: Stun single enemy for 3 seconds"
+      },
+      {
+        "id": "A0AY",
+        "name": "戰鬥支援",
+        "name_en": "Combat Support",
+        "type": "",
+        "description": "羅賓以其能力協助友軍攻擊。\n\n◎基本效果：提高 850 範圍內友軍 20,000 攻擊力",
+        "description_en": "Robin assists allies' attacks with his ability.\n\n◎Basic Effect: Increases the attack power of allies in an 850 range by 20,000"
+      },
+      {
+        "id": "A0AZ",
+        "name": "屬性強化・Higanteflur",
+        "name_en": "Attribute Enhancement · Higanteflur",
+        "type": "",
+        "description": "羅賓召喚巨大分身。\n\n◎基本效果：可召喚 「巨大花」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Robin summons a giant clone.\n\n◎Basic Effect: 'Higanteflur' Can be summoned\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -12954,52 +13524,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-1-base-attack",
-        "name": "基礎攻擊力",
-        "name_en": "Base Attack Damage",
-        "type": "passive",
-        "description": "基礎攻擊力為 22 萬。",
-        "description_en": "Base attack damage is 220,000."
+        "id": "A0WU",
+        "name": "Der Sterkste打擊・Lv.3",
+        "name_en": "Der Sterkste Strike · Lv.3",
+        "type": "",
+        "description": "【等級 1】\n巴雷特硬化拳頭連打\n\n◎發動條件 : 150 魔力\n◎範圍 : 600\n◎傷害 : 第一擊{physical|1.5 million x（艦隊 :: 攻擊力等級 x 50%）物理傷害}\n◎追加傷害 : 多重命中{physical|100,000 x（艦隊 :: 攻擊力等級 x 10%）* 12 次物理傷害}\n◎追加效果 : 使區域暈眩 2 秒\n\n【等級 2】\n巴雷特硬化拳頭連打\n\n◎發動條件 : 150 魔力\n◎範圍 : 600\n◎傷害 : 第一擊{physical|1.5 million x（艦隊 :: 攻擊力等級 x 50%）物理傷害}\n◎追加傷害 : 多重命中{physical|100,000 x（艦隊 :: 攻擊力等級 x 10%）* 12 次物理傷害}\n◎追加效果 : 目標區域暈眩 1 秒\n\n獨有追加效果（中型巴雷特）\n◎基本效果 : 燃燒地面，每 0.1 秒造成{magic|50,000 魔法傷害}（持續 3 秒）\n\n【等級 3】\n巴雷特硬化拳頭連打\n\n◎發動條件 : 150 魔力\n◎範圍 : 600\n◎傷害 : 第一擊{physical|1.5 million x（艦隊 :: 攻擊力等級 x 50%）物理傷害}\n◎追加傷害 : 多重命中{physical|100,000 x（艦隊 :: 攻擊力等級 x 10%）* 12 次物理傷害}\n◎追加效果 : 使區域暈眩 2 秒\n\n獨有追加效果（中型巴雷特）\n◎基本效果 : 燃燒地面，每 0.1 秒造成{magic|50,000 魔法傷害}（持續 3 秒）\n\n傳說追加效果（大型巴雷特）\n◎基本效果 : 最後一擊後{physical|總生命 10% 追加物理傷害}\n◎追加效果 : 使區域暈眩 2 秒",
+        "description_en": "【Level 1】\nBullet's hardened fist barrage\n\n◎Activation Condition: 150 Mana\n◎Range: 600\n◎Damage: First hit 1.5 million x (Armada :: Attack Power Level x 50%) {physical|Physical Damage}\n◎Bonus Damage: Multi-hit 100,000 x (Armada :: Attack Power Level x 10%) * 12 hits {physical|Physical Damage}\n◎Additional Effect: Stuns the area for 2 seconds\n\n【Level 2】\nUnique Additional Effect (Medium Bullet)\n◎Basic Effect: Burn the ground for 50,000 {magic|magic damage} every 0.1 seconds (lasts 3 seconds)\nStuns the area for 1 second.\n\n【Level 3】\nLegendary Additional Effect (Large Bullet)\n◎Basic Effect: After the last hit 10% of total health bonus {physical|physical damage}\n◎Additional Effect: Stuns the area for 2 seconds"
       },
       {
-        "id": "skill-11-1-a941083321",
-        "name": "最強打擊",
-        "name_en": "Strongest Strike",
+        "id": "A0WK",
+        "name": "怪物的繼承者",
+        "name_en": "The Monster's Successor",
         "type": "",
-        "description": "魔力 150，600 範圍觸發。首擊為 150 萬 ×（攻擊裝備等級 ×50%），後續 12 段每段 10 萬 ×（攻擊裝備等級 ×10%），皆為{physical|物理傷害}。第一階範圍暈眩 2 秒。第二階暈眩 1 秒，另燃地 3 秒，每 0.1 秒造成 5 萬魔法傷害。第三階保留燃地，暈眩 2 秒，最後一擊後追加目標最大生命 10% 的物理傷害。",
-        "description_en": "Consumes 150 points of mana. Activates within a range of 600 units. The first attack causes 1,500,000 × (attack equipment level × 50%) of {physical|physical damage}. Subsequent attacks cause 100,000 × (attack equipment level × 10%) of {physical|physical damage} over 12 intervals, with each interval lasting 1 second. In the first stage, a stun lasts for 2 seconds. In the second stage, a stun lasts for 1 second, and ground burning effects last for 3 seconds, causing 50,000 points of {magic|magic damage} every 0.1 seconds. In the third stage, ground burning effects remain active, with a stun lasting for 2 seconds. After the final attack, additional {physical|physical damage} equal to 10% of the target’s max HP is applied."
+        "description": "【等級 1】\n指繼承羅傑的強韌、一生為超越羅傑而戰的巴雷特的別名\n\n◎基本效果 : 攻擊對 400 範圍造成{physical|基本攻擊傷害 100% 的追加物理傷害}\n◎追加效果 : 15% 機率使單體敵人暈眩 2 秒並造成 4 倍暴擊傷害\n\n【等級 2】\n指繼承羅傑的強韌、一生為超越羅傑而戰的巴雷特的別名\n\n◎基本效果 : 攻擊對 400 範圍造成{physical|基本攻擊傷害 100% 的追加物理傷害}\n◎追加效果 : 15% 機率使單體敵人暈眩 2 秒並造成 4 倍暴擊傷害\n\n獨有追加效果（防禦降低物品）\n◎基本效果 : 800 範圍內移動速度額外降低 20%\n\n【等級 3】\n指繼承羅傑的強韌、一生為超越羅傑而戰的巴雷特的別名\n\n◎基本效果 : 攻擊對 400 範圍造成{physical|基本攻擊傷害 100% 的追加物理傷害}\n◎追加效果 : 15% 機率使單體敵人暈眩 2 秒並造成 4 倍暴擊傷害\n\n獨有追加效果（防禦降低物品）\n◎基本效果 : 800 範圍內移動速度額外降低 20%\n\n傳說追加效果（護甲降低物品）\n◎發動條件 : 基本攻擊造成的傷害達 600,000 以上時\n◎範圍 : 400\n◎傷害 : {important|基本攻擊追加真實傷害 50%}",
+        "description_en": "【Level 1】\nAn alias referring to Bullet, who inherited Roger's toughness and fought his entire life to surpass Roger\n\n◎Basic Effect: Attack with 400 range 100% of basic attack damage as bonus {physical|physical damage}\n◎Additional Effect: 15% chance to stun for 2 seconds and deal 4x critical damage on a single enemy\n\n【Level 2】\nUnique Additional Effect (Defense Reduction Item)\n◎Basic Effect: Additional 20% reduction in movement speed within an 800 radius\n\n【Level 3】\nLegendary Additional Effect (Armor Reduction Item)\n◎Activation Condition: When damage dealt by basic attacks is 600,000 or more\n◎Range: 400\n◎Damage: 50% of basic attack bonus {important|true damage}"
       },
       {
-        "id": "skill-11-1-46ff4ab5f9",
-        "name": "霸王色霸氣",
-        "name_en": "Conqueror's Haki",
+        "id": "A0WL",
+        "name": "霸王色霸氣・子彈",
+        "name_en": "Conqueror's Haki · Bullet",
         "type": "",
-        "description": "5%，400 範圍 25 萬＋目前生命 2% {physical|物理}，受裝備層數增幅；基本不傷 Boss／故事，裝備升級後改變。",
-        "description_en": "Has a {chance|5% chance} to deal 250,000 plus 2% of current HP as {physical|physical damage} in a radius of 400, amplified by equipment stacks. The base skill does not damage Bosses or Story targets. Equipment upgrades change this behavior."
+        "description": "【等級 1】\n擁有足以匹敵國家軍事力量之實力者的魄力\n\n◎觸發條件：攻擊時 5% 機率\n◎範圍：以子彈為中心 400 範圍\n◎傷害：{physical|250k + 目前生命 2% 物理傷害}\n◎額外效果：(艦隊 :: 攻擊力等級 x 10%) 最終傷害增加\n◎負面效果：不對 BOSS／故事造成傷害\n\n【等級 2】\n擁有足以匹敵國家軍事力量之實力者的魄力\n\n◎觸發條件：攻擊時 5% 機率\n◎範圍：以子彈為中心 400 範圍\n◎傷害：{physical|250k + 目前生命 2% 物理傷害}\n◎額外效果：(艦隊 :: 攻擊力等級 x 10%) 最終傷害增加\n◎負面效果：不對 BOSS／故事造成傷害\n\n專屬額外效果（攻擊力道具）\n◎基本效果：追加 BOSS／故事傷害\n　▶ 250,000 + 目前生命 1% 物理傷害\n　▶ (艦隊 :: 攻擊力等級 x 20%) 基礎傷害增加（不受生命比例傷害影響）\n\n【等級 3】\n擁有足以匹敵國家軍事力量之實力者的魄力\n\n◎觸發條件：攻擊時 5% 機率\n◎範圍：以子彈為中心 400 範圍\n◎傷害：{physical|250k + 目前生命 2% 物理傷害}\n◎額外效果：(艦隊 :: 攻擊力等級 x 10%) 最終傷害增加\n◎負面效果：不對 BOSS／故事造成傷害\n\n專屬額外效果（攻擊力道具）\n◎基本效果：追加 BOSS／故事傷害\n　▶ 250,000 + 目前生命 1% 物理傷害\n　▶ (艦隊 :: 攻擊力等級 x 20%) 基礎傷害增加（不受生命比例傷害影響）\n\n傳說加成效果（攻擊力道具）\n◎基本效果：技能觸發時 50% 機率再次觸發",
+        "description_en": "【Level 1】\nThe audacity of one possessing power comparable to national military strength\n\n◎Activation Condition: 5% chance on attack\n◎Range: Bullet-based 400 range\n◎Damage: 250k + 2% of current HP {physical|Physical Damage}\n◎Additional Effect: (Armada :: Attack Power Level x 10%) Final Damage Increase\n◎Penalty: No damage to bosses / stories\n\n【Level 2】\nUnique Additional Effect (Attack Power Item)\n◎Basic Effect: Adds Boss / Story Damage\n　▶ 250,000 + 1% of current HP {physical|physical damage}\n　▶ (Armada :: Attack Power Level x 20%) Increased base damage (Not affected by health-based damage)\n\n【Level 3】\nLegendary Bonus Effect (Attack Power Item)\n◎Basic Effect: 50% chance to activate the skill again when activated"
       },
       {
-        "id": "skill-11-1-2be4aac01c",
-        "name": "六式・剃",
-        "name_en": "Six Powers: Shave",
+        "id": "A0WT",
+        "name": "肉食體型・子彈",
+        "name_en": "Six Powers · Bullet",
         "type": "",
-        "description": "7% 機率獲得 3 秒增益，期間每次普攻對 325 範圍造成 30,000＋攻速裝備等級 ×25,000 的{magic|魔法傷害}，並施加{control|破甲 1，上限 75}。攻速裝備升級後增加範圍、傷害及{control|破甲}。",
-        "description_en": "There is a {chance|7% chance} of gaining a 3-second buff. During this period, each basic attack deals 30,000 + attack speed equipment level × 25,000 {magic|magic damage} to targets within a range of 325 units. Additionally, armor penetration of 1 is applied, with a maximum value of 75. Upgrading the attack speed equipment increases the range, damage output, and armor penetration capabilities."
+        "description": "【等級 1】\n以高速施展纏繞武裝色霸氣的六式技巧。\n\n◎觸發條件：攻擊時 7% 機率\n◎基本效果：自身獲得增益，持續 3 秒\n◎額外效果：增益期間攻擊時，每次普攻對 325 範圍造成 {magic|30,000 +（25000 x 艦隊 :: 攻擊速度等級）魔法傷害} 並 1 破甲（最高疊加至 75）\n\n【等級 2】\n以高速施展纏繞武裝色霸氣的六式技巧。\n\n◎觸發條件：攻擊時 7% 機率\n◎基本效果：自身獲得增益，持續 3 秒\n◎額外效果：增益期間攻擊時，每次普攻對 325 範圍造成 {magic|30,000 +（25000 x 艦隊 :: 攻擊速度等級）魔法傷害} 並 1 破甲（最高疊加至 75）\n\n專屬額外效果（攻擊速度道具）\n◎基本效果：對單體敵人造成 {important|（10,000 x 艦隊 :: 攻擊速度等級）固定傷害}\n◎額外效果：破甲提高至 2\n\n【等級 3】\n以高速施展纏繞武裝色霸氣的六式技巧。\n\n◎觸發條件：攻擊時 7% 機率\n◎基本效果：自身獲得增益，持續 3 秒\n◎額外效果：增益期間攻擊時，每次普攻對 325 範圍造成 {magic|30,000 +（25000 x 艦隊 :: 攻擊速度等級）魔法傷害} 並 1 破甲（最高疊加至 75）\n\n專屬額外效果（攻擊速度道具）\n◎基本效果：對單體敵人造成 {important|（10,000 x 艦隊 :: 攻擊速度等級）固定傷害}\n◎額外效果：破甲提高至 2\n\n傳說加成效果（攻擊速度道具）\n◎基本效果：範圍提高至 450，{magic|50,000 +（45000 x 艦隊 :: 攻擊速度等級）魔法傷害}",
+        "description_en": "【Level 1】\nUses Rokushiki techniques at high speed, infused with Armament Haki.\n\n◎Activation Condition: 7% chance on attack\n◎Basic Effect: Buffs yourself for 3 seconds\n◎Additional Effect: When attacking while buffed, every basic attack deals 30,000 + (25000 x Armada :: Attack Speed Level) {magic|magic damage} in a 325 range and 1 Armor Break (stacks up to 75)\n\n【Level 2】\nUnique Additional Effect (Attack Speed Item)\n◎Basic Effect: Deals (10,000 x Armada :: Attack Speed Level) {important|fixed damage} to a single enemy\n◎Additional Effect: Armor Break increased to 2\n\n【Level 3】\nLegendary Bonus Effect (Attack Speed Item)\n◎Basic Effect: Range increased to 450 and 50,000 + (45000 x Armada :: Attack Speed Level) {magic|Magic Damage}"
       },
       {
-        "id": "skill-11-1-7da047a221",
-        "name": "怪物繼承者",
-        "name_en": "Monster's Heir",
+        "id": "A0WR",
+        "name": "聯合艦隊",
+        "name_en": "Union Armada",
         "type": "",
-        "description": "普攻對 400 範圍追加相當於普攻傷害 100% 的{physical|物理傷害}，另有 15% 機率使單體{control|暈眩 2 秒}並觸發四倍暴擊。",
-        "description_en": "Basic attacks deal additional {physical|physical damage} equal to 100% of basic attack damage in a radius of 400. They also have a {chance|15% chance} to land a 4× critical hit and stun one target for 2 seconds."
+        "description": "擁有運用合體果實之力與物體融合的能力。\n\n◎基本效果：使用道具強化各種技能。\n◎消耗：1 個一般單位\n◎使用效果：查看各項能力技能。\n\n鎧甲合體\n◎基本效果：道具達到特定數量時，技能升級至下一品階。\n　▶ 獨特：15\n　▶ 傳說：30",
+        "description_en": "Possesses the ability to merge with objects using the power of the Chal-Chal-Chal Fruit.\n\n◎Basic Effect: Uses an item to enhance various skills.\n◎Cost: 1 Common Unit\n◎Use Effect: Check each stat skill.\n\nArmor Fusion\n◎Basic Effect: When a specific number of items is reached, the skill is upgraded to the next grade.\n　▶ Unique: 15\n　▶ Legendary: 30"
       },
       {
-        "id": "skill-11-1-09cbf41855",
-        "name": "裝備系統",
-        "name_en": "Equipment System",
+        "id": "A203",
+        "name": "屬性強化・極限突破",
+        "name_en": "Attribute Enhancement · Limit Break",
         "type": "",
-        "description": "各類裝備累計 15／30 個升為 Unique／Legendary。攻擊裝備逐階強化連擊、燃地及最終追加，其他裝備可強化對 Boss 傷害、破甲、緩速或追擊。",
-        "description_en": "Various types of equipment can be upgraded to the Unique/Legendary level after accumulating 15/30 units. For attack equipment, improvements are made in terms of damage per strike, ground-penetration ability, and additional enhancements. For other types of equipment, improvements can increase damage against bosses, armor resistance, slow movement speed, or tracking capabilities."
+        "description": "將合體能力發揮至極限，釋放更強大的力量。\n\n◎基本效果：獲得技能 「選擇聯合艦隊強化」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Maximizes fusion ability to unleash even greater power.\n\n◎Basic Effect: Skill 'Select Union Armada Enhancement' Acquire\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -13056,52 +13626,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-2-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的友軍{buff|攻速 +20%}；自己路線一般怪的生命比例{explosive|爆發型傷害}增幅 20%。",
-        "description_en": "Grants allies within 900 range 20% attack speed. Increases HP-based {explosive|explosive damage} against regular monsters in this unit’s lane by 20%."
+        "id": "A0V0",
+        "name": "屬性強化・升龍強化",
+        "name_en": "Attribute Enhancement · Dragon Ascent Enhancement",
+        "type": "",
+        "description": "以化為龍形的更強「龍升」強化技能。\n\n◎基本效果：新增單體普通怪物移除功能，傷害提高 25%\n◎消耗：需要 4 屬性點數",
+        "description_en": "Enhances the skill with a more powerful 'Dragon Ascent' that takes the form of a dragon.\n\n◎Basic Effect: Added single normal monster removal function and increased damage by 25%\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-11-2-bb62a9e2e8",
-        "name": "魔力雷擊",
-        "name_en": "Mana Lightning Strike",
+        "id": "A0KG",
+        "name": "風風果實・Lv.2",
+        "name_en": "Wind Wind Fruit · Lv.2",
         "type": "",
-        "description": "魔力 160，425 範圍，3 秒 11 次，每次 30 萬 ×1～2 {magic|魔法}。",
-        "description_en": "Consumes 160 points of mana. Radius: 425 units. Duration: 3 seconds. Number of attacks: 11 times. Damage per attack: 300,000 × 1–2 {magic|magic damage}."
+        "description": "生成強風對敵人造成重大傷害。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：525\n◎傷害：{magic|250,000 魔法傷害}\n◎額外效果：暈眩 3 秒\n\n海風\n◎發動條件：技能發動後 150 範圍內敵人存活\n◎傷害：在 1.25 秒內對單一敵人造成 {explosive|25000 + 總生命值 2% 爆炸傷害}\n　▶ 若非線路怪物，傷害降低 85%",
+        "description_en": "Generates a powerful wind to inflict significant damage on enemies.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 525\n◎Damage: 250,000 {magic|magic damage}\n◎Additional Effect: 3 seconds stun\n\nSeaPung\n◎Activation Condition: Enemies within a 150 range survive after skill activation\n◎Damage: Deals 25000 + 2% of total health {explosive|explosive damage} to a single enemy over 1.25 seconds\n　▶ Damage reduced by 85% if not a lane monster"
       },
       {
-        "id": "skill-11-2-8a7d56ea1d",
-        "name": "機率暈眩",
-        "name_en": "Chance-Based Stun",
+        "id": "A0KF",
+        "name": "龍捲風《強化》",
+        "name_en": "Dragon Twister (Enhanced)",
         "type": "",
-        "description": "10%，525 範圍 25 萬{magic|魔法}、{control|暈 3 秒}。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 525 units will suffer 250,000 {magic|magic damage}, causing a {control|stun for 3 seconds}."
+        "description": "【等級 1】\n在目標位置製造如巨龍升天般的旋風，造成持續傷害。\n\n◎發動條件：普通攻擊時發動\n◎範圍：475\n◎傷害：{magic|1 百萬 + 每 0.15 秒 200,000 魔法傷害}\n　▶ 單一目標 {magic|1 百萬 魔法傷害}\n◎持續時間：2 秒\n◎絕對冷卻：9 秒\n\n【等級 2】\n在目標位置製造如巨龍升天般的旋風，造成持續傷害。\n\n◎發動條件：普通攻擊時發動\n◎範圍：500\n◎傷害：{magic|1,250,000 + 每 0.15 秒 250k 魔法傷害}\n◎強化：發動時，將單一目標敵人擊飛至遠處並消滅。\n　▶ 故事與 BOSS {magic|總生命值 2% 魔法傷害}\n◎持續時間：2 秒\n◎絕對冷卻：9 秒",
+        "description_en": "【Level 1】\nBasic attacks create a whirlwind within 475 range for 2 seconds. Deals 1 million {magic|magic damage} plus 200,000 every 0.15 seconds and 1 million {magic|magic damage} to one target. Absolute cooldown is 9 seconds.\n\n【Level 2】\nCreates a swirling wind at the target location resembling a dragon ascending, inflicting continuous damage.\n\n◎Activation Condition: Activates on basic attack\n◎Range: 500\n◎Damage: 1,250,000 + 250k {magic|Magic Damage} per 0.15 sec\n◎Enhancement: When activated, knocks the target single enemy far away and eliminates them.\n　▶ Story and Boss 2% of Total Health {magic|Magic Damage}\n◎Duration: 2 seconds\n◎Absolute Cooldown: 9 seconds"
       },
       {
-        "id": "skill-11-2-4969f6c049",
-        "name": "龍捲",
-        "name_en": "Tornado",
+        "id": "A0KE",
+        "name": "暴風雨",
+        "name_en": "Storm",
         "type": "",
-        "description": "475 範圍 100 萬＋每 0.15 秒 20 萬{magic|魔法}，單體另 100 萬，持續 2 秒、{important|絕對冷卻 9 秒}。",
-        "description_en": "Deals 1,000,000 {magic|magic damage} plus 200,000 {magic|magic damage} every 0.15 seconds for 2 seconds in a radius of 475. One target takes 1,000,000 additional {magic|magic damage}. {important|Absolute cooldown: 9 seconds}."
+        "description": "形成伴隨閃電的風暴，造成巨大傷害。\n\n◎發動條件：160 魔力\n◎範圍：以敵人為中心 425 範圍\n◎傷害：每道閃電魔法傷害 {magic|300,000(x1~2)}\n　▶ 閃電總共落下 11 次\n◎持續時間：3 秒",
+        "description_en": "Forms a storm accompanied by lightning, causing massive damage.\n\n◎Activation Condition: 160 Mana\n◎Range: 425 range centered on the enemy\n◎Damage: {magic|Magic damage} per lightning strike 300,000(x1~2)\n　▶ Lightning strikes a total of 11 times\n◎Duration: 3 seconds"
       },
       {
-        "id": "skill-11-2-a57c170919",
-        "name": "朔風",
-        "name_en": "North Wind",
+        "id": "A0KH",
+        "name": "革命軍領袖",
+        "name_en": "Leader of the Revolutionary Army",
         "type": "",
-        "description": "技能後150 範圍內的敵人仍存活，1.25 秒內對其造成 25,000＋最大生命 2% {explosive|爆發型傷害}；非路線怪減傷 85%，打擊次數受攻速影響。",
-        "description_en": "If enemies within 150 range survive the skill, deals 25,000 plus 2% of max HP as {explosive|explosive damage} to them over 1.25 seconds. Damage is reduced by 85% against enemies other than lane monsters. Attack speed determines the number of hits."
-      },
-      {
-        "id": "skill-11-2-7aebaac833",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
-        "type": "",
-        "description": "投入 4 點天賦，龍捲改為 500 範圍 125 萬＋每 0.15 秒 25 萬{magic|魔法傷害}，持續 2 秒，絕對冷卻 9 秒。刪除單體路線目標，對故事／Boss 改為最大生命 2% 的魔法傷害。",
-        "description_en": "Spend 4 Awakening Points to upgrade Tornado, dealing 1,250,000 plus 250,000 {magic|magic damage} every 0.15 seconds for 2 seconds in a radius of 500. Removes a single lane target. Story targets and Bosses instead take {magic|magic damage} equal to 2% of max HP. {important|Absolute cooldown: 9 seconds}."
+        "description": "我是站在革命最前線的革命軍領袖。\n\n◎基本效果：提高 900 範圍內盟軍單位 20% 攻擊速度\n◎額外效果：自身線路區域怪物 {explosive|爆炸傷害增幅 20%}",
+        "description_en": "I am the leader of the revolutionary army standing at the forefront of the revolution.\n\n◎Basic Effect: Increases the attack speed of allied units within a 900 range by 20%\n◎Additional Effect: Monsters in your lane zone {explosive|Explosive damage} amplified by 20%"
       }
     ]
   },
@@ -13167,52 +13729,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-3-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|降防 20}，825 範圍內的友軍{buff|攻速 +45%}。",
-        "description_en": "Reduces enemy defense by 20 within 900 range and increases allied attack speed by 45% within 825 range."
-      },
-      {
-        "id": "skill-11-3-8bae2577af",
-        "name": "霸氣釋放",
-        "name_en": "Haki Release",
+        "id": "A0J6",
+        "name": "羅傑海賊團第2名指揮官・冥王",
+        "name_en": "Roger Pirates' 2th Commander · Dark King",
         "type": "",
-        "description": "魔力 115，以敵人為中心的 800 範圍造成 275 萬 ×1～1.5 物理＋125 萬魔法傷害，並暈眩 3 秒（Boss 1 秒）、施加破甲 5，上限 75。路線主目標有 40% 機率即死。",
-        "description_en": "Consumes 115 points of mana. Causes 2,750,000 {physical|physical damage} ranging from 1 to 1.5 per attack within a range of 800 units, along with 1,250,000 {magic|magic damage}. Also causes a {control|stun for 3 seconds} (1 second for bosses). Applies armor penetration of 5, with a maximum effect of 75. Main targets along the path have a {chance|40% chance} of dying."
+        "description": "冥王雷利曾是世界最強團隊羅傑海賊團的副船長。即使年邁，仍能與海軍大將抗衡。\n\n◎基本效果：發動迅捷或精神爆發時，若目標為路線怪，立即擊殺並掉落戰利品。\n◎額外效果：若目標為特殊怪物，無視發動機率發動快速速度（故事除外）",
+        "description_en": "Rayleigh, the Dark King, was once the second-in-command of the Roger Pirates, the strongest crew in the world. Although he is old, he is still capable of holding his own against even a Marine Admiral.\n\n◎Basic Effect: When activating Swiftness or Spirit Burst, if the target is a lane monster, it instantly kills and drops loot.\n◎Additional Effect: If the target is a Special Monster, activate Quick Speed ignoring activation probability (excluding Story)"
       },
       {
-        "id": "skill-11-3-b194856481",
-        "name": "普攻／分身",
-        "name_en": "Basic Attacks and Clones",
-        "type": "passive",
-        "description": "普攻對 400 範圍造成普攻傷害 100% 的物理傷害。攻擊時 15% 對單體追加 102,500 物理傷害與無視抗性的暈眩 0.6 秒，分身發動率為 10%。另有 8% 使用分身攻擊隨機敵人，造成 400 範圍 7.5 萬魔法；本體與分身均有 5% 造成 550 範圍 30 萬魔法及單體追加 20 萬魔法。",
-        "description_en": "Basic attack deals 100% {physical|physical damage} to a range of 400 units. There is a {chance|15% chance} of an additional 102,500 {physical|physical damage} being applied to a single target, along with a stun effect that {control|ignores resistance} for 0.6 seconds. The chance to use clones is 10%. Additionally, 8% of the damage from clone attacks is applied to random enemies within a radius of 400 units, causing 75,000 {magic|magic damage}. Both the main body and clones have a {chance|5% chance} to cause 300,000 {magic|magic damage} to enemies within a radius of 550 units, with additional 200,000 {magic|magic damage} applied to single targets."
+        "id": "A0J7",
+        "name": "冥王的纏身之靈・Lv.2",
+        "name_en": "Dark King's Haunting Spirit · Lv.2",
+        "type": "",
+        "description": "使用一般人難以駕馭的強大霸氣。\n\n◎基本效果：900 範圍內敵人防禦降低 20\n\n強化\n◎觸發條件：魔力 115\n◎範圍：以敵人為中心 800 範圍\n◎傷害：{physical|2.75 million(x1 ~ 1.5) 物理傷害} + {magic|1.25 million 魔法傷害}\n　▶ 若目標為線路小怪，40% 機率即死。\n◎額外效果：受影響區域暈眩 3 秒（BOSS 1 秒）並 5 破甲（最高疊加至 75）",
+        "description_en": "Uses a powerful Haki that even ordinary people find difficult to handle.\n\n◎Basic Effect: Reduces enemy defense by 20 within a 900 range\n\nEmpowerment\n◎Activation Condition: Mana 115\n◎Range: 800 range centered on the enemy\n◎Damage: 2.75 million(x1 ~ 1.5) {physical|Physical Damage} + 1.25 million {magic|Magical Damage}\n　▶ If the target is a lane monster, there is a 40% chance of instant death.\n◎Additional Effect: 3-second stun in the affected area (1 second for boss) and 5's Armor Break (stacks up to 75)"
       },
       {
-        "id": "skill-11-3-eed84d037b",
+        "id": "A0J8",
+        "name": "冥王的教誨",
+        "name_en": "The Teachings of Dark King",
+        "type": "",
+        "description": "透過冥王的教導提高效率。\n\n◎基本效果：提高 825 範圍內盟軍單位 45% 攻擊速度",
+        "description_en": "Efficiency increases through the teachings of Dark King.\n\n◎Basic Effect: Increases the attack speed of allied units in an 825 range by 45%"
+      },
+      {
+        "id": "A0JA",
+        "name": "冥王劍術・Lv.3",
+        "name_en": "Dark King's Swordsmanship · Lv.3",
+        "type": "",
+        "description": "以足以掌握自然系能力者真身並戰鬥的霸氣制伏敵人。\n\n◎基本效果：400 範圍內攻擊造成 {physical|基礎攻擊傷害 100% 的物理傷害}\n◎額外效果：攻擊時 15% 機率對單體敵人造成 {physical|102,500 物理傷害} 並暈眩 0.6 秒（無視抗性）\n　▶ 分身發動機率降至 10%\n\n注入勇氣的劍擊\n◎發動條件：攻擊時 5% 機率（使用分身）\n◎範圍：550\n◎傷害：{magic|300,000 魔法傷害}\n　▶ 單體敵人追加 {magic|200,000 魔法傷害}",
+        "description_en": "Subdues enemies with enough Haki to grasp the true form of a Logia user and fight.\n\n◎Basic Effect: Attacks within a 400 range 100% of basic attack damage as {physical|physical damage}\n◎Additional Effect: 15% chance on attack to deal 102,500 {physical|physical damage} to a single enemy and stun for 0.6 seconds (ignores resistance)\n　▶ Clone's activation probability reduced to 10%\n\nSword Strike Infused with Valor\n◎Activation Condition: 5% chance on attack (uses clones)\n◎Range: 550\n◎Damage: 300,000 {magic|Magic Damage}\n　▶ Adds a single enemy 200,000 {magic|magic damage}"
+      },
+      {
+        "id": "A0JB",
         "name": "瞬速",
-        "name_en": "High-Speed Movement",
+        "name_en": "High-speed movement",
         "type": "",
-        "description": "{chance|攻擊時 2.5%}，415 範圍 135 萬 ×1～1.5 {physical|物理傷害}。單體追加技能傷害 45% 的物理傷害，並暈眩 0.6 秒、無視抗性。狂暴另受最大生命 18% 的物理傷害。攻擊特殊敵人時可無視機率，故事除外。{important|絕對冷卻 3.5 秒}。",
-        "description_en": "Attacks have a {chance|2.5% chance} to deal 1,350,000 × 1–1.5 {physical|physical damage} in a radius of 415. One target takes additional {physical|physical damage} equal to 45% of skill damage and is stunned for 0.6 seconds, ignoring resistance. Berserk enemies also take {physical|physical damage} equal to 18% of max HP. The skill can bypass the chance check against special enemies except Story targets. {important|Absolute cooldown: 3.5 seconds}."
+        "description": "擁有快到連黃猿都難以捕捉的速度。\n\n◎基本效果：攻擊時 8% 機率以分身攻擊隨機敵人\n◎額外效果：分身攻擊時對 400 範圍造成 {magic|75k 魔法傷害}\n\n連擊\n◎發動條件：攻擊時 2.5% 機率\n◎範圍：415\n◎傷害：{physical|1,350,000(x1~1.5) 物理傷害}\n　▶ 單體敵人承受 {physical|技能傷害 45% 的追加物理傷害} 並暈眩 0.6 秒（無視抗性）\n　▶ 若目標為狂暴單位，承受 {physical|總生命 18% 的追加物理傷害}\n◎絕對冷卻：3.5 秒",
+        "description_en": "It has a speed fast enough to be caught even by Kizaru.\n\n◎Basic Effect: 8% chance to attack a random enemy with a clone on attack\n◎Additional Effect: 400 range when clone attacks 75k {magic|Magic Damage}\n\nsequence\n◎Activation Condition: 2.5% chance on attack\n◎Range: 415\n◎Damage: 1,350,000(x1~1.5) {physical|physical damage}\n　▶ Single enemy 45% of skill damage as bonus {physical|physical damage} and 0.6 second stun (ignores resistance)\n　▶ If the target is a berserker unit 18% of total health additional {physical|physical damage}\n◎Absolute Cooldown: 3.5 seconds"
       },
       {
-        "id": "skill-11-3-3c8f5b363a",
-        "name": "刪除",
-        "name_en": "Unit Removal",
+        "id": "A11O",
+        "name": "屬性強化・彼岸花",
+        "name_en": "Attribute Enhancement · Higanbana",
         "type": "",
-        "description": "瞬速或霸氣釋放對路線怪可移除並掉戰利品。",
-        "description_en": "Instant or aggressive releases can be used to remove the route monsters, along with their loot."
-      },
-      {
-        "id": "skill-11-3-higanbana",
-        "name": "天賦強化・彼岸花",
-        "name_en": "Awakening: Spider Lily",
-        "type": "passive",
-        "description": "投入 4 點天賦後，每發動瞬速五次觸發彼岸花，475 範圍 135 萬 ×1～2.5 物理傷害，主目標另受技能傷害 100% 的固定傷害並暈眩 0.9 秒、無視抗性。路線主目標即死並掉落戰利品。",
-        "description_en": "After investing 4 points in skills, if the plant is activated five times per second, enemies within a radius of 475 will receive 1,350,000 × 1–2.5 {physical|physical damage}. The main target will also suffer a {important|fixed damage} of 100% of the skill’s damage, along with a stun effect lasting 0.9 seconds. Resistance to this effect is ignored. The main target will be killed immediately, and loot will be captured."
+        "description": "釋放冥王的真正力量。\n\n◎基本效果：追加技能 「冥界之刃 :: 彼岸花」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Unleashes the true power of Dark King.\n\n◎Basic Effect: Skill 'Blade of the Underworld :: Red Spider Lily' Additional\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -13278,44 +13840,100 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-4-7cb1ae47fe",
-        "name": "常駐／限制",
-        "name_en": "Passive Effects and Restrictions",
-        "type": "passive",
-        "description": "1,025 範圍內的敵人{control|緩速 60%}，2,000 範圍內自己的單位攻擊力降低 30%。普攻具有 500 範圍濺射。天賦強化後，敵人緩速改為 30%，自有單位降攻改為 60%。",
-        "description_en": "Slows enemies within 1,025 range by 60% and reduces the attack damage of the player’s own units within 2,000 range by 30%. Basic attacks have a splash radius of 500. The Awakening enhancement changes the enemy slow to 30% and the allied attack damage reduction to 60%."
-      },
-      {
-        "id": "skill-11-4-7fffff9344",
-        "name": "能量大技",
-        "name_en": "Energy Finisher",
+        "id": "A0P0",
+        "name": "屬性強化・劣化",
+        "name_en": "Attribute Enhancement · Inferiorization",
         "type": "",
-        "description": "生命能量 100，900 範圍 285 萬{magic|魔法}＋約 111.11 萬 ×1～1.5 {physical|物理} ×9、{control|暈 3 秒}。",
-        "description_en": "Consuming 100 health points, enemies within a radius of 900 cause 2,850,000 {magic|magic damage}, plus approximately 1,111,100 × 1–1.5 {physical|physical damage} over 9 seconds, with a stun lasting for 3 seconds."
+        "description": "凱多發揮果實的全部力量，變身為最強形態。\n\n◎基本效果：技能 「魚魚果實::青龍」 → 「魚魚果實::青龍《獸型變身》」 變更\n◎懲罰：攻擊降低減益提高至 60%，移動速度降低光環降至 30%\n◎消耗：需要 4 點屬性點數\n※注意：強化天賦時移除空中移動能力，施法時間增加至 10 秒。",
+        "description_en": "Kaido draws out the full power of the fruit and transforms into his strongest form.\n\n◎Basic Effect: Skill 'Fish-Fish Fruit :: Azure Dragon' → 'Fish-Fish Fruit :: Azure Dragon《Beast Transformation》' Change\n◎Penalty: Attack reduction debuff increased to 60%, movement speed reduction aura decreased to 30%\n◎Cost: Requires 4 Attribute Points\n※Caution: When enhancing the trait, aerial movement ability is removed and casting time increases to 10 seconds."
       },
       {
-        "id": "skill-11-4-9055a39bdc",
-        "name": "人形／龍形",
-        "name_en": "Human and Dragon Forms",
+        "id": "A0PY",
+        "name": "順序",
+        "name_en": "Sequence",
         "type": "",
-        "description": "各有 8% 範圍追擊、每第 10 次攻擊強擊（技能算 2 次）、普攻追加與 15% 技能；人形較重單體{important|固定}追擊，龍形有雙段範圍輸出；強擊可{control|無視抗性}{control|暈 2.5 秒}。",
-        "description_en": "Each unit has a tracking range of 8%, and each tenth attack triggers a strong attack (counting as two attacks). Additionally, there is a bonus attack during basic attacks, along with a 15% increase in skill damage. Humanoid units have a fixed tracking range, while dragon-shaped units can cover a wider area. Strong attacks can {control|ignore resistance}, causing a {control|stun for 2.5 seconds}."
+        "description": "變身為龍後，以強力吐息攻擊蹂躪前方區域。\n\n◎發動條件 : 生命 100（基礎治療 0.33 / 攻擊時 +1）\n◎範圍 : 900\n◎傷害 : {magic|2,850,000 魔法傷害} + {physical|1,111,111(x 1~1.5) * 9 次物理傷害}\n◎追加效果 : 受影響區域暈眩 3 秒（無視抗性）\n　▶ 人型狀態下單位不會消失",
+        "description_en": "After transforming into a dragon, it devastates the area in front with a powerful breath attack.\n\n◎Activation Condition: Health 100 (Base HP regeneration 0.33 / +1 on attack)\n◎Range: 900\n◎Damage: 2,850,000 {magic|Magic Damage} + 1,111,111(x 1~1.5) * 9 times {physical|Physical Damage}\n◎Additional Effect: 3-second stun in the affected area (ignores resistance)\n　▶ Units do not disappear in human form"
       },
       {
-        "id": "skill-11-4-f258f0cd98",
-        "name": "弱肉強食",
-        "name_en": "Survival of the Fittest",
+        "id": "A0Q1",
+        "name": "無法熄滅的恐懼",
+        "name_en": "Unrelenting Terror",
         "type": "",
-        "description": "單體先降防 70，之後每層再降 5；範圍敵人每層降防 3，兩者均至多累積 10 層。人形每次對單體／範圍分別疊 2／1 層，龍形為 1／2 層，人獸形皆為 2 層，熱息對兩者皆疊 3 層。",
-        "description_en": "The single unit starts with a defense level of 70, and then each additional layer reduces the defense by 5. For enemies within range, the defense is reduced by 3 per layer. Both values can be accumulated up to a maximum of 10 layers. Human forms add 2 layers to their respective categories, while dragon forms add 1 layer. Both human and beast forms add 2 layers each. Thermal forms add 3 layers to both categories."
+        "description": "【等級 1】\n龐大身軀散發的凶暴氣息令敵人恐懼。\n\n◎基本效果：1025 範圍內敵人移動速度降低 60%\n◎負面效果：2000 範圍內自身單位攻擊力降低 30%\n\n弱肉強食\n◎基本效果：每次攻擊及技能觸發時降低敵人防禦\n　▶ 單體敵人：護甲降低 70，之後每 1 層再降低 5（最高 10 層）\n　▶ 範圍：護甲降低 3（最高 10 層）\n◎額外效果：疊加層數依目前形態而異\n　▶ 人形態：單體層數 + 2／範圍層數 + 1\n　▶ 龍形態：單體層數 +1／範圍層數 +2\n　▶ 柱之表現（共通）：單體層數 + 3／範圍層數 + 3\n\n【等級 2】\n龐大身軀散發的凶暴氣息令敵人恐懼。\n\n◎基本效果：1025 範圍內敵人移動速度降低 30%\n◎負面效果：2000 範圍內自身單位攻擊力降低 60%\n\n弱肉強食\n◎基本效果：每次攻擊及技能觸發時降低敵人防禦\n　▶ 單體敵人：護甲降低 70，之後每 1 層再降低 5（最高 10 層）\n　▶ 範圍：護甲降低 3（最高 10 層）\n◎額外效果：疊加層數依目前形態而異\n　▶ 人形態：單體層數 + 2／範圍層數 + 1\n　▶ 龍形態：單體層數 +1／範圍層數 +2\n　▶ 半人半獸形態：單體層數 + 2／範圍層數 + 2\n　▶ 柱之表現（共通）：單體層數 + 3／範圍層數 + 3",
+        "description_en": "【Level 1】\nSlows enemies within 1,025 range by 60% and reduces the attack power of your units within 2,000 range by 30%.\n\n【Level 2】\nThe slow becomes 30% and the attack power penalty becomes 60%. Hybrid form adds 2 single-target and 2 area stacks.\n\nSurvival of the Fittest\nAttacks and skill triggers reduce defense. One target loses 70 armor and another 5 per subsequent stack, up to 10 stacks. Area armor reduction is 3 per stack, up to 10. Single-target and area stack gains are 2 and 1 in human form, 1 and 2 in dragon form, and 3 and 3 for the shared pillar effect."
       },
       {
-        "id": "skill-11-4-hybrid",
-        "name": "天賦強化・人獸形 F",
-        "name_en": "Awakening: Hybrid Form (F)",
-        "type": "active",
-        "description": "投入 4 點天賦取得。切換人獸形 15 秒，攻速提高至最高值，普攻的範圍魔法增強，雷鳴八卦與哭酒的暴擊機率及傷害提高。{important|冷卻 50 秒}。",
-        "description_en": "It requires 4 points of talent to acquire. The transformation between human and animal forms takes 15 seconds. Attack speed is increased to maximum level. The range of basic attacks is enhanced by magical effects. The probability and damage of lightning strikes and other devastating attacks are also increased. {important|Cooldown: 50 seconds}."
+        "id": "A0Q2",
+        "name": "不朽之軀",
+        "name_en": "immortal body",
+        "type": "",
+        "description": "不死之身，連自己也無法殺死，在肉搏戰中展現最高硬度。\n\n◎基本效果：每次攻擊對 500 範圍造成 {magic|普攻傷害 25% + 150,000 魔法傷害}\n　▶ 單體目標 {physical|500,000 額外物理傷害}\n\n哭泣醉酒\n◎觸發條件：攻擊時 15% 機率\n◎範圍：500\n◎傷害：{important|基礎攻擊傷害 30% + 350,000 固定傷害}\n　▶ 單體目標 {physical|500,000 額外物理傷害}\n　▶ 40% 機率造成 1.5 倍暴擊傷害",
+        "description_en": "The immortal body, unable to die even by itself, exhibits the highest hardness in hand-to-hand combat.\n\n◎Basic Effect: 500 range on every attack 25% of basic attack damage + 150,000 {magic|magic damage}\n　▶ Single target 500,000 bonus {physical|physical damage}\n\ncrying drunkenness\n◎Activation Condition: 15% chance on attack\n◎Range: 500\n◎Damage: 30% of base attack damage + 350,000 {important|fixed damage}\n　▶ Single target 500,000 bonus {physical|physical damage}\n　▶ 40% chance of 1.5x critical damage"
+      },
+      {
+        "id": "A0Q3",
+        "name": "無業之王",
+        "name_en": "King of the Unemployed",
+        "type": "",
+        "description": "我是百獸之王，僅憑力量獲得海賊認可。\n\n◎基本效果：普通攻擊 500 範圍濺射傷害\n　▶ 暈眩單一敵人 0.37 秒（無視抗性）\n◎額外效果：不朽升級時攻擊力提升增至 6750▲\n　▶ 基礎攻擊速度提升降至 45%▼，攻擊速度提升降至 5%▼",
+        "description_en": "I am the King of Beasts, recognized by pirates solely for my strength.\n\n◎Basic Effect: Basic attack splash damage with a 500 range\n　▶ Stuns a single enemy for 0.37 seconds (ignores resistance)\n◎Additional Effect: Attack power increase upon Immortal upgrade rises to 6750▲\n　▶ Base attack speed increase reduced to 45%▼, Attack speed increase reduced to 5%▼"
+      },
+      {
+        "id": "A0PZ",
+        "name": "雷鳴八卦",
+        "name_en": "Thunderbolt Eight Trigrams",
+        "type": "",
+        "description": "發出纏繞強大氣息的一擊。\n\n◎發動條件：普通攻擊時 8% 機率\n◎範圍：500\n◎傷害：{physical|普通攻擊傷害 50% + 500,000 物理傷害}\n◎額外效果：單一敵人 {important|850,000 額外固定傷害} 並暈眩 1.5 秒（無視抗性）\n　▶ 40% 機率造成 1.5 倍爆擊傷害\n\n諸神黃昏\n◎發動條件：每第 10 次攻擊（技能計為 2 次攻擊）\n◎範圍：500\n◎傷害：{physical|基礎攻擊傷害 400% + 2 百萬 物理傷害}\n◎額外效果：單一敵人 {important|150% 額外固定傷害} 並暈眩 2.5 秒（無視抗性）",
+        "description_en": "Delivers a strike enveloped in powerful aura.\n\n◎Activation Condition: 8% chance on basic attack\n◎Range: 500\n◎Damage: 50% of basic attack damage + 500,000 {physical|physical damage}\n◎Additional Effect: Single enemy 850,000 additional {important|fixed damage} and 1.5 second stun (ignores resistance)\n　▶ 40% chance of 1.5x critical damage\n\nRagnarok\n◎Activation Condition: Every 10th attack (Skill counts as 2 attacks)\n◎Range: 500\n◎Damage: 400% of basic attack damage + 2 million {physical|physical damage}\n◎Additional Effect: Single enemy 150% additional {important|fixed damage} and 2.5 second stun (ignores resistance)"
+      },
+      {
+        "id": "A0PS",
+        "name": "魚魚果實・青龍(F)",
+        "name_en": "Fish Fish Fruit · Blue Dragon(F)",
+        "type": "",
+        "description": "凱多可以變身。\n\n◎人形態：攻擊速度降低／攻擊傷害提高／對單體目標追加傷害／依基礎攻擊傷害造成高額傷害\n◎龍形態：攻擊速度提高／攻擊力降低／空中移動／高額基礎技能傷害\n◎使用效果：使用技能時可變身，攻擊時也有 14% 機率自動變身。\n◎鬥志：自動變身並獲得自身攻擊力提高 35%、每秒回復 +1 生命的增益\n　▶ 自動變身時立即發動雷鳴八卦或熱息\n　▶ 無法與其他鬥志技能疊加\n◎持續時間：11 秒\n◎冷卻時間：10.75 秒",
+        "description_en": "Kaido can transform.\n\n◎Human Form: Attack Speed Reduction / Attack Damage Increase / Bonus Damage to Single Target / High Damage Scaled to Base Attack Damage\n◎Dragon Form: Increased Attack Speed / Decreased Attack Power / Aerial Movement / High Base Skill Damage\n◎Use Effect: Allows transformation when using the skill, and also has a 14% chance to automatically transform when attacking.\n◎Fighting Spirit: Automatically transforms and gains a buff increasing own attack power by 35% and regenerating +1 HP per second\n　▶ Instantly activate Ragnarak or Breath upon automatic transformation\n　▶ Cannot stack with other Fighting Spirit skills\n◎Duration: 11 seconds\n◎Cooldown: 10.75 seconds"
+      },
+      {
+        "id": "A0Q4",
+        "name": "奇異之風",
+        "name_en": "Bizarre Wind",
+        "type": "",
+        "description": "釋放纏繞霸氣的刺骨烈風。\n\n◎基本效果：每次攻擊對 500 範圍造成 {magic|普攻傷害 10% + 200,000 魔法傷害} * 2 次\n\n龍捲風暴\n◎觸發條件：攻擊時 15% 機率\n◎範圍：500\n◎傷害：{physical|普攻傷害 10% + 400,000 物理傷害} * 2 次\n　▶ 40% 機率造成 1.5 倍暴擊傷害",
+        "description_en": "Unleashes a biting wind enveloped in Haki.\n\n◎Basic Effect: 500 range on every attack 10% of basic attack damage + 200,000 {magic|magic damage} * 2 times\n\nDragonstorm\n◎Activation Condition: 15% chance on attack\n◎Range: 500\n◎Damage: 10% of basic attack damage + 400,000 {physical|physical damage} * 2 times\n　▶ 40% chance of 1.5x critical damage"
+      },
+      {
+        "id": "A0Q5",
+        "name": "火球",
+        "name_en": "Fireball",
+        "type": "",
+        "description": "發射纏繞強大氣息的火球。\n\n◎發動條件：普通攻擊時 8% 機率\n◎範圍：500\n◎傷害：{physical|基礎攻擊傷害 30% + 1.2 百萬 (x1~2) 物理傷害}\n　▶ 40% 機率造成 1.5 倍爆擊傷害\n\n吐息\n◎發動條件：每第 10 次攻擊（技能計為 2 次攻擊）\n◎範圍：500\n◎傷害：{physical|基礎攻擊傷害 300% + 3.6 百萬物理傷害}\n◎額外效果：單一敵人 {important|75% 額外固定傷害} 並暈眩 2.5 秒（無視抗性）\n　▶ 40% 機率造成 1.5 倍爆擊傷害",
+        "description_en": "Emits a fireball enveloped in powerful aura.\n\n◎Activation Condition: 8% chance on basic attack\n◎Range: 500\n◎Damage: 30% of base attack damage + 1.2 million (x1~2) {physical|physical damage}\n　▶ 40% chance of 1.5x critical damage\n\nBreath\n◎Activation Condition: Every 10th attack (Skill counts as 2 attacks)\n◎Range: 500\n◎Damage: 300% of base attack damage + 3.6 million {physical|physical damage}\n◎Additional Effect: Single enemy 75% additional {important|fixed damage} and 2.5 second stun (ignores resistance)\n　▶ 40% chance of 1.5x critical damage"
+      },
+      {
+        "id": "A0PC",
+        "name": "雷鳴八卦・人獸型",
+        "name_en": "Thunderbolt Eight Trigrams · Half-Human Half-Beast",
+        "type": "",
+        "description": "發出纏繞強大氣息的一擊。\n\n◎發動條件：普通攻擊時 8% 機率\n◎範圍：500\n◎傷害：{physical|基礎攻擊傷害 50% + 500,000 物理傷害}\n◎額外效果：單一敵人 {important|850,000 額外固定傷害} 並暈眩 1.5 秒（無視抗性）\n　▶ 50% 機率造成雙倍爆擊傷害\n\n諸神黃昏\n◎發動條件：每第 10 次攻擊（技能計為 2 次攻擊）\n◎範圍：500\n◎傷害：{physical|基礎攻擊傷害 400% + 2 百萬 物理傷害}\n◎額外效果：單一敵人 {important|150% 額外固定傷害} 並暈眩 2.5 秒（無視抗性）",
+        "description_en": "Delivers a strike enveloped in powerful aura.\n\n◎Activation Condition: 8% chance on basic attack\n◎Range: 500\n◎Damage: 50% of base attack damage + 500,000 {physical|physical damage}\n◎Additional Effect: Single enemy 850,000 additional {important|fixed damage} and 1.5 second stun (ignores resistance)\n　▶ 50% chance of double critical damage\n\nRagnarok\n◎Activation Condition: Every 10th attack (Skill counts as 2 attacks)\n◎Range: 500\n◎Damage: 400% of base attack damage + 2 million {physical|physical damage}\n◎Additional Effect: Single enemy 150% additional {important|fixed damage} and 2.5 second stun (ignores resistance)"
+      },
+      {
+        "id": "A0PL",
+        "name": "不死之身・半人半獸",
+        "name_en": "Immortal Body · Half-Human Half-Beast",
+        "type": "",
+        "description": "不死之身，連自己也無法殺死，在肉搏戰中展現最高硬度。\n\n◎基本效果：每次攻擊對 500 範圍造成 {magic|普攻傷害 25% + 250,000 魔法傷害}\n　▶ 單體目標 {physical|500,000 額外物理傷害}\n\n哭泣醉酒\n◎觸發條件：攻擊時 15% 機率\n◎範圍：500\n◎傷害：{important|基礎攻擊傷害 30% + 350,000 固定傷害}\n　▶ 單體目標 {physical|500,000 額外物理傷害}\n　▶ 50% 機率造成雙倍暴擊傷害",
+        "description_en": "The immortal body, unable to die even by itself, exhibits the highest hardness in hand-to-hand combat.\n\n◎Basic Effect: 500 range on every attack 25% of basic attack damage + 250,000 {magic|magic damage}\n　▶ Single target 500,000 bonus {physical|physical damage}\n\ncrying drunkenness\n◎Activation Condition: 15% chance on attack\n◎Range: 500\n◎Damage: 30% of base attack damage + 350,000 {important|fixed damage}\n　▶ Single target 500,000 bonus {physical|physical damage}\n　▶ 50% chance of double critical damage"
+      },
+      {
+        "id": "A0OG",
+        "name": "魚魚果實・青龍：人獸化(F)",
+        "name_en": "Fish Fish Fruit · Blue Dragon : Insuhwa(F)",
+        "type": "",
+        "description": "覺醒果實，進行強力變身。\n\n◎發動條件 : 按 F 鍵使用\n◎使用效果 : 使用技能時可變身為人獸型。\n　▶ 自身攻擊速度提高至上限，基本攻擊的範圍魔法傷害提高\n　▶ 技能「雷鳴八卦」、「哭泣醉酒」暴擊機率與傷害提高\n　▶ 技能「無盡恐懼」防禦降低提高\n◎持續時間 : 15 秒\n◎冷卻時間 : 50 秒",
+        "description_en": "Awakens the fruit to undergo a powerful transformation.\n\n◎Activation Condition: Use by pressing the F key\n◎Use Effect: Allows transformation into a humanoid form when using the skill.\n　▶ Increases your attack speed to maximum and increases area {magic|magic damage} on basic attacks\n　▶ Skills 'Thunderclap Eight Trigrams', 'Crying Drunkenness' Critical Chance and Damage Increase\n　▶ Skill 'Unending Fear' Increased Defense Reduction\n◎Duration: 15 seconds\n◎Cooldown: 50 seconds"
       }
     ]
   },
@@ -13386,60 +14004,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-5-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|緩速 35%}。",
-        "description_en": "Reduces the movement speed of enemies within 900 range by 35%."
-      },
-      {
-        "id": "skill-11-5-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0QP",
+        "name": "動力岩",
+        "name_en": "Dyna Stone",
         "type": "",
-        "description": "魔力 160，725 範圍 505 萬＋已損失生命 8% {magic|魔法}，{control|暈 3 秒}。",
-        "description_en": "Consumes 160 points of magic energy. Enemies within a radius of 725 units receive a {magic|magic damage} of 5,050,000 + 8% of their lost health. Enemies also experience a {control|stun for 3 seconds}."
+        "description": "透過戰鬥粉碎機發射威力媲美古代兵器的炸藥岩。\n\n◎發動條件：160 魔力\n◎範圍：725\n◎傷害：{magic|5,050,000 + 已損失生命值 8% 魔法傷害}\n◎額外效果：目標區域暈眩 3 秒",
+        "description_en": "Fires a Dyna Stone with power comparable to ancient weapons through the Battle Smasher.\n\n◎Activation Condition: 160 Mana\n◎Range: 725\n◎Damage: 5,050,000 + 8% of missing health {magic|magic damage}\n◎Additional Effect: 3-second stun in the targeted area"
       },
       {
-        "id": "skill-11-5-e28b522312",
-        "name": "直線技能",
-        "name_en": "Line Attack",
+        "id": "A0QQ",
+        "name": "Che(Q)",
+        "name_en": "Che(Q)",
         "type": "",
-        "description": "6.5%，330 範圍 100 萬{magic|魔法}，Boss 追加 100%。",
-        "description_en": "During attacks, there is a {chance|6.5% chance} that enemies within a radius of 330 units will suffer 1,000,000 {magic|magic damage} points. If the boss is involved, the damage increase is 100%."
+        "description": "快速跳躍一段距離。\n\n◎基本效果：傳送至 2000 範圍內\n◎冷卻時間：5 秒",
+        "description_en": "Quickly leaps a distance.\n\n◎Basic Effect: Teleport within a range of 2000\n◎Cooldown: 5 seconds"
       },
       {
-        "id": "skill-11-5-a39d836462",
-        "name": "蓄力爆發",
-        "name_en": "Charged Burst",
+        "id": "A0QR",
+        "name": "粉碎爆破",
+        "name_en": "Smash Blaster",
         "type": "",
-        "description": "10%，0.7 秒內每擊 500 範圍 40 萬{magic|魔法}，單體另加 125 萬。",
-        "description_en": "During attacks, there is a {chance|10% chance} that every enemy within a radius of 500 units will suffer 400,000 {magic|magic damage} over 0.7 seconds. Each individual enemy further suffers an additional 1,250,000 damage."
+        "description": "發射強力大口徑子彈。\n\n◎發動條件：攻擊時 6.5% 機率\n◎範圍：直線 330 範圍\n◎傷害：{magic|1 百萬魔法傷害}\n　▶ 若目標為 BOSS，{magic|100% 額外魔法傷害}",
+        "description_en": "Fires a powerful large-caliber bullet.\n\n◎Activation Condition: 6.5% chance on attack\n◎Range: Straight line 330 range\n◎Damage: 1 million {magic|magic damage}\n　▶ If the target is a boss 100% additional {magic|magic damage}"
       },
       {
-        "id": "skill-11-5-2a8fe55484",
-        "name": "普攻控制",
-        "name_en": "Basic Attack Control",
-        "type": "passive",
-        "description": "每擊單體{control|暈 2.25 秒}＋5 萬{physical|物理}；狂暴每擊追加最大生命 2.5% {magic|魔法}。",
-        "description_en": "Each attack causes a {control|stun for 2.25 seconds}, with a {physical|physical damage} of 50,000. In the Furious mode, each attack additionally inflicts {magic|magic damage} equal to 2.5% of the target’s max HP."
+        "id": "A0QS",
+        "name": "粉碎破壞者",
+        "name_en": "Smash Buster",
+        "type": "",
+        "description": "【等級 1】\n連續射擊海樓石子彈。\n\n◎基本效果：攻擊時 10% 機率獲得「充能爆發」增益，持續 0.7 秒\n◎範圍：500\n◎傷害：增益期間攻擊時 {magic|400,000 魔法傷害}\n　▶ 對單一目標造成 {magic|1,250,000 額外魔法傷害}\n\n【等級 2】\n連續射擊特殊海樓石子彈，使用過載時會變得更強。\n\n◎基本效果：攻擊時 10% 機率獲得「充能爆發」增益，持續 0.9 秒\n◎範圍：500\n◎傷害：增益期間攻擊時 {magic|90k 魔法傷害}\n　▶ 依命中次數等比例，{magic|額外 90,000 魔法傷害}\n◎額外效果：對單一目標造成 {magic|1,250,000 額外魔法傷害}\n　▶ 增益結束時顯示粉碎破壞者的最終命中次數\n\n充能轟炸者\n◎發動條件：增益期間攻擊時，若命中次數達 7 次以上\n◎範圍：550\n◎傷害：{magic|(命中次數 × 總生命值 0.09%) 魔法傷害}",
+        "description_en": "【Level 1】\nAttacks have a 10% chance to grant Charged Burst for 0.7 seconds. While active, attacks deal 400,000 {magic|magic damage} within 500 range and an extra 1,250,000 {magic|magic damage} to one enemy.\n\n【Level 2】\nFires a rapid succession of special Sea Stone bullets that become stronger as they overload with use.\n\n◎Basic Effect: 10% chance on attack to get 'Charge Burst' buff for 0.9 seconds\n◎Range: 500\n◎Damage: When attacking while buffed 90k {magic|Magic Damage}\n　▶ Proportional to hit count, additional 90,000 {magic|magic damage}\n◎Additional Effect: Deals 1,250,000 additional {magic|magic damage} to a single target\n　▶ Display final hit count of Smash Buster when buff ends\n\nCharge Bomber\n◎Activation Condition: When attacking during a buff, if the hit count is 7 or higher\n◎Range: 550\n◎Damage: (Number of hits × Total HP 0.09%) {magic|Magic Damage}"
       },
       {
-        "id": "skill-11-5-blink",
-        "name": "六式・剃 Q",
-        "name_en": "Six Powers: Shave (Q)",
-        "type": "active",
-        "description": "可在 2,000 範圍內瞬移。{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 2,000 units. {important|Cooldown: 5 seconds}."
+        "id": "A0QT",
+        "name": "海軍導師的信念",
+        "name_en": "The Navy Mentor's Beliefs",
+        "type": "",
+        "description": "他擁有摧毀邪惡的強大信念。\n\n◎基本效果：降低 900 範圍內敵人 35% 移動速度\n◎傷害：每次攻擊對單一敵人造成 {physical|50,000 額外物理傷害}\n　▶ 若目標狂暴，每次攻擊造成 {magic|總生命值 2.5% 魔法傷害}\n◎額外效果：暈眩單一敵人 2.25 秒",
+        "description_en": "He possessed a powerful conviction to destroy evil.\n\n◎Basic Effect: Reduces enemy movement speed by 35% within a 900 range\n◎Damage: Deals 50,000 additional {physical|physical damage} to a single enemy on every attack\n　▶ If target is enraged, deal 2.5% of total health as {magic|magic damage} on every attack\n◎Additional Effect: Stuns a single enemy for 2.25 seconds"
       },
       {
-        "id": "skill-11-5-battle-smasher",
-        "name": "天賦強化・戰鬥粉碎者",
-        "name_en": "Awakening: Battle Smasher",
-        "type": "passive",
-        "description": "投入 4 點天賦後，蓄力狀態延長至 0.9 秒。期間每擊造成 9 萬魔法傷害，另依已命中段數增加傷害，單體另受 125 萬魔法傷害。期間至少命中 7 擊時觸發蓄力炸彈，對 550 範圍造成段數 ×目標最大生命 0.09% 的魔法傷害。",
-        "description_en": "After investing 4 points in skills, the charging duration increases to 0.9 seconds. During this time, each attack deals 90,000 {magic|magic damage}. The damage increases based on the number of hits made. Each individual target also suffers 1,250,000 {magic|magic damage}. This mechanism triggers a chargeable bomb when at least 7 hits are made. This bomb causes {magic|magic damage} to targets within a range of 550 units, with the damage being equal to 0.09% of the target’s max HP multiplied by the number of hits."
+        "id": "A11C",
+        "name": "屬性強化・戰鬥粉碎者強化",
+        "name_en": "Attribute Enhancement · Battle Smasher Enhancement",
+        "type": "",
+        "description": "以動力岩能量提升戰鬥粉碎機性能。\n\n◎基本效果 : 攻擊速度上限提高 130%\n◎追加效果 : 技能「充能破壞者」 → 「粉碎破壞者」變更\n◎追加效果 2 : 追加技能「充能轟炸者」\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Boosts the performance of the Battle Smasher with the energy of the Dyna Stone.\n\n◎Basic Effect: Attack Speed Limit Increased by 130%\n◎Additional Effect: Skill 'Charge Buster' → 'Smash Buster' Change\n◎Additional Effect 2: Skill 'Charge Bomber' Additional\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -13500,52 +14110,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-6-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0T1",
+        "name": "海水禁錮・Lv.2",
+        "name_en": "Seawater Confinement · Lv.2",
         "type": "",
-        "description": "魔力 125，600 範圍 325 萬 ×1～1.5 {magic|魔法}、{control|暈 3 秒}，命中敵人{magic|魔法}增傷 15%。",
-        "description_en": "Consumes 125 points of magic energy. Enemies within a radius of 600 units receive 3,250,000 × 1–1.5 points of {magic|magic damage}. Enemies also experience a {control|stun for 3 seconds}. The spell increases {magic|magic damage} inflicted on enemies by 15%."
+        "description": "將敵人困在海水中使其無力化。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：600\n◎傷害：{magic|400,000 魔法傷害}\n◎額外效果：受影響區域暈眩 3 秒並 1 破甲（最高疊加至 75）",
+        "description_en": "Trap enemies in seawater to neutralize them.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 600\n◎Damage: 400,000 {magic|Magic Damage}\n◎Additional Effect: 3-second stun in the affected area and 1's Armor Break (stacks up to 75)"
       },
       {
-        "id": "skill-11-6-2476ac28f1",
-        "name": "浮游物",
-        "name_en": "Floating Objects",
+        "id": "A0T3",
+        "name": "屬性強化・大船團",
+        "name_en": "Attribute Enhancement · Grand Fleet",
         "type": "",
-        "description": "{chance|攻擊時 5.55%} 召喚浮游物 1.05 秒，基礎攻擊為 127,500。每擊對 400 範圍造成 3 萬＋普攻傷害 75% 的物理傷害及 5.25 萬魔法傷害，另有 17～35% 機率對單體追加 3 萬～12 萬物理及暈眩 1.5 秒，10% 觸發大型船造成 400 範圍 25 萬魔法傷害，對單體傷害提高 50%。",
-        "description_en": "Attacks have a {chance|5.55% chance} to summon a floating object for 1.05 seconds. It has 127,500 base attack damage. Each hit deals 30,000 plus 75% of basic attack damage as {physical|physical damage}, plus 52,500 {magic|magic damage}, in a radius of 400. It has a 17–{chance|35% chance} to deal 30,000–120,000 additional {physical|physical damage} and stun one target for 1.5 seconds. It also has a {chance|10% chance} to trigger a large ship that deals 250,000 {magic|magic damage} in a radius of 400, with 50% more damage to one target."
+        "description": "他施展與海賊艦隊老大之名相稱的能力。\n\n◎基本效果：新增技能 「船隻掠奪者」\n◎額外效果：額外技能 「海賊大艦隊」\n◎消耗：需要 4 屬性點數",
+        "description_en": "He wields abilities befitting the name of the Pirate Fleet Boss.\n\n◎Basic Effect: Skill 'Ship Predator' Added\n◎Additional Effect: Skill 'Pirate Grand Fleet' Additional\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-11-6-7857accf3f",
-        "name": "其他範圍技",
-        "name_en": "Other Area Skills",
+        "id": "A0QK",
+        "name": "墜獅・雪",
+        "name_en": "Dropping the Lion · Snow",
         "type": "",
-        "description": "10%，600 範圍 40 萬{magic|魔法}、{control|暈 3 秒}、{control|破甲 1}；7.5%，450 範圍 25 萬{physical|物理} ×3＋40 萬{magic|魔法}。",
-        "description_en": "There is a {chance|10% chance} that enemies within a radius of 600 will receive 400,000 {magic|magic damage}, cause a {control|stun for 3 seconds}, and have armor reduced by 1; there is also a {chance|7.5% chance} that enemies within a radius of 450 will receive 250,000 {physical|physical damage} ×3 + 400,000 {magic|magic damage}."
+        "description": "形成六個方向的獅子撲擊，造成巨大傷害。\n\n◎發動條件：125 魔力\n◎範圍：600\n◎傷害：{magic|3,250,000(x1 ~ 1.5) 魔法傷害}\n　▶ 受眼部傷害的敵人 魔法傷害增幅 15%\n◎額外效果：目標區域暈眩 3 秒",
+        "description_en": "Forms lions in six directions to pounce and deal massive damage.\n\n◎Activation Condition: 125 Mana\n◎Range: 600\n◎Damage: 3,250,000(x1 ~ 1.5) {magic|Magic Damage}\n　▶ Enemies damaged by eye damage {magic|Magic damage} amplified by 15%\n◎Additional Effect: 3-second stun in the targeted area"
       },
       {
-        "id": "skill-11-6-16f3582c6e",
-        "name": "廢艦隊船",
-        "name_en": "Wrecked Fleet Ship",
+        "id": "A0QL",
+        "name": "Champa",
+        "name_en": "Champa",
         "type": "",
-        "description": "投入 4 點天賦解鎖大艦隊。廢艦隊船依階段有 3%／3.4%／3.8%／4.2% 機率發動，對應 2／3／4／5 艘，每艘造成 450 範圍 45 萬魔法傷害，敵人承受魔法傷害 +1%，並緩速 35% 持續 4 秒。",
-        "description_en": "Invest 4 points in talent to unlock the Great Fleet. The abandoned ships have a probability of 3%, 3.4%, 3.8%, and 4.2% of activation per stage. This results in the destruction of 2, 3, 4, or 5 ships respectively. Each ship causes damage to enemies within a radius of 450 units, with each enemy suffering 450,000 {magic|magic damage}. Enemies also experience a 1% increase in {magic|magic damage} absorption, and their movement speed is reduced by 35% for 4 seconds."
+        "description": "快速揮舞雙腿上的刀刃屠殺敵人。\n\n◎發動條件：攻擊時 7.5% 機率\n◎範圍：以敵人為中心 450 範圍\n◎傷害：{physical|250k 物理傷害（3 次命中）} + {magic|400,000 魔法傷害}",
+        "description_en": "Slaughters enemies by rapidly swinging the knives attached to both legs.\n\n◎Activation Condition: 7.5% chance on attack\n◎Range: 450 range centered on the enemy\n◎Damage: 250k {physical|Physical Damage} (3 hits) + 400,000 {magic|Magic Damage}"
       },
       {
-        "id": "skill-11-6-fleet",
-        "name": "天賦強化・海賊大艦隊",
-        "name_en": "Awakening: Great Pirate Fleet",
-        "type": "passive",
-        "description": "大艦隊各階段依序有 3%／3.2%／3.4%／3.6% 機率召喚 2／2／3／4 艘戰艦，持續 2.25 秒。戰艦有 18.5 萬攻擊力及金獅子 70% 的攻速，400 範圍物理傷害依序為普攻傷害的 80%／100%／80%／70%，可受不朽升級及其他增益。",
-        "description_en": "Each phase of the large fleet has a probability of 3% / 3.2% / 3.4% / 3.6% to summon 2 / 2 / 3 / 4 warships, lasting for 2.25 seconds. The warships have an attack power of 185,000 and a attack speed of 70% that of the Golden Lions. The {physical|physical damage} in the range of 400 is 80% / 100% / 80% / 70% of the basic attack damage. They can be enhanced with Immortalization and other buffs."
+        "id": "A0QM",
+        "name": "獅子・天神",
+        "name_en": "Lion · Heavenly God",
+        "type": "",
+        "description": "我是被稱為天神的金獅子。\n\n◎基本效果：自身普通攻擊冷卻降低 10%\n◎額外效果：可於空中移動",
+        "description_en": "I am Shiki, who has come to be called a Heavenly God.\n\n◎Basic Effect: Reduces your basic attack cooldown by 10%\n◎Additional Effect: Allows aerial movement"
       },
       {
-        "id": "skill-11-6-ship-consume",
-        "name": "艦船吞噬 Q",
-        "name_en": "Ship Devour (Q)",
-        "type": "active",
-        "description": "對海賊船使用後消耗該船，提升召喚艦隊及廢艦隊船的階段，最多使用三次。",
-        "description_en": "Using these resources consumes the pirate ships. This ability increases the level of summoning fleets and abandoned fleet ships. Up to three times can be used per session."
+        "id": "A0QO",
+        "name": "飄飄果實・墜落物",
+        "name_en": "Floating Fruit · Falling Objects",
+        "type": "",
+        "description": "使用飄飄果實之力墜落漂浮物體，摧毀周圍區域。\n\n◎觸發條件：攻擊時 5.55% 機率\n◎範圍：400\n◎持續時間：1.05 秒\n\n漂浮遺跡\n◎傷害：基礎攻擊傷害 127,500\n◎額外傷害：每次命中對 400 範圍造成 {physical|30,000 + 基礎攻擊傷害 75% 物理傷害} + {magic|52,500 魔法傷害}\n　▶ 攻擊時 17–35% 機率對單體敵人造成 {physical|30,000–120,000 額外物理傷害} 並暈眩 1.5 秒\n　▶ 攻擊時 10% 機率墜落大型船隻，對 400 範圍造成 {magic|250,000 魔法傷害}\n　▶ 對單體敵人傷害增加 50%",
+        "description_en": "Using the power of the Float-Float Fruit, it drops floating objects to devastate the surrounding area.\n\n◎Activation Condition: 5.55% chance on attack\n◎Range: 400\n◎Duration: 1.05 seconds\n\nFloating Relics\n◎Damage: Base Attack Damage 127,500\n◎Bonus Damage: On every hit, 400 range 30,000 + 75% of base attack damage as {physical|physical damage} + 52,500 {magic|magic damage}\n　▶ 17–35% chance on attack to deal 30,000–120,000 bonus {physical|physical damage} to a single enemy and stun for 1.5 seconds\n　▶ 10% chance on attack to drop a large ship, dealing 250,000 {magic|magic damage} in a 400 range\n　▶ Damage increased by 50% against a single enemy"
       }
     ]
   },
@@ -13611,44 +14221,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-7-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0IM",
+        "name": "Bucheonrak",
+        "name_en": "Bucheonrak",
         "type": "",
-        "description": "魔力 45，對單體造成最大生命比例的{important|固定傷害}。路線怪／狂暴 40%，Boss 15%，故事 10%。",
-        "description_en": "Costs 45 mana. Deals single-target {important|fixed damage} based on max HP: 40% against lane monsters or Berserk enemies, 15% against Bosses, and 10% against Story targets."
+        "description": "揮舞纏繞霸王色霸氣的斧頭將敵人劈成兩半。\n\n◎發動條件：魔力 45\n◎傷害：單體敵人類型，依總生命比例造成 {important|固定傷害}\n　▶ 路線怪、狂暴：{important|總生命 40% 固定傷害}\n　▶ BOSS：{important|總生命 15% 固定傷害}\n　▶ 故事：{important|總生命 10% 固定傷害}",
+        "description_en": "At 45 mana, deals {important|fixed damage} to one enemy based on its maximum HP. Lane monsters and Berserk units take 40%, Bosses take 15% and Story targets take 10%."
       },
       {
-        "id": "skill-11-7-6379aa8d7b",
-        "name": "單體強擊",
-        "name_en": "Heavy Single-Target Strike",
+        "id": "A0IN",
+        "name": "見聞色霸氣・預見未來 Lv.2",
+        "name_en": "Observation Haki · Future Sight Lv.2",
         "type": "",
-        "description": "普攻觸發，單體 875 萬 ×1～1.5 {physical|物理傷害}，路線怪另受最大生命 20% 的物理傷害。另對 750 範圍內隨機一名路線怪造成技能傷害 100% 的物理傷害。{important|絕對冷卻 3 秒}。",
-        "description_en": "Triggers on a basic attack and deals 8,750,000 × 1–1.5 {physical|physical damage} to one target. Lane monsters take additional {physical|physical damage} equal to 20% of max HP. A random lane monster within 750 range takes 100% of skill damage as {physical|physical damage}. {important|Absolute cooldown: 3 seconds}."
+        "description": "【等級 1】\n賈巴磨練至極限的見聞色霸氣甚至能預測近未來，打擊對手要害。\n\n◎基本效果：自身攻擊力提高 25%\n◎護甲穿透：被普通攻擊命中時降低敵人 60 點護甲\n　▶ BOSS 防禦降低 70\n　▶ 不能與其他護甲穿透技能疊加\n\n【等級 2】\n賈巴磨練至極限的見聞色霸氣甚至能預測近未來，打擊對手要害。\n\n◎基本效果：自身攻擊力提高 50%\n◎護甲穿透：被普通攻擊命中時降低敵人 60 點護甲\n　▶ BOSS 防禦降低 180\n　▶ 不能與其他護甲穿透技能疊加",
+        "description_en": "【Level 1】\nGrants 25% attack power. Basic attacks reduce enemy armor by 60 and Boss defense by 70. Does not stack with other armor penetration effects.\n\n【Level 2】\nGaban's Observation Haki, honed to the extreme, predicts even the near future to strike the opponent's vital points.\n\n◎Basic Effect: Increases your Attack Power by 50%\n◎Armor Penetration: Reduces enemy armor by 60 upon being hit by basic attacks\n　▶ Boss's defense reduced by 180\n　▶ Cannot stack with other armor penetration skills"
       },
       {
-        "id": "skill-11-7-bd14abbe49",
-        "name": "天賦強化",
-        "name_en": "Awakening Enhancement",
+        "id": "A0IR",
+        "name": "屬性強化・八千名處刑人",
+        "name_en": "Attribute Enhancement · Eight Thousand Executioners",
         "type": "",
-        "description": "投入 4 點天賦強化單體強擊與見聞色。強擊的額外目標改為 750 範圍內隨機敵人，每名承受技能傷害 80% 的物理傷害，自身普攻傷害每 30 萬增加一名額外目標。",
-        "description_en": "Investing 4 points in talent enhances the damage output of individual units. The additional targets for damage absorption become enemies within a range of 750 units. Each enemy suffers 80% of the skill’s {physical|physical damage}. Additionally, every 300,000 units added to the total number of targets increases the damage output of the unit’s basic attacks by one unit."
+        "description": "揮舞雙手斧頭斬斷前方一切。\n\n◎基本效果：技能 「八十」 → 「八千」 變更\n◎額外效果：技能 「見聞色霸氣::預見未來」 強化\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Swing the axes in both hands to cut through everything in front.\n\n◎Basic Effect: Skill 'Eighty-Fun' → 'Eight-thousand-Fun' Change\n◎Additional Effect: Skill 'Observation Haki :: Future Sight' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-11-7-892c3f0490",
-        "name": "降防",
-        "name_en": "Defense Reduction",
+        "id": "A0IL",
+        "name": "山地妖怪",
+        "name_en": "Mountain Goblin",
         "type": "",
-        "description": "自身攻擊力 +25%。普攻使目標{control|降防 60}，對 Boss 為 70。天賦強化後自身攻擊力加成提高至 50%，對 Boss 降防提高至 180。與其他防具貫穿技能互斥。",
-        "description_en": "Self-attack power increased by 25%. When using basic attacks, the damage dealt to targets increases by 60; when targeting bosses, the increase is 70. With enhanced talents, the increase in self-attack power becomes 50%, and the damage reduction for bosses increases to 180. This ability is mutually exclusive with other protective skills."
+        "description": "賈巴在保護病重海賊王的激戰中摧毀整座山，因而獲得「食山者」稱號。\n\n◎基本效果：攻擊時 45% 機率對單一敵人造成 {physical|1 百萬(x1~3) 物理傷害} 並暈眩 3 秒\n◎額外效果：技能 「山妖」 發動 45 次，額外發動技能 「斧樂」",
+        "description_en": "Attacks have a 45% chance to deal 1 million (×1–3) {physical|physical damage} to one enemy and stun it for 3 seconds. After 45 activations, also triggers the axe technique."
       },
       {
-        "id": "skill-11-7-4f51d0285e",
-        "name": "控制",
-        "name_en": "Control",
+        "id": "A0IP",
+        "name": "八千處刑者",
+        "name_en": "Eight Thousand Executioners",
         "type": "",
-        "description": "{chance|攻擊時 45%}，單體 100 萬 ×1～3 {physical|物理傷害}並{control|暈眩 3 秒}。此技每發動 45 次，額外發動一次魔力技能。",
-        "description_en": "Attacks have a {chance|45% chance} to deal 1,000,000 × 1–3 {physical|physical damage} and stun one target for 3 seconds. Every 45 activations also triggers the mana skill once."
+        "description": "【等級 1】\n釋放武裝色霸氣斬擊粉碎多名敵人。\n\n◎觸發條件：普攻時觸發\n◎傷害：單體敵人 {physical|8,750,000(x1~1.5) 物理傷害}\n　▶ 線路小怪 {physical|總生命 20% 額外物理傷害}\n◎額外效果：對 750 範圍內 1 名隨機線路小怪造成 {physical|技能傷害 100% 物理傷害}\n◎絕對冷卻：3 秒\n\n【等級 2】\n揮舞雙手斧頭，一次屠殺眾多敵人。\n\n◎發動條件：普通攻擊時發動\n◎傷害：單體敵人承受 {physical|8,750,000(x1~1.5) 物理傷害}\n　▶ 路線怪承受 {physical|總生命 20% 追加物理傷害}\n◎額外效果：對 750 範圍內隨機敵人造成 {physical|技能傷害 80% 的物理傷害}\n　▶ 每 300,000（300K）攻擊傷害，額外觸發 1 個目標。\n◎絕對冷卻：3 秒",
+        "description_en": "【Level 1】\nBasic attacks deal 8,750,000 (×1–1.5) {physical|physical damage} to one enemy. Lane monsters take 20% of maximum HP as additional {physical|physical damage}. One random lane monster within 750 range takes 100% of skill damage as {physical|physical damage}. Absolute cooldown is 3 seconds.\n\n【Level 2】\nSwinging axes in both hands, slaughter numerous enemies at once.\n\n◎Activation Condition: Activates on basic attack\n◎Damage: Single enemy 8,750,000(x1~1.5) {physical|physical damage}\n　▶ Lane Monster 20% of total health bonus {physical|physical damage}\n◎Additional Effect: Deals 80% of skill damage as {physical|physical damage} to random enemies within a 750 range\n　▶ For every 300,000 (300K) attack damage, 1 additional target is triggered.\n◎Absolute Cooldown: 3 seconds"
       }
     ]
   },
@@ -13709,44 +14319,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-8-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "{control|降防 60}、{control|緩速 50%}、{buff|攻擊 +60%}。",
-        "description_en": "Damage reduction: 60%; Slowing rate: 50%; Attack power: +60%."
-      },
-      {
-        "id": "skill-11-8-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0JM",
+        "name": "古代兵器",
+        "name_en": "Ancient Weapons",
         "type": "",
-        "description": "魔力 150，800 範圍 170 萬{magic|魔法傷害}＋725 萬 ×1～1.5 {physical|物理傷害}，並{control|緩速 200%}，持續 3.25 秒。",
-        "description_en": "Consumes 150 points of magic energy. Enemies within a radius of 800 units suffer 1,700,000 {magic|magic damage}, plus 7,250,000 {physical|physical damage} ranging from 1 to 1.5 times the aforementioned value. The effects last for 3.25 seconds, and all movement slows down by 200%."
+        "description": "以古代兵器之力造成強力傷害。\n\n◎發動條件：150 魔力\n◎範圍：800\n◎傷害：{magic|1.7 百萬魔法傷害} + {physical|7.25 百萬(x1~1.5) 物理傷害}\n◎暈眩：降低被技能命中的敵人 200% 移動速度，持續 3.25 秒。",
+        "description_en": "Inflicts powerful damage using the power of ancient weapons.\n\n◎Activation Condition: 150 Mana\n◎Range: 800\n◎Damage: 1.7 million {magic|Magic Damage} + 7.25 million(x1~1.5) {physical|Physical Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 200% for 3.25 seconds."
       },
       {
-        "id": "skill-11-8-fa39a444bb",
-        "name": "普攻分支",
-        "name_en": "Basic Attack Effects",
-        "type": "passive",
-        "description": "{chance|攻擊時 8.5%}，600 範圍 80 萬 ×0.8～1.5 {physical|物理傷害}，單體追加 100% 物理傷害並緩速 99% 共 1 秒。另有 12.5% 對單體造成 50 萬物理傷害及無視抗性的暈眩 0.75 秒，以及 4.5% 對 850 範圍造成 145 萬物理傷害。",
-        "description_en": "Attacks have an {chance|8.5% chance} to deal 800,000 × 0.8–1.5 {physical|physical damage} in a radius of 600. One target takes 100% additional {physical|physical damage} and is slowed by 99% for 1 second. There is a separate {chance|12.5% chance} to deal 500,000 {physical|physical damage} to one target and stun it for 0.75 seconds, ignoring resistance, and a {chance|4.5% chance} to deal 1,450,000 {physical|physical damage} in a radius of 850."
+        "id": "A0JN",
+        "name": "聆聽萬物之聲的力量",
+        "name_en": "The power to hear all things",
+        "type": "",
+        "description": "羅傑擁有能與萬物溝通的神秘力量。\n\n◎基本效果：提高 850 範圍內友軍單位 60% 攻擊力",
+        "description_en": "Roger possesses a mysterious power to communicate with all things.\n\n◎Basic Effect: Increases the attack power of allied units in an 850 range by 60%"
       },
       {
-        "id": "skill-11-8-59226df0b9",
-        "name": "天賦強化・神避 Q",
-        "name_en": "Awakening: Divine Departure (Q)",
-        "type": "active",
-        "description": "投入 4 點天賦取得，限對 Boss／故事使用。施法 2.7 秒，指定點 800 範圍 400 萬 ×1～2 {physical|物理傷害}。Boss 另受目前生命 50%，故事另受最大生命 25% 的固定傷害。範圍暈眩 2 秒並無視 50% 抗性，緩速 99% 持續 3 秒。{important|冷卻 150 秒}。",
-        "description_en": "Invest 4 points of talent to use on a Boss or story. The spell lasts for 2.7 seconds, dealing 4,000,000 × 1–2 {physical|physical damage} to enemies within a radius of 800 units. The Boss also receives a {important|fixed damage} equal to 50% of its current HP, while the story character receives a {important|fixed damage} equal to 25% of their max HP. A stun aura lasts for 2 seconds, with 50% resistance ignored. The spell slows down movement by 99% and lasts for 3 seconds. Cooldown is 150 seconds."
+        "id": "A0JO",
+        "name": "終極傳說之劍・艾斯",
+        "name_en": "Ultimate Legendary Sword · Ace",
+        "type": "",
+        "description": "最強名刀之一，象徵海賊王的羅傑愛刀\n\n◎發動條件：攻擊時 8.5% 機率\n◎範圍：600\n◎傷害：{physical|800k(x0.8 ~ 1.5) 物理傷害}\n　▶  對單體敵人造成 {physical|100% 追加物理傷害}\n◎額外效果：降低單體敵人 99% 移動速度，持續 1 秒（初始暈眩 0.5 秒後移動速度逐漸恢復）",
+        "description_en": "One of the greatest swords and Roger's beloved sword symbolizing the Pirate King\n\n◎Activation Condition: 8.5% chance on attack\n◎Range: 600\n◎Damage: 800k(x0.8 ~ 1.5) {physical|Physical Damage}\n　▶  Deals 100% additional {physical|physical damage} to a single enemy\n◎Additional Effect: Reduces movement speed of a single enemy by 99% for 1 second (Movement speed gradually increases after initial stun of 0.5 seconds)"
       },
       {
-        "id": "skill-11-8-periodic-magic",
-        "name": "範圍魔法",
-        "name_en": "Area Magic Damage",
-        "type": "passive",
-        "description": "對 900 範圍內的敵人造成每 0.15 秒 3 萬{magic|魔法傷害}，另加每秒 10 萬魔法傷害。",
-        "description_en": "Causes 30,000 {magic|magic damage} per 0.15 seconds to enemies within the range of 900 units. Additionally, a total of 100,000 {magic|magic damage} are inflicted per second."
+        "id": "A0JP",
+        "name": "海賊王的威嚴",
+        "name_en": "The Majesty of the Pirate King",
+        "type": "",
+        "description": "以首次征服紅土大陸與新世界的海賊王羅傑之霸氣壓制敵人。\n\n◎基本效果：攻擊時 12.5% 機率\n◎傷害：{physical|500,000 追加物理傷害}\n　▶ 單體敵人暈眩 0.75 秒（無視抗性）\n\n◎額外效果：降低 850 範圍內敵人 60 點護甲與 50% 移動速度",
+        "description_en": "Overwhelm the enemy with the Haki of Roger, the Pirate King who conquered the Red Line and the New World for the first time.\n\n◎Basic Effect: 12.5% chance on attack\n◎Damage: 500,000 bonus {physical|physical damage}\n　▶ Stuns a single enemy for 0.75 seconds (ignores resistance)\n\n◎Additional Effect: Reduces enemy armor by 60 and movement speed by 50% in an 850 range"
+      },
+      {
+        "id": "A0WI",
+        "name": "海賊王的霸氣",
+        "name_en": "Pirate King's Haki",
+        "type": "",
+        "description": "他擁有海賊王稱號與壓倒性的霸氣。\n\n◎範圍：900\n◎傷害：對範圍內敵人造成 {magic|每 0.15 秒 30,000 魔法傷害 + 每 1 秒 100,000 魔法傷害}\n\n征服大海者的氣魄\n◎發動條件：攻擊時 4.5% 機率\n◎範圍：850\n◎傷害：{physical|1,450,000 物理傷害}",
+        "description_en": "He possesses overwhelming Haki with the title of Pirate King.\n\n◎Range: 900\n◎Damage: Deals 30,000 {magic|magic damage} per 0.15 seconds + 100,000 {magic|magic damage} per 1 second to enemies within range\n\nThe spirit of one who conquered the sea\n◎Activation Condition: 4.5% chance on attack\n◎Range: 850\n◎Damage: 1,450,000 {physical|physical damage}"
+      },
+      {
+        "id": "A11E",
+        "name": "屬性強化・神避",
+        "name_en": "Attribute Enhancement · Kamusari",
+        "type": "",
+        "description": "使用更強大的霸王色霸氣。\n\n◎基本效果：獲得技能 「神避」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses a more powerful Conqueror's Haki.\n\n◎Basic Effect: Skill 'Kamusari' Acquire\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -13812,60 +14430,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-9-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "888 範圍內的敵人{control|緩速 70%}；投入 4 點天賦強化霍米茲後改為緩速 40%。",
-        "description_en": "Enemies within the range of 888 experience a 70% slowdown in movement speed. After investing 4 points in the “Homeriz” ability, their movement speed decreases by 40%."
+        "id": "A116",
+        "name": "屬性強化・特殊霍米茲",
+        "name_en": "Attribute Enhancement · Special Homies",
+        "type": "",
+        "description": "使用壽命創造強力的特殊霍米茲。\n\n◎基本效果：技能 「靈魂吞食者」 強化\n◎額外效果 1：技能 「普羅米修斯」 → 變更為 「特殊霍米茲」\n◎額外效果 2：追加技能 「聯合技能 :: 米澤麗」\n◎負面效果：移動速度降低變更為 40%\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses lifespan to create powerful special homies.\n\n◎Basic Effect: Skill 'Soul Eater' Enhancement\n◎Additional Effect 1: Skill 'Prometheus' → Changed to 'Special Homies'\n◎Additional Effect 2: Skill 'Joint Skill :: Misery' Additional\n◎Penalty: Movement speed reduction changed to 40%\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-11-9-ffcccf537b",
+        "id": "A0RV",
         "name": "大自在天神",
         "name_en": "Great Self-Existent Heavenly God",
         "type": "",
-        "description": "生命能量 115，900 範圍最大生命 1% {magic|魔法}＋90 萬{magic|魔法} ×6。",
-        "description_en": "Consumes 115 points of health energy. Has a max HP of 1% in the range of 900 units. Causes {magic|magic damage}: 900,000 {magic|magic damage} × 6."
+        "description": "發出如閃電般狂暴的咆哮。\n\n◎發動條件：生命 115（基礎回復 0.25 / 攻擊 +1）\n◎範圍：900\n◎傷害：{magic|總生命 1% 魔法傷害 + 900,000 魔法傷害}（6 次）",
+        "description_en": "lets out a frenzied roar like a bolt of lightning.\n\n◎Activation Condition: Health 115 (Base HP regeneration 0.25 / +1 on attack)\n◎Range: 900\n◎Damage: 1% of Total Health {magic|Magic Damage} + 900,000 {magic|Magic Damage} (6 times)"
       },
       {
-        "id": "skill-11-9-36265664a0",
-        "name": "靈魂吞噬",
-        "name_en": "Soul Devour",
+        "id": "A0RW",
+        "name": "巨型鋼鐵氣球",
+        "name_en": "Giant Steel Balloon",
         "type": "",
-        "description": "12.5%，900 範圍隨機目標 175 萬{magic|魔法}、單體 450 萬{important|固定}、{control|暈 1 秒}；路線怪即死，特殊敵人忽略機率，{important|絕對冷卻 6.25 秒}。",
-        "description_en": "Has a {chance|12.5% chance} to select a random target within 900 range, deal 1,750,000 {magic|magic damage} plus 4,500,000 {important|fixed damage}, and {control|stun for 1 second}. Lane monsters die instantly. Special enemies bypass the chance check. {important|Absolute cooldown: 6.25 seconds}."
+        "description": "綽號「鋼鐵氣球」的畢古麻姆擁有如巨人般巨大強壯的身體。\n\n◎基本效果 : 基礎攻擊傷害極高，升級為不朽時攻擊傷害成長提高至6000▲\n　▶ 基礎攻擊速度成長降至50%▼，攻擊速度成長降至5%▼\n◎追加效果 : 攻擊時 20% 機率使單體敵人暈眩 0.75 秒\n◎追加效果 2 : 可空中移動",
+        "description_en": "Big Mom, nicknamed \"Steel Balloon,\" boasts a massive and powerful body akin to that of a giant.\n\n◎Basic Effect: Very high base attack damage, attack damage increase to 6000 when upgraded to Immortal▲\n　▶ Base attack speed increase reduced to 50%▼, Attack speed increase reduced to 5%▼\n◎Additional Effect: 20% chance on attack to stun a single enemy for 0.75 seconds\n◎Additional Effect 2: Air movement possible"
       },
       {
-        "id": "skill-11-9-456f35fef9",
-        "name": "靈魂層數",
-        "name_en": "Soul Stacks",
-        "type": "passive",
-        "description": "基礎靈魂吞噬即死時有 18.5% 機率增加一層靈魂。天賦後即死必定加層，單體暈眩提高至 1.5 秒且無視抗性。每層使吞噬傷害 +1%，天賦後亦使特製霍米茲傷害 +0.5%。",
-        "description_en": "When the base soul is consumed, there is a {chance|18.5% chance} of gaining an additional layer of soul. After death due to talent, it is certain to gain another layer. The duration of a stun for individual units increases to 1.5 seconds, and this effect {control|ignores resistance}. Each additional layer increases the damage caused by consumption by 1%. After death due to talent, it also increases the damage caused by specialized Homizz by 0.5%."
+        "id": "A0RX",
+        "name": "特殊霍米茲",
+        "name_en": "Special Homies",
+        "type": "",
+        "description": "【等級 1】\n由魂魂果實形成的普羅米修斯，擁有連強者武裝色霸氣都無法抵擋的攻擊力。\n\n◎基本效果：每次攻擊對 450 範圍造成 {magic|基礎攻擊傷害 66% + 333,333 魔法傷害}\n\n媽媽的火焰劍\n◎發動條件：攻擊時 18% 機率\n◎範圍：600\n◎傷害：{important|基礎效果 300% 固定傷害}\n◎額外效果：對單體敵人造成 50% 追加傷害並暈眩 1 秒\n\n【等級 2】\n運用以壽命為代價形成的特殊霍米茲施展強力技巧。\n\n拿破崙 :: 威國\n◎基本效果：每次攻擊對 450 範圍造成 {magic|普攻傷害 66% + 333,333 魔法傷害}\n\n普羅米修斯 :: 媽媽的炎劍\n◎基本效果：攻擊時 18% 機率對 600 範圍造成 {important|普攻傷害 199% + 999,999 固定傷害}\n◎額外效果：對單體敵人造成 50% 額外傷害並暈眩 1 秒\n\n赫拉 :: 媽媽突襲\n◎基本效果：攻擊時 18% 機率，單體敵人受 {important|普攻傷害 255% + 2,555,555 固定傷害}\n◎額外效果：暈眩單體敵人 1.5 秒（無視抗性）",
+        "description_en": "【Level 1】\nEach attack deals 66% of base attack damage + 333,333 {magic|magic damage} within 450 range. Mama's Flame Sword has an 18% chance on attack to deal 300% of the base effect as {important|fixed damage} within 600 range. One enemy takes 50% extra damage and is stunned for 1 second.\n\n【Level 2】\nUses powerful techniques by utilizing special Homies formed at the cost of lifespan.\n\nNapoleon :: Weiguk\n◎Basic Effect: On every attack, 450 range 66% of basic attack damage + 333,333 {magic|magic damage}\n\nPrometheus :: Mama's Flame Sword\n◎Basic Effect: 18% chance on attack for a range of 600 199% of basic attack damage + 999,999 {important|fixed damage}\n◎Additional Effect: 50% bonus damage to a single enemy and 1 second stun\n\nHera :: Mama Raid\n◎Basic Effect: 18% chance on attack, single enemy takes 255% of basic attack damage + 2,555,555 {important|fixed damage}\n◎Additional Effect: Stun single enemy for 1.5 seconds (Ignores resistance)"
       },
       {
-        "id": "skill-11-9-b558ed50e4",
-        "name": "普攻／連動",
-        "name_en": "Basic Attacks and Interactions",
-        "type": "passive",
-        "description": "450 範圍普攻傷害 66%＋333,333 {magic|魔法}；18% 範圍{important|固定}追擊、短{control|暈}。吞噬及大技施放後自身{buff|攻速 +175%} 共 2 秒；可飛行。",
-        "description_en": "Deals 66% of basic attack damage plus 333,333 as {magic|magic damage} in a radius of 450. Has an {chance|18% chance} to follow up with area {important|fixed damage} and a brief stun. After using Devour or the ultimate skill, gains 175% attack speed for 2 seconds. This unit can fly."
+        "id": "A0RY",
+        "name": "兇暴的瘋狂",
+        "name_en": "Ferocious Madness",
+        "type": "",
+        "description": "【等級 1】\n畢古麻姆的瘋狂令人恐懼，甚至對友軍也構成威脅。\n\n◎基本效果 : 使 888 範圍內敵人移動速度降低 70%\n◎追加效果 : 施放噬魂者或大神時，攻擊速度提高 175%，持續 2 秒\n\n【等級 2】\n畢古麻姆的瘋狂令人恐懼，甚至對友軍也構成威脅。\n\n◎基本效果 : 使 888 範圍內敵人移動速度降低 40%\n◎追加效果 : 施放噬魂者或大神時，攻擊速度提高 175%，持續 2 秒",
+        "description_en": "【Level 1】\nSlows enemies within 888 range by 70%. The attack speed bonus matches level 2.\n\n【Level 2】\nBig Mom's madness instills fear to the point of being threatening even to allies.\n\n◎Basic Effect: Reduces enemy movement speed by 40% in an 888 range\n◎Additional Effect: When casting Soul Eater or Great Deity, Attack Speed increases by 175% for 2 seconds"
       },
       {
-        "id": "skill-11-9-homies",
-        "name": "天賦強化・特製霍米茲",
-        "name_en": "Awakening: Special Homies",
-        "type": "passive",
-        "description": "投入 4 點天賦後，普攻仍對 450 範圍造成普攻傷害 66%＋333,333 魔法傷害。普羅米修斯與赫拉各有 18% 觸發，前者對 600 範圍造成普攻傷害 199%＋999,999 固定傷害，後者對單體造成普攻傷害 255%＋2,555,555 固定傷害並暈眩 1.5 秒、無視抗性。",
-        "description_en": "After investing 4 points in skills, basic attacks still deal 66% + 333,333 {magic|magic damage} to targets within a range of 450 units. Prometheus and Hera each have a {chance|18% chance} to trigger their abilities. Prometheus causes 199% + 999,999 {important|fixed damage} to targets within a range of 600 units. Hera causes 255% + 2,555,555 {important|fixed damage} to individual targets, along with a momentary a stun effect that lasts for 1.5 seconds. This effect ignores all resistances."
-      },
-      {
-        "id": "skill-11-9-misery",
-        "name": "合體技・米澤莉",
-        "name_en": "Combination Attack: Misery",
-        "type": "passive",
-        "description": "普羅米修斯與赫拉技能累計發動 15 次觸發。對 750 範圍造成三段魔法傷害，每段 20 萬＋靈魂層數 ×5,000，另加 60 萬＋靈魂層數 ×15,000 的固定傷害，並暈眩 3 秒。",
-        "description_en": "Prometheus and Hera have activated their skills 15 times in total. This causes three rounds of {magic|magic damage} within a range of 750 units. Each round of damage amounts to 200,000 + number of soul layers × 5,000. Additionally, there is a {important|fixed damage} of 600,000 + number of soul layers × 15,000. The effect also causes a {control|stun for 3 seconds}."
+        "id": "A0RZ",
+        "name": "魂魂果實・竊魂",
+        "name_en": "Soul Soul Fruit · Soul Steal",
+        "type": "",
+        "description": "【等級 1】\n竊取對手壽命。目標越弱，效果越強。\n\n◎發動條件：攻擊時 12.5%\n◎範圍：900 範圍內隨機目標\n◎傷害：{magic|1,750,000 魔法傷害}\n　▶ 單體目標承受 {important|450 萬固定傷害}（若目標為路線怪則即死）\n　▶ 若目標為特殊怪物，減少前搖並無視發動機率對目標發動。\n◎額外效果：即死觸發時 18.5% 機率增加「靈魂」層數\n　▶ 每層「靈魂」使「噬魂」傷害增加 1%\n◎額外效果 2：單體敵人暈眩 1 秒\n◎絕對冷卻：6.25 秒\n\n【等級 2】\n竊取對手壽命。目標越弱，效果越強。\n\n◎發動條件：攻擊時 12.5%\n◎範圍：900 範圍內隨機目標\n◎傷害：{magic|1,750,000 魔法傷害}\n　▶ 單體目標承受 {important|450 萬固定傷害}（若目標為路線怪則即死）\n　▶ 若目標為特殊怪物，減少前搖並無視發動機率對目標發動。\n◎額外效果：即死觸發時增加「靈魂」層數\n　▶ 每層「靈魂」使「竊魂」傷害增加 1%\n　▶ 每層「靈魂」使「特殊霍米茲」傷害增加 0.5%\n◎額外效果 2：單體敵人暈眩 1.5 秒（無視抗性）\n◎絕對冷卻：6.25 秒",
+        "description_en": "【Level 1】\nInstant kills have an 18.5% chance to add a Soul stack. Each stack increases Soul Eater damage by 1%. Stuns one enemy for 1 second. The Special Homies bonus and resistance bypass unlock at level 2. The base attack effects and cooldown are shared.\n\n【Level 2】\nSteals the opponent's lifespan. The weaker the target, the greater the effect.\n\n◎Activation Condition: 12.5% on attack\n◎Range: Random target within a range of 900\n◎Damage: 1,750,000 {magic|Magic Damage}\n　▶ Single target 4.5 million {important|fixed damage} (Instant death if target is a lane monster)\n　▶ If the target is a special monster, reduce pre-delay and activate on the target while ignoring activation probability.\n◎Additional Effect: Increases 'Soul' stacks when Instant Death is triggered\n　▶ Increases 'Soul Steal' damage by 1% per 'Soul' stack\n　▶ Increases 'Special Homies' damage by 0.5% per 'Soul' stack\n◎Additional Effect 2: Stun single enemy for 1.5 seconds (Ignores resistance)\n◎Absolute Cooldown: 6.25 seconds"
       }
     ]
   },
@@ -13917,44 +14527,60 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-11-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的友軍{buff|攻擊 +22%}，另有全圖友軍{buff|攻擊 +11%}。兩項都排除自身。",
-        "description_en": "Enemy attacks within the range of 850 units increase by 22%. Additionally, enemy attacks across the entire map increase by 11%. Both types of attacks exclude self-strikes."
-      },
-      {
-        "id": "skill-11-11-757fcdbb6c",
-        "name": "能量技能",
-        "name_en": "Energy Skill",
+        "id": "A0LY",
+        "name": "衝擊波",
+        "name_en": "Shockwave",
         "type": "",
-        "description": "消耗 75 生命能量（基礎每秒回復 1，普攻 +1）。對 450 範圍造成 50 萬{magic|魔法傷害} ×4，另造成 200 萬＋目標目前生命 3% 的魔法傷害。",
-        "description_en": "Costs 75 HP energy (1 per second and 1 per basic attack). Deals four hits of 500,000 {magic|magic damage} in a radius of 450, plus 2,000,000 and 3% of the target’s current HP as magic damage."
+        "description": "使用巨大壓力衝擊波殲滅該區域。\n\n◎觸發條件：生命 75（基礎回復 1／攻擊時 +1）\n◎範圍：450\n◎傷害：{magic|(500,000 x 4) + (2,000,000 + 目前生命 3%) 魔法傷害}",
+        "description_en": "Triggers at 75 HP (base regeneration 1, +1 per attack). Deals 500,000 {magic|magic damage} × 4 within 450 range, followed by {magic|magic damage} equal to 2,000,000 + 3% of current HP."
       },
       {
-        "id": "skill-11-11-db4956a6c7",
-        "name": "機率技能",
-        "name_en": "Chance-Based Skills",
+        "id": "A0WS",
+        "name": "人人果實・大佛",
+        "name_en": "Person Person Fruit · Great Buddha",
         "type": "",
-        "description": "5%，495 範圍 40 萬＋目前生命 2% {magic|魔法}；10%，525 範圍 42.75 萬{magic|魔法}、{control|暈 2.85 秒}。",
-        "description_en": "Has a {chance|5% chance} to deal 400,000 plus 2% of current HP as {magic|magic damage} in a radius of 495. Has a separate {chance|10% chance} to deal 427,500 {magic|magic damage} and {control|stun for 2.85 seconds} in a radius of 525."
+        "description": "使用能力時變身為擁有壓倒性體格的巨人。\n\n◎基本效果：自身攻擊力額外增加 10%\n◎額外效果：追加技能 「炮火支援」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "When you use the ability, you transform into a giant boasting an overwhelming physique.\n\n◎Basic Effect: Increases own Attack Power by an additional 10%\n◎Additional Effect: Skill 'Artillery Support' Additional\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-11-11-9b4e42a793",
-        "name": "普攻爆發",
-        "name_en": "Basic Attack Burst",
-        "type": "passive",
-        "description": "400 範圍攻擊力 50% {explosive|爆發型傷害}。",
-        "description_en": "Attack power within 400 range, 50% {explosive|explosive damage}."
+        "id": "A0LZ",
+        "name": "海軍指揮",
+        "name_en": "Naval Command",
+        "type": "",
+        "description": "我指揮整個海軍。\n\n◎基本效果：提高盟軍單位 11% 攻擊力（自身除外）\n◎範圍：全地圖",
+        "description_en": "I command the entire navy.\n\n◎Basic Effect: Increases allied units' attack power by 11% (excluding self)\n◎Range: Entire map"
       },
       {
-        "id": "skill-11-11-shelling",
-        "name": "天賦強化・砲擊支援",
-        "name_en": "Awakening: Artillery Support",
-        "type": "passive",
-        "description": "投入 4 點天賦後，自身攻擊力 +10%，解鎖砲擊支援。{chance|攻擊時 8%}，500 範圍造成 30 萬{magic|魔法傷害} ×3 並{control|暈眩 2.5 秒}。",
-        "description_en": "After investing 4 points in talent, your attack power increases by 10%. Unlock the Bombing Support skill. There is an {chance|8% chance} that when attacking, 300,000 {magic|magic damage} will be dealt within a range of 500 units for 3 times, followed by a stun effect for 2.5 seconds."
+        "id": "A142",
+        "name": "大將",
+        "name_en": "Admiral",
+        "type": "",
+        "description": "我是海軍前任元帥。\n\n◎基本效果：高基礎攻擊傷害\n◎額外效果：提高 850 範圍內盟友 22% 攻擊力（自身除外）",
+        "description_en": "I am the former head of the Navy.\n\n◎Basic Effect: High base attack damage\n◎Additional Effect: Increases the attack power of allies in an 850 range by 22% (excluding self)"
+      },
+      {
+        "id": "A0GA",
+        "name": "人人果實・大佛 Lv. 2",
+        "name_en": "Person Person Fruit · Great Buddha Lv. 2",
+        "type": "",
+        "description": "據說與自然系同樣稀有的人人果實・幻獸種・大佛型態。\n\n◎發動條件：進行普通攻擊時\n◎範圍：400\n◎傷害：{explosive|目前攻擊力 50% 的爆炸傷害}\n\n如來守護\n◎發動條件：攻擊時 10% 機率\n◎範圍：525\n◎傷害：{magic|427500 魔法傷害}\n◎額外效果：受影響區域暈眩 2.85 秒",
+        "description_en": "The Human-Human Fruit, Model: Great Buddha, a Mythical Zoan said to be as rare as a Logia.\n\n◎Activation Condition: When performing a basic attack\n◎Range: 400\n◎Damage: 50% of current attack power as {explosive|explosive damage}\n\nTathāgata Guardian\n◎Activation Condition: 10% chance on attack\n◎Range: 525\n◎Damage: 427500 {magic|Magic Damage}\n◎Additional Effect: 2.85 second stun in the affected area"
+      },
+      {
+        "id": "A0HY",
+        "name": "佛之衝擊",
+        "name_en": "Buddha's Strike",
+        "type": "",
+        "description": "戰國借大佛之力施展強力一擊。\n\n◎發動條件：攻擊時 5% 機率\n◎範圍：495\n◎傷害：{magic|400,000 + 目前生命 2% 魔法傷害}",
+        "description_en": "Sengoku delivers a powerful blow by borrowing the power of the Great Buddha.\n\n◎Activation Condition: 5% chance on attack\n◎Range: 495\n◎Damage: 400,000 + 2% of current HP {magic|Magic Damage}"
+      },
+      {
+        "id": "A16P",
+        "name": "炮火支援",
+        "name_en": "Artillery Support",
+        "type": "",
+        "description": "請求砲火支援。\n\n◎基本效果：普通攻擊傷害增加 10%\n◎發動條件：攻擊時 8% 機率\n◎範圍：500\n◎傷害：{magic|300,000 魔法傷害} * 3 次\n◎額外效果：受影響區域暈眩 2.5 秒",
+        "description_en": "Requesting artillery support.\n\n◎Basic Effect: Increases basic attack damage by 10%\n◎Activation Condition: 8% chance on attack\n◎Range: 500\n◎Damage: 300,000 {magic|Magic Damage} * 3 times\n◎Additional Effect: 2.5 second stun in the affected area"
       }
     ]
   },
@@ -14015,36 +14641,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-12-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "{control|降防 45}；普攻 400 範圍濺射。",
-        "description_en": "Reduces enemy defense by 45. Basic attacks deal splash damage in a radius of 400."
+        "id": "A0SB",
+        "name": "大海賊的威壓氣勢",
+        "name_en": "The intimidating aura of the great pirate",
+        "type": "",
+        "description": "最接近大秘寶的男人、連敵人也認可的大海賊艾德華·紐蓋特，散發著威壓氣息。\n\n◎基本效果：850 範圍內敵人防禦降低 45",
+        "description_en": "The man closest to One Piece, the great pirate Edward Newgate, acknowledged even by his enemies, exudes an intimidating aura.\n\n◎Basic Effect: Reduces enemy defense by 45 within an 850 range"
       },
       {
-        "id": "skill-11-12-757fcdbb6c",
-        "name": "能量技能",
-        "name_en": "Energy Skill",
+        "id": "A0SC",
+        "name": "震震果實・大地震",
+        "name_en": "Shake-Shake Fruit · Great Earthquake",
         "type": "",
-        "description": "生命能量 115，700 範圍 50 萬{magic|魔法}一次＋275 萬 ×1～1.5 {physical|物理}兩次、{control|暈眩 3 秒}，無視 50% 抗性。",
-        "description_en": "Costs 115 Life Energy. Deals 500,000 {magic|magic damage} once and 2,750,000 × 1–1.5 {physical|physical damage} twice in a radius of 700. {control|Stuns for 3 seconds}, ignoring 50% of resistance."
+        "description": "以震震果實的力量引發大地震。\n\n◎發動條件 : 生命 115（基礎治療 0.5 / 攻擊時 +1）\n◎範圍 : 700\n◎傷害 : {magic|500,000 魔法傷害（1 次）} + {physical|2.75 million (x1 ~ 1.5) 物理傷害（2 次）}\n◎追加效果 : 受影響區域暈眩 3 秒（無視 50% 抗性）",
+        "description_en": "Causes a massive earthquake with the power of the Tremor-Tremor Fruit.\n\n◎Activation Condition: Health 115 (Base HP regeneration 0.5 / +1 on attack)\n◎Range: 700\n◎Damage: 500,000 {magic|Magic Damage} (1 hit) + 2.75 million (x1 ~ 1.5) {physical|Physical Damage} (2 hits)\n◎Additional Effect: Stun for 3 seconds in the affected area (ignores 50% resistance)"
       },
       {
-        "id": "skill-11-12-98d400cb81",
-        "name": "激震／天賦怪天",
-        "name_en": "Great Earthquake and Awakening: Gwaecheon",
+        "id": "A0SD",
+        "name": "怪天",
+        "name_en": "Gwaecheon",
         "type": "",
-        "description": "{chance|攻擊時 5%}，625 範圍造成 185 萬＋最大生命 3% 的{physical|物理傷害}，施法 0.55 秒。投入 4 點天賦改為怪天，傷害提高至 222 萬＋最大生命 3.5%，施法縮短至 0.35 秒。兩者皆追加單體技能傷害 75% 的固定傷害，暈眩 3 秒並無視 50% 抗性。Boss／狂暴各可無視條件發動一次，與其他速攻互斥。",
-        "description_en": "There is a {chance|5% chance} during attack that 625 range damage of 1,850,000 + 3% of max HP {physical|physical damage} is dealt, with casting duration reduced to 0.55 seconds. Investing 4 points in talent transforms into monster talent, increasing damage to 2,220,000 + 3.5% of max HP, and reducing casting duration to 0.35 seconds. Both effects add a {important|fixed damage} of 75% of individual skill damage, with a stun lasting for 3 seconds and being immune to 50% resistance. Boss/rage can trigger these effects once each, and are mutually exclusive with other fast attacks."
+        "description": "【等級 1】\n以蘊含地震之力的拳頭粉碎敵人。\n\n◎發動條件：攻擊時 5% 機率\n◎快速： BOSS 與狂暴單位 1 次無視條件限制發動\n　▶ 不與其他快速突破疊加。\n◎施放時間：0.55 秒\n◎範圍：625\n◎傷害：{physical|1.85 百萬 + 總生命值 3% 物理傷害}\n　▶ 對單一敵人造成 {important|技能傷害 75% 的額外真實傷害}\n◎額外效果：影響區域內暈眩 3 秒（無視 50% 抗性）\n\n【等級 2】\n以蘊含地震之力的拳頭打擊空間並將其震碎。\n\n◎發動條件：攻擊時 5% 機率\n◎快速發動： 對 BOSS 與狂暴單位 無視條件發動 1 次\n　▶ 不與其他快速發動效果重疊。\n◎施法時間：0.35 秒\n◎範圍：625\n◎傷害：{physical|222 萬 + 總生命 3.5% 物理傷害}\n　▶ 對單體敵人造成 {important|技能傷害 75% 的追加真實傷害}\n◎額外效果：受影響區域暈眩 3 秒（無視 50% 抗性）",
+        "description_en": "【Level 1】\nAttacks have a 5% chance to trigger. Against Boss and Berserk units, can trigger once without the normal condition. Does not stack with other quick activations. After a 0.55-second cast, deals 1.85 million + 3% of maximum HP as {physical|physical damage} within 625 range, plus 75% of skill damage as {important|true damage} to one enemy. Stuns for 3 seconds, ignoring 50% resistance.\n\n【Level 2】\nStrikes space with a fist imbued with the power of an earthquake and shatters it.\n\n◎Activation Condition: 5% chance on attack\n◎Quick:  Bosses and Berserk Units 1 times limited condition-ignoring activation\n　▶ Does not overlap with other quick activation effects.\n◎Cast Time: 0.35 seconds\n◎Range: 625\n◎Damage: 2.22 million + 3.5% of total HP {physical|physical damage}\n　▶ Deals 75% of skill damage as additional {important|true damage} to a single enemy\n◎Additional Effect: Stun for 3 seconds in the affected area (ignores 50% resistance)"
       },
       {
-        "id": "skill-11-12-041c0f64d5",
-        "name": "震動技能",
-        "name_en": "Seismic Skills",
+        "id": "A0SE",
+        "name": "震震果實・Lv.2",
+        "name_en": "Shaking Fruit · Lv.2",
         "type": "",
-        "description": "12.5%，600 範圍 90 萬{magic|魔法}，{control|緩速 45%} 共 3.5 秒，另維持{control|緩速 10%} 共 2 秒。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} that enemies within a radius of 600 units will suffer 900,000 {magic|magic damage}. This effect lasts for 3.5 seconds at a reduced rate of 45%, and additionally lasts for 2 seconds at a reduced rate of 10%."
+        "description": "以震震果實之力有效攻擊敵人。\n\n◎基本效果：普通攻擊 400 範圍濺射\n\n空間裂縫::海震\n◎發動條件：攻擊時 12.5% 機率\n◎範圍：600\n◎傷害：{magic|900,000 魔法傷害}\n◎暈眩：降低被技能命中的敵人 45% 移動速度，持續 3.5 秒。\n◎餘震：降低影響區域內 10% 移動速度，持續 2 秒",
+        "description_en": "Effectively attacks enemies with the power of the Tremor-Tremor Fruit.\n\n◎Basic Effect: Basic attack 400 range splash\n\nSpace Rift :: Haejin\n◎Activation Condition: 12.5% chance on attack\n◎Range: 600\n◎Damage: 900,000 {magic|Magic Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 45% for 3.5 seconds.\n◎Aftershock: Reduces movement speed by 10% for 2 seconds within the affected area"
+      },
+      {
+        "id": "A0SF",
+        "name": "屬性強化・起源之擊",
+        "name_en": "Attribute Enhancement · Strike of the Origin",
+        "type": "",
+        "description": "使用震碎天空的地震之力。\n\n◎基本效果：技能 「震動」 → 「天上風暴」 變更\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses the power of a sky-shattering earthquake.\n\n◎Basic Effect: Skill 'Tremor' → 'Heavenly Storm' Change\n◎Cost: Requires 4 Attribute Points"
+      },
+      {
+        "id": "A09P",
+        "name": "大海賊的威壓氣勢",
+        "name_en": "The intimidating aura of the great pirate",
+        "type": "",
+        "description": "最接近大秘寶的男人、連敵人也認可的大海賊艾德華·紐蓋特，散發著威壓氣息。\n\n◎基本效果：850 範圍內敵人防禦降低 45",
+        "description_en": "The man closest to One Piece, the great pirate Edward Newgate, acknowledged even by his enemies, exudes an intimidating aura.\n\n◎Basic Effect: Reduces enemy defense by 45 within an 850 range"
       }
     ]
   },
@@ -14105,44 +14747,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-11-13-123170c4c5",
-        "name": "防禦懲罰",
-        "name_en": "Defense Penalty",
+        "id": "A0VE",
+        "name": "英雄",
+        "name_en": "Hero",
         "type": "",
-        "description": "900 範圍內的敵人防禦 +15。",
-        "description_en": "Enemy defenses within the range of 900 increase by 15."
+        "description": "他是連全盛時期最強者都擊敗過的著名英雄。\n\n◎基本效果：每獲得一個增益，普通攻擊傷害提高 22%。\n　▶ 肉食 - 身體：攻擊範圍 {important|每次攻擊造成增益數量 x 2200 固定傷害}，單體傷害提高 2.2%\n　▶ 武裝色霸氣傷害提高 22%\n　▶ 魔力技能傷害提高 2.2%\n◎懲罰：提高 900 範圍內敵人 15 點防禦",
+        "description_en": "He is a celebrated hero who has defeated even the strongest in full power.\n\n◎Basic Effect: Basic attack damage increases by 22% for every buff you receive.\n　▶ Carnivorous - Body: Attack range buff count x 2200 {important|fixed damage} with each attack, single target damage increased by 2.2%\n　▶ Armament Haki damage increases by 22%\n　▶ Increases mana skill damage by 2.2%\n◎Penalty: Increases enemy defense by 15 within a 900 range"
       },
       {
-        "id": "skill-11-13-c746dc0e77",
-        "name": "特製砲彈",
-        "name_en": "Special Cannonball",
+        "id": "A0SM",
+        "name": "屬性強化・銀河衝擊",
+        "name_en": "Attribute Enhancement · Galaxy Impact",
         "type": "",
-        "description": "魔力 160，650 範圍 600 萬＋最大生命 5% {physical|物理}、{control|暈 2.5 秒}。",
-        "description_en": "Consumes 160 points of mana. Enemies within a radius of 650 units suffer {physical|physical damage} equal to 6,000,000 plus 5% of their max HP. They also experience a {control|stun for 2.5 seconds}."
+        "description": "使用銀河衝擊，一擊消滅敵人。\n\n◎基本效果：技能變更為 「超大型特製炮彈」 → 「銀河衝擊」\n　▶ 傷害增加 100%\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Uses Galaxy Impact, obliterating enemies in a single blow.\n\n◎Basic Effect: Skill Changed to 'Super Large Special Shell' → 'Galaxy Impact'\n　▶ Damage increased by 100%\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-11-13-8698dffd6c",
-        "name": "武裝色／六式",
-        "name_en": "Armament Haki and Six Powers",
+        "id": "A0SN",
+        "name": "銀河衝擊",
+        "name_en": "Galaxy Impact",
         "type": "",
-        "description": "攻擊時 10% 使 500 範圍受到普攻傷害 95%＋61.5 萬的物理傷害並暈眩 2.5 秒。另有 7% 進入六式加速 3.25 秒，攻速 +45%、攻擊範圍及範圍傷害 +10%。期間每擊對單體追加 25 萬固定傷害及目前生命 5% 的物理傷害，Boss／故事的比例為 0.5%。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 95% of basic attack damage plus 615,000 as {physical|physical damage}, and {control|stun for 2.5 seconds}, in a radius of 500. A separate {chance|7% chance} triggers Six Powers acceleration for 3.25 seconds, increasing attack speed by 45% and attack range and area damage by 10%. Each hit during this state deals 250,000 additional {important|fixed damage} and {physical|physical damage} equal to 5% of current HP to one target. Against Bosses and Story targets, the HP-based damage is 0.5%."
+        "description": "【等級 1】\n卡普投擲巨大特殊炮彈。\n\n◎發動條件：160 魔力\n◎範圍：650\n◎傷害：{physical|6 百萬 + 總生命值 5% 物理傷害}\n◎額外效果：影響區域內暈眩 2.5 秒\n\n【等級 2】\n形成具壓倒性力量的衝擊波消滅敵人。\n\n◎發動條件：160 魔力\n◎施放時間：0.65 秒\n◎範圍：650\n◎傷害：{physical|12 百萬 + 總生命值 12% 物理傷害}\n◎額外效果：影響區域內暈眩 2.5 秒",
+        "description_en": "【Level 1】\nAt 160 mana, throws a cannonball that deals 6 million + 5% of maximum HP as {physical|physical damage} within 650 range and stuns for 2.5 seconds.\n\n【Level 2】\nForms a shockwave with overwhelming power to obliterate enemies.\n\n◎Activation Condition: 160 Mana\n◎Cast Time: 0.65 seconds\n◎Range: 650\n◎Damage: 12 million + 12% of total HP {physical|physical damage}\n◎Additional Effect: 2.5 second stun in the affected area"
       },
       {
-        "id": "skill-11-13-64d24bdb7e",
-        "name": "普攻／增益",
-        "name_en": "Basic Attacks and Buffs",
-        "type": "passive",
-        "description": "普攻對 325 範圍追加普攻傷害 95% 的物理傷害，20% 觸發 5 倍暴擊、單體追加 25 萬物理並暈眩 3 秒。每個自身增益使普攻與武裝色傷害各 +22%、魔力技能傷害 +2.2%；六式每擊對範圍追加增益數 ×2,200 的固定傷害，單體傷害每個增益另 +2.2%。",
-        "description_en": "Basic attacks inflict 95% {physical|physical damage} on a target within a range of 325 units. A {chance|20% chance} to trigger a 5-fold blast effect. Each individual unit can deal an additional 250,000 {physical|physical damage}, accompanied by a {control|stun for 3 seconds}. Each beneficial effect applied by the character increases the damage inflicted by basic attacks and weapons by 22%, and the damage inflicted by magic skills by 2.2%. The Sixth Style adds a {important|fixed damage} boost of 2,200 to each attack, with additional damage increases of 2.2% for each beneficial effect applied."
+        "id": "A0SP",
+        "name": "肉食型・卡普",
+        "name_en": "Six Powers · Garp",
+        "type": "",
+        "description": "為強力拳頭加上速度，揮出威力巨大的拳擊。\n\n◎發動條件 : 攻擊時 7% 機率獲得加速，持續 3.25 秒\n◎傷害 : 單體敵人{physical|目前生命 5% 物理傷害}（對 BOSS / 故事為目前生命 0.5%）\n　▶ 攻擊時對單體敵人造成{important|250,000 固定傷害}\n　▶ 攻擊範圍與範圍傷害提高 10%\n　▶ 攻擊速度提高 45%",
+        "description_en": "Adds speed to a powerful fist to deliver a punch of immense power.\n\n◎Activation Condition: 7% chance on attack to gain Acceleration for 3.25 seconds\n◎Damage: Single enemy 5% of current HP {physical|Physical Damage} (0.5% of current HP against Bosses / Story)\n　▶ Deals 250,000 {important|fixed damage} to a single enemy on attack\n　▶ Increases attack range and area damage by 10%\n　▶ Attack speed increased by 45%"
       },
       {
-        "id": "skill-11-13-4e9053eb86",
-        "name": "天賦強化・銀河衝擊",
-        "name_en": "Awakening: Galaxy Impact",
+        "id": "A0SQ",
+        "name": "勇氣之拳・Lv.2",
+        "name_en": "Fist of Valor · Lv.2",
         "type": "",
-        "description": "投入 4 點天賦後替換特製砲彈。魔力 160，施法 0.65 秒，650 範圍 1,200 萬＋最大生命 12% 的{physical|物理傷害}，並{control|暈眩 2.5 秒}。",
-        "description_en": "After investing 4 points of talent, replace the special projectile with this spell. It consumes 160 points of magic energy. The spell lasts for 0.65 seconds. Enemies within a radius of 650 units suffer {physical|physical damage} equal to 12,000,000 plus 12% of their max HP. The enemy will also experience a {control|stun for 2.5 seconds}."
+        "description": "將霸氣注入拳頭，對敵人發動強力攻擊。\n\n◎基本效果：325 範圍攻擊 {physical|普通攻擊傷害 95% 的額外物理傷害}\n\n重擊\n◎發動條件：攻擊時 20% 機率\n◎基本效果：單一敵人 5 倍爆擊 + {physical|250k 物理傷害} 並暈眩 3 秒",
+        "description_en": "Infuse your fist with Haki to deliver a powerful attack to the enemy.\n\n◎Basic Effect: Attack with a 325 range 95% of basic attack damage as bonus {physical|physical damage}\n\nSmite\n◎Activation Condition: 20% chance on attack\n◎Basic Effect: Single enemy 5x Critical + 250k {physical|Physical Damage} and 3-second stun"
+      },
+      {
+        "id": "A0SS",
+        "name": "武裝色霸氣・拳骨卡普",
+        "name_en": "Armament Haki · Garp of the Fist",
+        "type": "",
+        "description": "他擁有究極武裝色霸氣，不靠惡魔果實或特殊能力，僅憑拳頭成為英雄。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：500\n◎傷害：{physical|基礎攻擊傷害 95% + 615,000 物理傷害}\n◎額外效果：影響區域內暈眩 2.5 秒",
+        "description_en": "He possessed the ultimate Armament Haki, becoming a hero with only his fists, without any Devil Fruits or special abilities.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 500\n◎Damage: 95% of base attack damage + 615,000 {physical|physical damage}\n◎Additional Effect: 2.5 second stun in the affected area"
       }
     ]
   },
@@ -14209,36 +14859,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-1-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|降防 35}，範圍內友軍{buff|攻速 +25%}。自身攻擊 +25%。",
-        "description_en": "Enemy defense reduced by 35 within a range of 900. Enemy attack speed increased by 25% within the range. Own attack increased by 25%."
-      },
-      {
-        "id": "skill-12-1-55cb6ab655",
+        "id": "A0UF",
         "name": "巨大化",
         "name_en": "Gigantification",
         "type": "",
-        "description": "生命能量 115，巨大化 4.25 秒，攻速降低 225%。每次攻擊對 450 範圍造成普攻傷害 200%＋20 萬{physical|物理傷害}。巨大化時攻擊另有 20% 機率對 500 範圍造成普攻傷害 500%＋100 萬 ×1～1.5 物理傷害，並{control|暈眩 2 秒}。",
-        "description_en": "Consumes 115 points of life energy. Grows in size for 4.25 seconds. Attack speed decreases by 225%. Each attack deals 200% + 200,000 {physical|physical damage} to targets within a range of 450 units. During growth, there is a {chance|20% chance} that the attack will deal 500% + 1,000,000 × 1–1.5 {physical|physical damage} to targets within a range of 500 units. The target will also experience a {control|stun for 2 seconds}."
+        "description": "使身體變大。\n\n◎發動條件：生命 115（基礎回復 0.25／攻擊 +1）\n　▶ 持續 4.25 秒\n　▶ 攻擊速度降低 225%\n　▶ 每次攻擊對 450 範圍造成 {physical|基礎攻擊傷害 200% + 200,000 物理傷害}",
+        "description_en": "Makes the body larger.\n\n◎Activation Condition: Health 115 (Base HP regeneration 0.25 / +1 on attack)\n　▶ Duration 4.25 seconds\n　▶ Attack speed reduced by 225%\n　▶ 450 range on every attack 200% of base attack damage + 200,000 {physical|physical damage}"
       },
       {
-        "id": "skill-12-1-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0UC",
+        "name": "橡膠黎明機關槍",
+        "name_en": "Gum-Gum Dawn Gatling",
         "type": "",
-        "description": "魔力 150，750 範圍 250 萬{magic|魔法}＋850 萬 ×1～1.5 {physical|物理}、{control|暈 2.5 秒}。",
-        "description_en": "Consumes 150 points of magic energy. Enemies within a radius of 750 units suffer 2,500,000 {magic|magic damage}, plus 8,500,000 × 1–1.5 {physical|physical damage}. They will also experience a {control|stun for 2.5 seconds}."
+        "description": "發出以驚人彈性散開的攻擊。\n\n◎基本效果：攻擊時 20% 機率造成 5 倍爆擊傷害並暈眩單一敵人 2 秒。\n◎額外效果：攻擊時 15% 機率在 {physical|400 範圍內造成 450,000 物理傷害}\n　▶ 敵人每 3 點移動速度使傷害提高 1%",
+        "description_en": "Delivers an attack that scatters with tremendous elasticity.\n\n◎Basic Effect: 20% chance on attack to deal 5x critical damage and stun a single enemy for 2 seconds.\n◎Additional Effect: 15% chance on attack to deal 450,000 {physical|physical damage} in a 400 range\n　▶ Damage increases by 1% for every 3 points of enemy movement speed"
       },
       {
-        "id": "skill-12-1-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0UM",
+        "name": "橡膠巴茲槍",
+        "name_en": "Gum Gum Baz and Gun",
         "type": "",
-        "description": "普攻具有 350 範圍濺射。攻擊時 20% 觸發 5 倍暴擊並使單體暈眩 2 秒，15% 對 400 範圍造成 45 萬物理傷害，敵人移速每多 3，該傷害提高 1%。另有 10% 對 500 範圍造成 15 萬 ×1～1.5 魔法＋75 萬 ×1～1.5 物理傷害並暈眩 2 秒。技能傷害結算後對單體追加一次{important|固定傷害}。",
-        "description_en": "Basic attacks deal splash damage in a radius of 350. Attacks have a {chance|20% chance} to land a 5× critical hit and stun one target for 2 seconds. A separate {chance|15% chance} deals 450,000 {physical|physical damage} in a radius of 400, increasing by 1% for every 3 additional points of enemy movement speed. Another {chance|10% chance} deals 150,000 × 1–1.5 {magic|magic damage} plus 750,000 × 1–1.5 {physical|physical damage} and {control|stuns for 2 seconds} in a radius of 500. After skill damage is resolved, deals one additional instance of {important|fixed damage} to one target."
+        "description": "他將纏繞霸氣的巨大拳頭砸向地面。\n\n◎發動條件：150 魔力\n◎範圍：750\n◎傷害：{magic|2.5 百萬魔法傷害} + {physical|8.5 百萬(x1~1.5) 物理傷害}\n◎額外效果：影響區域內暈眩 2.5 秒",
+        "description_en": "He slams his massive fist, enveloped in Haki, into the ground.\n\n◎Activation Condition: 150 Mana\n◎Range: 750\n◎Damage: 2.5 million {magic|Magic Damage} + 8.5 million(x1~1.5) {physical|Physical Damage}\n◎Additional Effect: 2.5 second stun in the affected area"
+      },
+      {
+        "id": "A0UK",
+        "name": "閃電投擲",
+        "name_en": "Lightning Throw",
+        "type": "",
+        "description": "你可以抓住並擲出雷電。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：500\n◎傷害：{magic|150,000(x1~1.5) 魔法傷害} + {physical|750,000(x1~1.5) 物理傷害}\n◎額外效果：區域暈眩 2 秒\n\n巨型雷電\n◎觸發條件：「巨人」狀態攻擊時 20% 機率\n◎範圍：500\n◎傷害：{physical|普攻傷害 500% + 1 million (x1~1.5) 物理傷害}\n◎額外效果：區域暈眩 2 秒",
+        "description_en": "You can catch and throw lightning.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 500\n◎Damage: 150,000(x1~1.5) {magic|Magic Damage} + 750,000(x1~1.5) {physical|Physical Damage}\n◎Additional Effect: Stuns the area for 2 seconds\n\nGiant Lightning\n◎Activation Condition: 20% chance when attacking in 'Giant' state\n◎Range: 500\n◎Damage: 500% of basic attack damage + 1 million (x1~1.5) {physical|physical damage}\n◎Additional Effect: Stuns the area for 2 seconds"
+      },
+      {
+        "id": "A0UL",
+        "name": "人人果實・幻獸種：尼卡",
+        "name_en": "Human-Human Fruit · Mythical Zoan : Nika",
+        "type": "",
+        "description": "橡膠果實的真正力量是太陽神尼卡。\n\n◎基本效果：普攻濺射傷害範圍 350\n◎額外效果：900 範圍內敵人防禦降低 35\n\n五檔\n◎基本效果：套用超越升級，並可無視地形移動\n◎額外效果：每個技能傷害計算完成後，再以 {important|固定傷害} 攻擊單體敵人一次。",
+        "description_en": "The true power of the Gum-Gum Fruit is Nika, the Sun God.\n\n◎Basic Effect: 350 range splash damage on basic attack\n◎Additional Effect: Reduces enemy defense by 35 within a 900 range\n\ngear 5\n◎Basic Effect: Apply Transcendence upgrade and move ignoring terrain\n◎Additional Effect: After each skill's damage calculation is complete, attack a single enemy once more with {important|Fixed Damage}."
+      },
+      {
+        "id": "A0UD",
+        "name": "太陽心跳之聲",
+        "name_en": "The Sound of the Sun's Heartbeat",
+        "type": "",
+        "description": "心跳聲如同擂鼓。\n\n◎基本效果：自身攻擊力增加 25%\n◎額外效果：900 範圍內我方單位攻擊速度增加 25%",
+        "description_en": "The heartbeat sounds like a pounding.\n\n◎Basic Effect: Increases your Attack Power by 25%\n◎Additional Effect: Increases the attack speed of allied units within a 900 range by 25%"
       }
     ]
   },
@@ -14305,36 +14971,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-2-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|降防 35}，範圍內友軍{buff|攻速 +25%}。自身攻擊 +25%。",
-        "description_en": "Enemy defense reduced by 35 within a range of 900. Enemy attack speed increased by 25% within the range. Own attack increased by 25%."
-      },
-      {
-        "id": "skill-12-2-55cb6ab655",
+        "id": "A0UF",
         "name": "巨大化",
         "name_en": "Gigantification",
         "type": "",
-        "description": "生命能量 115，巨大化 4.25 秒，攻速降低 225%。每次攻擊對 450 範圍造成普攻傷害 200%＋20 萬{physical|物理傷害}。巨大化時攻擊另有 20% 機率對 500 範圍造成普攻傷害 500%＋100 萬 ×1～1.5 物理傷害，並{control|暈眩 2 秒}。",
-        "description_en": "Consumes 115 points of life energy. Grows in size for 4.25 seconds. Attack speed decreases by 225%. Each attack deals 200% + 200,000 {physical|physical damage} to targets within a range of 450 units. During growth, there is a {chance|20% chance} that the attack will deal 500% + 1,000,000 × 1–1.5 {physical|physical damage} to targets within a range of 500 units. The target will also experience a {control|stun for 2 seconds}."
+        "description": "使身體變大。\n\n◎發動條件：生命 115（基礎回復 0.25／攻擊 +1）\n　▶ 持續 4.25 秒\n　▶ 攻擊速度降低 225%\n　▶ 每次攻擊對 450 範圍造成 {physical|基礎攻擊傷害 200% + 200,000 物理傷害}",
+        "description_en": "Makes the body larger.\n\n◎Activation Condition: Health 115 (Base HP regeneration 0.25 / +1 on attack)\n　▶ Duration 4.25 seconds\n　▶ Attack speed reduced by 225%\n　▶ 450 range on every attack 200% of base attack damage + 200,000 {physical|physical damage}"
       },
       {
-        "id": "skill-12-2-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0UC",
+        "name": "橡膠黎明機關槍",
+        "name_en": "Gum-Gum Dawn Gatling",
         "type": "",
-        "description": "魔力 150，750 範圍 250 萬{magic|魔法}＋850 萬 ×1～1.5 {physical|物理}、{control|暈 2.5 秒}。",
-        "description_en": "Consumes 150 points of magic energy. Enemies within a radius of 750 units suffer 2,500,000 {magic|magic damage}, plus 8,500,000 × 1–1.5 {physical|physical damage}. They will also experience a {control|stun for 2.5 seconds}."
+        "description": "發出以驚人彈性散開的攻擊。\n\n◎基本效果：攻擊時 20% 機率造成 5 倍爆擊傷害並暈眩單一敵人 2 秒。\n◎額外效果：攻擊時 15% 機率在 {physical|400 範圍內造成 450,000 物理傷害}\n　▶ 敵人每 3 點移動速度使傷害提高 1%",
+        "description_en": "Delivers an attack that scatters with tremendous elasticity.\n\n◎Basic Effect: 20% chance on attack to deal 5x critical damage and stun a single enemy for 2 seconds.\n◎Additional Effect: 15% chance on attack to deal 450,000 {physical|physical damage} in a 400 range\n　▶ Damage increases by 1% for every 3 points of enemy movement speed"
       },
       {
-        "id": "skill-12-2-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
+        "id": "A0UM",
+        "name": "橡膠巴茲槍",
+        "name_en": "Gum Gum Baz and Gun",
         "type": "",
-        "description": "普攻具有 350 範圍濺射。攻擊時 20% 觸發 5 倍暴擊並使單體暈眩 2 秒，15% 對 400 範圍造成 45 萬物理傷害，敵人移速每多 3，該傷害提高 1%。另有 10% 對 500 範圍造成 15 萬 ×1～1.5 魔法＋75 萬 ×1～1.5 物理傷害並暈眩 2 秒。技能傷害結算後對單體追加一次{important|固定傷害}。",
-        "description_en": "Basic attacks deal splash damage in a radius of 350. Attacks have a {chance|20% chance} to land a 5× critical hit and stun one target for 2 seconds. A separate {chance|15% chance} deals 450,000 {physical|physical damage} in a radius of 400, increasing by 1% for every 3 additional points of enemy movement speed. Another {chance|10% chance} deals 150,000 × 1–1.5 {magic|magic damage} plus 750,000 × 1–1.5 {physical|physical damage} and {control|stuns for 2 seconds} in a radius of 500. After skill damage is resolved, deals one additional instance of {important|fixed damage} to one target."
+        "description": "他將纏繞霸氣的巨大拳頭砸向地面。\n\n◎發動條件：150 魔力\n◎範圍：750\n◎傷害：{magic|2.5 百萬魔法傷害} + {physical|8.5 百萬(x1~1.5) 物理傷害}\n◎額外效果：影響區域內暈眩 2.5 秒",
+        "description_en": "He slams his massive fist, enveloped in Haki, into the ground.\n\n◎Activation Condition: 150 Mana\n◎Range: 750\n◎Damage: 2.5 million {magic|Magic Damage} + 8.5 million(x1~1.5) {physical|Physical Damage}\n◎Additional Effect: 2.5 second stun in the affected area"
+      },
+      {
+        "id": "A0UK",
+        "name": "閃電投擲",
+        "name_en": "Lightning Throw",
+        "type": "",
+        "description": "你可以抓住並擲出雷電。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：500\n◎傷害：{magic|150,000(x1~1.5) 魔法傷害} + {physical|750,000(x1~1.5) 物理傷害}\n◎額外效果：區域暈眩 2 秒\n\n巨型雷電\n◎觸發條件：「巨人」狀態攻擊時 20% 機率\n◎範圍：500\n◎傷害：{physical|普攻傷害 500% + 1 million (x1~1.5) 物理傷害}\n◎額外效果：區域暈眩 2 秒",
+        "description_en": "You can catch and throw lightning.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 500\n◎Damage: 150,000(x1~1.5) {magic|Magic Damage} + 750,000(x1~1.5) {physical|Physical Damage}\n◎Additional Effect: Stuns the area for 2 seconds\n\nGiant Lightning\n◎Activation Condition: 20% chance when attacking in 'Giant' state\n◎Range: 500\n◎Damage: 500% of basic attack damage + 1 million (x1~1.5) {physical|physical damage}\n◎Additional Effect: Stuns the area for 2 seconds"
+      },
+      {
+        "id": "A0UL",
+        "name": "人人果實・幻獸種：尼卡",
+        "name_en": "Human-Human Fruit · Mythical Zoan : Nika",
+        "type": "",
+        "description": "橡膠果實的真正力量是太陽神尼卡。\n\n◎基本效果：普攻濺射傷害範圍 350\n◎額外效果：900 範圍內敵人防禦降低 35\n\n五檔\n◎基本效果：套用超越升級，並可無視地形移動\n◎額外效果：每個技能傷害計算完成後，再以 {important|固定傷害} 攻擊單體敵人一次。",
+        "description_en": "The true power of the Gum-Gum Fruit is Nika, the Sun God.\n\n◎Basic Effect: 350 range splash damage on basic attack\n◎Additional Effect: Reduces enemy defense by 35 within a 900 range\n\ngear 5\n◎Basic Effect: Apply Transcendence upgrade and move ignoring terrain\n◎Additional Effect: After each skill's damage calculation is complete, attack a single enemy once more with {important|Fixed Damage}."
+      },
+      {
+        "id": "A0UD",
+        "name": "太陽心跳之聲",
+        "name_en": "The Sound of the Sun's Heartbeat",
+        "type": "",
+        "description": "心跳聲如同擂鼓。\n\n◎基本效果：自身攻擊力增加 25%\n◎額外效果：900 範圍內我方單位攻擊速度增加 25%",
+        "description_en": "The heartbeat sounds like a pounding.\n\n◎Basic Effect: Increases your Attack Power by 25%\n◎Additional Effect: Increases the attack speed of allied units within a 900 range by 25%"
       }
     ]
   },
@@ -14413,52 +15095,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-3-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "{control|降防 35}。",
-        "description_en": "Protection level: 35."
-      },
-      {
-        "id": "skill-12-3-c2f19b50e2",
-        "name": "嗜睡症",
-        "name_en": "Narcolepsy",
+        "id": "A126",
+        "name": "屬性強化・未見的圓桌",
+        "name_en": "Attribute Enhancement · Unseen Roundtable",
         "type": "",
-        "description": "魔力 100，自身 800 範圍 235 萬＋目前生命 1% {physical|物理}、單體 110 萬{magic|魔法}，500 範圍{control|暈 3 秒}；20% 進入睡眠並出現白馬人格 3 秒，天賦後 2 秒。",
-        "description_en": "Consumes 100 points of mana. Enemies within a radius of 800 units from the player suffer 2,350,000 + 1% of their current HP in {physical|physical damage}. Additionally, there is 1,100,000 {magic|magic damage} inflicted on a single target. A stun effect lasts for 3 seconds in a radius of 500 units. There is a {chance|20% chance} that enemies will be rendered unconscious, with a white horse personality manifesting within 3 seconds. After 2 seconds, the effects cease."
+        "description": "以如圓桌般展開的美麗劍斬擊斬殺敵人。\n\n◎基本效果：獲得技能 「無劍圓桌」\n◎額外效果：技能 「嗜睡症」 沉睡持續時間減少 1 秒\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Slices down enemies with a slash of the beautiful sword spread out like a round table.\n\n◎Basic Effect: Skill 'Unsword Roundtable' Acquire\n◎Additional Effect: Skill 'Narcolepsy' Reduces sleep duration by 1 second\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-12-3-c144b464f0",
-        "name": "美劍",
-        "name_en": "Beautiful Sword",
+        "id": "A0TI",
+        "name": "發作性嗜睡《強化》",
+        "name_en": "Narcolepsy (Enhanced)",
         "type": "",
-        "description": "11%，450 範圍 85.5 萬{physical|物理}、單體{control|破甲 5}，另加技能傷害 300% 單體{important|固定}。",
-        "description_en": "During attacks, there is a {chance|11% chance} that enemies within a radius of 450 units will suffer 855,000 {physical|physical damage}. Each enemy has a maximum armor penetration of 5 units, plus an additional 300% skill damage per unit."
+        "description": "【等級 1】\n有時會不自覺地陷入沉睡。\n\n◎發動條件：魔力 100\n◎範圍：自身周圍 800 範圍\n◎傷害：{physical|2,350,000 + 目前生命 1% 物理傷害}\n　▶ 對單體敵人造成 {magic|1,100,000 魔法傷害}\n◎追加效果：嗜睡症發動時 20% 機率沉睡 3 秒並出現白馬人格\n◎追加效果：嗜睡症發動時 500 範圍暈眩 3 秒\n\n白馬人格\n◎基本資訊：攻擊力：600,000／攻擊速度：每 0.11 秒攻擊\n　▶ 對單體敵人造成 {important|350,000 固定傷害}\n◎追加效果：白馬人格攻擊時 20% 機率 500 範圍暈眩 3 秒\n◎追加效果：白馬人格消失時造成 {important|1,500,000 固定傷害} + {physical|目前生命 2% 追加物理傷害}\n\n【等級 2】\n有時會不自覺地陷入沉睡。\n\n◎發動條件：魔力 100\n◎範圍：自身周圍 800\n◎傷害：{physical|2,350,000 + 目前生命 1% 物理傷害}\n　▶ 對單體敵人造成 {magic|1,100,000 魔法傷害}\n◎追加效果：嗜睡症發動時 20% 機率沉睡 2 秒並出現白馬人格\n◎追加效果：嗜睡症發動時 500 範圍暈眩 3 秒\n\n白馬人格\n◎基本資訊：攻擊力：600,000／攻擊速度：每 0.11 秒攻擊\n　▶ 對單體敵人造成 {important|350,000 固定傷害}\n◎追加效果：白馬人格攻擊時 20% 機率 500 範圍暈眩 3 秒\n◎追加效果：白馬人格消失時造成 {important|1,500,000 固定傷害} + {physical|目前生命 2% 追加物理傷害}",
+        "description_en": "【Level 1】\nWhen Narcolepsy triggers, there is a 20% chance to sleep for 3 seconds and bring out Hakuba. Other effects match level 2.\n\n【Level 2】\nSometimes I fall asleep without realizing it.\n\n◎Activation Condition: 100 Mana\n◎Range: 800 around itself\n◎Damage: 2,350,000 + 1% of current HP {physical|Physical Damage}\n　▶ Deals 1,100,000 {magic|magic damage} to a single enemy\n◎Additional Effect: When Narcolepsy is triggered, there is a 20% chance to fall asleep for 2 seconds and Hakuba personality appears.\n◎Additional Effect: 3-second stun in 500 range when Narcolepsy is activated\n\nHakuba personality\n◎Basic Info: Damage: 600,000 / Attack Speed: Attacks every 0.11 seconds\n　▶ Deals 350,000 {important|fixed damage} to a single enemy\n◎Additional Effect: When Hakuba's personality attacks, there is a 20% chance to stun for 3 seconds in a 500 range.\n◎Additional Effect: When Hakuba's personality disappears 1.5 million {important|fixed damage} + 2% of current HP additional {physical|physical damage}"
       },
       {
-        "id": "skill-12-3-fa39a444bb",
-        "name": "普攻分支",
-        "name_en": "Basic Attack Effects",
-        "type": "passive",
-        "description": "20% 十倍暴擊、單體{control|暈 3 秒}及追加{physical|物理}；10% 範圍混合傷害、{control|暈 2.3 秒}。",
-        "description_en": "{chance|20% chance} of double damage attacks, a {control|stun for 3 seconds} after each attack, and additional {physical|physical damage}. {chance|10% chance} of area-of-effect damage, a {control|stun for 2.3 seconds}."
-      },
-      {
-        "id": "skill-12-3-af750324d6",
-        "name": "白馬人格",
-        "name_en": "Hakuba",
+        "id": "A0TK",
+        "name": "美劍・天鵝湖",
+        "name_en": "Mi-geom · Swan Lake",
         "type": "",
-        "description": "白馬人格的攻擊力為 60 萬，每 0.11 秒攻擊一次，單體另受 35 萬{important|固定傷害}。攻擊時 20% 造成 500 範圍暈眩 3 秒。消失時造成 150 萬固定傷害＋目標目前生命 2% 的物理傷害。",
-        "description_en": "Hakuba has 600,000 attack damage and attacks once every 0.11 seconds. Each attack deals 350,000 additional {important|fixed damage} to one target. Attacks have a {chance|20% chance} to {control|stun enemies for 3 seconds} in a radius of 500. On disappearing, Hakuba deals 1,500,000 {important|fixed damage} plus {physical|physical damage} equal to 2% of the target’s current HP."
+        "description": "施展瞬間橫掃周圍的劍術。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：550\n◎傷害：{physical|450,000 物理傷害} + {magic|550,000 魔法傷害}\n◎額外效果：受影響區域暈眩 2.3 秒",
+        "description_en": "Wields swordsmanship that sweeps away the surroundings in an instant.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 550\n◎Damage: 450,000 {physical|Physical Damage} + 550,000 {magic|Magic Damage}\n◎Additional Effect: 2.3 second stun in the affected area"
       },
       {
-        "id": "skill-12-3-round-table",
-        "name": "天賦強化・美劍圓桌",
-        "name_en": "Awakening: Beautiful Sword, Round Table",
-        "type": "passive",
-        "description": "投入 4 點天賦後，嗜睡症的睡眠縮短 1 秒，並取得美劍圓桌。普攻對單體施加破甲 1，上限 75。目標破甲至少 75 時，追加 550 範圍破甲 3，處決單體路線怪，或對狂暴／Boss 造成最大生命 25%／10% 的魔法傷害。{important|絕對冷卻 2 秒}。",
-        "description_en": "Spend 4 Awakening Points to shorten Narcolepsy’s sleep by 1 second and unlock Beautiful Sword: Round Table. Basic attacks apply 1 {control|Armor Break} stack to one target, up to 75 stacks. Against targets with at least 75 stacks, applies 3 more {control|Armor Break} stacks in a radius of 550 and executes a single lane monster, or deals {magic|magic damage} equal to 25% of max HP against Berserk enemies or 10% against Bosses. {important|Absolute cooldown: 2 seconds}."
+        "id": "A0TM",
+        "name": "美劍・青鳥",
+        "name_en": "Mi-geom · Bluebird",
+        "type": "",
+        "description": "使用強力突刺。\n\n◎觸發條件：攻擊時 11% 機率\n◎範圍：450\n◎傷害：{physical|855,000 物理傷害}\n◎額外效果：單體敵人 5 破甲（最高疊加至 75）",
+        "description_en": "Uses a powerful thrust.\n\n◎Activation Condition: 11% chance on attack\n◎Range: 450\n◎Damage: 855,000 {physical|Physical Damage}\n◎Additional Effect: 5 Armor Break on a single enemy (Stacks up to 75)"
+      },
+      {
+        "id": "A0TN",
+        "name": "Myeonggongja",
+        "name_en": "Myeonggongja",
+        "type": "",
+        "description": "卡文迪許美得連普通男人都會誤認；光是存在便使所有人分心。\n\n◎基本效果 : 使 900 範圍內敵人防禦降低 35",
+        "description_en": "Cavendish is so beautiful that even ordinary men would mistake her for someone else; her mere presence distracts everyone's concentration.\n\n◎Basic Effect: Reduces enemy defense by 35 within a 900 range"
+      },
+      {
+        "id": "A0TO",
+        "name": "傳說之劍杜蘭達爾",
+        "name_en": "Legendary Sword Durandal",
+        "type": "",
+        "description": "這是傳說之劍杜蘭達爾，威力驚人。\n\n◎基本效果：普攻 325 範圍 25% 濺射\n◎額外效果：三島技能觸發時，追加 {important|該技能物理傷害 300% 的單體固定傷害}\n◎額外效果 2：攻擊時 20% 機率暈眩單體敵人 3 秒並造成 10 倍暴擊傷害 + {physical|400,000 物理傷害}\n　▶ 對 325 範圍內敵人造成 {physical|100,000 物理傷害}",
+        "description_en": "This is Durandal, a legendary sword of tremendous strength.\n\n◎Basic Effect: Basic Attack 325 Range 25% Splash\n◎Additional Effect: When the Mishima skill is activated, add 300% of the skill's {physical|physical damage} as single {important|fixed damage}\n◎Additional Effect 2: 20% chance on attack to stun a single enemy for 3 seconds and deal 10x critical damage + 400,000 {physical|physical damage}\n　▶ Deals 100,000 {physical|physical damage} to enemies within a 325 range"
       }
     ]
   },
@@ -14517,44 +15199,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-4-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "周圍友軍{buff|攻擊 +50%}，效果排除自身。",
-        "description_en": "Enemies in the vicinity receive a +50% increase in damage; this effect does not apply to the player themselves."
-      },
-      {
-        "id": "skill-12-4-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A19C",
+        "name": "屬性強化・召喚家臣",
+        "name_en": "Attribute Enhancement · Summon Retainer",
         "type": "",
-        "description": "魔力 145，700 範圍 420 萬{magic|魔法}、{control|暈 3.25 秒}、{control|無視抗性}；自身攻擊技能命中使範圍{magic|魔法}增傷 1%。",
-        "description_en": "Consumes 145 points of magic energy. Enemies within a radius of 700 units suffer 4,200,000 {magic|magic damage}. They experience a {control|stun for 3.25 seconds}, and their resistance to this effect is ignored. If the target is hit by a skill involving combat, the {magic|magic damage} inflicted on the enemy range increases by 1%."
+        "description": "召喚御田的家臣。\n\n◎基本效果：召喚傳說單位 「錦衛門」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Summoning Oden's retainer.\n\n◎Basic Effect: Summon Legendary Unit 'Kinemon'\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-12-4-d71f901b68",
-        "name": "普攻／機率",
-        "name_en": "Basic Attacks and Chance Effects",
-        "type": "passive",
-        "description": "單體每擊 95 萬{physical|物理}、400 範圍 95,000 {magic|魔法}；35% 使單體{control|暈眩 0.45 秒}，無視抗性；7.5% 對 450 範圍造成 150 萬{physical|物理傷害}；5% 對 600 範圍造成 115 萬{magic|魔法傷害}。",
-        "description_en": "Single unit deals 950,000 {physical|physical damage} per hit. Enemies within a radius of 400 units receive 95,000 {magic|magic damage}. A {chance|35% chance} to stun the single unit for 0.45 seconds, ignoring resistance. A {chance|7.5% chance} to deal 1,500,000 {physical|physical damage} to targets within a range of 450 units. A {chance|5% chance} to deal 1,150,000 {magic|magic damage} to targets within a range of 600 units."
-      },
-      {
-        "id": "skill-12-4-ea62bf926c",
-        "name": "不滅傷口",
-        "name_en": "Unhealing Wound",
+        "id": "A0YF",
+        "name": "御田二刀流",
+        "name_en": "Oden Dual Wield",
         "type": "",
-        "description": "傷口持續 3.25 秒。帶有傷口的敵人被普攻命中時觸發 175 範圍 56,000 {magic|魔法傷害}，單體另受 6.25 倍魔法傷害。濺射僅以主目標判定，稀有以下單位的普攻不觸發。",
-        "description_en": "Wounds last 3.25 seconds. When a wounded enemy is hit by a basic attack, deals 56,000 {magic|magic damage} in a radius of 175 and 6.25× {magic|magic damage} to one target. Splash attacks check only the primary target. Basic attacks by units below Rare rarity do not trigger the effect."
+        "description": "御田使用雙刀。\n\n◎基本效果：每次普通攻擊對單體敵人造成 {physical|950,000 物理傷害}\n　▶ 400 範圍 {magic|95,000 魔法傷害}",
+        "description_en": "Oden uses dual swords.\n\n◎Basic Effect: Deals 950,000 {physical|physical damage} to a single enemy with every basic attack\n　▶ 400 range 95,000 {magic|magic damage}"
       },
       {
-        "id": "skill-12-4-kinemon",
-        "name": "天賦強化・召喚錦衛門",
-        "name_en": "Awakening: Summon Kin'emon",
-        "type": "passive",
-        "description": "投入 4 點天賦召喚傳說錦衛門。錦衛門攻擊時 25% 造成單體 10 萬魔法傷害並暈眩 2 秒。另有 10% 對 450 範圍造成 20 萬魔法傷害，狂暴目標另受最大生命 4% 魔法傷害。當攻擊目標帶有不滅傷口時，後者的觸發機率提高至 75%。",
-        "description_en": "Spend 4 Awakening Points to summon Legend Kin’emon. His attacks have a {chance|25% chance} to deal 100,000 {magic|magic damage} and stun one target for 2 seconds. They also have a {chance|10% chance} to deal 200,000 {magic|magic damage} in a radius of 450. Berserk targets take additional {magic|magic damage} equal to 4% of max HP. If the attack target has an Unhealing Wound, the latter effect has a {chance|75% chance} to trigger."
+        "id": "A0Y2",
+        "name": "和之國之魂",
+        "name_en": "The Soul of Wano Country",
+        "type": "",
+        "description": "我是在和之國成為傳說的男人。\n\n◎基本效果：提高附近盟友（自身除外）50% 攻擊力\n◎額外效果：自身攻擊技能發動時，對範圍內敵人傷害增幅 魔法傷害 1%",
+        "description_en": "I am the man who became a legend in Wano Country.\n\n◎Basic Effect: Increases the attack power of nearby allies (excluding yourself) by 50%\n◎Additional Effect: When your attack skill is activated, damage to enemies within range is amplified by {magic|Magic Damage} by 1%"
+      },
+      {
+        "id": "A0Y0",
+        "name": "霸氣・流櫻",
+        "name_en": "Haki · Ryuo",
+        "type": "",
+        "description": "使用比任何人都更具破壞力的霸氣。\n\n◎基本效果：攻擊時 35% 機率暈眩單體敵人 0.45 秒（無視抗性）\n\n強大\n◎觸發條件：攻擊時 7.5% 機率\n◎範圍：450\n◎傷害：{physical|1.5 million 物理傷害}",
+        "description_en": "Uses a more destructive form of Haki than any other.\n\n◎Basic Effect: 35% chance on attack to stun a single enemy for 0.45 seconds (ignores resistance)\n\nStrong\n◎Activation Condition: 7.5% chance on attack\n◎Range: 450\n◎Damage: 1.5 million {physical|physical damage}"
+      },
+      {
+        "id": "A0XY",
+        "name": "桃花白龍",
+        "name_en": "Peach Blossom White Dragon",
+        "type": "",
+        "description": "施展強力橫斬。\n\n◎發動條件：攻擊時 5% 機率\n◎範圍：600\n◎傷害：{magic|1150,000 魔法傷害}",
+        "description_en": "Performs a powerful horizontal slash.\n\n◎Activation Condition: 5% chance on attack\n◎Range: 600\n◎Damage: 1150,000 {magic|Magic Damage}"
+      },
+      {
+        "id": "A0XZ",
+        "name": "Totsuka Dowon",
+        "name_en": "Totsuka Dowon",
+        "type": "",
+        "description": "這是在凱多身上留下唯一重大傷痕的十字斬。\n\n◎觸發條件：145 魔力\n◎範圍：700\n◎傷害：{magic|4,200,000 魔法傷害}\n　▶ 受影響區域暈眩 3.25 秒（無視抗性）\n◎額外效果：啟用不滅傷口效果，持續 3.25 秒\n　▶ 帶有傷口效果的敵人每次被普攻擊中時，對 175 半徑{magic|區域造成 56,000 魔法傷害}\n　▶ 對單體敵人造成 6.25 倍額外魔法傷害\n　▶ 濺射效果不會對所有目標觸發，只對單一目標觸發。\n　▶ 不適用於稀有或以下單位",
+        "description_en": "This is the Cross Slash that left the only major wound on Kaido.\n\n◎Activation Condition: 145 Mana\n◎Range: 700\n◎Damage: 4,200,000 {magic|Magic Damage}\n　▶ 3.25 second stun in the affected area (ignores resistance)\n◎Additional Effect: Activates Unextinguishable Wound effect for 3.25 seconds\n　▶ Enemies with the Wound effect take 56,000 {magic|magic damage} in a 175 radius area every time they are hit by a basic attack\n　▶ 6.25x additional {magic|magic damage} to a single enemy\n　▶ Splash effects do not trigger on all targets, but only on a single target.\n　▶ Does not apply to rare units or lower"
       }
     ]
   },
@@ -14648,44 +15338,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-5-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "1,250 範圍內的友軍{buff|攻速 +15%}。美音每次攻擊消耗 1 生命。",
-        "description_en": "Increase the attack speed by 15% for enemy units within the range of 1,250 units. Each attack consumes 1 life."
-      },
-      {
-        "id": "skill-12-5-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A14M",
+        "name": "屬性強化・我是最強的",
+        "name_en": "Attribute Enhancement · I'm the Strongest",
         "type": "",
-        "description": "魔力 100，800 範圍 250 萬 ×1～1.5 {magic|魔法}、{control|魔抗 -10%}、{explosive|爆發增幅} 10%、自身恢復生命 10。演唱發動時有 18% 機率召喚托特姆吉卡，對直線 450 範圍造成 450 萬魔法傷害。",
-        "description_en": "Consumes 100 points of mana. Enemies within a radius of 800 units receive 2,500,000 × 1–1.5 points of {magic|magic damage}. The enemy’s magic resistance is reduced by 10%, the explosion effect is increased by 10%, and the enemy’s health is restored by 10 points. When activated, there is a {chance|18% chance} to summon Totemjika, causing 4,500,000 points of {magic|magic damage} within a range of 450 units."
+        "description": "披上黃金鎧甲，成為烏塔世界最強大的騎士。\n\n◎基本效果 : 技能「演唱會 :: 新時代」、「烏塔世界」強化\n◎消耗 : 需要 4 點屬性點數",
+        "description_en": "Cloak your golden armor and become the most powerful knight in Uta World.\n\n◎Basic Effect: Skill 'Live :: New Era', 'Uta World' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-12-5-5b72a84e7c",
-        "name": "音符士兵連動",
-        "name_en": "Note Soldier Interactions",
+        "id": "A0D1",
+        "name": "佳熙",
+        "name_en": "Gahee",
         "type": "",
-        "description": "25% 範圍傷害依士兵數增加，路線怪另受目前生命比例{explosive|爆發}；另有 4% 三連擊、10% 範圍追擊，部分技能 25% 召喚士兵 7 秒。",
-        "description_en": "Has a {chance|25% chance} to deal area damage that scales with the number of soldiers. Lane monsters take additional {explosive|explosive damage} based on current HP. Also has a {chance|4% chance} to strike three times and a {chance|10% chance} to trigger an area follow-up. Some skills have a {chance|25% chance} to summon a soldier for 7 seconds."
+        "description": "我是歌姬，歌唱新時代。\n\n◎基本效果：提高 1250 範圍內盟友 15% 攻擊速度\n◎懲罰：烏塔每次攻擊損失 1 生命值。\n\n音符士兵\n◎發動條件：烏塔攻擊時 25% 機率\n◎施放時間：0.7 秒\n◎範圍：以敵人為中心 400 範圍\n◎傷害：{magic|550,000 x 士兵數量魔法傷害}\n　▶ 對單一敵人造成 {magic|1,550,000 額外魔法傷害}\n　▶ 對線路怪物造成 {explosive|目前生命值 10% x 士兵數量額外爆炸傷害} 士兵數量魔法傷害",
+        "description_en": "I am Gahee, singing of a new era.\n\n◎Basic Effect: Increases attack speed of allies in a 1250 range by 15%\n◎Penalty: Uta loses 1 HP with every attack.\n\nnote soldier\n◎Activation Condition: 25% chance when Uta attacks\n◎Cast Time: 0.7 seconds\n◎Range: 400 range centered on the enemy\n◎Damage: 550,000 x number of soldiers {magic|Magic Damage}\n　▶ Deals 1,550,000 additional {magic|magic damage} to a single enemy\n　▶ To lane monsters, 10% of current HP x number of soldiers additional {explosive|explosive damage} number of soldiers {magic|magic damage}"
       },
       {
-        "id": "skill-12-5-74d0a4adb2",
-        "name": "美音世界",
-        "name_en": "World of Song",
+        "id": "A0D2",
+        "name": "LIVE・新時代《強化》",
+        "name_en": "LIVE · New Era (Enhanced)",
         "type": "",
-        "description": "世界每 12 秒更新，範圍敵人緩速 45%、友軍攻擊 +30%。更新對自身周圍 800 範圍造成 150 萬{magic|魔法傷害}，並召喚一名音符士兵 7 秒。生命降至 10 或以下時，世界強制結束並睡眠 3 秒。",
-        "description_en": "The world refreshes every 12 seconds, slowing enemies by 45% and increasing allied attack damage by 30% in its area. Each refresh deals 1,500,000 {magic|magic damage} in a radius of 800 around this unit and summons one Note Soldier for 7 seconds. At 10 HP or less, the world ends and this unit sleeps for 3 seconds."
+        "description": "【等級 1】\n持續新時代演唱會。\n\n◎發動條件 : 魔力 100（基礎回復 1.25 / 技能發動時 +2）\n◎範圍 : 800\n◎傷害 : {magic|2.5 million(x1~1.5) 魔法傷害}\n　▶ 10% 魔法防禦降低\n　▶ {explosive|10% 爆炸傷害增幅}\n◎追加效果 : 使烏塔回復 10 生命\n\n托特・姆西卡\n◎發動條件 : 演唱會發動時 18% 機率\n◎基本效果 : 直線範圍 450 {magic|4,500,000 魔法傷害}\n\n【等級 2】\n持續新時代演唱會。\n\n◎發動條件 : 魔力 100（基礎回復 1.25 / 技能發動時 +2）\n◎範圍 : 800\n◎傷害 : {magic|2.5 million(x1~1.5) 魔法傷害}\n　▶ 10% 魔法防禦降低\n　▶ {explosive|10% 爆炸傷害增幅}\n◎追加效果 : 使烏塔回復 10 生命\n\n托特・姆西卡《強化》\n◎發動條件 : 演唱會發動時 18% 機率，或烏塔沉睡時召喚托特・姆西卡\n◎基本效果 : 直線範圍 450 {magic|4,500,000 魔法傷害}",
+        "description_en": "【Level 1】\nTot Musica has an 18% chance to appear when the concert activates. Summoning during sleep unlocks at level 2. All other effects are shared.\n\n【Level 2】\nContinuing the New Era Live.\n\n◎Activation Condition: Mana 100 (Base recovery 1.25 / +2 when skill is activated)\n◎Range: 800\n◎Damage: 2.5 million(x1~1.5) {magic|Magic Damage}\n　▶ 10% Magic Defense Reduction\n　▶ 10% {explosive|Explosive Damage} Amplification\n◎Additional Effect: Restores 10 HP to Uta\n\nThoth Musica《Reinforcement》\n◎Activation Condition: 18% chance to summon Thoth Musica when Live is activated or when Uta is asleep\n◎Basic Effect: Straight line range 450 4,500,000 {magic|magic damage}"
       },
       {
-        "id": "skill-12-5-golden-armor",
-        "name": "天賦強化・黃金甲",
-        "name_en": "Awakening: Golden Armor",
-        "type": "passive",
-        "description": "投入 4 點天賦後，美音睡眠也會召喚托特姆吉卡。生命降至 10 或以下時有 50% 機率改為進入黃金甲 8 秒，期間美音每次攻擊都會使音符士兵發動技能。",
-        "description_en": "After investing 4 points in talent, the Melodic Sleep also summons Totemmug. When health drops to 10 or below, there is a {chance|50% chance} that it will switch to Golden Armor for 8 seconds. During this time, every attack of the Melodic Sleep causes the Note Soldiers to activate their skills."
+        "id": "A0D3",
+        "name": "烏塔世界",
+        "name_en": "Uta World",
+        "type": "",
+        "description": "【等級 1】\n讓指定範圍內所有人在不知不覺中入睡，邀請他們進入烏塔世界。\n\n◎發動條件：發動每 12 秒刷新\n◎基本效果：降低烏塔世界範圍內敵人 45% 移動速度，提高友軍 30% 攻擊力\n◎傷害：以自身為中心 800 範圍 {magic|150 萬魔法傷害}\n◎懲罰：若烏塔生命降至 10 或以下，強制結束並沉睡 3 秒\n◎音符士兵：刷新時召喚 1 名音符士兵，持續 7 秒\n\n【等級 2】\n讓指定範圍內所有人在不知不覺中入睡，邀請他們進入烏塔世界。\n\n◎發動條件：發動每 12 秒刷新\n◎基本效果：降低烏塔世界範圍內敵人 45% 移動速度，提高友軍 30% 攻擊力\n◎傷害：以自身為中心 800 範圍 {magic|150 萬魔法傷害}\n◎懲罰：若烏塔生命降至 10 或以下，強制結束並沉睡 3 秒\n◎音符士兵：刷新時召喚 1 名音符士兵，持續 7 秒\n\n我是最強的\n◎發動條件：烏塔生命降至 10 或以下時，50% 機率\n◎基本效果：烏塔不沉睡，改為變身黃金鎧甲\n　▶ 此狀態持續 8 秒。\n◎額外效果：黃金鎧甲烏塔每次攻擊時，音符士兵以 100% 機率發動技能",
+        "description_en": "【Level 1】\nUta World and Note Soldiers work as described below. At 10 HP or less, Uta falls asleep for 3 seconds. The Golden Armor effect unlocks at level 2.\n\n【Level 2】\nPuts everyone within the specified range into a sleep they are unaware of and invites them to Uta World.\n\n◎Activation Condition: Activation refreshes every 12 seconds\n◎Basic Effect: Reduces enemy movement speed within Utaworld range by 45%, increases ally attack power by 30%\n◎Damage: Self-centered 800 range 1.5 million {magic|magic damage}\n◎Penalty: If Uta's HP drops to 10 or less, force quit and put to sleep for 3 seconds\n◎Note Soldier: Summon 1 Note Soldier for 7 seconds upon refresh\n\nI am the strongest\n◎Activation Condition: When Uta's HP drops to 10 or less, 50% chance\n◎Basic Effect: Uta transforms into Golden Armor instead of falling asleep\n　▶ This state lasts for 8 seconds.\n◎Additional Effect: Whenever Golden Armor Uta attacks, Note Soldiers activate their skill with a 100% probability"
+      },
+      {
+        "id": "A0D4",
+        "name": "歌歌果實",
+        "name_en": "Song Song Fruit",
+        "type": "",
+        "description": "以歌聲使人入睡，將他們拉入自身意識世界。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：500\n◎傷害：{magic|450,000 魔法傷害}\n◎額外效果：受影響區域暈眩 1.5 秒",
+        "description_en": "Puts people to sleep with a song and draws them into your conscious world.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 500\n◎Damage: 450,000 {magic|Magic Damage}\n◎Additional Effect: 1.5 second stun in the affected area"
+      },
+      {
+        "id": "A14L",
+        "name": "音符彈射",
+        "name_en": "Note Ejection",
+        "type": "",
+        "description": "發射樂譜、小節、音符等攻擊敵人。\n\n◎範圍 : 400\n◎傷害 : {magic|350,000(x1~1.5) 魔法傷害}\n　▶ {magic|500,000 魔法傷害}與{explosive|總生命 5% + 已損失生命 6% 爆炸傷害} x 2 次追加命中\n　▶ BOSS / 故事為{magic|1 million 追加魔法傷害}\n◎音符士兵 : 25% 機率召喚 1 名音符士兵，持續 7 秒\n\n墜落標記\n◎發動條件 : 攻擊時 4% 機率\n◎範圍 : 500\n◎傷害 : {magic|750,000(x1~1.5) 魔法傷害} * 3 次\n◎音符士兵 : 25% 機率召喚 1 名音符士兵，持續 7 秒",
+        "description_en": "Attacks enemies by launching sheet music, measures, notes, etc.\n\n◎Range: 400\n◎Damage: 350,000(x1~1.5) {magic|Magic Damage}\n　▶ 500,000 {magic|magic damage} and 5% of total health + 6% of missing health {explosive|explosive damage} x 2 extra hits\n　▶ Boss / Story is 1 million additional {magic|magic damage}\n◎Note Soldier: 25% chance to summon 1 Note Soldier for 7 seconds\n\nfalling mark\n◎Activation Condition: 4% chance on attack\n◎Range: 500\n◎Damage: 750,000(x1~1.5) {magic|Magic Damage} * 3 times\n◎Note Soldier: 25% chance to summon 1 Note Soldier for 7 seconds"
       }
     ]
   },
@@ -14762,44 +15460,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-6-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍{buff|攻速 +25%}。發動技能時依持有金幣追加最多 37.5 萬{explosive|爆發型傷害}。金幣加成以 25 萬持有金幣為計算上限。",
-        "description_en": "Attack speed increases by 25% within the range of 800 units. When triggering this skill, up to 375,000 explosive damages can be inflicted, depending on the amount of gold coins held. The bonus is limited to a maximum of 250,000 gold coins."
-      },
-      {
-        "id": "skill-12-6-757fcdbb6c",
-        "name": "能量技能",
-        "name_en": "Energy Skill",
+        "id": "A11G",
+        "name": "屬性強化・黃金王冠",
+        "name_en": "Attribute Enhancement · Golden Crown",
         "type": "",
-        "description": "生命能量 90，625 範圍 200 萬 ×1～1.5 {magic|魔法傷害}並暈眩 2.4 秒。依持有金幣追加最多為目標已損失生命 9% 的{explosive|爆發型傷害}。",
-        "description_en": "Consumes 90 points of health energy. Enemies within a radius of 625 units receive a {magic|magic damage} of 2,000,000 × 1–1.5, followed by a stun lasting 2.4 seconds. Depending on the amount of coins possessed, the {explosive|explosive damage} can range up to 9% of the target’s lost health."
+        "description": "以看不見的金粉鍍層制伏對手。\n\n◎基本效果：追加技能 「黃金神火」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Subdues the opponent by plating with invisible gold dust.\n\n◎Basic Effect: Skill 'Gon Incantesimo' Additional\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-12-6-db4956a6c7",
-        "name": "機率技能",
-        "name_en": "Chance-Based Skills",
+        "id": "A11F",
+        "name": "金金果實",
+        "name_en": "Gold Gold Fruit",
         "type": "",
-        "description": "12%，625 範圍 20 萬 ×1～1.5 {magic|魔法}、{control|暈 2.4 秒}，追加持有金錢 ×2 {important|固定傷害}。",
-        "description_en": "Has a {chance|12% chance} to deal 200,000 × 1–1.5 {magic|magic damage} and {control|stun for 2.4 seconds} in a radius of 625. Deals additional {important|fixed damage} equal to 2× current gold."
+        "description": "自由操控周遭黃金的能力。擁有的金幣越多，能使用的招式越強。\n\n◎基本效果：技能發動時，{explosive|依持有金幣最多造成 375,000 追加爆炸傷害}\n　▶ 持有金幣越多，傷害增加越多（最多 250,000 金幣）\n◎額外效果：800 範圍內攻擊速度增加 25%",
+        "description_en": "The ability to manipulate surrounding gold at will. The more gold you possess, the more powerful techniques you can use.\n\n◎Basic Effect: When the skill is activated, up to 375,000 additional {explosive|explosive damage} based on your gold holdings\n　▶ The more gold you hold, the greater the damage increase (max. 250,000 gold)\n◎Additional Effect: Increases attack speed by 25% in an 800 range"
       },
       {
-        "id": "skill-12-6-73e4da6440",
-        "name": "黃金地獄",
-        "name_en": "Golden Hell",
+        "id": "A11I",
+        "name": "剛的煉獄",
+        "name_en": "Gon Inferno",
         "type": "",
-        "description": "每 1.5 秒對 325 範圍造成 16 萬 ×1～1.5 {magic|魔法傷害}，單體路線怪另受最大生命 14% 的{explosive|爆發型傷害}，Boss／狂暴／故事另受 40 萬固定傷害。每兩次發動追加 425 範圍 40 萬 ×1～1.5 魔法傷害，依持有金額追加最多已損失生命 4.5% 的{explosive|爆發型傷害}，路線主目標另受最大生命 18% {explosive|爆發型傷害}。",
-        "description_en": "Every 1.5 seconds, deals 160,000 × 1–1.5 {magic|magic damage} in a radius of 325. One lane monster takes additional {explosive|explosive damage} equal to 14% of max HP. Bosses, Berserk enemies, and Story targets take 400,000 additional {important|fixed damage}. Every two activations, deals 400,000 × 1–1.5 additional {magic|magic damage} in a radius of 425 plus {explosive|explosive damage} of up to 4.5% of missing HP, based on current gold. A primary target that is a lane monster takes additional {explosive|explosive damage} equal to 18% of max HP."
+        "description": "◎發動條件：每 1.5 秒發動\n◎範圍：325\n◎傷害：{magic|160,000（x1~1.5）魔法傷害}\n　▶ 若目標是線路怪，單體敵人承受{explosive|總生命 14% 的額外爆炸傷害}\n　▶ BOSS、狂暴、故事：單體敵人{important|400k 額外固定傷害}\n\nGon Calphesitare\n◎發動條件：技能「Gone Inferno」發動 2 次時\n◎範圍：425\n◎傷害：{magic|400,000（x1~1.5）魔法傷害}\n　▶ 依持有金幣造成{explosive|最多已損失生命 4.5% 的額外爆炸傷害}\n　▶ 持有金幣越多，傷害提升越大（最多 250,000 金幣）\n　▶ 若目標是線路怪，單體敵人承受{explosive|總生命 18% 的額外爆炸傷害}",
+        "description_en": "◎Activation Condition: Activates every 1.5 seconds\n◎Range: 325\n◎Damage: 160,000(x1~1.5) {magic|Magic Damage}\n　▶ If the target is a lane monster, single enemy 14% of total HP additional {explosive|explosive damage}\n　▶ Boss, Enraged, Story: Single Enemy 400k Bonus {important|Fixed Damage}\n\nGon Calphesitare\n◎Activation Condition: Skill 'Gone Inferno' When activated 2 times\n◎Range: 425\n◎Damage: 400,000(x1~1.5) {magic|Magic Damage}\n　▶ Deals additional {explosive|explosive damage} equal to up to 4.5% of missing health based on your gold\n　▶ The more gold you hold, the greater the damage increase (max. 250,000 gold)\n　▶ If the target is a lane monster, single enemy 18% of total HP additional {explosive|explosive damage}"
       },
       {
-        "id": "skill-12-6-enchantment",
-        "name": "天賦強化・黃金咒縛",
-        "name_en": "Awakening: Golden Bind",
-        "type": "active",
-        "description": "投入 4 點天賦取得。使用時獲得 5,000～10,000 金幣，使單體暈眩 5 秒。刪除路線目標，Boss／狂暴受到最大生命 20% 的魔法傷害，故事受到 1,000 萬固定傷害。{important|冷卻 70 秒}。",
-        "description_en": "Unlocked with 4 Awakening Points. Grants 5,000–10,000 gold and stuns one target for 5 seconds. Removes lane targets. Bosses and Berserk enemies take {magic|magic damage} equal to 20% of max HP. Story targets take 10,000,000 {important|fixed damage}. {important|Cooldown: 70 seconds}."
+        "id": "A11J",
+        "name": "黃金飛濺",
+        "name_en": "Gold Splash",
+        "type": "",
+        "description": "黃金如噴泉般爆炸散落，困住並束縛敵人。\n\n◎發動條件：攻擊時 12% 機率\n◎範圍：625\n◎傷害：{magic|20(x1~1.5) 僅魔法傷害}\n　▶ 依自身持有金幣，{important|最高 500,000 額外固定傷害}\n　▶ 持有金幣越多，傷害提升越大（最高 250,000 金幣）\n◎額外效果：影響區域內暈眩 2.4 秒",
+        "description_en": "Gold explodes and scatters like a fountain, trapping and restraining enemies.\n\n◎Activation Condition: 12% chance on attack\n◎Range: 625\n◎Damage: 20(x1~1.5) only {magic|Magic Damage}\n　▶ Based on your gold holdings, up to 500,000 additional {important|fixed damage}\n　▶ The more gold you hold, the greater the damage increase (max. 250,000 gold)\n◎Additional Effect: 2.4 second stun in the affected area"
+      },
+      {
+        "id": "A11K",
+        "name": "剛·莉拉·迪·迪奧",
+        "name_en": "Gon Lila Di Dio",
+        "type": "",
+        "description": "從地面竄起的巨大金堆將敵人壓得粉碎。\n\n◎發動條件 : 生命 90（攻擊時 +1）\n◎範圍 : 625\n◎傷害 : {magic|2 million(x1~1.5) 魔法傷害}\n　▶ 依持有金幣造成{explosive|最多已損失生命 9% 的追加爆炸傷害}\n　▶ 持有金幣越多，傷害提高越多（最多 250,000 金幣）\n◎追加效果 : 受影響區域暈眩 2.4 秒",
+        "description_en": "A massive pile of gold soaring from the ground crushes the enemy to pieces.\n\n◎Activation Condition: Health 90 (+1 on attack)\n◎Range: 625\n◎Damage: 2 million(x1~1.5) {magic|magic damage}\n　▶ Deals additional {explosive|explosive damage} equal to up to 9% of missing health based on your gold\n　▶ The more gold you hold, the greater the damage increase (max. 250,000 gold)\n◎Additional Effect: 2.4 second stun in the affected area"
       }
     ]
   },
@@ -14861,52 +15559,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-8-d1989d51e0",
-        "name": "武士之魂 W",
-        "name_en": "Samurai Spirit (W)",
+        "id": "A1BD",
+        "name": "武士之道(W)",
+        "name_en": "The Way of the Samurai(W)",
         "type": "",
-        "description": "普攻 10% 機率獲得武士之魂。100 層解鎖斬龍刀，400 層使攻速 +50%，700 層使攻擊 +10 萬。按 W 可查看層數。",
-        "description_en": "Basic attack: There is a {chance|10% chance} to obtain the Soul of a Samurai. Unlocking the Dragon Saber at level 100, increasing attack speed by 50% at level 400, and increasing damage by 100,000 at level 700. Press W to view the level."
+        "description": "我是過去留下無數傳說的武士。\n\n◎基本效果：普通攻擊時 10% 機率獲得「武士精神」疊加。\n　▶ 達 100 以上時，獲得「真龍刀」技能\n　▶ 達 400 以上時，攻擊速度提高 50%\n　▶ 若達 700 以上，攻擊力提高 100,000\n◎使用效果：使用技能時顯示目前疊加層數。\n\n島嶼\n◎發動條件：攻擊時 25% 機率發動\n◎範圍：300\n◎傷害：{important|160 x 「武士精神」疊加 + 160,000 固定傷害}\n\n斬鬼\n◎發動條件：普通攻擊造成傷害達 100,000 以上時\n◎範圍：600\n◎傷害：{magic|200,000 魔法傷害}",
+        "description_en": "I am a samurai who left behind countless legends in the past.\n\n◎Basic Effect: 10% chance to gain a 'Samurai Spirit' stack on basic attacks.\n　▶ When 100 or higher, acquire 'True Dragon Blade' skill\n　▶ Increases attack speed by 50% when 400 or higher\n　▶ If 700 or higher, Attack Power increases by 100,000\n◎Use Effect: Shows current stacks when using a skill.\n\nIsland\n◎Activation Condition: 25% chance to activate on attack\n◎Range: 300\n◎Damage: 160 x 'Samurai's Spirit' stack + 160,000 {important|fixed damage}\n\nOni Splitting\n◎Activation Condition: When damage dealt by basic attacks is 100,000 or more\n◎Range: 600\n◎Damage: 200,000 {magic|Magic Damage}"
       },
       {
-        "id": "skill-12-8-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A1B9",
+        "name": "和之國之魂(D)",
+        "name_en": "Soul of Wano(D)",
         "type": "",
-        "description": "魔力 150，500 範圍造成 350 萬＋目標最大生命 ×武士之魂層數 ×0.008% 的{magic|魔法傷害}。",
-        "description_en": "Costs 150 mana. Deals 3,500,000 plus target max HP × Samurai Spirit stacks × 0.008% as {magic|magic damage} in a radius of 500."
+        "description": "這是成為和之國武士信仰對象的劍神龍馬。\n\n◎基本效果：與和之國武士搭配時觸發協同技能",
+        "description_en": "This is Ryuma, the sword god who became the object of worship for the samurai of Wano Country.\n\n◎Basic Effect: Synergy skill activates when paired with Wano Country Samurai"
       },
       {
-        "id": "skill-12-8-f3cec43e39",
-        "name": "其他技能",
-        "name_en": "Other Skills",
+        "id": "A1BI",
+        "name": "一百三情飛龍侍極",
+        "name_en": "103JeongBiryongSiGeuk",
         "type": "",
-        "description": "攻擊時 25% 觸發一閃，300 範圍 16 萬＋層數 ×160 固定傷害。普攻傷害至少 10 萬時觸發破鬼，600 範圍 20 萬魔法傷害。另有攻擊時 15% 造成 40 萬＋層數 ×450 魔法，發動後 20% 增加兩層（絕對冷卻 5 秒）。影之劍術於攻擊時 12% 觸發，400 範圍 25 萬＋層數 ×250 魔法，一般怪另受已損失生命 9% {explosive|爆發型傷害}。",
-        "description_en": "Attacks have a {chance|25% chance} to trigger Flash, dealing 160,000 plus 160 per stack as {important|fixed damage} in a radius of 300. Basic attack damage of at least 100,000 triggers Demon Break, dealing 200,000 {magic|magic damage} in a radius of 600. Attacks separately have a {chance|15% chance} to deal 400,000 plus 450 per stack as {magic|magic damage}, with a {chance|20% chance} on activation to gain two stacks. {important|Absolute cooldown: 5 seconds}. Shadow Swordsmanship has a {chance|12% chance on attack} to deal 250,000 plus 250 per stack as {magic|magic damage} in a radius of 400. Regular enemies also take {explosive|explosive damage} equal to 9% of missing HP."
+        "description": "【等級 1】\n發出連巨龍都能一刀斬斷的強力一擊。\n\n◎發動條件：150 魔力\n◎範圍：500\n◎傷害：{magic|2.5 百萬 魔法傷害 + 總生命值 (疊加層數 x 0.005%) 魔法傷害}\n\n【等級 2】\n發出連巨龍都能一刀斬斷的強力一擊。\n\n◎發動條件：150 魔力\n◎範圍：500\n◎傷害：{magic|3,500,000 魔法傷害 + 總生命值 (疊加層數 x 0.008%) 魔法傷害}",
+        "description_en": "【Level 1】\nDeals 2.5 million {magic|magic damage} plus 0.005% of maximum HP per stack as {magic|magic damage}. Other effects match level 2.\n\n【Level 2】\nDelivers a powerful blow that cuts down even a dragon in a single stroke.\n\n◎Activation Condition: 150 Mana\n◎Range: 500\n◎Damage: 3,500,000 {magic|Magic Damage} + Total Health (Stacks x 0.008%) {magic|Magic Damage}"
       },
       {
-        "id": "skill-12-8-c44ef700b9",
-        "name": "斬龍刀",
-        "name_en": "Dragon-Slaying Blade",
+        "id": "A1BH",
+        "name": "影子劍術《強化》",
+        "name_en": "Shadow Swordsmanship (Enhanced)",
         "type": "",
-        "description": "8.5% 十二倍暴擊，單體{control|暈 3 秒}、{control|無視抗性}。",
-        "description_en": "Has an {chance|8.5% chance} to land a 12× critical hit and stun a single target for 3 seconds, ignoring resistance."
+        "description": "【等級 1】\n如斬過影子般致命而隱密攻擊的劍術\n\n◎發動條件：攻擊時 12% 機率\n◎範圍：400\n◎傷害：{magic|250,000 +（250 x「武士之魂」層數）魔法傷害}\n　▶ 若目標為一般怪物，對該怪物造成 {explosive|已損失生命 9% 追加爆炸傷害}\n\n【等級 2】\n如斬過影子般致命而隱密攻擊的劍術\n\n◎發動條件：攻擊時 12% 機率\n◎範圍：400\n◎傷害：{magic|250,000 +（250 x「武士之魂」層數）魔法傷害}\n　▶ 若目標為一般怪物，對該怪物造成 {explosive|已損失生命 12% 追加爆炸傷害}\n　▶ 對 BOSS 與故事造成 {explosive|3% 追加爆炸傷害}",
+        "description_en": "【Level 1】\nAttacks have a 12% chance to deal 250,000 + 250 per Samurai Spirit stack as {magic|magic damage} within 400 range. Normal monsters take additional {explosive|explosive damage} equal to 9% of missing HP.\n\n【Level 2】\nSwordsmanship that attacks fatally and stealthily like slicing through a shadow\n\n◎Activation Condition: 12% chance on attack\n◎Range: 400\n◎Damage: 250,000 + (250 x 'Samurai's Soul' stacks) {magic|Magic Damage}\n　▶ If the target is a normal monster, deal 12% of missing health as additional {explosive|explosive damage} to that monster\n　▶ Deals 3% additional {explosive|explosive damage} to bosses and story mode"
       },
       {
-        "id": "skill-12-8-37e7cc1499",
-        "name": "合成連動",
-        "name_en": "Combination Interactions",
+        "id": "A1BJ",
+        "name": "世界最強劍士",
+        "name_en": "The Strongest Swordsman",
         "type": "",
-        "description": "阿忍追加比例{explosive|爆發}；御田加 200 層及{buff|攻擊 +50%}；光月時{buff|攻速 +20%}。",
-        "description_en": "Shinobu adds percentage-based {explosive|explosive damage}. Oden grants 200 stacks and 50% attack damage. Kozuki Toki grants 20% attack speed."
+        "description": "【等級 1】\n我是以一擊擊敗任何對手、從未敗過的最強劍士。\n\n◎發動條件：攻擊時 15% 機率\n◎範圍：500\n◎傷害：{magic|400,000 + (450 x 「武士之魂」疊加) 魔法傷害}\n◎額外效果：技能發動時 20% 機率使「武士精神」疊加 +2（絕對冷卻 5 秒）\n\n【等級 2】\n我是以一擊擊敗任何對手、從未敗過的最強劍士。\n\n◎發動條件：攻擊時 15% 機率\n◎範圍：500\n◎傷害：{magic|400,000 + (450 x 「武士之魂」疊加) 魔法傷害}\n◎額外效果：技能發動時 20% 機率使「武士精神」疊加 +2（絕對冷卻 5 秒）\n\n斬龍刀\n◎基本效果：普通攻擊時 8.5% 機率造成 12 倍爆擊傷害\n◎額外效果：暈眩 3 秒（無視抗性）",
+        "description_en": "【Level 1】\nThe basic sword technique is shared. The Dragon Slayer critical hit and stun unlock at level 2.\n\n【Level 2】\nI am the strongest swordsman who has never lost a single battle, defeating any opponent with a single blow.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 500\n◎Damage: 400,000 + (450 x 'Samurai's Soul' stacks) {magic|Magic Damage}\n◎Additional Effect: 20% chance to increase 'Samurai's Spirit' stacks by 2 upon skill activation (Absolute Cooldown 5 seconds)\n\nChamryongdo\n◎Basic Effect: 8.5% chance on basic attack to critically damage 12x\n◎Additional Effect: 3-second stun (ignores resistance)"
       },
       {
-        "id": "skill-12-8-shadow-mastery",
-        "name": "天賦強化・影之劍術",
-        "name_en": "Awakening: Shadow Swordsmanship",
-        "type": "passive",
-        "description": "投入 4 點天賦強化影之劍術。一般怪所受的追加{explosive|爆發型傷害}提高至已損失生命 12%，Boss／故事另受已損失生命 3% 的{explosive|爆發型傷害}。",
-        "description_en": "Spend 4 Awakening Points to upgrade Shadow Swordsmanship. Increases the additional {explosive|explosive damage} against regular enemies to 12% of missing HP. Bosses and Story targets take additional {explosive|explosive damage} equal to 3% of missing HP."
+        "id": "A1BK",
+        "name": "屬性強化・影之斬擊",
+        "name_en": "Attribute Enhancement · Shadow Slash",
+        "type": "",
+        "description": "龍馬的劍術變得更加強大。\n\n◎基本效果：技能 「影之劍術」 強化\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Ryuma's swordsmanship becomes even more powerful.\n\n◎Basic Effect: Skill 'Shadow Swordsmanship' Enhancement\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -14976,52 +15674,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-9-efee0ee663",
-        "name": "魔力亂射",
-        "name_en": "Mana: Rampant Fire",
+        "id": "A12M",
+        "name": "屬性強化・快速口袋",
+        "name_en": "Attribute Enhancement · Quick Pocket",
         "type": "",
-        "description": "魔力 150，隨機選取兩名敵人，共發動 20 次。每次造成 30 萬＋最大生命 8% 的{important|固定傷害}，對 Boss／狂暴／故事每次改為 50 萬魔法傷害。",
-        "description_en": "Costs 150 mana. Selects two enemies at random and strikes 20 times in total. Each hit deals 300,000 plus 8% of max HP as {important|fixed damage}. Bosses, Berserk enemies, and Story targets instead take 500,000 {magic|magic damage} per hit."
+        "description": "使用隱藏輔助設備提高武器完成度。\n\n◎基本效果：無視技能 「阿拉巴斯坦槍」 強化機率並等級 +1\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Use hidden auxiliary equipment to improve the completeness of your weapon.\n\n◎Basic Effect: Ignores the enhancement probability of Skill 'Alabasta Gun' and Level +1\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-12-9-74246c6bd1",
-        "name": "阿拉巴斯坦槍升級",
-        "name_en": "Alabasta Gun Upgrade",
+        "id": "A0L9",
+        "name": "4連射",
+        "name_en": "Four-Shot Burst",
         "type": "",
-        "description": "每次升級消耗木材 2 與基本隨機精靈 3，最高 10 級，成功率隨等級下降。槍等級提高西部動作與連射對單體的額外固定傷害，每級為最大生命 1.5%；亂射每擊另加每級最大生命 0.5% 的固定傷害。",
-        "description_en": "Each upgrade costs 2 Wood and 3 basic Random Spirits, up to level 10. Success chance falls with each level. Each weapon level adds {important|fixed damage} equal to 1.5% of max HP to Western Action and Rapid Fire against one target. Barrage gains {important|fixed damage} equal to 0.5% of max HP per weapon level on each hit."
+        "description": "【等級 1】\n以連發方式快速射擊。\n\n◎傷害：每擊對單一敵人造成 {important|「100,000 x 阿拉巴斯坦槍等級」固定傷害}\n　▶ 對線路怪物造成 {important|總生命值 10% 的額外真實傷害}\n◎命中次數：3 次\n◎絕對冷卻：7 秒\n\n西部行動\n◎發動條件：攻擊時 15% 機率\n◎範圍：攻擊目標 + 900 範圍內隨機單一敵人\n ◎傷害：{important|750k 固定傷害} 並暈眩 1.5 秒\n　▶ 對線路怪物造成 {important|總生命值 10% 的額外真實傷害}\n\n【等級 2】\n以連發方式快速射擊。\n\n◎傷害：每擊對單一敵人造成 {important|「100,000 x 阿拉巴斯坦槍等級」固定傷害}\n　▶ 對線路怪物造成 {important|總生命值 10% 的額外真實傷害}\n◎命中次數：4 次\n◎絕對冷卻：7 秒\n\n西部行動\n◎發動條件：攻擊時 15% 機率\n◎範圍：攻擊目標 + 900 範圍內隨機單一敵人\n ◎傷害：{important|750k 固定傷害} 並暈眩 1.5 秒\n　▶ 對線路怪物造成 {important|總生命值 10% 的額外真實傷害}",
+        "description_en": "【Level 1】\nFires 3 shots. The remaining effects match level 2.\n\n【Level 2】\nFires rapidly in bursts.\n\n◎Damage: '100,000 x Alabasta Gun Level' {important|fixed damage} per hit on a single enemy\n　▶ Deals 10% of total health as bonus {important|true damage} to lane monsters\n◎Hit Count: 4 times\n◎Absolute Cooldown: 7 seconds\n\nWestern Action\n◎Activation Condition: 15% chance on attack\n◎Range: Attack target + 900 range, random single enemy\n ◎Damage: 750k {important|fixed damage} and 1.5 second stun\n　▶ Deals 10% of total health as additional {important|true damage} to lane monsters"
       },
       {
-        "id": "skill-12-9-1c6cb7583f",
-        "name": "三連射／四連射",
-        "name_en": "Triple and Quadruple Shot",
+        "id": "A0LA",
+        "name": "猛烈火焰",
+        "name_en": "Rampant fire",
         "type": "",
-        "description": "三連射每段對單體造成 10 萬 ×阿拉巴斯坦槍等級的{important|固定傷害}，路線目標另受最大生命 10% 的固定傷害，共三段。解鎖四連射後改為四段。{important|絕對冷卻 7 秒}。",
-        "description_en": "Each of the three shots causes a {important|fixed damage} of 100,000 × Arbalest rank to the target unit. Targets along the route also receive a {important|fixed damage} equal to 10% of their max HP. There are three such shots in total. After unlocking the four-shot mode, it becomes four shots in total. The Cooldown is 7 seconds."
+        "description": "無差別射擊。\n\n◎發動條件：150 魔力\n◎傷害：每擊對 2 名隨機敵人造成 {important|300,000} + {important|總生命值 8% 固定傷害}\n　▶ 對 BOSS / 狂暴 / 故事造成 {magic|500,000 魔法傷害}\n◎發動次數：20 次",
+        "description_en": "Fires indiscriminately.\n\n◎Activation Condition: 150 Mana\n◎Damage: Deals 300,000 + 8% of total HP {important|fixed damage} to 2 random enemies per hit\n　▶ Boss / Enraged / Deals 500,000 {magic|magic damage} to Story\n◎Activation Count: 20 times"
       },
       {
-        "id": "skill-12-9-f38282f5ed",
-        "name": "西部動作與暴擊",
-        "name_en": "Western Action and Critical Hits",
+        "id": "A0LD",
+        "name": "強化・阿拉巴斯坦",
+        "name_en": "Enhancement · Alabasta",
         "type": "",
-        "description": "攻擊時 15% 觸發西部動作，對主目標及 900 範圍內隨機另一敵人造成 75 萬固定傷害並暈眩 1.5 秒，路線目標另受最大生命 10% 的固定傷害。另有 10% 發動五倍暴擊，並忽略狂暴目標的單體傷害懲罰。",
-        "description_en": "Attacks have a {chance|15% chance} to trigger Western Action, dealing 750,000 {important|fixed damage} and stunning for 1.5 seconds both the primary target and one other random enemy within 900 range. Lane targets take additional {important|fixed damage} equal to 10% of max HP. Attacks also have a {chance|10% chance} to land a 5× critical hit and ignore the single-target damage penalty against Berserk enemies."
+        "description": "強化阿拉巴斯坦。\n\n◎使用效果：技能 「阿拉巴斯坦槍械」 等級提升\n◎消耗：需要 2 木材 + 3 個隨機小精靈\n　▶ 最多強化 10 級\n　▶ 等級越高，成功率越低。\n\n強化機率\n◎等級 1：81%\n◎等級 2：72%\n◎等級 3：63%\n◎等級 4：54%\n◎等級 5：45%\n◎等級 6：36%\n◎等級 7：27%\n◎等級 8：18%\n◎等級 9：9%",
+        "description_en": "Reinforce Alabasta.\n\n◎Use Effect: Skill 'Alabasta Gun' Level Increase\n◎Cost: 2 Wood + 3 Random Wisps required\n　▶ Max 10 level enhancements\n　▶ As the level increases, the success rate decreases.\n\nEnhancement Probability\n◎Level 1: 81%\n◎Level 2: 72%\n◎Level 3: 63%\n◎Level 4: 54%\n◎Level 5: 45%\n◎Level 6: 36%\n◎Level 7: 27%\n◎Level 8: 18%\n◎Level 9: 9%"
       },
       {
-        "id": "skill-12-9-quick-pocket",
-        "name": "天賦強化・快速裝填",
-        "name_en": "Awakening: Quick Reload",
-        "type": "passive",
-        "description": "投入 4 點天賦可無視成功率提高阿拉巴斯坦槍一級。槍升級可解鎖四連射、移動射擊與爆頭附傷。移動射擊於槍 5 級解鎖、10 級強化，可瞬移 1,600 範圍並重置連射冷卻，對隨機兩名敵人造成六段固定傷害，冷卻依階段為 7.25／4.25 秒。",
-        "description_en": "Spend 4 Awakening Points to raise the Alabasta Gun by one level without a success roll. Upgrading the gun unlocks Four Shots, Mobile Shot, and bonus Headshot damage. Mobile Shot unlocks at gun level 5 and upgrades at level 10. It blinks up to 1,600 range, resets the burst-fire cooldown, and deals six hits of fixed damage to two random enemies. Its cooldown is 7.25 seconds before the upgrade and 4.25 seconds afterward."
+        "id": "A0LE",
+        "name": "阿拉巴斯坦之槍",
+        "name_en": "Alabasta Gun",
+        "type": "",
+        "description": "這是以百萬美元打造的傑作海賊「阿拉巴斯坦」計畫。\n\n◎基本效果：攻擊時 10% 機率 5 倍暴擊\n◎傷害：以下技能觸發時造成依總生命比例的額外傷害\n　▶ 西部動作、3 連射觸發時，對單體敵人追加 {important|「總生命 1.5% x 阿拉巴斯坦槍等級」固定傷害}\n　▶ 每次彈幕命中時，對單體敵人追加 {important|「總生命 0.5% x 阿拉巴斯坦槍等級」固定傷害}\n\n強化效果\n◎等級 3：3 連射命中次數增加\n◎等級 5：新增移動射擊\n◎等級 7：爆頭造成額外傷害",
+        "description_en": "Attacks have a 10% chance to land a 5× critical hit. Western Action and Triple Shot deal additional {important|fixed damage} equal to 1.5% of one enemy's maximum HP per gun level. Each Barrage hit deals 0.5% of maximum HP per gun level as additional {important|fixed damage}.\n\nLevel 3 increases Triple Shot's hit count. Level 5 unlocks Moving Shot. Level 7 adds Headshot damage."
       },
       {
-        "id": "skill-12-9-headshot",
-        "name": "爆頭",
-        "name_en": "Headshot",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%}，450 範圍 35 萬 ×1～2 {magic|魔法傷害}。槍的對應強化解鎖後，單體追加最大生命 25% 的固定傷害，Boss／狂暴／故事改為 100 萬魔法傷害。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 450 units will suffer 350,000 × 1–2 {magic|magic damage}. After the corresponding key is unlocked, each individual unit can deal an additional {important|fixed damage} equal to 25% of its max HP. For bosses, Berserk enemies, and Story enemies, this damage amount increases to 1,000,000 {magic|magic damage}."
+        "id": "A0LC",
+        "name": "爆頭《強化》",
+        "name_en": "Headshot (Enhanced)",
+        "type": "",
+        "description": "【等級 1】\n瞄準敵人頭部造成巨大傷害\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 450\n◎傷害 : {magic|350,000(x1~2) 魔法傷害}\n\n【等級 2】\n瞄準敵人頭部造成巨大傷害\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 450\n◎傷害 : {magic|350,000(x1~2) 魔法傷害}\n◎追加傷害 : 單體敵人{important|總生命 25% 固定傷害}\n　▶ BOSS / 狂暴 / 對故事造成{magic|1 million 魔法傷害}",
+        "description_en": "【Level 1】\nAttacks have a 10% chance to deal 350,000 (×1–2) {magic|magic damage} within 450 range.\n\n【Level 2】\nAim for the enemy's head to inflict massive damage\n\n◎Activation Condition: 10% chance on attack\n◎Range: 450\n◎Damage: 350,000(x1~2) {magic|Magic Damage}\n◎Bonus Damage: Single Enemy 25% of Total Health {important|Fixed Damage}\n　▶ Boss / Enraged / Deals 1 million {magic|magic damage} to Story"
       }
     ]
   },
@@ -15094,52 +15792,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-10-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|降防 30、緩速 25%}。825 範圍內的友軍攻擊 +10,000、攻速 +60%，口才升級後最高 +15,000／+65%。",
-        "description_en": "Enemies within 800 range reduce defense by 30, slow down by 25%. Allies within 825 range gain +10,000 attack power, +60% attack speed. Maximum increase after wisdom level upgrade: +15,000 / +65%."
-      },
-      {
-        "id": "skill-12-10-6379aa8d7b",
-        "name": "單體強擊",
-        "name_en": "Heavy Single-Target Strike",
+        "id": "A0N2",
+        "name": "吝嗇鬼",
+        "name_en": "Miser",
         "type": "",
-        "description": "7.77%，{control|暈 7.77 秒}，333.3333 萬＋7.77 倍{physical|物理傷害}。",
-        "description_en": "During attacks, there is a {chance|7.77% chance} of a stun occurring for 7.77 seconds. The {physical|physical damage} inflicted is 3,333,333 times the normal value, plus an additional 7.77 times that amount."
+        "description": "我一生執著於物質財富。\n\n◎基本效果：支付 金幣 3333 提升演說技能等級\n　▶ 攻擊力提升光環 1000，攻擊速度光環提高 1%\n　▶ 可使用 5 次\n◎額外效果：擊殺自身單位獲得的金幣額外提高 30%",
+        "description_en": "I have spent my entire life obsessed with material possessions.\n\n◎Basic Effect: Gold 3333 Pay to level up Speech skill\n　▶ Attack Power Increase Aura 1000, Attack Speed Aura increases by 1%\n　▶ can be used 5 times\n◎Additional Effect: Increases gold gained from killing your own units by an additional 30%"
       },
       {
-        "id": "skill-12-10-016197bec9",
-        "name": "海賊團",
-        "name_en": "Pirate Crew",
+        "id": "A0N4",
+        "name": "十字公會會長",
+        "name_en": "Cross Guild Leader",
         "type": "",
-        "description": "普攻分別有{chance|9%／5%／4.25%／2.55%} 機率召喚傳說海賊砲兵、變化小丑海賊、隱藏伊娃科夫或超越巨人。前兩者持續 3 秒，後兩者 4 秒。召喚物可受增益，並優先攻擊巴其的目標。",
-        "description_en": "The probabilities of casting each attack are 9%, 5%, 4.25%, and 2.55% respectively. The attacks will summon the following units: Prophetic Pirate Artillery, Clown Pirate, Hidden Ievakov, or Transcendent Giants. The first two attacks last for 3 seconds, while the latter two last for 4 seconds. These summoned units can receive buffs, and they will prioritize attacking Baqi’s targets."
+        "description": "我是四皇之一，也是十字公會會長。\n\n◎基本效果：普通攻擊時有機率召喚巴其海賊團\n　▶ 攻擊時 9% 機率召喚「傳說」海賊火槍手，單體攻擊，持續 3 秒\n　▶ 攻擊時 5% 機率召喚「變化」級小丑海賊，持續 3 秒，對 325 範圍造成自身基礎攻擊傷害 90% 的 {physical|物理}傷害。\n　▶ 攻擊時 4.25% 機率召喚「隱藏」伊娃科夫，持續 4 秒\n　▶ 攻擊時 2.55% 機率召喚「超越」品階巨人，400 範圍濺射傷害，並有 20% 機率召喚 +1.5 倍爆擊巨人，持續 4 秒。\n◎額外效果：召喚時，巴其優先攻擊目前正攻擊的敵人。\n　▶ 巴其海賊團受增益影響。",
+        "description_en": "Basic attacks can summon members of Buggy's crew.\n\n▶ 9% chance for a Legend Pirate Musketeer that attacks one target for 3 seconds.\n▶ 5% chance for a Change Jester Pirate that deals 90% of base attack damage as {physical|physical damage} within 325 range for 3 seconds.\n▶ 4.25% chance for Hidden Ivankov for 4 seconds.\n▶ 2.55% chance for a Transcendence Giant with 400-range splash for 4 seconds. It has a 20% chance to gain a +1.5× critical multiplier.\n\nSummons prioritize Buggy's current target and benefit from buffs."
       },
       {
-        "id": "skill-12-10-617736743c",
-        "name": "團隊增益",
-        "name_en": "Team Buffs",
+        "id": "A0NJ",
+        "name": "活在傳說中的男人",
+        "name_en": "The Man Living the Legend",
         "type": "",
-        "description": "4.5%，750 範圍{buff|攻擊 +33%} 共 4.5 秒，不與克比勇氣吶喊重複。",
-        "description_en": "There is a {chance|4.5% chance} of attacking during combat. When attacking within a range of 750 units, the damage increase is 33%. This effect lasts for 4.5 seconds. This ability does not overlap with Kabe’s Courage Cry."
+        "description": "我是活在傳說中的海賊。\n\n◎基本效果：降低 800 範圍內敵人 30 點護甲與 25% 移動速度\n◎發動條件：攻擊時 7.77% 機率\n◎傷害：對單一敵人造成 {physical|3,333,333 + 7.77 倍物理傷害}\n◎額外效果：暈眩 7.77 秒",
+        "description_en": "I am a pirate living in a legend.\n\n◎Basic Effect: Reduces enemy armor by 30 and movement speed by 25% within an 800 range\n◎Activation Condition: 7.77% chance on attack\n◎Damage: Deals 3,333,333 + 7.77x {physical|physical damage} to a single enemy\n◎Additional Effect: 7.77 second stun"
       },
       {
-        "id": "skill-12-10-977a96b878",
-        "name": "口才升級",
-        "name_en": "Oratory Upgrade",
+        "id": "A0NK",
+        "name": "吹噓",
+        "name_en": "Bragging",
         "type": "",
-        "description": "每次金幣 3,333，攻擊光環 +1,000、攻速光環 +1%，最多 5 次。擊殺自身回合單位的金錢收益另 +30%。",
-        "description_en": "Each time, you gain 3,333 gold coins. Additionally, you receive a +1,000 increase in damage from the aura, and a +1% increase in attack speed of the aura. This effect can be applied up to 5 times. Moreover, you earn an additional 30% income from the gold coins killed during your own turn."
+        "description": "我在擺架子。\n\n◎發動條件：攻擊時 4.5% 機率\n◎狂怒：提高 750 範圍內盟軍單位 33% 攻擊力，持續 4.5 秒。\n　▶ 不能與其他狂怒技能疊加",
+        "description_en": "I'm putting on airs.\n\n◎Activation Condition: 4.5% chance on attack\n◎Rage: Increases the attack power of allied units within a 750 range by 33% for 4.5 seconds.\n　▶ Cannot stack with other Rage skills"
       },
       {
-        "id": "skill-12-10-jailer-beasts",
-        "name": "天賦強化・攻擊！",
-        "name_en": "Awakening: Attack!",
-        "type": "active",
-        "description": "投入 4 點天賦取得。使用時使目標暈眩 1 秒，召喚四種獄卒獸 15 秒，分別提供範圍濺射、Boss／狂暴追加傷害、範圍暈眩及降防光環。{important|冷卻 30 秒}。",
-        "description_en": "Unlocked with 4 Awakening Points. {control|Stuns the target for 1 second} and summons four types of Jailer Beast for 15 seconds. They provide splash damage, bonus damage against Bosses and Berserk enemies, an area stun, and a defense reduction aura, respectively. {important|Cooldown: 30 seconds}."
+        "id": "A0NL",
+        "name": "口才",
+        "name_en": "Eloquence",
+        "type": "",
+        "description": "以巧妙話術提升友軍士氣。\n\n◎基本效果：825 範圍內友軍攻擊力提高 10,000，攻擊速度提高 60%。\n◎每升 1 級再提高 1,000 攻擊力及 1% 攻擊速度，6 級時共提高 15,000 攻擊力及 65% 攻擊速度。",
+        "description_en": "Allies within 825 range gain 10,000 attack power and 60% attack speed. Each additional level adds 1,000 attack power and 1% attack speed, reaching 15,000 and 65% at level 6."
+      },
+      {
+        "id": "A0BT",
+        "name": "屬性強化・推進城大逃脫",
+        "name_en": "Attribute Enhancement · Impel Down Great Escape",
+        "type": "",
+        "description": "追捕推進城逃犯的獄卒完全忘記原本目的，決定聽從四皇的命令。\n他似乎因愚蠢的智力，連自己為何在這裡都不知道。\n\n◎基本效果：獲得技能 「攻擊！」\n◎消耗：需要 4 點屬性點數",
+        "description_en": "The jailers chasing the Impel Down escapee completely forget their original purpose and decide to follow the Yonko's orders.\nIt seems he doesn't even know why he is here due to his stupid intelligence.\n\n◎Basic Effect: Skill 'Attack!' Acquire\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -15212,52 +15910,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-11-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|降防 35}，天賦強化後改為降防 40。",
-        "description_en": "Enemies within the range of 850 can reduce their defense by 35. After gaining talents, their defense is reduced to 40."
-      },
-      {
-        "id": "skill-12-11-ef7b9af90d",
-        "name": "魔力連擊",
-        "name_en": "Mana Combo",
+        "id": "A0RN",
+        "name": "屬性強化・石化",
+        "name_en": "Attribute Enhancement · Petrification",
         "type": "",
-        "description": "魔力 175，自身 750 範圍 25 次，每次 36 萬{physical|物理}＋5 萬{magic|魔法}，單體最大生命 16% {magic|魔法}（Boss／故事為 30 萬）；首尾{control|暈 2.5 秒}、{control|無視抗性}。",
-        "description_en": "Costs 175 mana and strikes 25 times in a radius of 750 around this unit. Each hit deals 360,000 {physical|physical damage} plus 50,000 {magic|magic damage}. One target takes {magic|magic damage} equal to 16% of max HP, or 300,000 {magic|magic damage} against Bosses and Story targets. The first and last hits {control|stun for 2.5 seconds}, ignoring resistance."
+        "description": "敵人更加被漢考克的美貌所迷惑。\n\n◎基本效果：技能 「石化」、「奴隸之箭」 強化\n◎消耗：需要 4 點屬性點數",
+        "description_en": "The enemy is more strongly captivated by Hancock's beauty.\n\n◎Basic Effect: Skill 'Petrify', 'Slave Arrow' Enhancement\n◎Cost: Requires 4 Attribute Points"
       },
       {
-        "id": "skill-12-11-a6d263b083",
-        "name": "接近霸氣",
-        "name_en": "Proximity Haki",
+        "id": "A0NN",
+        "name": "霸王色霸氣 - 型・漢考克・Lv.2",
+        "name_en": "Conqueror's Haki - Type. Hancock · Lv.2",
         "type": "",
-        "description": "敵人進入自身周圍 900 範圍時受到最大生命 3% 的{magic|魔法傷害}、魔防降低 5% 及降防 5。每個目標僅觸發一次，與其他霸氣互斥。",
-        "description_en": "An enemy entering 900 range takes {magic|magic damage} equal to 3% of max HP and loses 5% magic defense and 5 defense. Triggers once per target and does not stack with other Haki."
+        "description": "以霸王色霸氣展現魅力能力，將被魅惑的周遭石化。\n\n◎霸氣：敵人接近自身周圍 900 範圍時發動\n◎傷害：單體敵人承受 {magic|總生命 3% 魔法傷害}\n　▶ 降低目標 魔法防禦 5% + 防禦 5\n　▶ 霸氣對每個單位僅發動一次，且不與其他霸氣疊加。",
+        "description_en": "Manifests the Charm ability with Conqueror's Haki to petrify the surroundings that are charmed.\n\n◎Haki: Activates when an enemy approaches within a 900 range around yourself\n◎Damage: Single enemy 3% of total HP {magic|magic damage}\n　▶ Reduces the target's Magic Defense by 5% + Defense by 5\n　▶ Haki activates only once per entity and does not stack with other Haki."
       },
       {
-        "id": "skill-12-11-f38282f5ed",
-        "name": "九蛇霸氣",
-        "name_en": "Kuja Haki",
+        "id": "A0NO",
+        "name": "Kusa的霸氣",
+        "name_en": "Kusa's Haki",
         "type": "",
-        "description": "攻擊時 15% 觸發 8 倍暴擊、單體追加 50 萬物理傷害及暈眩 3 秒。另有 7.5% 對目標中心 460 範圍造成 85 萬物理及 600 範圍 15 萬魔法，命中敵人緩速 60% 持續 2.5 秒。",
-        "description_en": "During attacks, there is a {chance|15% chance} to trigger an 8x damage boost. Additionally, each unit can deal 500,000 {physical|physical damage}, along with a stun lasting for 3 seconds. Furthermore, there’s a {chance|7.5% chance} to inflict 850,000 {physical|physical damage} on targets within a radius of 460 units. Enemies within a radius of 600 units will suffer 150,000 {magic|magic damage}. The effect has a {chance|60% chance} of causing slow movement in enemies for 2.5 seconds after hitting them."
+        "description": "巧妙結合體術與霸氣。\n\n◎基本效果：攻擊時 15% 機率造成 8 倍暴擊傷害與 500,000 追加物理傷害並使單體敵人暈眩 3 秒。\n◎額外效果：攻擊時 7.5% 機率對以敵人為中心 460 範圍造成 {physical|850,000 物理傷害}\n　▶ 額外對 600 範圍造成 {magic|150,000 魔法傷害}\n◎暈眩：降低被技能命中的敵人 60% 移動速度，持續 2.5 秒。",
+        "description_en": "Skillfully combines taijutsu and Haki.\n\n◎Basic Effect: 15% chance on attack to deal 8x critical damage and 500,000 additional {physical|physical damage} and stun a single enemy for 3 seconds.\n◎Additional Effect: 7.5% chance on attack to deal 850,000 {physical|physical damage} in a 460 radius centered on the enemy\n　▶ Additional 600 range 150,000 {magic|magic damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 60% for 2.5 seconds."
       },
       {
-        "id": "skill-12-11-petrification",
-        "name": "石化",
-        "name_en": "Petrification",
-        "type": "passive",
-        "description": "攻擊時 7.5% 對 650 範圍造成 25 萬魔法＋85 萬 ×1～1.5 物理傷害，並暈眩 2.75 秒。投入 4 點天賦後提高發動率至 10%，並強化降防光環與奴隸之箭。",
-        "description_en": "Attacks have a {chance|7.5% chance} to deal 250,000 {magic|magic damage} plus 850,000 × 1–1.5 {physical|physical damage} and {control|stun for 2.75 seconds} in a radius of 650. Spending 4 Awakening Points raises the trigger chance to 10% and enhances the defense reduction aura and Slave Arrow."
+        "id": "A0NQ",
+        "name": "甜甜果實・芳香腳",
+        "name_en": "Charm Charm Fruit · Parfum Femur",
+        "type": "",
+        "description": "運用甜甜果實力量與體術打擊敵人，同時將其石化並粉碎的技巧。\n\n◎發動條件 : 175 魔力\n◎範圍 : 以自身為中心 750 範圍\n◎傷害 : {physical|360,000 物理傷害} + {magic|50,000 魔法傷害}\n　▶ 第一擊與最後一擊使區域暈眩 2.5 秒（無視抗性）\n　▶ 命中時對單體敵人造成{magic|總生命 16% 的魔法傷害}（故事 / BOSS {magic|300,000 魔法傷害}）\n◎命中次數 : 25 次",
+        "description_en": "A technique utilizing the power of the Charm Charm Fruit and taijutsu to strike the enemy and simultaneously turn them into stone, crushing them.\n\n◎Activation Condition: 175 Mana\n◎Range: Self-centered 750 range\n◎Damage: 360,000 {physical|Physical Damage} + 50,000 {magic|Magic Damage}\n　▶ First and last hits stun the area for 2.5 seconds (ignores resistance)\n　▶ Deals 16% of total HP as {magic|magic damage} to a single enemy on hit (Story / Boss 300,000 {magic|magic damage})\n◎Hit Count: 25 hits"
       },
       {
-        "id": "skill-12-11-slave-arrow",
-        "name": "奴隸之箭",
-        "name_en": "Slave Arrow",
-        "type": "passive",
-        "description": "攻擊時 7.5% 觸發，0.7 秒內每擊對直線範圍造成 40 萬魔法傷害，單體另受 30 萬 ×1～1.5 魔法傷害，期間自身攻速降低 15%。天賦後另對 450 範圍路線怪造成最大生命 0.09% 的{explosive|爆發型傷害}。",
-        "description_en": "Attacks have a {chance|7.5% chance} to trigger this effect. For 0.7 seconds, each hit deals 400,000 {magic|magic damage} along a line and 300,000 × 1–1.5 additional {magic|magic damage} to one target. Reduces this unit’s attack speed by 15% during the effect. The Awakening enhancement also deals {explosive|explosive damage} equal to 0.09% of max HP to lane monsters in a radius of 450."
+        "id": "A0NR",
+        "name": "甜甜果實・石之花《強化》",
+        "name_en": "Charm Charm Fruit · Stone Flower (Enhanced)",
+        "type": "",
+        "description": "【等級 1】\n以甜甜果實的影響破壞敵人戰線。\n\n◎基本效果 : 使 850 範圍內敵人防禦降低 35\n\n石化顯現\n◎發動條件 : 攻擊時 7.5% 機率\n◎範圍 : 650\n◎傷害 : {magic|250,000 魔法傷害} + {physical|850,000 (x1~1.5) 物理傷害}\n◎追加效果 : 受影響區域暈眩 2.75 秒\n\n【等級 2】\n以甜甜果實的影響破壞敵人戰線。\n\n◎基本效果 : 使 850 範圍內敵人防禦降低 40\n\n石化顯現\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 650\n◎傷害 : {magic|250,000 魔法傷害} + {physical|850,000 (x1~1.5) 物理傷害}\n◎追加效果 : 受影響區域暈眩 2.75 秒",
+        "description_en": "【Level 1】\nReduces enemy defense by 35 within 850 range. Petrification has a 7.5% chance on attack. Its range, damage and stun match level 2.\n\n【Level 2】\nBreak the enemy's battle lines with the influence of the Charm Charm Fruit.\n\n◎Basic Effect: Reduces enemy defense by 40 within an 850 range\n\nPetrification manifestation\n◎Activation Condition: 10% chance on attack\n◎Range: 650\n◎Damage: 250,000 {magic|Magic Damage} + 850,000 (x1~1.5) {physical|Physical Damage}\n◎Additional Effect: 2.75 second stun in the affected area"
+      },
+      {
+        "id": "A0NS",
+        "name": "甜甜果實・俘虜之箭 《強化》",
+        "name_en": "Love-Love Fruit · Slave Arrow (Enhanced)",
+        "type": "",
+        "description": "【等級 1】\n使用甜甜果實之力將敵人石化並粉碎。\n\n◎觸發條件：攻擊時 7.5% 機率獲得 0.7 秒「奴隸之箭」增益\n◎範圍：直線 450 範圍\n◎傷害：增益期間攻擊時 {magic|400,000 魔法傷害}\n　▶ 對單體敵人造成 {magic|300,000 (x1~1.5) 追加魔法傷害}\n◎懲罰：增益持續期間攻擊速度降低 15%\n\n【等級 2】\n使用甜甜果實之力將敵人石化並粉碎。\n\n◎觸發條件：攻擊時 7.5% 機率獲得 0.7 秒「奴隸之箭」增益\n◎範圍：直線 450 範圍\n◎傷害：增益期間攻擊時 {magic|400,000 魔法傷害}\n　▶ 對路線怪物造成 {explosive|總生命 0.09% 追加爆炸傷害}\n　▶ 對單體敵人造成 {magic|300,000 (x1~1.5) 追加魔法傷害}\n◎懲罰：增益持續期間攻擊速度降低 15%",
+        "description_en": "【Level 1】\nAttacks have a 7.5% chance to grant Slave Arrow for 0.7 seconds. While active, attacks deal 400,000 {magic|magic damage} in a line over 450 range and 300,000 (×1–1.5) extra {magic|magic damage} to one enemy. Attack speed falls by 15% for the duration.\n\n【Level 2】\nAlso deals {explosive|explosive damage} equal to 0.09% of maximum HP to lane monsters."
       }
     ]
   },
@@ -15310,44 +16008,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-12-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內敵人{control|緩速 45%}，自身每秒回魔 2。自身路線區的敵人承受{explosive|爆發型傷害}增加 10%。",
-        "description_en": "Slows enemies by 45% within 900 range and restores 2 mana per second to this unit. Enemies in this unit’s lane take 10% more {explosive|explosive damage}."
-      },
-      {
-        "id": "skill-12-12-0646ae7d1f",
-        "name": "魔力技能",
-        "name_en": "Mana Skill",
+        "id": "A0OB",
+        "name": "鷹眼",
+        "name_en": "Eagle Eye",
         "type": "",
-        "description": "魔力 175，750 範圍 525 萬＋最大生命 5% {important|固定傷害}。",
-        "description_en": "Consumes 175 points of mana. Enemies within a radius of 750 units receive a {important|fixed damage} of 5,250,000 plus 5% of their max HP."
+        "description": "散發強烈壓迫感，彷彿光是看著就會被斬傷。\n\n◎基本效果：自身魔力每秒提高 2，並降低 900 範圍內敵人 45% 移動速度\n◎額外效果：攻擊時 100% 機率暈眩單一敵人 1.2 秒\n◎額外效果 2：自身線路區域 {explosive|爆炸傷害增幅 10%}",
+        "description_en": "It delivers an intense sense of pressure that feels like it could cut you just by looking at it.\n\n◎Basic Effect: Increases your mana by 2 per second and reduces the movement speed of enemies within a 900 range by 45%\n◎Additional Effect: 100% chance to stun a single enemy for 1.2 seconds on attack\n◎Additional Effect 2: Your lane zone {explosive|Explosive damage} amplified by 10%"
       },
       {
-        "id": "skill-12-12-821ce3a460",
-        "name": "範圍技能",
-        "name_en": "Area Skill",
+        "id": "A0CE",
+        "name": "黑刀：夜・Lv.3",
+        "name_en": "Black Sword : Yoru · Lv.3",
         "type": "",
-        "description": "攻擊時 12% 觸發一閃，對敵人中心 500 範圍及直線 400 範圍分別造成 45 萬／70 萬{magic|魔法傷害}。另有攻擊時 12.5% 對 500 範圍造成 30 萬{magic|魔法傷害} ×2，以及 15% 對 450 範圍造成 40 萬{magic|魔法傷害}。",
-        "description_en": "During an attack, there is a {chance|12% chance} of triggering a flash. This causes {magic|magic damage} of 450,000 and 700,000 to the center of the enemy’s area of 500 units, as well as to a line segment of 400 units. Additionally, during an attack, there is a {chance|12.5% chance} of causing a total of 300,000 {magic|magic damage} to the area of 500 units ×2 times, and a {chance|15% chance} of causing 400,000 {magic|magic damage} to the area of 450 units."
+        "description": "使用世界最強黑劍士的夜攻擊敵人。\n\n◎發動條件 : 基本攻擊時\n◎範圍 : 415\n◎傷害 : {explosive|目前攻擊力 80% 爆炸傷害}\n　▶ 單體敵人{magic|250,000 追加魔法傷害}\n◎追加效果 : 攻擊時 14% 機率造成 3.5 倍暴擊傷害",
+        "description_en": "Attacks the enemy using Yoru, the world's greatest black swordsman.\n\n◎Activation Condition: When performing a basic attack\n◎Range: 415\n◎Damage: 80% of current attack power {explosive|explosive damage}\n　▶ Single enemy 250,000 bonus {magic|magic damage}\n◎Additional Effect: 14% chance on attack to deal 3.5x critical damage"
       },
       {
-        "id": "skill-12-12-8b79df27ba",
-        "name": "普攻",
-        "name_en": "Basic Attacks",
-        "type": "passive",
-        "description": "普攻對 415 範圍造成目前攻擊力 80% 的{explosive|爆發型傷害}，單體另受 25 萬{magic|魔法傷害}並暈眩 1.2 秒。攻擊時 14% 觸發 3.5 倍暴擊。",
-        "description_en": "Basic attacks deal {explosive|explosive damage} equal to 80% of current attack damage in a radius of 415. One target takes 250,000 additional {magic|magic damage} and is stunned for 1.2 seconds. Attacks have a {chance|14% chance} to land a 3.5× critical hit."
+        "id": "A0OD",
+        "name": "一閃",
+        "name_en": "Ilseom",
+        "type": "",
+        "description": "足以瞬間將船劈成兩半的強力攻擊。\n\n◎發動條件：攻擊時 12% 機率\n◎範圍：以敵人為中心 500 範圍 + 直線 400 範圍\n◎傷害：{magic|450,000 魔法傷害 + 直線 700k 魔法傷害}",
+        "description_en": "It is a powerful attack capable of splitting a ship in two in an instant.\n\n◎Activation Condition: 12% chance on attack\n◎Range: 500 range centered on the enemy + 400 range in a straight line\n◎Damage: 450,000 {magic|Magic Damage} + 700k {magic|Magic Damage} in a straight line"
       },
       {
-        "id": "skill-12-12-phantom-slash",
-        "name": "天賦強化・虛斬",
-        "name_en": "Awakening: Phantom Slash",
-        "type": "passive",
-        "description": "投入 4 點天賦取得。每 18 秒對自身周圍 750 範圍內隨機最多五名路線怪造成最大生命 10% 的{explosive|爆發型傷害}。目標的{explosive|爆發型易傷}合計每 1% 使冷卻縮短 0.1 秒，最多縮短 12.5 秒。",
-        "description_en": "Unlocked with 4 Awakening Points. Every 18 seconds, deals {explosive|explosive damage} equal to 10% of max HP to up to five random lane monsters within 750 range. Each 1% of combined {explosive|explosive damage} vulnerability on the targets reduces the cooldown by 0.1 seconds, up to a reduction of 12.5 seconds."
+        "id": "A0OF",
+        "name": "終極斬擊",
+        "name_en": "The Ultimate Slash",
+        "type": "",
+        "description": "發出究極斬擊。\n- 「抱歉，紅髮……我不會抑制這股力量！」\n\n◎發動條件：175 魔力\n◎範圍：750\n◎傷害：{important|5,250,000 + 總生命值 5% 固定傷害}",
+        "description_en": "Delivers the ultimate slash.\n- \"I'm sorry, but Redhead... I won't restrain this power!\"\n\n◎Activation Condition: 175 Mana\n◎Range: 750\n◎Damage: 5,250,000 + 5% of total HP {important|fixed damage}"
+      },
+      {
+        "id": "A0OH",
+        "name": "注入靈魂的黑刀",
+        "name_en": "A Black Blade Imbued with Spirit",
+        "type": "",
+        "description": "快到留下殘影的斬擊。\n\n黑島：夜之風暴\n◎發動條件：攻擊時 12.5% 機率\n◎範圍：500\n◎傷害：{magic|300,000 魔法傷害} * 2 次\n\n黑刀：虎狩\n◎發動條件：攻擊時 15% 機率\n◎範圍：450\n◎傷害：{magic|400,000 魔法傷害}",
+        "description_en": "Slices fast enough to leave an afterimage.\n\nBlack Island: Night Storm\n◎Activation Condition: 12.5% chance on attack\n◎Range: 500\n◎Damage: 300,000 {magic|Magic Damage} * 2 times\n\nHeukdo: Howol\n◎Activation Condition: 15% chance on attack\n◎Range: 450\n◎Damage: 400,000 {magic|Magic Damage}"
+      },
+      {
+        "id": "A0AF",
+        "name": "屬性強化・虛擬斬擊",
+        "name_en": "Attribute Enhancement · Virtual Slash",
+        "type": "",
+        "description": "鷹眼密佛格範圍內的敵人，受到彷彿真的被黑刀斬傷的傷口。\n\n◎基本效果：獲得技能 「虛擬斬擊::Lv.Max」\n◎消耗：需要 4 屬性點數",
+        "description_en": "Enemies within Mihawk's range receive wounds as if they were actually cut by the Black Blade.\n\n◎Basic Effect: Skill 'Virtual Slash :: Lv.Max' Acquire\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -15405,52 +16111,52 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-12-13-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|緩速 45%}。",
-        "description_en": "Reduces the movement speed of enemies within 900 range by 45%."
-      },
-      {
-        "id": "skill-12-13-ad553fb8dd",
-        "name": "大炎戒・炎帝",
-        "name_en": "Great Flame Commandment: Flame Emperor",
+        "id": "A0IK",
+        "name": "燒燒果實・火柱",
+        "name_en": "Flame-Flame Fruit · Pillar of Fire",
         "type": "",
-        "description": "魔力 185，850 範圍先暈眩 3 秒，2 秒後造成 450 萬＋最大生命 3% ×1～2 的{magic|魔法傷害}，並再次暈眩 3 秒。",
-        "description_en": "Costs 185 mana. {control|Stuns enemies for 3 seconds} in a radius of 850. After 2 seconds, deals 4,500,000 plus 3% of max HP × 1–2 as {magic|magic damage} and {control|stuns for 3 seconds} again."
+        "description": "以火柱燃燒敵人。\n\n◎發動條件 : 攻擊時 4% 機率\n◎範圍 : 500\n◎傷害 : {magic|1 million(x1~1.5) 魔法傷害}",
+        "description_en": "Burns enemies using a pillar of fire.\n\n◎Activation Condition: 4% chance on attack\n◎Range: 500\n◎Damage: 1 million(x1~1.5) {magic|magic damage}"
       },
       {
-        "id": "skill-12-13-9f432594db",
-        "name": "火柱／火拳",
-        "name_en": "Flame Pillar and Fire Fist",
+        "id": "A0HT",
+        "name": "Daeyeomgye《強化》",
+        "name_en": "Daeyeomgye (Enhanced)",
         "type": "",
-        "description": "火柱於攻擊時 4% 觸發，500 範圍 100 萬 ×1～1.5 魔法傷害；火拳於攻擊時 10% 觸發，750 範圍 115 萬魔法傷害，並使單體承受的魔法傷害增加 4%，絕對冷卻 4.25 秒。",
-        "description_en": "Attacks have a {chance|4% chance} to trigger Flame Pillar, dealing 1,000,000 × 1–1.5 {magic|magic damage} in a radius of 500. Attacks also have a {chance|10% chance} to trigger Fire Fist, dealing 1,150,000 {magic|magic damage} in a radius of 750. One enemy takes 4% more magic damage. Fire Fist has a 4.25-second absolute cooldown."
+        "description": "【等級 1】\n被強烈火焰包覆，大幅強化火力。\n\n◎基本效果：降低 900 範圍內敵人 45% 移動速度\n\n◎額外效果：技能發動時，暈眩單一敵人 3.5 秒（無視抗性）+ 對目標區域造成額外 {magic|持續魔法傷害}\n　▶ 火拳：在影響區域內每 0.2 秒造成 {magic|120,000 魔法傷害，持續 2 秒}\n　▶ 火柱：在影響區域內每 0.2 秒造成 {magic|200,000 魔法傷害，持續 1.6 秒}\n　▶ 大炎帝：在影響區域內每 0.2 秒造成 {magic|250,000 魔法傷害，持續 3 秒}\n　▶ 大炎系統持續傷害僅適用最高傷害。\n\n【等級 2】\n被強烈火焰包覆，大幅強化火力。\n\n◎基本效果：降低 900 範圍內敵人 45% 移動速度\n\n◎額外效果：技能發動時，暈眩單一敵人 3.5 秒（無視抗性）+ 對區域造成 {magic|額外魔法傷害}\n　▶ 火拳：750 範圍 {magic|1.2 百萬魔法傷害}\n　▶ 火柱：500 範圍 {magic|1.6 百萬魔法傷害}\n　▶ 大炎帝：850 範圍 {magic|3,750,000 + 總生命值 1.5% 魔法傷害}",
+        "description_en": "【Level 1】\nSlows enemies within 900 range by 45%. Skill activation stuns one enemy for 3.5 seconds regardless of resistance. Deals extra {magic|magic damage} every 0.2 seconds in the area. Fire Fist deals 120,000 for 2 seconds, Fire Pillar deals 200,000 for 1.6 seconds and Great Flame Emperor deals 250,000 for 3 seconds. Only the strongest burn applies.\n\n【Level 2】\nGreatly enhances firepower while enveloped in intense flames.\n\n◎Basic Effect: Reduces enemy movement speed by 45% within a 900 range\n\n◎Additional Effect: When skill is activated, stun a single enemy for 3.5 seconds (ignores resistance) + deal additional {magic|magic damage} to the area\n　▶ Fire Fist: 750 range 1.2 million {magic|magic damage}\n　▶ Pillar of Fire: 500 range 1.6 million {magic|magic damage}\n　▶ Great Flame Emperor: 850 Range 3,750,000 + 1.5% of Total Health {magic|Magic Damage}"
       },
       {
-        "id": "skill-12-13-9d5ec9a4ee",
-        "name": "技能連動",
-        "name_en": "Skill Interactions",
+        "id": "A0HV",
+        "name": "燒燒果實・大炎帝",
+        "name_en": "Flame-Flame Fruit · Great Flame Emperor",
         "type": "",
-        "description": "技能發動使單體暈眩 3.5 秒並無視抗性。大炎戒另造成持續魔法傷害，只套用最高傷害的持續效果。火拳為 2 秒內每 0.2 秒 12 萬，火柱為 1.6 秒內每 0.2 秒 20 萬，炎帝為 3 秒內每 0.2 秒 25 萬。",
-        "description_en": "When this skill is activated, the target becomes dizzy for 3.5 seconds, regardless of the resistance to {magic|magic damage}. The Great Fire Ring also causes continuous {magic|magic damage}, with the highest possible damage being applied. For Fire Fist, the damage amounts to 120,000 per 0.2 seconds over a period of 2 seconds. For Fire Column, it amounts to 200,000 per 0.2 seconds over a period of 1.6 seconds. For Emperor of Fire, the damage amounts to 250,000 per 0.2 seconds over a period of 3 seconds."
+        "description": "使用燒燒果實奧義大炎戒·炎帝。\n\n◎觸發條件：185 魔力\n◎範圍：850\n◎傷害：初始暈眩 3 秒 + 2 秒後 {magic|4,500,000 + 總生命 3% (x1~2) 魔法傷害}\n　▶ 傷害後追加暈眩 3 秒",
+        "description_en": "Uses the ultimate technique of the Flame-Flame Fruit, Great Flame-Energy Flame.\n\n◎Activation Condition: 185 Mana\n◎Range: 850\n◎Damage: Initial 3-second stun + after 2 seconds 4,500,000 + 3% of total HP (x1~2) {magic|magic damage}\n　▶ Additional 3-second stun after damage is dealt"
       },
       {
-        "id": "skill-12-13-f38282f5ed",
-        "name": "螢火・火達摩",
-        "name_en": "Firefly: Fiery Doll",
+        "id": "A0HW",
+        "name": "燒燒果實・火拳 Lv.Max",
+        "name_en": "Flame-Flame Fruit · Fire Fist Lv.Max",
         "type": "",
-        "description": "{chance|攻擊時 10%}，對目標周圍 475 範圍打擊 2 次，每次造成 20 萬{magic|魔法傷害}，單體另受 80 萬魔法傷害。目標每有 5% 魔法承傷增幅，打擊次數增加 1 次。",
-        "description_en": "Attacks have a {chance|10% chance} to hit twice in a radius of 475 around the target. Each hit deals 200,000 {magic|magic damage}, plus 800,000 magic damage to one target. Each 5% of magic damage amplification on the target adds one hit."
+        "description": "使用燒燒果實之力在攻擊時釋放火焰。\n\n◎觸發條件：攻擊時 10% 機率\n◎範圍：750\n◎傷害：{magic|1150,000 魔法傷害}\n◎額外效果：單一敵人 魔法傷害增幅 4%\n◎絕對冷卻：4.25 秒",
+        "description_en": "Attacks have a 10% chance to deal 1,150,000 {magic|magic damage} within 750 range and increase {magic|magic damage} taken by one enemy by 4%. Absolute cooldown is 4.25 seconds."
       },
       {
-        "id": "skill-12-13-instant-ignition",
-        "name": "天賦強化・即時點燃",
-        "name_en": "Awakening: Instant Ignition",
-        "type": "passive",
-        "description": "投入 4 點天賦後，大炎戒的持續傷害改為立即結算。火拳追加 750 範圍 120 萬魔法傷害，火柱追加 500 範圍 160 萬魔法傷害，炎帝追加 850 範圍 375 萬＋最大生命 1.5% 的魔法傷害。",
-        "description_en": "After investing 4 points in talent, the sustained damage of the Great Flame Ring is now immediate. The Fire Fist adds 1,200,000 {magic|magic damage} to enemies within a radius of 750, while the Fire Column adds 1,600,000 {magic|magic damage} to enemies within a radius of 500. The Emperor of Fire adds 3,750,000 + 1.5% of max HP in {magic|magic damage} to enemies within a radius of 850."
+        "id": "A0MB",
+        "name": "Hyeonghwa Hwadharma",
+        "name_en": "Firefly Light · Fiery Doll",
+        "type": "",
+        "description": "生成如螢火蟲般的火焰轟擊敵人。\n\n◎發動條件：攻擊時 10%\n◎範圍：475\n◎傷害：每次命中 {magic|200,000 魔法傷害}\n　▶ 每次命中對單一敵人造成 {magic|800,000 額外魔法傷害}\n◎命中次數：2\n　▶ 攻擊對象每有 魔法傷害增幅 5%，命中次數增加 1",
+        "description_en": "Attacks have a 10% chance to strike 2 times within 475 range. Each hit deals 200,000 {magic|magic damage} and another 800,000 {magic|magic damage} to one enemy. Adds 1 hit for every 5% {magic|magic damage} amplification on the target."
+      },
+      {
+        "id": "A193",
+        "name": "屬性強化・立即點燃",
+        "name_en": "Attribute Enhancement · Immediate Ignition",
+        "type": "",
+        "description": "釋放猛烈火焰。\n\n◎基本效果：將技能 「大炎界」 的持續傷害改為即時。\n◎額外效果：技能 「大炎帝」 傷害強化\n◎消耗：需要 4 點屬性點數",
+        "description_en": "Unleashes fierce flames.\n\n◎Basic Effect: Changes the continuous damage of the skill 'Great Flame Realm' to instant.\n◎Additional Effect: Skill 'Great Flame Emperor' Damage Enhancement\n◎Cost: Requires 4 Attribute Points"
       }
     ]
   },
@@ -15471,36 +16177,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-1-a82ead6f4b",
-        "name": "瞬刺",
-        "name_en": "Flash Thrust",
-        "type": "",
-        "description": "{chance|攻擊 3%}，460 範圍 60 萬 ×1～2 {physical|物理}、{control|暈 3 秒}。",
-        "description_en": "Attacks have a {chance|3% chance} to deal 600,000 × 1–2 {physical|physical damage} and {control|stun enemies for 3 seconds} in a radius of 460."
-      },
-      {
-        "id": "skill-16-1-206cc7852a",
-        "name": "連鎖驅動",
-        "name_en": "Chain Drive",
-        "type": "",
-        "description": "{chance|普攻 18%}，6.25 倍暴擊＋40 萬{magic|魔法}；另有{chance|攻擊 3%} 使攻速達最大 5 秒。",
-        "description_en": "Basic attack damage increases by 18%. Additionally, there is a 6.25-fold bonus to damage output, along with 400,000 {magic|magic damage} points. Furthermore, every 3% of attack damage added to the total damage output will increase attack speed by up to 5 seconds."
-      },
-      {
-        "id": "skill-16-1-3b7393328f",
+        "id": "A0XX",
         "name": "熱動",
         "name_en": "Minute Spike",
         "type": "",
-        "description": "{chance|攻擊時 14%}，350 範圍 35 萬{physical|物理傷害}。",
-        "description_en": "Attacks have a {chance|14% chance} to deal 350,000 {physical|physical damage} in a radius of 350."
+        "description": "施展強力飛踢。\n\n◎發動條件：攻擊時 3% 機率\n◎範圍：460\n◎傷害：{physical|600,000(x1~2) 物理傷害}\n◎額外效果：目標區域暈眩 3 秒",
+        "description_en": "Performs a powerful flying kick.\n\n◎Activation Condition: 3% chance on attack\n◎Range: 460\n◎Damage: 600,000(x1~2) {physical|Physical Damage}\n◎Additional Effect: 3-second stun in the targeted area"
       },
       {
-        "id": "skill-16-1-blackout",
-        "name": "Blackout Q",
-        "name_en": "Blackout (Q)",
-        "type": "active",
-        "description": "可在 2,000 範圍內瞬移。{important|冷卻 8 秒}。",
-        "description_en": "Teleports up to 2,000 units. {important|Cooldown: 8 seconds}."
+        "id": "A0YI",
+        "name": "連鎖驅動",
+        "name_en": "Chain Drive",
+        "type": "",
+        "description": "以極快速度攻擊敵人。\n\n◎基本效果 : 基本攻擊 18% 機率造成 6.25 倍暴擊傷害與{magic|400,000 魔法傷害}\n◎追加效果 : 攻擊時 3% 機率獲得攻擊速度上限，持續 5 秒\n\n熱驅動\n◎發動條件 : 攻擊時 14% 機率\n◎範圍 : 350\n◎傷害 : {physical|350,000 物理傷害}",
+        "description_en": "Attacks enemies at a very fast speed.\n\n◎Basic Effect: 18% chance on basic attack to deal 6.25x critical damage and 400,000 {magic|magic damage}\n◎Additional Effect: 3% chance on attack to gain maximum attack speed for 5 seconds\n\nHeat Drive\n◎Activation Condition: 14% chance on attack\n◎Range: 350\n◎Damage: 350,000 {physical|Physical Damage}"
+      },
+      {
+        "id": "A0YH",
+        "name": "黑暗(Q)",
+        "name_en": "Blackout(Q)",
+        "type": "",
+        "description": "瞬間移動。\n\n◎使用效果：傳送至 2000 範圍內\n◎冷卻時間：8 秒",
+        "description_en": "Moves instantaneously.\n\n◎Use Effect: Teleport within a range of 2000\n◎Cooldown: 8 seconds"
       }
     ]
   },
@@ -15521,20 +16219,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-2-1e672891d5",
+        "id": "A0Y1",
         "name": "大玉螺旋丸",
-        "name_en": "Big Ball Rasengan",
+        "name_en": "Great Jade Rasengan",
         "type": "",
-        "description": "{chance|攻擊 4%}，600 範圍 45 萬{magic|魔法}、{control|暈 2.85 秒}。",
-        "description_en": "Attacks have a {chance|4% chance} to deal 450,000 {magic|magic damage} and {control|stun enemies for 2.85 seconds} in a radius of 600."
+        "description": "使用大玉螺旋丸。\n\n◎觸發條件：攻擊時 4% 機率\n◎範圍：600\n◎傷害：{magic|450,000 魔法傷害}\n◎額外效果：受影響區域暈眩 2.85 秒",
+        "description_en": "Uses the Great Ball Rasengan.\n\n◎Activation Condition: 4% chance on attack\n◎Range: 600\n◎Damage: 450,000 {magic|Magic Damage}\n◎Additional Effect: 2.85 second stun in the affected area"
       },
       {
-        "id": "skill-16-2-8d91f3413b",
-        "name": "風遁・螺旋手裏劍",
-        "name_en": "Wind Style: Rasenshuriken",
+        "id": "A0Y4",
+        "name": "風遁螺旋手裏劍",
+        "name_en": "Wind Style Spiral Shuriken",
         "type": "",
-        "description": "{chance|攻擊 4%}，550 範圍每秒 18 萬{magic|魔法}，持續 3 秒。",
-        "description_en": "Attacks have a {chance|4% chance} to deal 180,000 {magic|magic damage} per second for 3 seconds in a radius of 550."
+        "description": "鳴人在仙人模式下投擲螺旋手裏劍。\n\n◎發動條件：攻擊時 4% 機率\n◎範圍：550\n◎傷害：{magic|每秒 180,000 魔法傷害}\n◎持續時間：3 秒",
+        "description_en": "Naruto throws a Rasengan Shuriken while in Sage Mode.\n\n◎Activation Condition: 4% chance on attack\n◎Range: 550\n◎Damage: 180,000 {magic|magic damage} per second\n◎Duration: 3 seconds"
       }
     ]
   },
@@ -15554,12 +16252,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-3-22f99e4314",
-        "name": "爆裂魔法 R",
-        "name_en": "Explosion Magic (R)",
-        "type": "active",
-        "description": "800 範圍造成最大生命 12.5% 的{important|固定傷害}。{important|冷卻 150 秒}。",
-        "description_en": "Deals {important|fixed damage} equal to 12.5% of max HP in a radius of 800. {important|Cooldown: 150 seconds}."
+        "id": "A0YN",
+        "name": "爆炸！(R)",
+        "name_en": "Explosion!(R)",
+        "type": "",
+        "description": "集中全部能量，釋放單一廣域火焰法術。\n\n◎範圍 : 800\n◎傷害 : {important|總生命 12.5% 固定傷害}\n◎冷卻時間 : 150 秒",
+        "description_en": "Concentrate all your energy to unleash a single wide-area fire spell.\n\n◎Range: 800\n◎Damage: 12.5% of total HP {important|fixed damage}\n◎Cooldown: 150 seconds"
       }
     ]
   },
@@ -15580,28 +16278,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-4-ffe2051091",
-        "name": "Pain Bringer",
-        "name_en": "Pain Bringer",
-        "type": "",
-        "description": "{chance|攻擊 17%}，375 範圍 150 萬{physical|物理}，單體{control|降防 50}、{magic|魔法}增傷 18%。",
-        "description_en": "There is a {chance|17% chance} that enemies within a radius of 375 when attacking will receive 1,500,000 {physical|physical damage}. Individual resistance decreases by 50, and {magic|magic damage} increases by 18%."
-      },
-      {
-        "id": "skill-16-4-89f398180c",
-        "name": "狙擊 Q",
-        "name_en": "Snipe (Q)",
-        "type": "active",
-        "description": "單體 8,000 萬{magic|魔法}、{control|暈 1 秒}，{important|冷卻 250 秒}。",
-        "description_en": "Deals 80,000,000 {magic|magic damage} to one target and stuns it for 1 second. {important|Cooldown: 250 seconds}."
-      },
-      {
-        "id": "skill-16-4-weapon",
+        "id": "A0Y5",
         "name": "Steinberger",
         "name_en": "Steinberger",
-        "type": "passive",
-        "description": "持有武器時，基礎攻擊力很高。",
-        "description_en": "When armed, their basic attack power is quite high."
+        "type": "",
+        "description": "逐發使用強力火槍。\n\n◎基本效果：普攻傷害非常高\n\n痛苦使者\n◎觸發條件：攻擊時 17% 機率\n◎範圍：375\n◎傷害：{physical|1.5 million 物理傷害}\n◎額外效果：單體敵人防禦降低 50，魔法傷害增幅 18%",
+        "description_en": "Uses powerful muskets shot by shot.\n\n◎Basic Effect: Very High Basic Attack Damage\n\nPain Bringer\n◎Activation Condition: 17% chance on attack\n◎Range: 375\n◎Damage: 1.5 million {physical|physical damage}\n◎Additional Effect: Reduces single enemy's defense by 50 and 18% {magic|magic damage} amplification"
+      },
+      {
+        "id": "A0YR",
+        "name": "狙擊手(Q)",
+        "name_en": "Sniper(Q)",
+        "type": "",
+        "description": "以驚人火力在極遠距離射出狙擊彈。\n\n◎使用效果：單一敵人 {magic|80 百萬魔法傷害} 並暈眩 1 秒\n◎冷卻時間：250 秒",
+        "description_en": "Fires sniper rounds with tremendous firepower over very long distances.\n\n◎Use Effect: Single enemy 80 million {magic|magic damage} and 1 second stun\n◎Cooldown: 250 seconds"
       }
     ]
   },
@@ -15624,20 +16314,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-5-c118657820",
-        "name": "對 Boss",
-        "name_en": "Boss Effects",
+        "id": "A0YM",
+        "name": "神之手",
+        "name_en": "Hand of God",
         "type": "",
-        "description": "攻擊必定二倍暴擊、{control|暈 3 秒}。",
-        "description_en": "The attack will definitely result in a double amount of damage, along with a {control|stun for 3 seconds}."
+        "description": "若敵人是 BOSS，我一定會用拳頭讓他們變乖。\n\n◎基本效果：攻擊 BOSS 時 100% 機率造成雙倍爆擊傷害並暈眩 3 秒",
+        "description_en": "If the enemy is the boss, I will definitely try to make them nice with my fists.\n\n◎Basic Effect: 100% chance to deal double critical damage and stun for 3 seconds when attacking a boss"
       },
       {
-        "id": "skill-16-5-72794242aa",
-        "name": "判斷力 Q",
-        "name_en": "Judgment (Q)",
-        "type": "active",
-        "description": "900 範圍友軍生命及魔力恢復 +0.3、{buff|攻擊 +40%}，50 秒、{important|冷卻 30 秒}；不與其他憤怒技能重複。",
-        "description_en": "During the 900 range, allies receive a 0.3 increase in health and mana, as well as a 40% increase in attack power. This effect lasts for 50 seconds, followed by a 30-second Cooldown. This ability does not overlap with any other skills that trigger anger."
+        "id": "A0YW",
+        "name": "審判(Q)",
+        "name_en": "Judgment(Q)",
+        "type": "",
+        "description": "憑藉比任何人都準確的判斷，掌握現況並引導至對自己有利。\n\n◎狂怒：900 範圍內我方生命與魔力回復增加 0.3，攻擊傷害增加 40%\n　▶ 不能與其他狂怒技能疊加\n◎持續時間：50 秒\n◎冷卻時間：30 秒",
+        "description_en": "With judgment more accurate than anyone else, I grasp the current situation and lead it to my advantage.\n\n◎Rage: Increases allies in 900 range HP and MP regeneration by 0.3 and Attack Damage by 40%\n　▶ Cannot stack with other Rage skills\n◎Duration: 50 seconds\n◎Cooldown: 30 seconds"
       }
     ]
   },
@@ -15657,12 +16347,12 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-6-0d68a64a4b",
+        "id": "A0Y7",
         "name": "死亡筆記本",
         "name_en": "Death Note",
         "type": "",
-        "description": "{chance|攻擊 10%}，單體目前生命 25% {magic|魔法傷害}；Boss／故事不適用。",
-        "description_en": "Attacks have a {chance|10% chance} to deal {magic|magic damage} equal to 25% of current HP to one target. Does not apply to Bosses or Story targets."
+        "description": "夜神月將敵人名字寫入死亡筆記本來制裁他們。\n\n◎發動條件：攻擊時 10% 機率\n◎傷害：單體目標承受 {magic|目前生命 25% 魔法傷害}\n　▶ BOSS／故事不適用 X",
+        "description_en": "Light judges his enemies by writing their names in the Death Note.\n\n◎Activation Condition: 10% chance on attack\n◎Damage: Single target 25% of current health {magic|magic damage}\n　▶ Boss / Story applied X"
       }
     ]
   },
@@ -15684,36 +16374,28 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-7-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 20%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 20%."
-      },
-      {
-        "id": "skill-16-7-cd17d7e9ad",
-        "name": "動作企鵝",
+        "id": "A0YJ",
+        "name": "行動企鵝",
         "name_en": "Action Penguin",
         "type": "",
-        "description": "{chance|攻擊 14%}，14.9 倍暴擊、{control|暈 3 秒}（Boss 1.5 秒）。",
-        "description_en": "During attacks, there is a {chance|14% chance} of dealing 14.9 times the normal damage. Players may experience a {control|stun for 3 seconds} (or 1.5 seconds for bosses)."
+        "description": "這是傳說中的動作企鵝，會用牌子打人。\n\n◎基本效果：可在空中移動\n◎額外效果：攻擊時 14% 機率造成 14.9 倍暴擊傷害並暈眩 3 秒（對 BOSS 為 1.5 秒）",
+        "description_en": "This is the legendary action penguin. Uses the sign to hit.\n\n◎Basic Effect: Allows air movement\n◎Additional Effect: 14% chance on attack to deal 14.9x critical damage and stun for 3 seconds (1.5 seconds against bosses)"
       },
       {
-        "id": "skill-16-7-05a68d5c50",
-        "name": "幸運代幣 Q",
-        "name_en": "Lucky Token (Q)",
-        "type": "active",
-        "description": "施法 2 秒、{important|冷卻 110 秒}，給代幣 1，33% 再給 1，另有 33% 木材 1。",
-        "description_en": "Casting duration: 2 seconds; {important|Cooldown: 110 seconds}. Gives 1 token worth 33%, plus another 1 token worth 33%. Additionally, provides 1 unit of wood."
-      },
-      {
-        "id": "skill-16-7-44d1fec196",
-        "name": "代幣用途",
-        "name_en": "Token Uses",
+        "id": "A0YO",
+        "name": "召喚・幸運代幣(Q)",
+        "name_en": "Summon · Lucky Token(Q)",
         "type": "",
-        "description": "集 3 枚使用，80% 特別精靈或 20% 稀有精靈；可飛行。",
-        "description_en": "Uses 3 items. Provides {chance|80% chance} of encountering special elves, or {chance|20% chance} of encountering rare elves. Can be flown around."
+        "description": "可每隔一段時間召喚幸運代幣。\n\n◎使用效果：召喚 1 枚幸運代幣\n　▶ 33% 機率額外召喚 1 枚幸運代幣\n　▶ 33% 機率獲得 1 木材\n◎施法時間：2 秒\n◎冷卻時間：110 秒",
+        "description_en": "You can summon a lucky token at specific intervals.\n\n◎Use Effect: Summon 1 Lucky Token\n　▶ 33% chance to summon 1 additional Lucky Token\n　▶ 33% chance to get 1 Wood\n◎Cast Time: 2 seconds\n◎Cooldown: 110 seconds"
+      },
+      {
+        "id": "A0YT",
+        "name": "企鵝之魂",
+        "name_en": "Penguin's Spirit",
+        "type": "",
+        "description": "事實上，企鵝是非常兇猛的動物，會以強大氣勢降低敵人移動速度。\n\n◎基本效果：降低 800 範圍內敵人 20% 移動速度",
+        "description_en": "In fact, penguins are very ferocious animals that slow down the enemy's movement speed with their powerful spirit.\n\n◎Basic Effect: Reduces enemy movement speed by 20% within an 800 range"
       }
     ]
   },
@@ -15730,12 +16412,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-16-8-5bd074b38c",
-        "name": "御劍術",
-        "name_en": "Sword Control",
+        "id": "A0Y8",
+        "name": "以氣御劍",
+        "name_en": "Igi-eo-geom",
         "type": "",
-        "description": "{chance|攻擊 25%}，415 範圍 40 萬{magic|魔法傷害}。",
-        "description_en": "Attacks have a {chance|25% chance} to deal 400,000 {magic|magic damage} in a radius of 415."
+        "description": "使用二刀流劍術。\n\n◎觸發條件：攻擊時 25% 機率\n◎範圍：415\n◎傷害：{magic|400,000 魔法傷害}",
+        "description_en": "Uses the Igi-eo Sword.\n\n◎Activation Condition: 25% chance on attack\n◎Range: 415\n◎Damage: 400,000 {magic|Magic Damage}"
       }
     ]
   },
@@ -15755,20 +16437,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-9-e43b4a2ed7",
-        "name": "任性 Q",
-        "name_en": "Whim (Q)",
-        "type": "active",
-        "description": "隨機取得精靈 1，範圍自基本隨機到稀有精靈，{important|冷卻 90 秒}。",
-        "description_en": "Randomly obtain 1 elf. The range is from basic elves to rare elves. {important|Cooldown: 90 seconds}."
+        "id": "A0YY",
+        "name": "天真",
+        "name_en": "Innocence",
+        "type": "",
+        "description": "孩童的純真能振奮周圍單位的精神。\n\n◎基本效果：700 範圍內我方每秒魔力增加 1.5",
+        "description_en": "The innocence of children uplifts the spirits of surrounding units.\n\n◎Basic Effect: Increases the mana of allies within a 700 range by 1.5 per second"
       },
       {
-        "id": "skill-16-9-f38282f5ed",
-        "name": "童心",
-        "name_en": "Childlike Spirit",
+        "id": "A0YP",
+        "name": "發脾氣(Q)",
+        "name_en": "Tantrum(Q)",
         "type": "",
-        "description": "700 範圍內的友軍{buff|每秒回魔 1.5}。",
-        "description_en": "Enemy units within 700 units receive 1.5 units of mana per second."
+        "description": "事情不順時就大喊！\n\n◎使用效果：獲得 1 個隨機小精靈\n　▶ 最高可獲得隨機小精靈 ~ 稀有小精靈\n◎冷卻時間：90 秒",
+        "description_en": "When things don't go your way, scream!\n\n◎Use Effect: Gain 1 random Wisp\n　▶ You can obtain up to Random Wisp ~ Rare Wisp\n◎Cooldown: 90 seconds"
       }
     ]
   },
@@ -15795,20 +16477,20 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-16-10-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|防禦降低 15}。",
-        "description_en": "Reduces the defense of enemies within 800 range by 15."
+        "id": "A0YX",
+        "name": "殺生石",
+        "name_en": "Killing Stone",
+        "type": "",
+        "description": "殺生石的妖氣也會影響附近敵人。\n\n◎基本效果：普攻濺射範圍 275\n◎額外效果：800 範圍內敵人防禦降低 15",
+        "description_en": "The demonic energy of the Killing Stone affects nearby enemies as well.\n\n◎Basic Effect: Basic attack splash with a range of 275\n◎Additional Effect: Reduces enemy defense by 15 within an 800 range"
       },
       {
-        "id": "skill-16-10-810d9fdac5",
-        "name": "靈能力",
+        "id": "A0YL",
+        "name": "超能力",
         "name_en": "Psychic Ability",
         "type": "",
-        "description": "{chance|普攻 14%}，2.5 倍暴擊；普攻 275 範圍濺射。",
-        "description_en": "Basic attacks have a {chance|14% chance} to land a 2.5× critical hit and deal splash damage in a radius of 275."
+        "description": "運用念力造成暴擊。\n\n◎基本效果：普攻時 14% 機率觸發 2.5 倍暴擊",
+        "description_en": "Utilizes psychic power to deliver a critical hit.\n\n◎Basic Effect: 14% chance to trigger a 2.5x critical hit on basic attacks"
       }
     ]
   },
@@ -15825,12 +16507,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skills": [
       {
-        "id": "skill-16-11-ad40380a30",
-        "name": "武器化構築 Lv.1",
-        "name_en": "Weapon Construction Lv. 1",
+        "id": "A0YA",
+        "name": "武器化體格・Lv.1",
+        "name_en": "Weaponized Build · Lv.1",
         "type": "",
-        "description": "{chance|攻擊 15%}，400 範圍 25 萬 ×1～2 {magic|魔法}，單體追加 100% {magic|魔法傷害}。",
-        "description_en": "During attacks, there is a {chance|15% chance} that enemies within a radius of 400 units will receive 250,000 × 1–2 points of {magic|magic damage}. Additionally, each individual enemy may incur an additional 100% increase in {magic|magic damage}."
+        "description": "形成武器攻擊。\n\n◎發動條件：攻擊時 15% 機率\n◎範圍：400\n◎傷害：{magic|250,000(x1~2) 魔法傷害}\n◎額外效果：對單一敵人造成 100% 額外魔法傷害",
+        "description_en": "Forms a weapon to attack.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 400\n◎Damage: 250,000(x1~2) {magic|Magic Damage}\n◎Additional Effect: 100% additional {magic|magic damage} to a single enemy"
       }
     ]
   },
@@ -15850,20 +16532,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-12-b9c12aebff",
-        "name": "黑色月牙天衝",
-        "name_en": "Black Getsuga Tensho",
+        "id": "A0Z0",
+        "name": "黑月牙天衝",
+        "name_en": "Black Moon Fang Heaven Strike",
         "type": "",
-        "description": "{chance|攻擊 4.5%}，600 範圍 45 萬{magic|魔法}。",
-        "description_en": "Attacks have a {chance|4.5% chance} to deal 450,000 {magic|magic damage} in a radius of 600."
+        "description": "發射黑色斬擊。\n\n◎發動條件：攻擊時 4.5% 機率\n◎範圍：以敵人為中心 600 範圍\n◎傷害：{magic|450,000 魔法傷害}",
+        "description_en": "Fires a black slash.\n\n◎Activation Condition: 4.5% chance on attack\n◎Range: 600 range centered on the enemy\n◎Damage: 450,000 {magic|Magic Damage}"
       },
       {
-        "id": "skill-16-12-ad7e4a4ea8",
+        "id": "A0Z4",
         "name": "天鎖斬月",
-        "name_en": "Tensa Zangetsu",
+        "name_en": "Tensha Zangetsu",
         "type": "",
-        "description": "自身{buff|攻速 +35%}；{chance|普攻 20%}，385 範圍 20 萬{magic|魔法}，單體路線怪追加最大生命 1.5% {important|固定傷害}。",
-        "description_en": "Increases this unit’s attack speed by 35%. Basic attacks have a {chance|20% chance} to deal 200,000 {magic|magic damage} in a radius of 385. One lane monster also takes {important|fixed damage} equal to 1.5% of max HP."
+        "description": "這是卍解狀態的斬魄刀，能強化使用者能力。\n\n◎基本效果：自身攻擊速度額外增加 35%\n◎額外效果：普攻時 20% 機率對 385 範圍造成 {magic|200,000 魔法傷害}\n　▶ 單體線路小怪 {important|總生命 1.5% 固定傷害}",
+        "description_en": "This is a Zanpakuto in Bankai state. It enhances the user's abilities.\n\n◎Basic Effect: Increases your attack speed by an additional 35%\n◎Additional Effect: 20% chance on basic attack to deal 200,000 {magic|magic damage} in a 385 range\n　▶ Single-lane monster 1.5% of total HP {important|fixed damage}"
       }
     ]
   },
@@ -15883,20 +16565,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-13-46089f7a16",
+        "id": "A0YB",
         "name": "應急食品",
         "name_en": "Emergency Food",
         "type": "",
-        "description": "{chance|攻擊 15%}，500 範圍 30 萬{magic|魔法}。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 300,000 {magic|magic damage} in a radius of 500."
+        "description": "若稱派蒙為應急食物，她會生氣。\n\n◎基本效果：可空中移動\n◎發動條件：攻擊時 15% 機率\n◎範圍：500\n◎傷害：{magic|300,000 魔法傷害}",
+        "description_en": "Paimon gets angry if you call it emergency rations.\n\n◎Basic Effect: Allows air movement\n◎Activation Condition: 15% chance on attack\n◎Range: 500\n◎Damage: 300,000 {magic|Magic Damage}"
       },
       {
-        "id": "skill-16-13-0417535868",
+        "id": "A0YC",
         "name": "超級派蒙旋風",
         "name_en": "Super Paimon Whirlwind",
         "type": "",
-        "description": "魔力 100，600 範圍 180 萬{magic|魔法}、{magic|魔法}增傷 10%；可飛行。",
-        "description_en": "Consumes 100 points of magic energy. Enemies within a radius of 600 units receive 1,800,000 {magic|magic damage}, with a 10% bonus to damage absorption. Can fly."
+        "description": "這是派蒙燃起幹勁的絕招。\n\n◎觸發條件：100 魔力\n◎範圍：600\n◎傷害：{magic|1,800,000 魔法傷害}\n◎額外效果：目標範圍 魔法傷害增幅 10%",
+        "description_en": "This is Paimon's special move, burning with motivation.\n\n◎Activation Condition: 100 Mana\n◎Range: 600\n◎Damage: 1,800,000 {magic|Magic Damage}\n◎Additional Effect: Target range {magic|Magic damage} amplified by 10%"
       }
     ]
   },
@@ -15917,20 +16599,20 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-16-14-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的友軍{buff|攻速 +10%}。",
-        "description_en": "Increases the attack speed of allies within 800 range by 10%."
+        "id": "A0YG",
+        "name": "貓爪",
+        "name_en": "cat claws",
+        "type": "",
+        "description": "以鋒利爪子攻擊敵人。\n\n◎發動條件 : 攻擊時 4% 機率\n◎範圍 : 500\n◎傷害 : {magic|150k 魔法傷害}\n◎暈眩 : 使被技能命中的敵人移動速度降低 70%，持續 3 秒。",
+        "description_en": "Attacks enemies with sharp claws.\n\n◎Activation Condition: 4% chance on attack\n◎Range: 500\n◎Damage: 150k {magic|Magic Damage}\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 70% for 3 seconds."
       },
       {
-        "id": "skill-16-14-8dffb74951",
-        "name": "貓爪",
-        "name_en": "Cat Claws",
+        "id": "A0YV",
+        "name": "可愛",
+        "name_en": "Cuteness",
         "type": "",
-        "description": "{chance|攻擊 4%}，500 範圍 15 萬{magic|魔法}，命中敵人{control|緩速 70%} 共 3 秒。",
-        "description_en": "During attacks, there is a {chance|4% chance} that enemies within a radius of 500 units will suffer 150,000 {magic|magic damage}. The effect will last for 3 seconds, and its impact on enemies slows down their movement by 70%."
+        "description": "以可愛提高盟友攻擊速度。\n\n◎基本效果：提高 800 範圍內盟軍單位 10% 攻擊速度",
+        "description_en": "Increases allies' attack speed with cuteness.\n\n◎Basic Effect: Increases the attack speed of allied units within an 800 range by 10%"
       }
     ]
   },
@@ -15970,44 +16652,36 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-1-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內敵人{control|緩速 45%}。自身路線區的敵人承受{explosive|爆發型傷害}增加 10%。",
-        "description_en": "Enemies within the range of 900 experience a 45% reduction in speed. Enemies located along your path also suffer a 10% increase in {explosive|explosive damage}."
-      },
-      {
-        "id": "skill-18-1-fffe780a7f",
-        "name": "神隱",
-        "name_en": "Spirited Away",
+        "id": "A0Z8",
+        "name": "邊境少女(Q)",
+        "name_en": "Border Girl(Q)",
         "type": "",
-        "description": "4.75% 刪除一般單位，特殊敵人為 200 萬 ×1～1.5 {magic|魔法}。",
-        "description_en": "4.75% of units are removed. For special enemies, the damage value is calculated as 2,000,000 × 1–1.5 {magic|magic damage}."
+        "description": "開啟空間裂縫前往任何地方。也可能成為失蹤的原因。\n\n◎使用效果：傳送 99999 距離\n◎冷卻時間：5 秒\n\n失蹤\n◎基本效果：攻擊時 4.75% 機率摧毀一般單位\n　▶ 對特殊單位造成 {magic|200 萬(x1~1.5) 魔法傷害}\\t",
+        "description_en": "Opens a rift in space to go anywhere. Can also be the cause of disappearance.\n\n◎Use Effect: Teleports a distance of 99999\n◎Cooldown: 5 seconds\n\nMissing\n◎Basic Effect: 4.75% chance to destroy a normal unit on attack\n　▶ Deals 2 million (x1~1.5) {magic|magic damage} to special units"
       },
       {
-        "id": "skill-18-1-3245c4840e",
-        "name": "飛光蟲／單程列車",
-        "name_en": "Light Bugs and One-Way Train",
+        "id": "A0Z9",
+        "name": "幻獸",
+        "name_en": "Hwanso",
         "type": "",
-        "description": "15%，450 範圍 40 萬{magic|魔法}；6.25%，800 範圍 80 萬{magic|魔法} ×3。",
-        "description_en": "There is a {chance|15% chance} that enemies within a radius of 450 will receive 400,000 {magic|magic damage}; a {chance|6.25% chance} that enemies within a radius of 800 will receive 800,000 {magic|magic damage} ×3."
+        "description": "以操控境界的能力開啟無數裂縫。\n\n◎基本效果：自身路線區域單位 {explosive|爆炸傷害增幅 10%}\n◎額外效果：降低 900 範圍內敵人 45% 移動速度\n\n飛光蟲\n◎發動條件：攻擊時 15% 機率\n◎範圍：450\n◎傷害：{magic|400,000 魔法傷害}",
+        "description_en": "Opens countless rifts with the ability to manipulate boundaries.\n\n◎Basic Effect: Units in your lane zone {explosive|Explosive damage} amplified by 10%\n◎Additional Effect: Reduces enemy movement speed by 45% within a 900 range\n\nBi-Gwang-Chung\n◎Activation Condition: 15% chance on attack\n◎Range: 450\n◎Damage: 400,000 {magic|Magic Damage}"
       },
       {
-        "id": "skill-18-1-e8669e087c",
-        "name": "廢站下車之旅",
-        "name_en": "Get Off at an Abandoned Station",
+        "id": "A0ZA",
+        "name": "生與死的境界・前往天堂的單程車票",
+        "name_en": "The Boundary Between Life and Death · One-way Train Ticket to Heaven",
         "type": "",
-        "description": "魔力 125，600 範圍 500 萬魔法傷害並暈眩 3 秒，另移除範圍內隨機一名一般回合怪。",
-        "description_en": "Costs 125 mana. Deals 5,000,000 {magic|magic damage} and {control|stuns enemies for 3 seconds} in a radius of 600. Also removes one random regular lane monster in the area."
+        "description": "我們送你一班前往天堂的單程列車。\n\n◎觸發條件：攻擊時 6.25% 機率\n◎範圍：800\n◎傷害：{magic|800,000 魔法傷害} * 3 次",
+        "description_en": "We are sending you a one-way train to heaven.\n\n◎Activation Condition: 6.25% chance on attack\n◎Range: 800\n◎Damage: 800,000 {magic|Magic Damage} * 3 times"
       },
       {
-        "id": "skill-18-1-blink",
-        "name": "境界 Q",
-        "name_en": "Boundary (Q)",
-        "type": "active",
-        "description": "可瞬移 99,999 距離。{important|冷卻 5 秒}。",
-        "description_en": "Teleports up to 99,999 units. {important|Cooldown: 5 seconds}."
+        "id": "A0ZB",
+        "name": "在廢棄車站下車的即興之旅",
+        "name_en": "A spontaneous trip to get off at an abandoned station",
+        "type": "",
+        "description": "我們提供在廢站下車的列車之旅。\n\n◎觸發條件：125 魔力\n◎範圍：600\n◎傷害：{magic|5 million 魔法傷害}\n◎額外效果：目標區域暈眩 3 秒\n\n失蹤\n◎基本效果：刪除指定範圍內 1 名隨機一般回合單位",
+        "description_en": "We present a train journey where you disembark at a closed station.\n\n◎Activation Condition: 125 Mana\n◎Range: 600\n◎Damage: 5 million {magic|magic damage}\n◎Additional Effect: 3-second stun in the targeted area\n\nMissing\n◎Basic Effect: Deletes 1 random normal round unit within the specified range"
       }
     ]
   },
@@ -16048,36 +16722,44 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-2-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 30%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 30%."
+        "id": "A0ZS",
+        "name": "領域展開・無量空處",
+        "name_en": "Domain Expansion · Infinite Void",
+        "type": "",
+        "description": "使除五條悟外所有目標的思考活動無限重複。\n\n◎施法時間：0.7 秒\n◎範圍：以自身為中心 1600\n◎傷害：{important|每 0.1 秒 450k + 總生命 0.45% 固定傷害}\n◎持續時間：5 秒\n◎額外效果：踏入區域的單位將保持靜止，直到領域展開結束。\n◎懲罰：故事攻擊期間不發動",
+        "description_en": "Makes the mental activities performed by all targets, excluding Gojo Satoru, into infinite repetition.\n\n◎Cast Time: 0.7 seconds\n◎Range: self-centered 1600\n◎Damage: 450k + 0.45% of total HP {important|fixed damage} per 0.1 sec\n◎Duration: 5 seconds\n◎Additional Effect: Units that step into the area will remain stationary until the area deployment ends.\n◎Penalty: Does not activate during story attacks"
       },
       {
-        "id": "skill-18-2-8fa641ff8b",
-        "name": "無量空處",
-        "name_en": "Unlimited Void",
+        "id": "A0ZU",
+        "name": "Muhahan・Lv.1",
+        "name_en": "Muhahan · Lv.1",
         "type": "",
-        "description": "魔力 185，施法 0.7 秒。對自身周圍 1,600 範圍每 0.1 秒造成 45 萬＋最大生命 0.45% 的{important|固定傷害}，持續 5 秒。進入領域的敵人停止至領域結束，攻擊故事目標時不發動。",
-        "description_en": "Consumes 185 mana points, casting for 0.7 seconds. Causes a {important|fixed damage} of 450,000 + 0.45% of max HP per 0.1 second to a radius of 1,600 around the caster, lasting for 5 seconds. Enemies entering the domain are stopped until the domain ends, and no attack is launched when targeting the story objective."
+        "description": "運用無限概念操控空間的能力\n\n◎基本效果 : 使 800 範圍內敵人移動速度降低 30%",
+        "description_en": "Ability to manipulate space using the concept of infinity\n\n◎Basic Effect: Reduces enemy movement speed by 30% within an 800 range"
       },
       {
-        "id": "skill-18-2-5867b96a83",
-        "name": "赫",
-        "name_en": "Red",
+        "id": "A0ZV",
+        "name": "公式逆轉「革命」",
+        "name_en": "Formula Reversal \"Revolution\"",
         "type": "",
-        "description": "{chance|攻擊時 10%}，以敵人為中心對 800 範圍造成 150 萬魔法傷害並緩速 20% 持續 2 秒。若茈的冷卻已結束，追加 800 範圍 450 萬＋最大生命 4% 魔法及同樣的緩速。茈的絕對冷卻為 15 秒。",
-        "description_en": "During attacks, there is a {chance|10% chance} to inflict 1,500,000 {magic|magic damage} on enemies within a radius of 800 units. This effect slows down enemy movement by 20% for 2 seconds. If the Cooldown has been completed, additional {magic|magic damage} of 4,500,000 plus 4% of the enemy’s max HP will be applied to enemies within a radius of 800 units. The absolute Cooldown is 15 seconds."
+        "description": "位相・波羅蜜・光之柱\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：以敵人為中心 800 範圍\n◎傷害：{magic|1,500,000 魔法傷害}\n◎餘波：降低受影響區域 20% 移動速度，持續 2 秒\n\n茈\n-「九綱、偏光、烏與聲明，表裏之間」\n◎發動條件：不在絕對冷卻期間發動術式反轉「赫」時\n◎範圍：以敵人為中心 800 範圍\n◎傷害：{magic|4.5 百萬 + 總生命 4% 魔法傷害}\n◎餘波：降低受影響區域 20% 移動速度，持續 2 秒\n◎絕對冷卻：15 秒",
+        "description_en": "Phase, Paramita, Pillar of Light\n\n◎Activation Condition: 10% chance on attack\n◎Range: 800 range centered on the enemy\n◎Damage: 1,500,000 {magic|Magic Damage}\n◎Aftershock: Reduces movement speed by 20% for 2 seconds within the affected area\n\nMurasaki\n- \"oral cavity, polarization, crow and statement, the gap between the inside and outside\"\n◎Activation Condition: When activating Spell Reversal 'Revolution' while not on absolute cooldown\n◎Range: 800 range centered on the enemy\n◎Damage: 4.5 million + 4% of total HP {magic|Magic Damage}\n◎Aftershock: Reduces movement speed by 20% for 2 seconds within the affected area\n◎Absolute Cooldown: 15 seconds"
       },
       {
-        "id": "skill-18-2-262f89504a",
-        "name": "蒼",
-        "name_en": "Blue",
+        "id": "A0ZW",
+        "name": "施法純粹「長槍」",
+        "name_en": "Spellcasting Pure \"Spear\"",
         "type": "",
-        "description": "{chance|攻擊時 10%}，600 範圍造成 30 萬魔法傷害，接著 2 秒內每 0.1 秒再造成 15 萬魔法傷害。暈眩 2 秒、無視抗性，並緩速 20%，與出的霸氣及艾斯的持續技能互斥。",
-        "description_en": "Attacks have a {chance|10% chance} to deal 300,000 {magic|magic damage} in a radius of 600, then deal 150,000 {magic|magic damage} every 0.1 seconds for 2 seconds. {control|Stuns for 2 seconds}, ignoring resistance, and slows enemies by 20%. Does not stack with Deku’s Haki or Ace’s damage-over-time skill."
+        "description": "位相・黃昏・智慧之瞳\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：以敵人為中心 600 範圍\n◎傷害：{magic|300,000 魔法傷害}\n　▶ {magic|持續 2 秒，每 0.1 秒造成 150,000 魔法傷害}\n◎額外效果：受影響區域暈眩 2 秒（無視抗性）",
+        "description_en": "Phase, Twilight, Eye of Wisdom\n\n◎Activation Condition: 10% chance on attack\n◎Range: 600 range centered on the enemy\n◎Damage: 300,000 {magic|Magic Damage}\n　▶ 150,000 {magic|Magic Damage} per 0.1 seconds for 2 seconds\n◎Additional Effect: Stun for 2 seconds in the affected area (ignores resistance)"
+      },
+      {
+        "id": "A0ZY",
+        "name": "Muhahan・Lv.2",
+        "name_en": "Muhahan · Lv.2",
+        "type": "",
+        "description": "運用無限概念操控空間的能力\n\n◎基本效果 : 停止區域內所有單位",
+        "description_en": "Ability to manipulate space using the concept of infinity\n\n◎Basic Effect: Stop all units within the area"
       }
     ]
   },
@@ -16121,44 +16803,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-18-3-25c2fd632a",
-        "name": "基本",
-        "name_en": "Basic Effects",
+        "id": "A0X8",
+        "name": "爆笑笑話",
+        "name_en": "Hilarious gags",
         "type": "",
-        "description": "800 範圍內的敵人{control|降防 20、緩速 30%}。自身不受升級影響。對不凡／稀有布魯克使用 Q 可取得 2／12 根骨頭。",
-        "description_en": "Enemies within 800 range reduce defense by 20, slow down by 30%. Does not benefit from level-ups. Using Q on Ordinary/Rare Brockers grants 2/12 bone chunks."
+        "description": "敵人在冷到骨子裡的笑話前凍結。\n\n◎基本效果：降低 800 範圍內敵人 20 點防禦\n◎額外效果：降低 800 範圍內敵人 30% 移動速度",
+        "description_en": "Enemies freeze at the bone-chilling gag.\n\n◎Basic Effect: Reduces enemy defense by 20 within an 800 range\n◎Additional Effect: Reduces enemy movement speed by 30% within an 800 range"
       },
       {
-        "id": "skill-18-3-01c70d5563",
-        "name": "堅骨",
-        "name_en": "Hardened Bones",
+        "id": "A0X9",
+        "name": "硬骨",
+        "name_en": "Hard bone",
         "type": "",
-        "description": "12%，600 範圍 20 萬{physical|物理}＋20 萬{magic|魔法}，每 5 骨多一次。",
-        "description_en": "During attacks, there is a {chance|12% chance} that enemies within a radius of 600 units will suffer 200,000 {physical|physical damage} and 200,000 {magic|magic damage}. This probability increases by one for every additional 5 bones the enemy has."
+        "description": "Sans 以骨頭攻擊敵人。\n\n◎發動條件：攻擊時 12% 機率\n◎範圍：600\n◎傷害：{physical|200k 物理傷害} + {magic|200,000 魔法傷害}\n◎額外效果：每有 5 根骨頭，額外施放一次",
+        "description_en": "Sans attacks enemies using bones.\n\n◎Activation Condition: 12% chance on attack\n◎Range: 600\n◎Damage: 200k {physical|Physical Damage} + 200,000 {magic|Magic Damage}\n◎Additional Effect: Cast an additional time once for every 5 bones"
       },
       {
-        "id": "skill-18-3-6f79860ec8",
-        "name": "Gaster Blaster",
-        "name_en": "Gaster Blaster",
+        "id": "A0XA",
+        "name": "Gaster Blaster《強化》",
+        "name_en": "Gaster Blaster (Enhanced)",
         "type": "",
-        "description": "魔力 100，800 範圍 35 萬{magic|魔法} ×24。",
-        "description_en": "Consuming 100 points of magic energy, enemies within a radius of 800 units suffer 350,000 {magic|magic damage} over 24 hours."
+        "description": "【等級 1】\nSans 以爆能槍發射強力雷射。\n-「我真的不懂為什麼大家不從一開始就用強力攻擊……」\n\n◎發動條件：魔力 100\n◎範圍：800\n◎傷害：{magic|350,000 魔法傷害} * 24 次\n\n【等級 2】\nSans 以爆能槍發射強力雷射。\n-「我真的不懂為什麼大家不從一開始就用強力攻擊……」\n\n◎發動條件：魔力 100\n◎範圍：800\n◎傷害：{magic|350,000 魔法傷害} * 24 次\n　▶ 每次命中追加物理傷害 {physical|999999(x0.5~1)}\n◎毒：持續 5 秒，每 0.5 秒對被技能命中的敵人造成 {magic|50,000 追加魔法傷害} + 降低護甲 25\n　▶ 無法與其他毒技能疊加",
+        "description_en": "【Level 1】\nAt 100 mana, fires a laser that deals 350,000 {magic|magic damage} × 24 within 800 range.\n\n【Level 2】\nSans fires a powerful laser using his blaster.\n- \"I really don't understand why everyone doesn't use strong attacks from the start...\"\n\n◎Activation Condition: 100 Mana\n◎Range: 800\n◎Damage: 350,000 {magic|Magic Damage} * 24 times\n　▶ Additional {physical|physical damage} per hit 999999(x0.5~1)\n◎Poison: Deals 50,000 additional {magic|magic damage} per 0.5 seconds to enemies hit by the skill for 5 seconds + reduces armor by 25\n　▶ Cannot stack with other poison skills"
       },
       {
-        "id": "skill-18-3-8267ce8f60",
-        "name": "疲倦",
-        "name_en": "Fatigue",
+        "id": "A0XC",
+        "name": "生命提升(Q)",
+        "name_en": "Health Boost (Q)",
         "type": "",
-        "description": "20 次普攻後睡眠 3 秒，800 範圍{control|降防 15}。",
-        "description_en": "After 20 basic attacks, the character will sleep for 3 seconds. Additionally, the defense in the area of 800 units will be reduced by 15."
+        "description": "吸收骨頭以補充體力。\n\n◎使用效果 : 對布魯克使用時獲得 1 根骨頭。\n　▶ 對布魯克「罕見」使用時獲得 2 根骨頭\n　▶ 對布魯克「稀有」使用時獲得 12 根骨頭\n◎懲罰 : Sans 不受升級影響。\n\n行走於骨頭之上者\n◎基本效果 : 無視地形移動",
+        "description_en": "Use on Brook to gain 1 bone. Uncommon Brook grants 2 bones and Rare Brook grants 12 bones. Sans receives no upgrade effects and can move across any terrain."
       },
       {
-        "id": "skill-18-3-b687dc951e",
-        "name": "30 骨覺醒",
-        "name_en": "30-Bone Awakening",
+        "id": "A0XB",
+        "name": "疲勞",
+        "name_en": "Tiredness",
         "type": "",
-        "description": "持有 30 根骨頭覺醒後，800 範圍敵人降防 35、緩速 40%，移除疲倦。砲擊每段另加 999,999 ×0.5～1 物理傷害；毒效果為 5 秒內每 0.5 秒 5 萬魔法及降防 25，與同類毒藥互斥。另有攻擊時 7% 對單體造成 99,999,999 ×0.1～1 物理傷害。可無視地形移動。",
-        "description_en": "Awakens at 30 Bones, removing Fatigue and reducing enemy defense by 35 and movement speed by 40% within 800 range. Each cannon hit gains 999,999 × 0.5–1 {physical|physical damage}. Poison deals 50,000 {magic|magic damage} every 0.5 seconds for 5 seconds and reduces defense by 25. This poison does not stack with similar poisons. Attacks also have a {chance|7% chance} to deal 99,999,999 × 0.1–1 {physical|physical damage} to one target. Can move across terrain without restrictions."
+        "description": "Sans 會定期感到疲倦並睡著。\n\n◎基本效果：普通攻擊 20 次後睡著。\n　▶ 降低 800 範圍內敵人 15 點防禦\n◎懲罰：沉睡 3 秒。",
+        "description_en": "Sans periodically feels tired and falls asleep.\n\n◎Basic Effect: Falls asleep after 20 basic attacks.\n　▶ Reduces enemy defense by 15 in an 800 range\n◎Penalty: Falls asleep for 3 seconds."
       }
     ]
   },
@@ -16197,44 +16879,44 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-4-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "850 範圍內的敵人{control|緩速 40%}。",
-        "description_en": "Reduces the movement speed of enemies within 850 range by 40%."
-      },
-      {
-        "id": "skill-18-4-0dc27588ed",
+        "id": "A10K",
         "name": "讀心術",
         "name_en": "Mind Reading",
         "type": "",
-        "description": "敵進 800 範圍時一次 10 萬{magic|魔法}、{control|魔抗 -10%}，不與其他霸氣重複；800 範圍友軍{buff|生命再生 +2}、回魔 +1.75、{buff|攻速 +30%}。",
-        "description_en": "Each enemy entering 800 range takes 100,000 {magic|magic damage} and loses 10% magic resistance once. Does not stack with other Haki effects. Allies within 800 range gain 2 HP regeneration, 1.75 mana regeneration, and 30% attack speed."
+        "description": "安妮亞用讀心術了解對方想要什麼。\n\n◎霸氣 : 敵人接近自身周圍 800 範圍內時發動\n◎傷害 : 單體敵人{magic|100,000 魔法傷害}\n　▶ 使目標魔法防禦降低 10%\n　▶ 霸氣對每個實體僅發動一次，且不與其他霸氣疊加。\n◎追加效果 : 對 800 範圍內友軍單位施加有益增益\n　▶ 生命回復 +2\n　▶ 魔力回復 +1.75\n　▶ 攻擊速度 +30%",
+        "description_en": "Anya figures out what the other person wants using mind reading.\n\n◎Haki: Activates when an enemy approaches within an 800 range around yourself\n◎Damage: Single enemy 100,000 {magic|magic damage}\n　▶ Reduces the target's magic defense by 10%\n　▶ Haki activates only once per entity and does not stack with other Haki.\n◎Additional Effect: Beneficial buff to allied units in an 800 range\n　▶ Health Regeneration +2\n　▶ Mana Regeneration +1.75\n　▶ Attack Speed +30%"
       },
       {
-        "id": "skill-18-4-b02f741ee0",
+        "id": "A10J",
         "name": "間諜家家酒",
-        "name_en": "Spy x Family",
+        "name_en": "Spy Family",
         "type": "",
-        "description": "生命能量 45 召喚洛伊德，600 範圍 10 萬魔法傷害 ×5，命中敵人緩速 30% 持續 3 秒。魔力 75 召喚約兒，600 範圍 30 萬魔法傷害 ×11。攻擊 1～3 階野怪時不觸發。",
-        "description_en": "At 45 Life Energy, summons Loid, who deals 100,000 {magic|magic damage} 5 times in a radius of 600 and slows enemies hit by 30% for 3 seconds. At 75 mana, summons Yor, who deals 300,000 {magic|magic damage} 11 times in a radius of 600. Does not trigger when attacking tier 1–3 neutral monsters."
+        "description": "由頂尖間諜、影之殺手與擁有超能力的少女組成的間諜家庭\n\n◎基本效果 : 發動生命或魔力技能時父母會協助。\n　▶ 攻擊 1~3 級野怪時不發動。\n◎追加效果 : 可空中移動\n\n洛伊德・佛傑\n◎發動條件 : 生命 45（攻擊時 +1）\n◎範圍 : 600\n◎傷害 : {magic|100,000 魔法傷害} * 5 次\n◎暈眩 : 使被技能命中的敵人移動速度降低 30%，持續 3 秒。\n\n約兒・佛傑\n◎發動條件 : 75 魔力\n◎範圍 : 600\n◎傷害 : {magic|300,000 魔法傷害} * 11 次",
+        "description_en": "A spy family consisting of a top-tier spy, an assassin from the shadows, and a girl with superpowers\n\n◎Basic Effect: Parents assist when activating a Health or Mana skill.\n　▶ Does not trigger when attacking level 1~3 creeps.\n◎Additional Effect: Allows aerial movement\n\nLoid Forger\n◎Activation Condition: Health 45 (+1 on attack)\n◎Range: 600\n◎Damage: 100,000 {magic|Magic Damage} * 5 times\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 30% for 3 seconds.\n\nYor Forger\n◎Activation Condition: 75 Mana\n◎Range: 600\n◎Damage: 300,000 {magic|Magic Damage} * 11 times"
       },
       {
-        "id": "skill-18-4-4c4e2744bb",
-        "name": "星光箭／禮物",
-        "name_en": "Starlight Arrow and Gifts",
+        "id": "A10M",
+        "name": "致命！捕星箭",
+        "name_en": "Deadly! Star Catch Arrow",
         "type": "",
-        "description": "攻擊時 6.25% 觸發星光箭，500 範圍 30 萬魔法傷害，受擊敵人承受魔法傷害 +1%。家人技能發動時有 7.5% 機率得到禮盒。禮盒開封時取得幸運代幣，另有 70% 獲得 2,500 金或 30% 獲得 1 木材。",
-        "description_en": "During attacks, there is a {chance|6.25% chance} of triggering the Starlight Arrow. Enemies within a radius of 500 units will suffer 300,000 {magic|magic damage}. The amount of {magic|magic damage} taken by enemies increases by 1%. When using this skill, there is a {chance|7.5% chance} of obtaining a gift box. Upon opening the gift box, you can get lucky tokens. Additionally, there’s a {chance|70% chance} to receive 2,500 gold, or a {chance|30% chance} to receive 1 unit of wood."
+        "description": "捕捉星星的光之箭。必殺，捕星箭oooooo！！！\n\n◎發動條件：攻擊時 6.25% 機率\n◎範圍：500\n◎傷害：{magic|300,000 魔法傷害} + 魔法傷害增幅 1%",
+        "description_en": "The arrow of light that catches the stars. Special Move, Star Catch Arrowoooooo!!!\n\n◎Activation Condition: 6.25% chance on attack\n◎Range: 500\n◎Damage: 300,000 {magic|Magic Damage} + 1% {magic|Magic Damage} Amplification"
       },
       {
-        "id": "skill-18-4-6fda6e5e02",
-        "name": "全家福 Q",
-        "name_en": "Family Photo (Q)",
-        "type": "active",
-        "description": "{important|冷卻 75 秒}，得禮盒並召喚家人 3 秒；可飛行。",
-        "description_en": "Grants a gift box and summons family members for 3 seconds. This unit can fly. {important|Cooldown: 75 seconds}."
+        "id": "A10N",
+        "name": "好興奮！",
+        "name_en": "Wakuwaku!",
+        "type": "",
+        "description": "到了安妮亞最喜歡的開禮物盒時間。\n\n◎基本效果：降低 850 範圍內敵人 40% 移動速度\n◎額外效果：間諜家家酒 技能發動時，7.5% 機率獲得禮物盒\n\n禮物盒\n◎販售效果：開啟禮物盒時獲得「幸運代幣」。\n　▶ 70% 機率獲得 2500 金幣\n　▶ 30% 機率獲得 1 木材",
+        "description_en": "It is time to open the gift box, Anya's favorite time.\n\n◎Basic Effect: Reduces enemy movement speed by 40% within an 850 range\n◎Additional Effect: Spy Family When skill activates, 7.5% chance to obtainGift Box\n\ngiftbox\n◎Sales Effect: You gain a 'Lucky Token' when opening a gift box.\n　▶ 70% chance to get 2500 Gold\n　▶ 30% chance to get 1 wood"
+      },
+      {
+        "id": "A10O",
+        "name": "間諜家家酒・全家福(Q)",
+        "name_en": "SpyFamily · Family Photo(Q)",
+        "type": "",
+        "description": "夢想普通家庭、各自有隱情的家人\n\n◎使用效果：使用時獲得一個「禮物盒」。\n　▶ 召喚洛伊德與約兒 3 秒。來截圖吧！\n◎冷卻時間：75 秒",
+        "description_en": "Families of those with circumstances who dream of an ordinary family\n\n◎Use Effect: When used, obtain one 'Gift Box'.\n　▶ Lloyd and Yor are summoned for 3 seconds. Take a screenshot!\n◎Cooldown: 75 seconds"
       }
     ]
   },
@@ -16272,44 +16954,44 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-5-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "950 範圍內敵人{control|緩速 20%}。",
-        "description_en": "Reduces the movement speed of enemies within 950 range by 20%."
-      },
-      {
-        "id": "skill-18-5-ff9a8af6f1",
-        "name": "千本櫻景嚴",
-        "name_en": "Senbonzakura Kageyoshi",
+        "id": "A0W9",
+        "name": "Sunbo(Q)",
+        "name_en": "Sunbo(Q)",
         "type": "",
-        "description": "10%，600 範圍 85 萬 ×1～1.5 {magic|魔法}；殲景每 14 秒，自身 925 範圍 450 萬 ×1～1.5 {magic|魔法}。",
-        "description_en": "During attacks, there is a {chance|10% chance} that enemies within a radius of 600 units will receive 850,000 × 1–1.5 points of {magic|magic damage}. The phenomenon “Shrine of Destruction” occurs every 14 seconds, causing 4,500,000 × 1–1.5 points of {magic|magic damage} to enemies within a radius of 925 units from the player."
+        "description": "能快速移動並從對手視野中消失的移動技巧\n\n◎使用效果 : 在 800 範圍內傳送\n◎冷卻時間 : 無",
+        "description_en": "A movement technique that allows you to move quickly and disappear from the opponent's sight\n\n◎Use Effect: Teleport within 800 range\n◎Cooldown: None"
       },
       {
-        "id": "skill-18-5-0295119e9e",
-        "name": "終景・白帝劍",
-        "name_en": "Final Scene: White Emperor Sword",
+        "id": "A0WA",
+        "name": "卍解・千本櫻景嚴",
+        "name_en": "Manhae · Senbonzakura Kageyomi",
         "type": "",
-        "description": "魔力 145，700 範圍 500 萬 ×1～1.5 {magic|魔法}。",
-        "description_en": "Consuming 145 points of mana, enemies within a radius of 700 units receive a {magic|magic damage} of 5,000,000 × 1–1.5."
+        "description": "使用萬海。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：以敵人為中心 600 範圍\n◎傷害：{magic|850,000（x1~1.5）魔法傷害}",
+        "description_en": "uses Manhae.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 600 range centered on the enemy\n◎Damage: 850,000(x1~1.5) {magic|Magic Damage}"
       },
       {
-        "id": "skill-18-5-d98ae75cb7",
-        "name": "千本櫻連動",
-        "name_en": "Senbonzakura Interactions",
+        "id": "A0WC",
+        "name": "島嶼風景・千本櫻",
+        "name_en": "Island Scenery · Thousand Cherry Blossoms",
         "type": "",
-        "description": "技能後觸發千本櫻，最多疊兩次、每次持續 4 秒，自身攻速降低 25%。750 範圍每 0.16 秒造成 18 萬魔法傷害，範圍內隨機單體另受 42.5 萬＋最大生命 1.75% 的固定傷害。Boss／狂暴／故事改為 60 萬固定傷害，與特定持續技能互斥。",
-        "description_en": "Skill triggers Thousand Thorns after impact. Can be stacked up to twice, with each stack lasting 4 seconds. The skill reduces the player's attack speed by 25%. A radius of 750 units causes 180,000 {magic|magic damage} every 0.16 seconds. Random single units within the range also receive a {important|fixed damage} of 425,000 + 1.75% of their max HP. For Bosses/Furious/Story modes, the damage is fixed at 600,000, and this skill is mutually exclusive with certain ongoing skills."
+        "description": "將刀化為散落花瓣的形態制伏敵人。\n\n◎觸發條件：每 14 秒觸發\n◎範圍：以自身為中心 925 範圍\n◎傷害：{magic|4,500,000(x1~1.5) 魔法傷害}",
+        "description_en": "Transforms the sword into a scattering flower petal shape to subdue the enemy.\n\n◎Activation Condition: Activates every 14 seconds\n◎Range: Self-centered 925 range\n◎Damage: 4,500,000(x1~1.5) {magic|Magic Damage}"
       },
       {
-        "id": "skill-18-5-blink",
-        "name": "瞬步 Q",
-        "name_en": "Flash Step (Q)",
-        "type": "active",
-        "description": "可在 800 範圍內瞬移，無冷卻。",
-        "description_en": "Teleports up to 800 units with no cooldown."
+        "id": "A0WD",
+        "name": "Jonggyeong 百濟劍",
+        "name_en": "Jonggyeong Baekje Sword",
+        "type": "",
+        "description": "我使用閃耀白光的皇帝之劍。\n\n◎發動條件：145 魔力\n◎範圍：以敵人為中心 700 範圍\n◎傷害：{magic|5 百萬(x1~1.5) 魔法傷害}",
+        "description_en": "I use the Emperor's sword that shines white.\n\n◎Activation Condition: 145 Mana\n◎Range: 700 range centered on the enemy\n◎Damage: 5 million(x1~1.5) {magic|Magic Damage}"
+      },
+      {
+        "id": "A0WB",
+        "name": "千本櫻",
+        "name_en": "Thousand Cherry Blossoms",
+        "type": "",
+        "description": "將刀化為散落花瓣的形態制伏敵人。\n\n◎基本效果：自身攻擊速度降低 25%，950 範圍內敵人移動速度降低 20%\n◎額外效果：每次技能觸發時啟用千本櫻（最高疊加 2 次）\n◎範圍：自身周圍 750 範圍\n◎傷害：每 0.16 秒 {magic|180,000 魔法傷害}\n　▶ 對範圍內隨機單體敵人造成 {important|425,000 + 總生命 1.75% 固定傷害}（BOSS／狂暴／故事 600,000）\n◎持續時間：4 秒",
+        "description_en": "Transforms the sword into a scattering flower petal shape to subdue the enemy.\n\n◎Basic Effect: Reduces your attack speed by 25% and reduces the movement speed of enemies within a 950 range by 20%\n◎Additional Effect: Activates Senbonzakura every time a skill is activated (Stacks up to 2 times)\n◎Range: 750 range around itself\n◎Damage: Every 0.16 seconds 180,000 {magic|magic damage}\n　▶ Deals 425,000 + 1.75% of total HP {important|fixed damage} to a random single enemy within range (Boss / Enraged / Story 600,000)\n◎Duration: 4 seconds"
       }
     ]
   },
@@ -16353,44 +17035,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-18-6-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "925 範圍內的敵人{control|降防 44}。",
-        "description_en": "Reduces the defense of enemies within 925 range by 44."
-      },
-      {
-        "id": "skill-18-6-e23bafed1e",
+        "id": "A0VZ",
         "name": "無名之月",
-        "name_en": "Nameless Moon",
+        "name_en": "The Moon of No Name",
         "type": "",
-        "description": "6.25%，425 範圍 115 萬{physical|物理}，單體 815 萬 ×1～1.5＋最大生命 30% {physical|物理}，Boss／故事比例降為 3%。",
-        "description_en": "Has a {chance|6.25% chance} to deal 1,150,000 {physical|physical damage} in a radius of 425. One target takes 8,150,000 × 1–1.5 plus 30% of max HP as {physical|physical damage}. The HP-based component is reduced to 3% against Bosses and Story targets."
+        "description": "翻轉身體，以圓形動作斬擊敵人。\n\n◎發動條件：攻擊時 6.25% 機率\n◎範圍：425\n◎傷害：{physical|1,150,000 物理傷害}\n◎額外效果：單一敵人 {physical|8,150,000(x1~1.5) + 最大生命值 30% 額外物理傷害}（BOSS / 故事 3%）",
+        "description_en": "Flip your body to slash at enemies in a circular motion.\n\n◎Activation Condition: 6.25% chance on attack\n◎Range: 425\n◎Damage: 1,150,000 {physical|Physical Damage}\n◎Additional Effect: Single Enemy 8,150,000(x1~1.5) + 30% Max HP Bonus {physical|Physical Damage} (Boss / Story 3%)"
       },
       {
-        "id": "skill-18-6-2e37d443ac",
-        "name": "隱藏小刀",
-        "name_en": "Hidden Knife",
+        "id": "A0W1",
+        "name": "隱匿匕首",
+        "name_en": "Concealment Knife",
         "type": "",
-        "description": "50%，單體{control|無視抗性}{control|暈 1.25 秒}。",
-        "description_en": "There is a {chance|50% chance} of causing a {control|stun for 1.25 seconds} when attacking. Single units can ignore this resistance effect."
+        "description": "擲出暗刀，再以驚人敏捷在身前將其收回攻擊。\n\n◎基本效果：攻擊時 50% 機率暈眩單體敵人 1.25 秒（無視抗性）\n\n劍之揮袖\n◎觸發條件：攻擊時 25% 機率\n◎傷害：單體目標 {physical|4 million(x1~1.5) 物理傷害}\n◎額外效果：造成目標敵人 {physical|最大生命 15% 額外物理傷害}（BOSS／故事 1.5%）\n　▶ 50% 機率對 385 範圍內隨機敵人額外觸發技能 1 次\n　▶ 技能額外觸發時，50% 機率再額外觸發一次造成 80% 傷害的技能。",
+        "description_en": "Throws a hidden knife and attacks by retrieving it in front of you with formidable agility.\n\n◎Basic Effect: 50% chance on attack to stun a single enemy for 1.25 seconds (ignores resistance)\n\nSwinging Sleeve of the Sword\n◎Activation Condition: 25% chance on attack\n◎Damage: Single target 4 million(x1~1.5) {physical|physical damage}\n◎Additional Effect: Deals 15% of the target enemy's max HP as additional {physical|physical damage} (Boss / Story 1.5%)\n　▶ 50% chance to trigger a skill 1 additional time on a random enemy within 385 range\n　▶ When a skill is triggered additionally, there is a 50% chance to trigger an additional skill dealing 80% damage once."
       },
       {
-        "id": "skill-18-6-eec51f1041",
-        "name": "搖曳衣袖",
-        "name_en": "Fluttering Sleeves",
-        "type": "",
-        "description": "攻擊時 25% 對單體造成 400 萬 ×1～1.5＋最大生命 15% 的物理傷害，Boss／故事比例為 1.5%。有 50% 機率對 385 範圍內隨機另一敵人追加一次，成功追加後另有 50% 以 80% 傷害再追加一次。",
-        "description_en": "Attacks have a {chance|25% chance} to deal 4,000,000 × 1–1.5 plus 15% of max HP as {physical|physical damage} to one target. The HP-based component is 1.5% against Bosses and Story targets. There is a {chance|50% chance} to strike another random enemy within 385 range. If that follow-up triggers, it has a {chance|50% chance} to strike again at 80% damage."
-      },
-      {
-        "id": "skill-18-6-ad38071852",
-        "name": "直死魔眼",
+        "id": "A0W2",
+        "name": "直死之魔眼",
         "name_en": "Mystic Eyes of Death Perception",
         "type": "",
-        "description": "隱藏小刀以外的技能觸發時，單體另受 200 萬固定傷害及暈眩 1.25 秒，無視抗性。魔力 115 觸發 500 範圍 500 萬固定傷害，單體追加最大生命 45% 的物理傷害，Boss／故事為 4.5%。攻擊時回魔 1，技能發動時回魔 5。",
-        "description_en": "When a skill other than Hidden Knife triggers, one target takes 2,000,000 {important|fixed damage} and is stunned for 1.25 seconds, ignoring resistance. At 115 mana, deals 5,000,000 {important|fixed damage} in a radius of 500. One target additionally takes {physical|physical damage} equal to 45% of max HP, reduced to 4.5% against Bosses and Story targets. Restores 1 mana per attack and 5 mana per skill activation."
+        "description": "擁有能看見目標死亡的直死之魔眼。\n\n◎基本效果：降低 925 範圍內敵人 44 點防禦\n◎額外效果：技能發動時（「潛行刀」除外），對單體敵人造成 {important|200 萬固定傷害} 並暈眩 1.25 秒（無視抗性）",
+        "description_en": "Possesses the Mystic Eyes of Death Perception, which can see the death of targets.\n\n◎Basic Effect: Reduces enemy defense by 44 in a 925 range\n◎Additional Effect: When a skill is activated (excluding 'Stealth Knife'), 2 million {important|fixed damage} and 1.25 second stun to a single enemy (ignores resistance)"
+      },
+      {
+        "id": "A0W3",
+        "name": "Yusik・直死之魔眼",
+        "name_en": "Yusik · Mystic Eyes of Death Perception",
+        "type": "",
+        "description": "劃下死亡之線，分割敵人並使其走向死亡。\n\n◎發動條件：魔力 115（攻擊時 +1 / 技能發動時 +5）\n◎範圍：500\n◎傷害：{important|5 百萬 固定傷害}\n◎額外效果：單一敵人 {physical|最大生命值 45% 額外物理傷害}（BOSS / 故事 4.5%）",
+        "description_en": "D Draw a line of death to split enemies and bring them to their death.\n\n◎Activation Condition: Mana 115 (+1 on attack / +5 on skill activation)\n◎Range: 500\n◎Damage: 5 million {important|fixed damage}\n◎Additional Effect: Single Enemy 45% of Max HP Bonus {physical|Physical Damage} (Boss / Story 4.5%)"
       }
     ]
   },
@@ -16427,36 +17101,36 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-7-609dda6d95",
-        "name": "飛雷神 Q",
-        "name_en": "Flying Thunder God (Q)",
-        "type": "active",
-        "description": "自身{buff|攻速 +12%}。可在 2,500 範圍內瞬移，{important|冷卻 0.5 秒}。",
-        "description_en": "Self-attack speed increases by 12%. Can teleport within a range of 2,500 units. {important|Cooldown: 0.5 seconds}."
-      },
-      {
-        "id": "skill-18-7-102779cb81",
-        "name": "飛雷神二段",
-        "name_en": "Flying Thunder God: Second Step",
+        "id": "A0VT",
+        "name": "飛雷神之術(Q)",
+        "name_en": "Flying Thunder God Technique(Q)",
         "type": "",
-        "description": "6.25%，600 範圍 175 萬{magic|魔法}，單體最大生命 25% {magic|魔法}（Boss／故事 1.5%）、{control|暈 3 秒}。",
-        "description_en": "Has a {chance|6.25% chance} to deal 1,750,000 {magic|magic damage} in a radius of 600. One target takes {magic|magic damage} equal to 25% of max HP and is stunned for 3 seconds. Bosses and Story targets take 1.5% of max HP instead."
+        "description": "使用時空間忍術高速移動。\n\n◎基本效果：自身攻擊速度增加 12%\n◎使用效果：傳送至 2500 範圍內\n◎冷卻時間：0.5 秒",
+        "description_en": "Uses high-speed movement using space-time ninjutsu.\n\n◎Basic Effect: Increases own attack speed by 12%\n◎Use Effect: Teleport within a range of 2500\n◎Cooldown: 0.5 seconds"
       },
       {
-        "id": "skill-18-7-46a5027016",
+        "id": "A0VU",
+        "name": "飛雷神・二段（螺旋丸）",
+        "name_en": "Flying Thunder God · The Second (Rasengan)",
+        "type": "",
+        "description": "使用飛雷神之術從敵人死角施展螺旋丸。\n\n◎觸發條件：攻擊時 6.25% 機率\n◎範圍：600\n◎傷害：{magic|1,750,000 魔法傷害}\n　▶ 對單體敵人造成 {magic|總生命 25% 魔法傷害}（BOSS／故事 1.5%）\n◎額外效果：目標區域暈眩 3 秒",
+        "description_en": "Uses the Rasengan from the enemy's blind spot using the Flying Thunder God Technique.\n\n◎Activation Condition: 6.25% chance on attack\n◎Range: 600\n◎Damage: 1,750,000 {magic|Magic Damage}\n　▶ Deals 25% of total HP {magic|magic damage} to a single enemy (Boss / Story 1.5%)\n◎Additional Effect: 3-second stun in the targeted area"
+      },
+      {
+        "id": "A0VX",
         "name": "螺旋閃光超輪舞吼三式",
-        "name_en": "Spiral Flash Super Round Dance Howl Style Three",
+        "name_en": "Spiral Flash First Wheel Empress Three Forms",
         "type": "",
-        "description": "魔力 100，525 範圍 100 萬{important|固定} ×8。",
-        "description_en": "Consumes 100 points of mana. Enemies within a radius of 525 units receive a {important|fixed damage} of 1,000,000 × 8 times."
+        "description": "連續使用飛雷神攻擊敵人。\n\n◎發動條件 : 100 魔力\n◎範圍 : 525\n◎傷害 : {important|1 Million 固定傷害} * 8 次",
+        "description_en": "Attacks the enemy by using Flying Thunder God consecutively.\n\n◎Activation Condition: 100 Mana\n◎Range: 525\n◎Damage: 1 Million {important|Fixed Damage} * 8 times"
       },
       {
-        "id": "skill-18-7-f5311bca34",
-        "name": "閃光連舞",
-        "name_en": "Flash Dance",
+        "id": "A0VW",
+        "name": "閃光煙霧",
+        "name_en": "Flash Smoke",
         "type": "",
-        "description": "{chance|攻擊時 13.5%}，600 範圍 80 萬魔法傷害、魔防降低 3%，並使範圍敵人{control|暈眩 3 秒}。",
-        "description_en": "During attacks, there is a {chance|13.5% chance} that enemies within a radius of 600 units will suffer 800,000 {magic|magic damage}. Additionally, their magic defense will be reduced by 3%, and the enemies in this area will experience a {control|stun for 3 seconds}."
+        "description": "以高速移動攻擊敵人。\n\n◎發動條件 : 攻擊時 13.5% 機率\n◎範圍 : 600\n◎傷害 : {magic|800,000 魔法傷害}\n　▶ 受傷敵人魔法防禦降低 3%\n◎追加效果 : 目標區域暈眩 3 秒",
+        "description_en": "Attacks enemies using high-speed movement.\n\n◎Activation Condition: 13.5% chance on attack\n◎Range: 600\n◎Damage: 800,000 {magic|Magic Damage}\n　▶ Damaged enemy Magic Defense reduced by 3%\n◎Additional Effect: 3-second stun in the targeted area"
       }
     ]
   },
@@ -16502,36 +17176,44 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-18-8-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|降防 25}，850 範圍內的友軍{buff|攻擊 +20%}。攻擊時 30% 使單體暈眩 3 秒。",
-        "description_en": "Reduces enemy defense by 25 within 900 range and increases allied attack damage by 20% within 850 range. Attacks have a {chance|30% chance} to stun one target for 3 seconds."
-      },
-      {
-        "id": "skill-18-8-ac7de48286",
-        "name": "連打",
-        "name_en": "Rapid Strikes",
+        "id": "A0XD",
+        "name": "魔王",
+        "name_en": "The Demon King",
         "type": "",
-        "description": "生命能量 45，400 範圍每擊 85 萬{physical|物理}、單體另 100 萬{important|固定}；每擊{control|破甲 1}、單次技能最多 10 層，{control|破甲}每層增傷 1.25%。",
-        "description_en": "Consumes 45 points of health energy. Each attack within a range of 400 units causes 850,000 {physical|physical damage}. Additionally, each individual unit deals 1,000,000 {important|fixed damage}. Breaking armor requires one attack; the maximum number of layers that can be broken is 10. Each broken layer increases damage by 1.25%."
+        "description": "不知為何，他有「魔王」的別名。\n\n◎基本效果：降低 900 範圍內敵人 25 點防禦\n◎額外效果：攻擊時 30% 機率暈眩單一敵人 3 秒",
+        "description_en": "For some reason, he has the alias \"Demon King.\"\n\n◎Basic Effect: Reduces enemy defense by 25 within a 900 range\n◎Additional Effect: 30% chance on attack to stun a single enemy for 3 seconds"
       },
       {
-        "id": "skill-18-8-6e9a2a4441",
+        "id": "A0XE",
+        "name": "突進",
+        "name_en": "Rush",
+        "type": "",
+        "description": "以鐵拳連打粉碎敵人。\n\n◎發動條件：生命值 45（基礎回復 1 / 攻擊 +0.8）\n◎範圍：400\n◎傷害：{physical|每擊 850,000 物理傷害}\n　▶ 對單一目標每擊造成 {important|1 百萬 額外固定傷害}\n◎額外效果：技能每次命中，1 破甲\n　▶ 每次技能發動最多可疊加 10 次\n　▶ 每疊加 1 層 破甲，傷害提高 1.25%",
+        "description_en": "Crush enemies with a barrage of iron fist strikes.\n\n◎Activation Condition: Health 45 (Base HP regeneration 1 / Attack +0.8)\n◎Range: 400\n◎Damage: 850,000 {physical|Physical Damage} per Hit\n　▶ Deals 1 million additional {important|fixed damage} on each hit to a single target\n◎Additional Effect: Every time a skill hits, 1 Armor Break\n　▶ Can stack up to 10 times per skill activation\n　▶ Armor Break Damage increases by 1.25% for every 1 stack"
+      },
+      {
+        "id": "A0XF",
         "name": "白金之星・世界",
-        "name_en": "Star Platinum: The World",
+        "name_en": "Star Platinum · The World",
         "type": "",
-        "description": "魔力 145，施法 1.3 秒，使進入自身周圍 850 範圍的敵人停止 4 秒並施加破甲 15，自身回復 5 生命。發動 4 秒後結算 925 萬 ×1～1.5＋已損失生命 2% ×1～1.5 的{physical|物理傷害}。",
-        "description_en": "Consumes 145 points of mana. The spell lasts for 1.3 seconds. It causes enemies within a radius of 850 units to be immobilized for 4 seconds, and applies 15 armor damage. The caster gains 5 health points in return. After 4 seconds, the spell deals {physical|physical damage} equal to 9,250,000 × 1–1.5 + 2% of the lost health × 1–1.5."
+        "description": "停止時間。時間再次流動時，敵人奇異地被壓碎。\n\n◎發動條件：魔力 145（基礎回復 1／攻擊 +1）\n◎施法時間：1.3 秒\n◎範圍：自身周圍 850 範圍\n◎傷害：技能施放 4 秒後造成 {physical|925 萬(x1~1.5) 物理傷害} + {physical|已損失生命 2%(x1~1.5) 物理傷害}\n◎額外效果：範圍內敵人暈眩 4 秒並施加 15 層破甲\n◎額外效果 2：發動時回復 5 生命",
+        "description_en": "Stops time. When time moves again, the enemy is strangely crushed.\n\n◎Activation Condition: Mana 145 (Base recovery 1 / +1 on attack)\n◎Cast Time: 1.3 seconds\n◎Range: 850 range around itself\n◎Damage: 4 seconds after skill cast 9.25 million(x1~1.5) {physical|Physical Damage} + 2%(x1~1.5) Missing Health {physical|Physical Damage}\n◎Additional Effect: Stun enemies within range for 4 seconds and 15's Armor Break\n◎Additional Effect 2: Recovers 5 HP upon activation"
       },
       {
-        "id": "skill-18-8-975b0214b4",
-        "name": "機率追擊",
-        "name_en": "Chance-Based Follow-Up",
+        "id": "A0XJ",
+        "name": "黃金精神",
+        "name_en": "The Golden Spirit",
         "type": "",
-        "description": "{chance|攻擊時 15%}，400 範圍 85 萬物理傷害。另有 6.25% 對 500 範圍造成 185 萬物理傷害並施加破甲 2，上限 75，此分支每層破甲提高傷害 1.25%。兩項均對單體追加 50% 固定傷害。",
-        "description_en": "Attacks have a {chance|15% chance} to deal 850,000 {physical|physical damage} in a radius of 400. A separate {chance|6.25% chance} deals 1,850,000 {physical|physical damage} in a radius of 500 and applies 2 stacks of {control|Armor Break}, up to 75 stacks. This second effect deals 1.25% more damage per {control|Armor Break} stack. Both effects deal 50% additional {important|fixed damage} to one target."
+        "description": "擁有追求正義目標的強烈精神。\n\n◎基本效果：提高 850 範圍內友軍 20% 攻擊力",
+        "description_en": "Possesses a strong spirit in pursuing the goal of justice.\n\n◎Basic Effect: Increases the attack power of allies in an 850 range by 20%"
+      },
+      {
+        "id": "A0XG",
+        "name": "替身・白金之星",
+        "name_en": "Stand · Star Platinum",
+        "type": "",
+        "description": "我是被稱為替身使者的奇特能力者。\n\n◎發動條件：攻擊時 15% 機率\n◎範圍：400\n◎傷害：{physical|850,000 物理傷害}\n　▶ 單一敵人 {important|50% 額外固定傷害}\n\n來吧！\n◎發動條件：攻擊時 6.25% 機率\n◎範圍：500\n◎傷害：{physical|1,850,000 物理傷害}\n　▶ 單一敵人 {important|50% 額外固定傷害}\n◎額外效果：2 破甲（最多疊加 75 層）\n　▶ 每疊加 1 層 破甲，傷害提高 1.25%",
+        "description_en": "I am a strange ability user called a Stand user.\n\n◎Activation Condition: 15% chance on attack\n◎Range: 400\n◎Damage: 850,000 {physical|Physical Damage}\n　▶ Single enemy 50% additional {important|fixed damage}\n\nCome!\n◎Activation Condition: 6.25% chance on attack\n◎Range: 500\n◎Damage: 1,850,000 {physical|physical damage}\n　▶ Single enemy 50% additional {important|fixed damage}\n◎Additional Effect: 2's Armor Break (Stacks up to 75)\n　▶ Armor Break Damage increases by 1.25% for every 1 stack"
       }
     ]
   },
@@ -16570,36 +17252,36 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-9-002db34165",
+        "id": "A0XK",
         "name": "Cyber Angel.cfg",
         "name_en": "Cyber Angel.cfg",
         "type": "",
-        "description": "自身{buff|攻速 +25%}；技能後單體最大生命 6% {important|固定}，Boss／故事排除；移動加速、S 停止。",
-        "description_en": "Grants this unit 25% attack speed. After the skill, one target takes {important|fixed damage} equal to 6% of max HP, excluding Bosses and Story targets. Increases movement speed. Press S to stop."
+        "description": "網路天使騎乘模式狀態。\n\n◎基本效果：自身攻擊速度提高 25%\n◎額外效果：技能發動時，對 BOSS / 故事以外的單一敵人造成 {important|總生命值 6% 固定傷害}\n◎額外效果 2：移動時大幅提高自身移動速度\n　▶ 按下 S 鍵（停止）時停下\n　※ 請安全騎乘！",
+        "description_en": "Cyber Angel Ride Mode status.\n\n◎Basic Effect: Increases your attack speed by 25%\n◎Additional Effect: When the skill activates, single enemy excluding Boss / Story 6% of total HP {important|fixed damage}\n◎Additional Effect 2: Greatly increases your movement speed when moving\n　▶ Stop when S key (stop) is pressed\n　※ Let's ride safely!"
       },
       {
-        "id": "skill-18-9-66dd7991fc",
-        "name": "理性造物",
-        "name_en": "Creation of Reason",
+        "id": "A0XL",
+        "name": "理性生物",
+        "name_en": "Creatures of Reason",
         "type": "",
-        "description": "魔力 145，600 範圍 750 萬{magic|魔法}。",
-        "description_en": "Consuming 145 units of magic energy, enemies within a radius of 600 units suffer 7,500,000 {magic|magic damage}."
+        "description": "實體化多種武器進行攻擊。\n\n◎發動條件：魔力 145\n◎範圍：600\n◎傷害：{magic|7,500,000 魔法傷害}",
+        "description_en": "Materializes multiple weapons to attack.\n\n◎Activation Condition: 145 Mana\n◎Range: 600\n◎Damage: 7,500,000 {magic|Magic Damage}"
       },
       {
-        "id": "skill-18-9-c4e890df17",
-        "name": "資料疾走",
-        "name_en": "Data Dash",
+        "id": "A0XM",
+        "name": "數據衝刺",
+        "name_en": "Data Rush",
         "type": "",
-        "description": "攻擊時 22.5%，415 範圍 60 萬 ×1～1.5 魔法傷害。單體另受 300 萬＋最大生命 2% 魔法傷害，周圍友軍回魔 5。依自身目前魔力增傷，係數為目前魔力的 50%，最高 +75%。",
-        "description_en": "During attacks, there is a {chance|22.5% chance} that enemies within a radius of 415 will receive 600,000 × 1–1.5 {magic|magic damage}. Individual units also suffer 3,000,000 plus 2% of their max HP in {magic|magic damage}. Allies nearby can restore 5 units of {magic|magic damage}. Given my current mana level, the damage multiplier is 50% of my current mana capacity; maximum damage multiplier: +75%."
+        "description": "高速移動。\n\n◎發動條件：攻擊時 22.5% 機率\n◎範圍：415\n◎傷害：{magic|600,000(x1~1.5) 魔法傷害}\n　▶ 單體目標承受 {magic|300 萬 + 總生命 2% 魔法傷害}\n　▶ 依目前魔力 50% 提高傷害（最多 75%）\n◎額外效果：技能發動時回復附近友軍 5 點魔力",
+        "description_en": "Speed at high speed.\n\n◎Activation Condition: 22.5% chance on attack\n◎Range: 415\n◎Damage: 600,000(x1~1.5) {magic|Magic Damage}\n　▶ Single target 3 million + 2% of total health {magic|magic damage}\n　▶ Increases damage by 50% of your current mana (maximum 75%)\n◎Additional Effect: Restores 5 mana to nearby allies when the skill is activated"
       },
       {
-        "id": "skill-18-9-52d0fc8966",
-        "name": "武器化構築 Lv.2",
-        "name_en": "Weapon Construction Lv. 2",
+        "id": "A0XN",
+        "name": "武器化體格・Lv.2",
+        "name_en": "Weaponized Build · Lv.2",
         "type": "",
-        "description": "攻擊時 17.5%，400 範圍 25 萬 ×1～2 魔法傷害 ×2，單體另受 150% 魔法傷害。依自身目前魔力增傷，係數為目前魔力的 50%，最高 +75%。",
-        "description_en": "During attacks, there is a {chance|17.5% chance} that enemies within a radius of 400 units will receive 250,000 × 1–2 {magic|magic damage} per unit. Each individual enemy also suffers an additional 150% {magic|magic damage}. Depending on the current amount of magic energy available, this damage can reach up to 50% of the current magic energy level, with a maximum of +75%."
+        "description": "形成武器攻擊。\n\n◎發動條件：攻擊時 17.5% 機率\n◎範圍：400\n◎傷害：{magic|250,000(x1~2) 魔法傷害} * 2 次\n　▶ 依自身目前魔力提高傷害 50%（最高 75%）\n◎額外效果：對單一敵人造成 {magic|150% 額外魔法傷害}",
+        "description_en": "Forms a weapon to attack.\n\n◎Activation Condition: 17.5% chance on attack\n◎Range: 400\n◎Damage: 250,000(x1~2) {magic|Magic Damage} * 2 times\n　▶ Increases damage by 50% of your current mana (maximum 75%)\n◎Additional Effect: Deals 150% additional {magic|magic damage} to a single enemy"
       }
     ]
   },
@@ -16637,36 +17319,44 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-10-a16254a549",
-        "name": "劍術能力",
-        "name_en": "Swordsmanship",
+        "id": "A0ZI",
+        "name": "劍術運用能力",
+        "name_en": "Ability to handle swordsmanship",
         "type": "",
-        "description": "普攻 400 範圍普攻傷害 75%＋10 萬{physical|物理}，單體{control|降防 40}，不與其他防具貫穿重複；半靈同效果。",
-        "description_en": "Basic attack deals 75% + 100,000 {physical|physical damage} to targets within a range of 400 units. The damage per unit is reduced by 40. This effect does not overlap with other armor pieces. The same applies to semi-divine beings as well."
+        "description": "雙劍大師， 揮舞 努坎劍與白鷺劍。\n\n◎基本效果 : 基本攻擊時對 400 範圍造成{physical|基本攻擊傷害 75% + 100,000 物理傷害}\n◎穿甲 : 被基本攻擊命中時使敵人護甲降低 40\n　▶ 無法與其他穿甲技能疊加\n　▶ 半靈也具有相同效果。",
+        "description_en": "A master of dual swords, wielding the Nukan Sword and Baekru Sword.\n\n◎Basic Effect: On basic attack, 400 range 75% of basic attack damage + 100,000 {physical|physical damage}\n◎Armor Penetration: Reduces enemy armor by 40 upon being hit by basic attacks\n　▶ Cannot stack with other armor penetration skills\n　▶ The half-spirit also has the same effect."
       },
       {
-        "id": "skill-18-10-443b57c83f",
-        "name": "未來永劫斬",
-        "name_en": "Future Eternal Slash",
+        "id": "A0ZH",
+        "name": "人鬼「未來永劫斬」",
+        "name_en": "Ingwi \"Future Eternal Slash\"",
         "type": "",
-        "description": "魔力 120，自身周圍 800 範圍。首擊 50 萬魔法傷害，接著造成最大生命 1% 的物理傷害 ×25，末擊追加 100 萬魔法與最大生命 10% 物理傷害。首尾擊皆使範圍敵人暈眩 3 秒、無視抗性。",
-        "description_en": "Costs 120 mana and affects enemies within 800 range around this unit. The first hit deals 500,000 {magic|magic damage}. Then hits 25 times for {physical|physical damage} equal to 1% of max HP. The final hit adds 1,000,000 {magic|magic damage} plus 10% of max HP as {physical|physical damage}. The first and final hits {control|stun enemies for 3 seconds}, ignoring resistance."
+        "description": "一擊斬斷對手的未來與永恆。\n\n◎發動條件：魔力 120\n◎範圍：自身周圍 800 範圍\n◎傷害：第一擊 {magic|500,000 魔法傷害} 後續命中 {physical|總生命 1% 物理傷害} * 25 次\n　▶ 最後一擊 {magic|100 萬魔法傷害} + {physical|總生命 10% 物理傷害}\n◎額外效果：第一擊與最後一擊使受影響區域暈眩 3 秒（無視抗性）",
+        "description_en": "Splits the opponent's future and eternity in a single blow.\n\n◎Activation Condition: 120 Mana\n◎Range: 800 range around itself\n◎Damage: First hit 500,000 {magic|magic damage} Subsequent hits 1% of total HP {physical|physical damage} * 25 times\n　▶ Final blow 1 million {magic|magic damage} + 10% of total HP {physical|physical damage}\n◎Additional Effect: 3-second stun on the first and last hits within the affected area (ignores resistance)"
       },
       {
-        "id": "skill-18-10-bb0e9b9a9d",
-        "name": "兩種劍技",
-        "name_en": "Two Sword Techniques",
+        "id": "A0ZK",
+        "name": "Danryeong劍「Seongbuldeuktalcham」",
+        "name_en": "Danryeong Sword \"Seongbuldeuktalcham\"",
         "type": "",
-        "description": "兩種劍技皆於攻擊時 10% 觸發。其一對直線 600 範圍造成 25 萬魔法傷害，並使受擊敵人緩速 50% 持續 3 秒。其二對直線 800 範圍造成普攻傷害 800%＋90 萬物理傷害，對非故事的單體目標追加最大生命 4% 固定傷害。半靈施放兩招時傷害減半。",
-        "description_en": "Both sword techniques have a {chance|10% chance} to trigger on attack. One deals 250,000 {magic|magic damage} along a line with a range of 600 and slows targets hit by 50% for 3 seconds. The other deals 800% of basic attack damage plus 900,000 as {physical|physical damage} along a line with a range of 800. One non-Story target also takes {important|fixed damage} equal to 4% of max HP. Damage from the two skills is halved when cast by the Half-Phantom."
+        "description": "結合白吼劍與吼門劍的下劈。使對手頓悟。\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 直線 600 範圍\n◎傷害 : {magic|250,000 魔法傷害}\n　▶ 由半靈使用時造成 50% 傷害。\n◎暈眩 : 使被技能命中的敵人移動速度降低 50%，持續 3 秒",
+        "description_en": "A downward strike combining the White Roar Sword and the Roaring Gate Sword. Enlightens the opponent.\n\n◎Activation Condition: 10% chance on attack\n◎Range: Straight line 600 range\n◎Damage: 250,000 {magic|magic damage}\n　▶ Deals 50% damage when used by a half-spirit.\n◎Dizziness: Reduces the movement speed of enemies hit by the skill by 50% for 3 seconds"
       },
       {
-        "id": "skill-18-10-a966024353",
-        "name": "半靈召喚",
-        "name_en": "Half-Phantom Summon",
+        "id": "A0ZJ",
+        "name": "Danmi劍「Mijinjahangcham」",
+        "name_en": "Danmi Sword \"Mijinjahangcham\"",
         "type": "",
-        "description": "生命能量 200，維持 25 秒，本體 50% 性能，繼承升級與增益；{important|絕對冷卻 25 秒}。",
-        "description_en": "Consumes 200 points of health energy. Lasts for 25 seconds. Reduces the performance of the entity by 50%. Supports upgrades and bonuses. Requires 25 seconds of absolute Cooldown."
+        "description": "使受苦眾生渡至彼岸的慈悲斬擊\n\n◎發動條件 : 攻擊時 10% 機率\n◎範圍 : 直線 800 範圍\n◎傷害 : {physical|基礎攻擊傷害 800% + 900,000 物理傷害}\n　▶ 對故事目標以外的單體敵人造成{important|總生命 4% 的追加固定傷害}\n　▶ 由半靈使用時造成 50% 傷害。",
+        "description_en": "A slash of compassion that enables suffering beings to cross over to the other shore\n\n◎Activation Condition: 10% chance on attack\n◎Range: Straight line 800 range\n◎Damage: 800% of base attack damage + 900,000 {physical|physical damage}\n　▶ Deals 4% of total HP as additional {important|fixed damage} to single enemies excluding story targets\n　▶ Deals 50% damage when used by a half-spirit."
+      },
+      {
+        "id": "A0ZD",
+        "name": "靈魂容器「名門九智之法」",
+        "name_en": "Soul Vessel \"The Law of Intelligence of the Famous Nine Gates\"",
+        "type": "",
+        "description": "召喚漂浮在妖夢身旁的半靈。\n\n◎發動條件：生命 200（基礎回復 1／攻擊 +1）\n◎基本效果：召喚擁有本體 50% 能力的半靈，持續 25 秒\n　▶ 使用技能半靈劍 斷靈劍 與 斷命劍。\n　▶ 接受與本體相同的升級效果與增益。\n◎絕對冷卻：25 秒\n　▶ 25 秒內即使生命全滿也不使用技能。",
+        "description_en": "Summons a half-spirit floating beside Youmu.\n\n◎Activation Condition: Health 200 (Base HP regeneration 1 / +1 on attack)\n◎Basic Effect: Summons a half-spirit that performs at 50% of the main body's power for 25 seconds\n　▶ Uses the skills Banryeongdo Danryeonggeom and Danmigeom.\n　▶ It is affected by the same upgrade effects and buffs as the main body.\n◎Absolute Cooldown: 25 seconds\n　▶ Will not use skills even if health is full within 25 seconds."
       }
     ]
   },
@@ -16710,44 +17400,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-18-11-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "900 範圍內的敵人{control|緩速 50%}。可空中移動。",
-        "description_en": "Enemies within the range of 900 will experience a 50% reduction in speed. Can move airborne."
-      },
-      {
-        "id": "skill-18-11-8fc5a54540",
-        "name": "壓制",
-        "name_en": "Suppression",
+        "id": "A0WW",
+        "name": "念動力",
+        "name_en": "Psychokinesis",
         "type": "",
-        "description": "18%，525 範圍 27.5 萬{magic|魔法}、{control|暈 1.75 秒}。",
-        "description_en": "During attacks, there is a {chance|18% chance} that enemies within a radius of 525 units will suffer 275,000 {magic|magic damage}, causing a {control|stun for 1.75 seconds}."
+        "description": "施展強力念動力。\n\n◎基本效果：900 範圍內敵人移動速度降低 50%，並可在空中移動。\n\n粉碎\n◎觸發條件：攻擊時 18% 機率\n◎範圍：以敵人為中心 525 範圍\n◎傷害：{magic|275000 魔法傷害}\n◎額外效果：受影響區域暈眩 1.75 秒",
+        "description_en": "Wields powerful telekinesis.\n\n◎Basic Effect: Reduces enemy movement speed by 50% within a 900 range and enables air movement.\n\nCrush\n◎Activation Condition: 18% chance on attack\n◎Range: 525 range centered on the enemy\n◎Damage: 275000 {magic|Magic Damage}\n◎Additional Effect: 1.75 second stun in the affected area"
       },
       {
-        "id": "skill-18-11-9d6ffd8999",
-        "name": "念動旋風",
+        "id": "A0WX",
+        "name": "念力龍捲風",
         "name_en": "Psychokinetic Whirlwind",
         "type": "",
-        "description": "生命能量 45，525 範圍 25 萬{magic|魔法}＋300 萬{physical|物理}、{control|破甲 10}。",
-        "description_en": "Consumes 45 points of health energy. Enemies within a radius of 525 units receive 250,000 {magic|magic damage} and 3,000,000 {physical|physical damage}. Their armor is reduced by 10 points."
+        "description": "以念動力製造旋風。\n\n◎發動條件：生命值 45（攻擊時 +1）\n◎範圍：525\n◎傷害：{magic|250,000 魔法傷害} + {physical|3 百萬 物理傷害}\n◎額外效果：對應範圍破甲 10",
+        "description_en": "Creates a whirlwind with telekinesis.\n\n◎Activation Condition: Health 45 (+1 on attack)\n◎Range: 525\n◎Damage: 250,000 {magic|Magic Damage} + 3 million {physical|Physical Damage}\n◎Additional Effect: Armor Break of the corresponding range 10"
       },
       {
-        "id": "skill-18-11-8ecc2ce4c6",
-        "name": "念動隕石",
-        "name_en": "Psychokinetic Meteor",
+        "id": "A0WZ",
+        "name": "協會津貼(Q)",
+        "name_en": "Association Allowance(Q)",
         "type": "",
-        "description": "魔力 75，625 範圍 150 萬{magic|魔法}＋400 萬{physical|物理}、{control|破甲 15}。",
-        "description_en": "Consumes 75 points of magic energy. Enemies within a radius of 625 units suffer 1,500,000 {magic|magic damage} and 4,000,000 {physical|physical damage}. Their armor is reduced by 15 points."
+        "description": "英雄從協會領取津貼。\n\n◎使用效果：使用技能時 獲得 2 個隨機小精靈\n◎額外效果：低機率獲得 1 個更高品階小精靈。\n　▶ 「罕見」20%\n　▶ 「特殊」5%\n　▶ 「稀有」3%\n　▶ 「傳說」2%\n◎冷卻時間：90 秒",
+        "description_en": "Heroes receive allowances from the association.\n\n◎Use Effect: When using skill Gain 2 Random Wisps\n◎Additional Effect: Low chance to obtain 1 higher grade Wisp.\n　▶ 'Uncommon' 20%\n　▶ 'Special' 5%\n　▶ 'Rare' 3%\n　▶ 'Legend' 2%\n◎Cooldown: 90 seconds"
       },
       {
-        "id": "skill-18-11-202d774811",
-        "name": "協會津貼 Q",
-        "name_en": "Association Allowance (Q)",
-        "type": "active",
-        "description": "固定取得兩個基本隨機精靈，另有機會額外獲得一個較高稀有度精靈。不凡 20%、特別 5%、稀有 3%、傳說 2%。{important|冷卻 90 秒}。",
-        "description_en": "By obtaining two basic random elves, there is a chance to obtain one elven creature of higher rarity. Rarity levels: Ordinary – 20%, Special – 5%, Rare – 3%, Legendary – 2%. {important|Cooldown: 90 seconds}."
+        "id": "A0WY",
+        "name": "超能力・隕石墜落",
+        "name_en": "Psychic · Meteorite Fall",
+        "type": "",
+        "description": "以念動力製造隕石並使其墜落。\n\n◎發動條件：75 魔力\n◎範圍：625\n◎傷害：{magic|1.5 百萬 魔法傷害} + {physical|4 百萬 物理傷害}\n◎額外效果：對應範圍破甲 15",
+        "description_en": "Creates and drops a meteor using telekinesis.\n\n◎Activation Condition: 75 Mana\n◎Range: 625\n◎Damage: 1.5 million {magic|Magic Damage} + 4 million {physical|Physical Damage}\n◎Additional Effect: Armor Break of the corresponding range 15"
       }
     ]
   },
@@ -16787,36 +17469,36 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-12-6caba1724d",
-        "name": "鬼／傷口",
-        "name_en": "Demon and Wounds",
+        "id": "A0X1",
+        "name": "鬼",
+        "name_en": "Oni",
         "type": "",
-        "description": "每擊單體{control|無視抗性}{control|暈 1 秒}並附傷口；傷口使{explosive|爆發傷害}增幅 4%，可疊加。",
-        "description_en": "Each hit causes a stun effect that {control|ignores resistance} for 1 second. This a stun also increases {explosive|explosive damage} by 4%, and the effect can be stacked."
+        "description": "承受了無慘之血的鬼\n\n◎基本效果：攻擊時暈眩單體敵人 1 秒（無視抗性）\n◎額外效果：被禰豆子普攻擊中的敵人獲得「傷口」效果。\n\n傷口\n◎基本效果：對命中的單體敵人造成的傷害 {explosive|爆炸傷害增幅 4%}（可疊加）",
+        "description_en": "The demon who endured Muzan's blood\n\n◎Basic Effect: Stuns a single enemy for 1 second on attack (ignores resistance)\n◎Additional Effect: Enemies hit by Nezuko's basic attack receive the 'Wound' effect.\n\nwound\n◎Basic Effect: Damage to a single enemy hit {explosive|Explosive Damage} Amplified by 4% (Stacks)"
       },
       {
-        "id": "skill-18-12-9bbac3b47b",
-        "name": "爪擊",
-        "name_en": "Claw Strike",
+        "id": "A0X2",
+        "name": "抓撓",
+        "name_en": "Scratching",
         "type": "",
-        "description": "每擊 5 萬{magic|魔法}，路線怪追加目前生命 8% {explosive|爆發}。",
-        "description_en": "Each hit deals 50,000 {magic|magic damage}. Lane monsters take additional {explosive|explosive damage} equal to 8% of current HP."
+        "description": "以銳利攻擊斬擊敵人。\n\n◎基本效果：每次攻擊對單體敵人造成 {magic|50k 魔法傷害}\n　▶ 若目標為路線怪，承受 {explosive|目前生命 8% 追加爆炸傷害}",
+        "description_en": "Slash at the enemy with a sharp attack.\n\n◎Basic Effect: Deals 50k {magic|Magic Damage} to a single enemy on every attack\n　▶ If target is a lane monster 8% of current health additional {explosive|explosive damage}"
       },
       {
-        "id": "skill-18-12-f29c842a31",
+        "id": "A0X3",
         "name": "橫掃",
         "name_en": "Sweep",
         "type": "",
-        "description": "9%，750 範圍 80 萬 ×1～1.25 {magic|魔法}，路線怪追加目前生命 10% {explosive|爆發}。",
-        "description_en": "Has a {chance|9% chance} to deal 800,000 × 1–1.25 {magic|magic damage} in a radius of 750. Lane monsters take additional {explosive|explosive damage} equal to 10% of current HP."
+        "description": "以敵人為中心發出強力橫掃攻擊。\n\n◎發動條件：攻擊時 9% 機率\n◎範圍：750\n◎傷害：800,000(x1~1.25) 魔法傷害\n　▶ 若目標為線路怪物，{explosive|額外造成目前生命值 10% 爆炸傷害}",
+        "description_en": "Delivers a powerful sweeping attack centered on the enemy.\n\n◎Activation Condition: 9% chance on attack\n◎Range: 750\n◎Damage: 800,000(x1~1.25) {magic|Magic Damage}\n　▶ If target is a lane monster 10% of current health additional {explosive|explosive damage}"
       },
       {
-        "id": "skill-18-12-290cdaeecc",
-        "name": "血鬼術・爆血",
-        "name_en": "Blood Demon Art: Exploding Blood",
+        "id": "A0X6",
+        "name": "血鬼術・血爆",
+        "name_en": "Blood Demon Art · Blood Explosion",
         "type": "",
-        "description": "魔力 60，所有帶傷口的敵人受 150 萬{magic|魔法}，路線怪追加最大生命 10% {explosive|爆發}。",
-        "description_en": "Costs 60 mana. Deals 1,500,000 {magic|magic damage} to all wounded enemies. Lane monsters take additional {explosive|explosive damage} equal to 10% of max HP."
+        "description": "燃燒之血，爆炸能力\n\n◎發動條件 : 60 魔力\n◎範圍 : 所有受「傷口」影響的敵人\n◎傷害 : {magic|1,500,000 魔法傷害}\n　▶ 若為路線怪物，{explosive|總生命 10% 追加爆炸傷害}",
+        "description_en": "Burning Blood, Explosive Ability\n\n◎Activation Condition: 60 Mana\n◎Range: All enemies affected by 'Wound'\n◎Damage: 1,500,000 {magic|Magic Damage}\n　▶ If it is a lane monster 10% of total health additional {explosive|explosive damage}"
       }
     ]
   },
@@ -16852,36 +17534,36 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-18-13-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "800 範圍內的敵人{control|緩速 30%}。",
-        "description_en": "Reduces the movement speed of enemies within 800 range by 30%."
-      },
-      {
-        "id": "skill-18-13-ef0db12a5b",
-        "name": "槍林彈雨",
-        "name_en": "Hail of Bullets",
+        "id": "A0XU",
+        "name": "彈幕",
+        "name_en": "Barrage of Bullets",
         "type": "",
-        "description": "8%，1.25 秒最高攻速，每次攻擊 400 範圍 35 萬{magic|魔法}。",
-        "description_en": "During attacks, there is a {chance|8% chance} of attack. The maximum attack speed is 1.25 seconds. Each attack causes 350,000 {magic|magic damage} to enemies within a radius of 400 units."
+        "description": "釋放彈幕。\n\n◎基本效果：攻擊時 8% 機率獲得「子彈彈幕」增益，持續 1.25 秒\n◎範圍：400\n◎傷害：增益期間攻擊時 {magic|350,000 魔法傷害}\n◎額外效果：增益持續期間攻擊速度達到最高",
+        "description_en": "Unleashes a barrage of bullets.\n\n◎Basic Effect: 8% chance on attack to get 'Bullet Barrage' buff for 1.25 seconds\n◎Range: 400\n◎Damage: When attacking while buffed 350,000 {magic|magic damage}\n◎Additional Effect: Max Attack Speed for the duration of the buff"
       },
       {
-        "id": "skill-18-13-fb1c6e3772",
-        "name": "搶奪",
-        "name_en": "Pillage",
+        "id": "A0XR",
+        "name": "掠奪",
+        "name_en": "Plunder",
         "type": "",
-        "description": "生命能量 75，對單體造成 500 萬{important|固定傷害}，並有 55% 獲得 1,500 金或 45% 獲得 1 木材。自然每秒回復 0.3 生命，每次攻擊 +1。",
-        "description_en": "Consumes 75 points of health energy. Causes {important|fixed damage} of 5,000,000 to a single target. 55% of the damage results in gold gains of 1,500, while 45% results in wood gains of 1 unit. Nature restores 0.3 points of health per second. Each attack increases this effect by 1."
+        "description": "他們天性如山賊，習慣搶劫。\n\n◎觸發條件：生命 75（基礎回復 0.3／攻擊時 +1）\n◎傷害：單體敵人 {important|5 million 固定傷害}\n◎額外效果：使用技能時獲得資源。\n　▶ 55% 機率獲得 1500 金幣\n　▶ 45% 機率獲得 1 木材",
+        "description_en": "They habitually commit robbery as their nature as bandits.\n\n◎Activation Condition: Health 75 (Base HP regeneration 0.3 / +1 on attack)\n◎Damage: Single enemy 5 million {important|fixed damage}\n◎Additional Effect: Gain resources when using a skill.\n　▶ 55% chance to get 1500 Gold\n　▶ 45% chance to get 1 wood"
       },
       {
-        "id": "skill-18-13-1835a9cb27",
+        "id": "A0XQ",
         "name": "投擲手槍",
-        "name_en": "Pistol Throw",
+        "name_en": "Pistol Throwing",
         "type": "",
-        "description": "{chance|攻擊時 6.25%}，525 範圍每擊 25 萬{magic|魔法傷害}，共十次。",
-        "description_en": "There is a {chance|6.25% chance} of attack. Each attack within the range of 525 deals 250,000 {magic|magic damage}. This condition can occur ten times."
+        "description": "擲出解除保險的自動手槍，以子彈掃射敵人。\n\n◎觸發條件：攻擊時 6.25%\n◎範圍：525\n◎傷害：每擊 {magic|250,000 魔法傷害}\n◎命中次數：10 擊",
+        "description_en": "Throws an unlocked automatic pistol to riddle enemies with bullets.\n\n◎Activation Condition: 6.25% on attack\n◎Range: 525\n◎Damage: 250,000 {magic|magic damage} per hit\n◎Hit Count: 10 hits"
+      },
+      {
+        "id": "A0XV",
+        "name": "山賊王",
+        "name_en": "Bandit King",
+        "type": "",
+        "description": "他是習慣掠奪與恐嚇的山賊王。\n\n◎基本效果：降低 800 範圍內敵人 30% 移動速度",
+        "description_en": "He is the king of bandits who habitually engage in plunder and intimidation.\n\n◎Basic Effect: Reduces enemy movement speed by 30% within an 800 range"
       }
     ]
   },
@@ -16919,52 +17601,44 @@ const ORD_DATA = [
     "skill_values": {},
     "skills": [
       {
-        "id": "skill-18-14-main-strike",
-        "name": "殺意重擊",
-        "name_en": "Killing Intent Strike",
-        "type": "passive",
-        "description": "消耗 150 生命，攻擊時回復 1。施法 1 秒，1,050 範圍 375 萬{physical|物理傷害}＋375 萬{important|固定傷害}。對防禦低於 0 的目標施加破甲 20。發動時使制止地震進入 8 秒絕對冷卻。",
-        "description_en": "Costs 150 HP and restores 1 HP on attack. After a 1-second cast, deals 3,750,000 {physical|physical damage} plus 3,750,000 {important|fixed damage} in a radius of 1,050. Applies 20 stacks of {control|Armor Break} to targets with defense below 0. On activation, puts Earthquake Suppression on an 8-second absolute cooldown."
+        "id": "A0S1",
+        "name": "我要殺了你",
+        "name_en": "I'll kill you",
+        "type": "",
+        "description": "他僅憑殺死目標的決心，全力揮拳。\n\n◎發動條件：生命值 150（攻擊時 +1）\n◎範圍：1050\n◎傷害：{physical|3.75 百萬物理傷害} + {important|3.75 百萬固定傷害}\n◎額外效果：目標防禦低於 0 時，20 破甲\n◎施放時間：1 秒\n　▶ 發動時，「停止地震」技能套用 8 秒絕對冷卻。",
+        "description_en": "He swings his fist with all his might, driven solely by the determination to kill the target.\n\n◎Activation Condition: Health 150 (+1 on attack)\n◎Range: 1050\n◎Damage: 3.75 million {physical|Physical Damage} + 3.75 million {important|Fixed Damage}\n◎Additional Effect: When target's defense is less than 0, 20's Armor Break\n◎Cast Time: 1 second\n　▶ When activated, an 8-second absolute cooldown is applied to the 'Stop Earthquake' skill."
       },
       {
-        "id": "skill-18-14-demon-back",
-        "name": "鬼背",
-        "name_en": "Demon Back",
-        "type": "passive",
-        "description": "對防禦低於 0 的目標，防禦每低 1 點，殺意重擊、制止地震、捕捉閃電的傷害分別提高 5%、4%、3%。",
-        "description_en": "For targets with a defense lower than 0, the damage from heavy strikes, stopping earthquakes, and capturing lightning increases by 5%, 4%, and 3% respectively, for every 1 point less in defense."
+        "id": "A0QN",
+        "name": "背後幽靈",
+        "name_en": "Backfaced Ghost",
+        "type": "",
+        "description": "不論敵我，面對範馬勇次郎之鬼者都會被恐怖吞噬。\n\n◎基本效果：目標防禦低於 0 時，對目標施加的技能傷害進一步提高。\n　▶ 我要殺了你：目標防禦每 -1，技能傷害增加 5%\n　▶ 停止地震：目標防禦每 -1，技能傷害增加 4%\n　▶ 捕雷者：目標防禦每 -1，技能傷害增加 3%\n\n蔑視弱者\n◎使用效果：對傳說、隱藏、扭曲或變化單位使用時，提高 「地表最強生物」 技能等級\n　▶ 目標單位被恐懼攫住，失去戰意。\n　▶ 移除目標單位攻擊能力，移動速度降低 20%\n◎限制：只能對自身單位使用",
+        "description_en": "Those who face Hanma Yujiro's demon are engulfed in terror, regardless of friend or foe.\n\n◎Basic Effect: When the target's defense is less than 0, the skill damage applied to the target increases further.\n　▶ I Shall Kill You: Skill damage increases by 5% for every -1 to target's Defense\n　▶ Stop Earthquake: Skill damage increases by 4% for every -1 to target's Defense\n　▶ Lightning Catcher: Skill damage increases by 3% for every -1 of target's Defense\n\nContempt for the weak\n◎Use Effect: When used on a Legendary, Hidden, Distorted, or Altered unit, increase the skill level of 'Mightiest Creature on Earth'\n　▶ The targeted unit is gripped by fear and loses its will to fight.\n　▶ Removes target unit's attack ability and reduces movement speed by 20%\n◎Restrictions: Can only be used on your own units"
       },
       {
-        "id": "skill-18-14-intimidation",
-        "name": "蔑視弱者",
-        "name_en": "Contempt for the Weak",
-        "type": "active",
-        "description": "只能對自己的傳說、隱藏、扭曲或變化單位使用，提高「地上最強生物」等級。被指定單位失去攻擊能力，移速降低 20%。",
-        "description_en": "It can only be used on units that belong to one’s own legend. It helps to enhance the level of “most powerful creatures on earth”. Units assigned this ability lose their ability to attack, and their movement speed is reduced by 20%."
+        "id": "A0QJ",
+        "name": "地表最強生物・Lv.0～10",
+        "name_en": "Strongest Creature on Earth · Lv.0–10",
+        "type": "",
+        "description": "沒有任何生物能與範馬勇次郎抗衡。\n\n◎基本效果：攻擊時 25% 機率對單體敵人造成 {magic|250,000 魔法傷害} 並暈眩 1.5 秒（無視抗性）\n◎額外效果：每升 1 級，875 範圍內敵人移動速度降低 5%、防禦降低 5。等級 10 時共降低 50% 移動速度及 50 防禦。\n\n捕雷者\n◎觸發條件：攻擊時 33% 機率\n◎範圍：550\n◎傷害：{physical|250k 物理傷害} + {important|250k 固定傷害}\n◎額外效果：技能 「地表最強生物」 每級提高技能傷害\n　▶ {physical|25k 物理傷害} + {important|25k 固定傷害} 增加",
+        "description_en": "Attacks have a 25% chance to deal 250,000 {magic|magic damage} to one enemy and stun it for 1.5 seconds regardless of resistance. Each level reduces enemy movement speed by 5% and defense by 5 within 875 range, up to 50% and 50 defense at level 10.\n\nLightning Catcher\nAttacks have a 33% chance to deal 250,000 {physical|physical damage} and 250,000 {important|fixed damage} within 550 range. Each level adds 25,000 of each damage type."
       },
       {
-        "id": "skill-18-14-strongest-creature",
-        "name": "地上最強生物",
-        "name_en": "Strongest Creature on Earth",
-        "type": "passive",
-        "description": "{chance|攻擊時 25%} 對單體造成 25 萬{magic|魔法傷害}並暈眩 1.5 秒，無視抗性。另有 33% 對 550 範圍造成 25 萬物理＋25 萬固定傷害，每級各加 2.5 萬。升級逐階提高 875 範圍的緩速與降防，每階各加 5，最高緩速 50%、降防 50。",
-        "description_en": "Attacks have a {chance|25% chance} to deal 250,000 {magic|magic damage} to one target and stun it for 1.5 seconds, ignoring resistance. A separate {chance|33% chance} deals 250,000 {physical|physical damage} plus 250,000 {important|fixed damage} in a radius of 550, with each damage component gaining 25,000 per level. Each upgrade adds 5 to the slow percentage and the defense reduction within 875 range, up to a 50% slow and 50 defense reduction."
-      },
-      {
-        "id": "skill-18-14-ogre-mode",
-        "name": "鬼人模式",
+        "id": "A0IJ",
+        "name": "鬼模式",
         "name_en": "Ogre Mode",
-        "type": "passive",
-        "description": "{chance|攻擊時 10%} 進入鬼人模式 1.5 秒，「地上最強生物」每級提高觸發機率 0.5%。期間攻速達最高，每次攻擊必定發動捕捉閃電，並對單體造成 50 萬＋最大生命 0.5% 的固定傷害。",
-        "description_en": "There is a {chance|10% chance} to enter the Ghost Mode during attack for 1.5 seconds. The \"Most Powerful Creature on Earth\" increases the trigger probability by 0.5% at each level. During this period, attack speed reaches its maximum, and a capturing lightning is always triggered with each attack, causing a {important|fixed damage} of 500,000 + 0.5% of the maximum life of the target."
+        "type": "",
+        "description": "勇次郎以真正的全力投入戰鬥。\n\n◎基本效果：攻擊時 10% 機率獲得「食人魔模式」增益，持續 1.5 秒\n　▶ 增益期間攻擊速度達到最大\n　▶ 增益期間技能「接住閃電」必定發動\n◎傷害：增益期間攻擊時，對單體敵人造成{important|500k + 總生命 0.5% 固定傷害}\n◎額外效果：技能「地表最強生物」每級使技能發動機率提升 0.5%",
+        "description_en": "Attacks have a 10% chance to grant Ogre Mode for 1.5 seconds. Attack speed reaches its maximum and Lightning Catcher always triggers. Each attack deals {important|fixed damage} equal to 500,000 + 0.5% of maximum HP to one enemy. Each level of Strongest Creature on Earth increases the activation chance by 0.5%."
       },
       {
-        "id": "skill-18-14-earthquake",
-        "name": "制止地震",
-        "name_en": "Stop the Earthquake",
-        "type": "passive",
-        "description": "普攻觸發，施法 0.7 秒。對自身周圍 1,050 範圍造成 225 萬物理＋225 萬固定傷害，對防禦低於 0 的敵人施加破甲 12。{important|絕對冷卻 8 秒}。",
-        "description_en": "When the attack is triggered, the spell takes 0.7 seconds to activate. It causes 2,250,000 {physical|physical damage} and 2,250,000 fixed damages to a radius of 1,050 units around the caster. It also applies armor penetration of 12 to enemies with a defense value lower than 0. The Cooldown is 8 seconds."
+        "id": "A0QU",
+        "name": "停止地震",
+        "name_en": "Stop the earthquake",
+        "type": "",
+        "description": "勇次郎真誠的一拳撼動地殼，止住了地震。\n\n◎發動條件：普通攻擊時發動\n◎範圍：以自身為中心 1050 範圍\n◎傷害：{physical|225 萬物理傷害} + {important|225 萬固定傷害}\n◎額外效果：目標防禦低於 0 時，12 層破甲\n◎施法時間：0.7 秒\n◎絕對冷卻：8 秒",
+        "description_en": "Yujiro's sincere fist shakes the earth's crust and stops the earthquake.\n\n◎Activation Condition: Activates on basic attack\n◎Range: Self-centered 1050 range\n◎Damage: 2.25 million {physical|Physical Damage} + 2.25 million {important|Fixed Damage}\n◎Additional Effect: When target's defense is less than 0, 12's Armor Break\n◎Cast Time: 0.7 seconds\n◎Absolute Cooldown: 8 seconds"
       }
     ]
   },
@@ -16993,36 +17667,36 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-23-1-194b163b84",
-        "name": "共通攻擊",
-        "name_en": "Shared Attack Effects",
+        "id": "A13S",
+        "name": "俘虜之箭・蛇姬",
+        "name_en": "Slave Arrow · Snake",
         "type": "",
-        "description": "{chance|普攻時 12.5%} 觸發 5.25 倍暴擊並使單體{control|暈眩 1.8 秒}。自身{buff|攻速 +30%}，可空中移動。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} to trigger a 5.25-fold damage attack, which causes a stun in individual units for 1.8 seconds. My own attack speed increases by 30%, and I can move while in the air."
+        "description": "使用甜甜果實之力將敵人石化並粉碎。\n\n◎觸發條件：「吻槍」命中 6 次時\n◎施展時間：0.5 秒\n◎範圍：525\n◎傷害：對目標及範圍內 2 名隨機敵人造成 {explosive|總生命 6% 爆炸傷害}（僅適用於一般線路小怪）\n◎額外效果：目標範圍內敵人 {explosive|爆炸傷害增幅 3%}\n　▶ 爆炸傷害增幅最高增加至 25%。",
+        "description_en": "Uses the power of the Charm Charm Fruit to turn enemies into stone and crush them.\n\n◎Activation Condition: When 'Pistol Kiss' hits 6 times\n◎Cast Time: 0.5 seconds\n◎Range: 525\n◎Damage: Deals 6% of total HP {explosive|explosive damage} to the target and 2 random enemies within range (Applies only to normal lane monsters)\n◎Additional Effect: Enemies within the target range {explosive|Explosive damage} amplified by 3%\n　▶ {explosive|Explosive damage} amplification is increased by up to 25%."
       },
       {
-        "id": "skill-23-1-54b483a2a4",
-        "name": "果實追擊",
-        "name_en": "Fruit Follow-Up",
+        "id": "A13M",
+        "name": "熾天使戰鬥技巧・蛇姬",
+        "name_en": "Seraphim Combat Skills · Snake",
         "type": "",
-        "description": "10%，425 範圍 20 萬 ×1～2 {magic|魔法}，路線怪單體最大生命 5% {explosive|爆發}，特殊敵人為 40 萬 ×1～2 {magic|魔法}。",
-        "description_en": "Has a {chance|10% chance} to deal 200,000 × 1–2 {magic|magic damage} in a radius of 425. One lane monster takes {explosive|explosive damage} equal to 5% of max HP. Special enemies instead take 400,000 × 1–2 {magic|magic damage}."
+        "description": "巧妙結合魅惑果實之力與露娜利亞族特性。\n\n◎發動條件：攻擊時 10% 機率\n◎範圍：425\n◎傷害：{magic|200,000(x1~2) 魔法傷害}\n　▶ 若目標為路線怪，單體敵人承受 {explosive|總生命 5% 追加爆炸傷害}\n　▶ 對 BOSS、狂暴與故事造成 {magic|400,000 (x1~2) 魔法傷害}",
+        "description_en": "Skillfully combines the power of the Charm Charm Fruit with the characteristics of the Lunaria clan.\n\n◎Activation Condition: 10% chance on attack\n◎Range: 425\n◎Damage: 200,000(x1~2) {magic|Magic Damage}\n　▶ If the target is a lane monster, single enemy 5% of total HP additional {explosive|explosive damage}\n　▶ Deals 400,000 (x1~2) {magic|magic damage} to bosses, enraged, and story mode"
       },
       {
-        "id": "skill-23-1-f59bd91a2b",
-        "name": "吻槍",
-        "name_en": "Pistol Kiss",
+        "id": "A06J",
+        "name": "吻槍・蛇姬",
+        "name_en": "Pistol Kiss · Snake",
         "type": "",
-        "description": "{chance|攻擊時 9%} 進入吻槍狀態 0.4 秒，期間攻速 +45%，每次攻擊造成 425 範圍 15 萬 ×1～2 魔法傷害。單體路線怪另受最大生命 7% 的{explosive|爆發型傷害}，Boss／狂暴／故事承受 30 萬 ×1～2 魔法傷害。",
-        "description_en": "Attacks have a {chance|9% chance} to enter Pistol Kiss for 0.4 seconds. Gains 45% attack speed, and each attack deals 150,000 × 1–2 {magic|magic damage} in a radius of 425. One lane monster takes additional {explosive|explosive damage} equal to 7% of max HP. Bosses, Berserk enemies, and Story enemies take 300,000 × 1–2 {magic|magic damage}."
+        "description": "將甜甜果實之力注入霸氣，如槍般射出造成傷害。\n\n◎基本效果：攻擊時 9% 機率獲得「手槍之吻」增益，持續 0.4 秒\n◎範圍：425\n◎傷害：增益期間攻擊時 {magic|150,000 (x1~2) 魔法傷害}\n　▶ 若目標為線路怪物，單一敵人 {explosive|總生命值 7% 額外爆炸傷害}\n　▶ 對 BOSS、狂暴與故事模式造成 {magic|300,000 (x1~2) 魔法傷害}\n◎額外效果：增益持續期間自身攻擊速度提高 45%",
+        "description_en": "Infuses the power of the Charm Charm Fruit with Haki and fires it like a gun to deal damage.\n\n◎Basic Effect: 9% chance on attack to gain 'Pistol Kiss' buff for 0.4 seconds\n◎Range: 425\n◎Damage: When attacking while buffed 150,000 (x1~2) {magic|magic damage}\n　▶ If the target is a lane monster, single enemy 7% of total HP additional {explosive|explosive damage}\n　▶ Deals 300,000 (x1~2) {magic|magic damage} to bosses, enraged, and story mode\n◎Additional Effect: Increases your attack speed by 45% for the duration of the buff"
       },
       {
-        "id": "skill-23-1-b1f90dd5d6",
-        "name": "六次吻槍",
-        "name_en": "Six-Hit Pistol Kiss",
+        "id": "A13K",
+        "name": "露娜利亞・熾天使",
+        "name_en": "Lunaria · Seraphim",
         "type": "",
-        "description": "吻槍命中 6 次後觸發，施法 0.5 秒。對主目標與 525 範圍內隨機兩個額外目標造成最大生命 6% 的{explosive|爆發型傷害}，只適用於一般路線怪。範圍敵人承受的{explosive|爆發型傷害}增加 3%，最高 25%。",
-        "description_en": "Triggers after 6 Pistol Kiss hits and takes 0.5 seconds to cast. Deals {explosive|explosive damage} equal to 6% of max HP to the primary target and two other random targets within 525 range. This damage applies only to regular lane monsters. Enemies in the area take 3% more {explosive|explosive damage}, up to 25%."
+        "description": "經國王之血強化的熾天使繼承露娜利亞族之力，展現強大戰鬥能力。\n\n◎基本效果：普通攻擊時 12.5% 機率造成 5.25 倍暴擊傷害並使單體敵人暈眩 1.8 秒\n◎額外效果：可空中移動且攻擊速度增加 30%",
+        "description_en": "The Seraphim, enhanced by the King's blood, inherits the power of the Lunaria clan and displays formidable combat abilities.\n\n◎Basic Effect: 12.5% chance on basic attack to critically damage 5.25x and stun a single enemy for 1.8 seconds\n◎Additional Effect: Allows aerial movement and increases attack speed by 30%"
       }
     ]
   },
@@ -17066,44 +17740,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-23-2-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的敵人{control|降防 20}。",
-        "description_en": "Reduces the defense of enemies within 825 range by 20."
+        "id": "A147",
+        "name": "海流一本背負・鯊魚",
+        "name_en": "Ocean Current One-Shot Throw · Shark",
+        "type": "",
+        "description": "將地面替換為海流，掀起巨浪對敵人造成強力衝擊。\n\n◎發動條件：生命 60（基礎回復 1／攻擊 +1）\n◎施法時間：0.8 秒\n◎範圍：625\n◎傷害：{physical|2,100,000 物理傷害}\n　▶ 對單體敵人造成 {important|250% 固定傷害}\n◎額外效果：3 層破甲（最多疊加 75 層）",
+        "description_en": "Replaces the ground with ocean currents to create massive waves and deliver a powerful shock to enemies.\n\n◎Activation Condition: Health 60 (Base HP regeneration 1 / +1 on attack)\n◎Cast Time: 0.8 seconds\n◎Range: 625\n◎Damage: 2,100,000 {physical|physical damage}\n　▶ Deals 250% {important|fixed damage} to a single enemy\n◎Additional Effect: 3's Armor Break (Stacks up to 75)"
       },
       {
-        "id": "skill-23-2-757fcdbb6c",
-        "name": "能量技能",
-        "name_en": "Energy Skill",
+        "id": "A146",
+        "name": "人魚空手道・鯊魚",
+        "name_en": "Merman Karate · Shark",
         "type": "",
-        "description": "生命能量 60，施法 0.8 秒，625 範圍 210 萬{physical|物理}、{control|破甲 3}，單體 250% {important|固定傷害}；倍率基準未確認。",
-        "description_en": "Costs 60 Life Energy and takes 0.8 seconds to cast. Deals 2,100,000 {physical|physical damage} and applies 3 stacks of {control|Armor Break} in a radius of 625. One target takes 250% as {important|fixed damage}. The base used for this multiplier is unconfirmed."
+        "description": "運用將地面變為海流的果實能力，在陸地上重現魚人空手道精髓。\n\n◎基本效果：普通攻擊 350 範圍濺射\n◎額外效果：降低 825 範圍內敵人 20 點防禦",
+        "description_en": "Recreates the essence of Fishman Karate on land using the fruit's ability to transform the ground into ocean currents.\n\n◎Basic Effect: Basic attack 350 range splash\n◎Additional Effect: Reduces enemy defense by 20 in an 825 range"
       },
       {
-        "id": "skill-23-2-194b163b84",
-        "name": "共通攻擊",
-        "name_en": "Shared Attack Effects",
+        "id": "A145",
+        "name": "義理・鯊魚",
+        "name_en": "Loyalty · Shark",
         "type": "",
-        "description": "{chance|普攻時 12.5%} 觸發 5.25 倍暴擊並使單體{control|暈眩 1.8 秒}。自身{buff|攻速 +30%}，可空中移動。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} to trigger a 5.25-fold damage attack, which causes a stun in individual units for 1.8 seconds. My own attack speed increases by 30%, and I can move while in the air."
+        "description": "支撐吉貝爾一生的「忠誠」，透過血統因子銘刻於 S-鯊魚身上。\n\n◎基本效果：每 20 秒為自身與 450 範圍內 2 個傳說以上品階單位賦予鬥志，持續 20 秒。\n◎鬥志：攻擊傷害 55% + 每秒生命回復 1.75\n　▶ 即使增益目標移出範圍仍持續，範圍內出現新單位時刷新目標。\n　▶ 無法與其他鬥志技能疊加",
+        "description_en": "The 'loyalty' that sustained Jinbe throughout his life has been imprinted on S-Shark through the bloodline factor.\n\n◎Basic Effect: Every 20 seconds, grant yourself and 2 Legendary or higher rarity units within a 450 range Fighting Spirit for 20 seconds.\n◎Fighting Spirit: 55% Attack Damage + 1.75 Health Regeneration per second\n　▶ The buff target persists even if they move out of range, and the target is refreshed when a new unit appears within range.\n　▶ Cannot stack with other Fighting Spirit skills"
       },
       {
-        "id": "skill-23-2-a1204a551c",
-        "name": "友軍增益",
-        "name_en": "Ally Buff",
+        "id": "A13K",
+        "name": "露娜利亞・熾天使",
+        "name_en": "Lunaria · Seraphim",
         "type": "",
-        "description": "每 20 秒使自身與 450 範圍內兩名傳說以上友軍獲得鬥志 20 秒，{buff|攻擊 +55%、每秒生命回復 +1.75}。受益者離開範圍仍保有效果，範圍內出現新單位時更新對象。與其他鬥志技能互斥。",
-        "description_en": "Every 20 seconds, grants this unit and two allies of Legend rarity or higher within 450 range Fighting Spirit for 20 seconds. Grants 55% attack damage and 1.75 HP regeneration per second. Recipients retain the effect when leaving the area. Targets are updated when new units enter. Does not stack with other Fighting Spirit skills."
-      },
-      {
-        "id": "skill-23-2-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "普攻 350 範圍濺射，可飛行。",
-        "description_en": "Basic attacks deal splash damage in a radius of 350. This unit can fly."
+        "description": "經國王之血強化的熾天使繼承露娜利亞族之力，展現強大戰鬥能力。\n\n◎基本效果：普通攻擊時 12.5% 機率造成 5.25 倍暴擊傷害並使單體敵人暈眩 1.8 秒\n◎額外效果：可空中移動且攻擊速度增加 30%",
+        "description_en": "The Seraphim, enhanced by the King's blood, inherits the power of the Lunaria clan and displays formidable combat abilities.\n\n◎Basic Effect: 12.5% chance on basic attack to critically damage 5.25x and stun a single enemy for 1.8 seconds\n◎Additional Effect: Allows aerial movement and increases attack speed by 30%"
       }
     ]
   },
@@ -17136,52 +17802,52 @@ const ORD_DATA = [
     ],
     "skills": [
       {
-        "id": "skill-23-3-194b163b84",
-        "name": "共通攻擊",
-        "name_en": "Shared Attack Effects",
+        "id": "A098",
+        "name": "如果你去旅行(Q)",
+        "name_en": "If you go on a trip(Q)",
         "type": "",
-        "description": "{chance|普攻時 12.5%} 觸發 5.25 倍暴擊並使單體{control|暈眩 1.8 秒}。自身{buff|攻速 +30%}，可空中移動。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} to trigger a 5.25-fold damage attack, which causes a stun in individual units for 1.8 seconds. My own attack speed increases by 30%, and I can move while in the air."
+        "description": "利用肉球果實的力量飛往想去的地方。\n\n◎使用效果：無距離限制瞬移\n◎冷卻時間：8 秒",
+        "description_en": "You fly to wherever you want to go using the power of the Paw-Paw Fruit.\n\n◎Use Effect: Unlimited range teleportation\n◎Cooldown: 8 seconds"
       },
       {
-        "id": "skill-23-3-a00c67ae84",
-        "name": "週期衝擊",
-        "name_en": "Periodic Shock",
+        "id": "A099",
+        "name": "轉換・若你去旅行(W)",
+        "name_en": "Transition · If You Go on a Trip(W)",
         "type": "",
-        "description": "每經過 16 秒後的普攻觸發，壓力砲每施放 11 次也會追加發動，600 範圍 125 萬＋已損失生命 4% {magic|魔法}、{control|暈 1.05 秒}。",
-        "description_en": "Every time the basic attack is triggered after 16 seconds, the Pressure Cannon will be fired additionally 11 times. Enemies within a radius of 600 units will receive 1,250,000 + 4% of their lost health in {magic|magic damage}, along with a {control|stun for 1.05 seconds}."
+        "description": "運用肉球果實之力將敵人傳送至自身前方位置。\n\n◎使用效果：將 275 範圍內敵人移至自身身邊\n　▶ 僅可對自身路線區域單位使用\n◎冷卻時間：60 秒",
+        "description_en": "Teleports the enemy to your position in front of you using the power of the Paw-Paw Fruit.\n\n◎Use Effect: Moves enemies in a 275 range to yourself\n　▶ Can only be used on units in your own lane zone\n◎Cooldown: 60 seconds"
       },
       {
-        "id": "skill-23-3-6dfb4048da",
-        "name": "壓力砲",
-        "name_en": "Pressure Cannon",
+        "id": "A140",
+        "name": "熊掌衝擊・熊",
+        "name_en": "Ursus Shock · Bear",
         "type": "",
-        "description": "12.5%，500 範圍 20 萬{magic|魔法}、{control|魔抗 -1%}。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} that enemies within a radius of 500 units will suffer 200,000 {magic|magic damage}. Additionally, their magic resistance will be reduced by 1%."
+        "description": "以雙臂聚集並壓縮空氣，再使其爆炸釋放強力衝擊波。\n\n◎發動條件：普通攻擊時每 16 秒發動\n　▶ 施放 11 次後額外觸發技能 「壓力炮::熊」\n◎範圍：600\n◎傷害：{magic|1,250,000 + 已損失生命值 4% 魔法傷害}\n◎額外效果：影響區域內暈眩 1.05 秒",
+        "description_en": "Gathers and compresses air with both arms, then explodes it to release a powerful shockwave.\n\n◎Activation Condition: Activates every 16 seconds on basic attack\n　▶ Skill 'Pressure Cannon :: Bear' Additional trigger after 11 casts\n◎Range: 600\n◎Damage: 1,250,000 + 4% of missing health {magic|magic damage}\n◎Additional Effect: 1.05 second stun in the affected area"
       },
       {
-        "id": "skill-23-3-1e92af841e",
-        "name": "範圍追擊",
-        "name_en": "Area Follow-Up",
+        "id": "A13Z",
+        "name": "壓力砲・熊",
+        "name_en": "Pressure Cannon · Bear",
         "type": "",
-        "description": "普攻觸發，施法 0.7 秒，725 範圍 50 萬{magic|魔法}，Boss／狂暴單體追加最大生命 5%／30% {magic|魔法}；{magic|魔法}增傷 3%、{control|緩速 30%} 共 4 秒，{important|絕對冷卻 5 秒}。",
-        "description_en": "Triggers on a basic attack and takes 0.7 seconds to cast. Deals 500,000 {magic|magic damage} in a radius of 725. A single Boss or Berserk target takes additional {magic|magic damage} equal to 5% or 30% of max HP, respectively. Increases {magic|magic damage} taken by 3% and slows by 30% for 4 seconds. {important|Absolute cooldown: 5 seconds}."
+        "description": "高速彈開空氣、發射厚重熊掌形衝擊波的技巧\n\n◎發動條件 : 攻擊時 12.5% 機率\n◎範圍 : 500\n◎傷害 : {magic|200,000 魔法傷害}\n◎追加效果 : 受影響區域的敵人受到1% 魔法防禦降低",
+        "description_en": "A technique that bounces off the air at high speed to launch a thick, paw-shaped shockwave\n\n◎Activation Condition: 12.5% chance on attack\n◎Range: 500\n◎Damage: 200,000 {magic|Magic Damage}\n◎Additional Effect: Enemies in the affected area suffer 1% Magic Defense Reduction"
       },
       {
-        "id": "skill-23-3-blink",
-        "name": "瞬間移動",
-        "name_en": "Teleport",
-        "type": "active",
-        "description": "瞬移無距離限制，{important|冷卻 8 秒}。",
-        "description_en": "There is no limit to the distance of teleportation. The Cooldown is 8 seconds."
+        "id": "A143",
+        "name": "和平主義者雷射・熊",
+        "name_en": "Pacifista Laser · Bear",
+        "type": "",
+        "description": "重現閃閃果實力量的高功率雷射貫穿敵人，造成巨大傷害。\n\n◎發動條件 : 攻擊時發動\n◎施放時間 : 0.7 秒\n◎範圍 : 725\n◎傷害 : {magic|500,000 魔法傷害}\n　▶ BOSS：單體敵人{magic|總生命 5% 的追加魔法傷害}\n　▶ 狂暴：單體敵人{magic|總生命 30% 的追加魔法傷害}\n◎追加效果 : 受影響區域的敵人受到3% 魔法傷害增幅\n◎餘震 : 使受影響區域內移動速度降低 30%，持續 4 秒\n◎絕對冷卻 : 5 秒",
+        "description_en": "A high-output laser replicating the power of the Light-Light Fruit penetrates enemies and inflicts massive damage.\n\n◎Activation Condition: Activates on attack\n◎Cast Time: 0.7 seconds\n◎Range: 725\n◎Damage: 500,000 {magic|magic damage}\n　▶ Boss: Single Enemy 5% of Total Health Bonus {magic|Magic Damage}\n　▶ Berserk: Single enemy 30% of total health bonus {magic|magic damage}\n◎Additional Effect: Enemies in the affected area take 3% {magic|Magic Damage} Amplification\n◎Aftershock: Reduces movement speed by 30% for 4 seconds within the affected area\n◎Absolute Cooldown: 5 seconds"
       },
       {
-        "id": "skill-23-3-pull",
-        "name": "牽引",
-        "name_en": "Pull",
-        "type": "active",
-        "description": "使 275 範圍的敵人移到自身前方，只能對自身路線區單位使用。{important|冷卻 60 秒}。",
-        "description_en": "Moves enemies within the range of 275 units forward. This ability can only be used along one’s own path. {important|Cooldown: 60 seconds}."
+        "id": "A13K",
+        "name": "露娜利亞・熾天使",
+        "name_en": "Lunaria · Seraphim",
+        "type": "",
+        "description": "經國王之血強化的熾天使繼承露娜利亞族之力，展現強大戰鬥能力。\n\n◎基本效果：普通攻擊時 12.5% 機率造成 5.25 倍暴擊傷害並使單體敵人暈眩 1.8 秒\n◎額外效果：可空中移動且攻擊速度增加 30%",
+        "description_en": "The Seraphim, enhanced by the King's blood, inherits the power of the Lunaria clan and displays formidable combat abilities.\n\n◎Basic Effect: 12.5% chance on basic attack to critically damage 5.25x and stun a single enemy for 1.8 seconds\n◎Additional Effect: Allows aerial movement and increases attack speed by 30%"
       }
     ]
   },
@@ -17217,44 +17883,36 @@ const ORD_DATA = [
     },
     "skills": [
       {
-        "id": "skill-23-4-4671035ec2",
-        "name": "常駐",
-        "name_en": "Passive Effects",
-        "type": "passive",
-        "description": "825 範圍內的敵人{control|降防 35}。",
-        "description_en": "Reduces the defense of enemies within 825 range by 35."
+        "id": "A13W",
+        "name": "Danak斬擊・鷹",
+        "name_en": "Danak Slash · Hawk",
+        "type": "",
+        "description": "釋放足以一擊劈開巨大岩山的斬擊。\n\n◎觸發條件：攻擊時 7% 機率\n　▶ 攻擊 BOSS、狂暴時觸發機率增加 10%\n◎範圍：550\n◎傷害：{magic|1 million 魔法傷害}\n　▶ 對 BOSS 與狂暴敵人造成 {magic|總生命 5% 額外魔法傷害}\n◎絕對冷卻：3 秒",
+        "description_en": "Unleashes a slash capable of splitting even a massive rocky mountain in a single strike.\n\n◎Activation Condition: 7% chance on attack\n　▶ Boss, increased proc chance by 10% when attacking in Berserk mode\n◎Range: 550\n◎Damage: 1 million {magic|magic damage}\n　▶ Deals 5% of total health as additional {magic|magic damage} to bosses and enraged enemies\n◎Absolute Cooldown: 3 seconds"
       },
       {
-        "id": "skill-23-4-194b163b84",
-        "name": "共通攻擊",
-        "name_en": "Shared Attack Effects",
+        "id": "A13X",
+        "name": "一閃・鷹",
+        "name_en": "Ilseom · Hawk",
         "type": "",
-        "description": "{chance|普攻時 12.5%} 觸發 5.25 倍暴擊並使單體{control|暈眩 1.8 秒}。自身{buff|攻速 +30%}，可空中移動。",
-        "description_en": "During attacks, there is a {chance|12.5% chance} to trigger a 5.25-fold damage attack, which causes a stun in individual units for 1.8 seconds. My own attack speed increases by 30%, and I can move while in the air."
+        "description": "足以瞬間擊飛四皇的強力攻擊。\n\n◎發動條件：攻擊時 10% 機率\n　▶ 攻擊 BOSS、狂暴單位時發動機率增加 10%\n◎範圍：500\n◎傷害：{magic|350,000 魔法傷害}\n　▶ 對單體敵人造成 {magic|技能傷害 100% 的追加魔法傷害}\n　▶ 對單體敵人施加 2 層破甲（最多疊加 75 層）",
+        "description_en": "It is a powerful attack capable of blowing away even the Four Emperors in an instant.\n\n◎Activation Condition: 10% chance on attack\n　▶ Boss, increased proc chance by 10% when attacking in Berserk mode\n◎Range: 500\n◎Damage: 350,000 {magic|Magic Damage}\n　▶ Deals 100% of skill damage as bonus {magic|magic damage} to a single enemy\n　▶ 2 Armor Break on a single enemy (stacks up to 75)"
       },
       {
-        "id": "skill-23-4-18ff2ed738",
-        "name": "一般斬擊",
-        "name_en": "Standard Slash",
+        "id": "A13U",
+        "name": "全身刀刃化・鷹",
+        "name_en": "Full Body Blade Transformation · Hawk",
         "type": "",
-        "description": "10%，500 範圍 35 萬{magic|魔法}，單體追加 100% {magic|魔法}及{control|破甲 2}；Boss／狂暴觸發機率額外增加 10%。",
-        "description_en": "Has a {chance|10% chance} to deal 350,000 {magic|magic damage} in a radius of 500. One target takes 100% additional {magic|magic damage} and receives 2 {control|Armor Break} stacks. Against Bosses and Berserk enemies, the trigger chance increases by 10%."
+        "description": "全身化為刀刃，對周圍敵人構成鋒利威脅。\n\n◎基本效果：825 範圍內敵人防禦降低 35",
+        "description_en": "Transform your entire body into blades to pose a sharp threat to surrounding enemies.\n\n◎Basic Effect: Reduces enemy defense by 35 in an 825 range"
       },
       {
-        "id": "skill-23-4-ea1c92ef84",
-        "name": "強力斬擊",
-        "name_en": "Powerful Slash",
+        "id": "A13K",
+        "name": "露娜利亞・熾天使",
+        "name_en": "Lunaria · Seraphim",
         "type": "",
-        "description": "7%，550 範圍 100 萬{magic|魔法}，Boss／狂暴追加最大生命 5% {magic|魔法}，觸發機率額外增加 10%，{important|絕對冷卻 3 秒}。",
-        "description_en": "Has a {chance|7% chance} to deal 1,000,000 {magic|magic damage} in a radius of 550. Bosses and Berserk enemies take additional {magic|magic damage} equal to 5% of max HP and increase the trigger chance by 10%. {important|Absolute cooldown: 3 seconds}."
-      },
-      {
-        "id": "skill-23-4-f38282f5ed",
-        "name": "其他能力",
-        "name_en": "Other Abilities",
-        "type": "",
-        "description": "可飛行。",
-        "description_en": "Can fly."
+        "description": "經國王之血強化的熾天使繼承露娜利亞族之力，展現強大戰鬥能力。\n\n◎基本效果：普通攻擊時 12.5% 機率造成 5.25 倍暴擊傷害並使單體敵人暈眩 1.8 秒\n◎額外效果：可空中移動且攻擊速度增加 30%",
+        "description_en": "The Seraphim, enhanced by the King's blood, inherits the power of the Lunaria clan and displays formidable combat abilities.\n\n◎Basic Effect: 12.5% chance on basic attack to critically damage 5.25x and stun a single enemy for 1.8 seconds\n◎Additional Effect: Allows aerial movement and increases attack speed by 30%"
       }
     ]
   }

@@ -6,6 +6,7 @@ export function createSkillEditor(host) {
     host.innerHTML = draft.map((skill, index) => `<section class="skill-editor-card" data-skill-index="${index}">
       <div class="inline-actions">
         <strong>技能 ${index + 1}</strong>
+        ${/^[A-Za-z0-9]{4}$/.test(skill.id) ? `<code>${esc(skill.id)}</code>` : ''}
         <button type="button" data-skill-action="up" ${index === 0 ? 'disabled' : ''} aria-label="上移技能">↑</button>
         <button type="button" data-skill-action="down" ${index === draft.length - 1 ? 'disabled' : ''} aria-label="下移技能">↓</button>
         <button type="button" class="danger" data-skill-action="remove">刪除技能</button>
