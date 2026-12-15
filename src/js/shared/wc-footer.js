@@ -25,7 +25,7 @@ class MyFooter extends HTMLElement {
 
   _openEmail(event) {
     event.preventDefault();
-    const user = "jim";
+    const user = "huu";
     const domain = "nijidakku.cc";
     const subject = encodeURIComponent("【ORD網站使用者來信】");
 
