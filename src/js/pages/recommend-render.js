@@ -8,6 +8,13 @@ const ACTION_ICONS = {
   dismiss: actionIcon('<path d="m6 6 12 12M18 6 6 18"/>')
 };
 
+function renderKeyCode(keyCode, escapeHtml, translate) {
+  if (!keyCode) return '';
+  const code = escapeHtml(keyCode);
+  const label = escapeHtml(translate('recommend.copy_code'));
+  return `<button type="button" class="recommend-key-code" data-copy-key-code="${code}" title="${label}" aria-label="${label} (${code})">(${code})</button>`;
+}
+
 function renderRecommendationActions(record, indices, getDisplayName, escapeHtml, translate, isPinned, canDismiss) {
   const action = (data, label, icon, extra = '') => `<button type="button" class="recommend-card-action ${data === 'pinned-character' ? 'pinned-character-btn' : ''}" data-${data}="${escapeHtml(record.character_id)}" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}" ${extra}>${icon}</button>`;
   return `<div class="recommend-card-actions">
@@ -202,7 +209,8 @@ function renderMaterialTree(
   escapeHtml,
   trail = new Set(),
   parentPath = '',
-  getMaterialCompletion = null
+  getMaterialCompletion = null,
+  translate
 ) {
   const materials = record.materials || [];
   if (!materials.length) return '';
@@ -233,7 +241,7 @@ function renderMaterialTree(
       <span class="recommend-material-chip badge badge-${childRecord.level}">${escapeHtml(getLevelLabel(childRecord.level))}</span>
       <strong class="recommend-material-name">
         ${escapeHtml(getDisplayName(childRecord))}
-        ${childRecord.key_code ? `(${childRecord.key_code})` : ''}
+        ${renderKeyCode(childRecord.key_code, escapeHtml, translate)}
       </strong>
       ${ownedMark}
     `;
@@ -282,6 +290,7 @@ function renderOwnedCountCard(record, count, level, getDisplayName, escapeHtml) 
 }
 
 export {
+  renderKeyCode,
   renderRecommendationActions,
   renderRecommendationMeta,
   renderMaterialPreview,

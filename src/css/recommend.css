@@ -621,6 +621,40 @@ button.recommend-filter-toggle {
   overflow-wrap: anywhere;
 }
 
+button.recommend-key-code {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+button.recommend-key-code:hover,
+button.recommend-key-code:focus-visible {
+  color: var(--primary-color);
+  background: transparent;
+  transform: none;
+}
+
+.recommend-key-code-status:not(:empty) {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  max-width: calc(100vw - 32px);
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: #273548;
+  color: #fff;
+  pointer-events: none;
+}
+
 .recommend-material-row .branch-toggle-hint {
   display: flex;
   margin: 0 0 0 auto;

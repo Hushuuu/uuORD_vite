@@ -15,6 +15,7 @@ import {
 } from './recommend-algorithm.js';
 import {
   renderMaterialPreview as renderMaterialPreviewUtil,
+  renderKeyCode,
   renderRecommendationActions,
   renderRecommendationMeta,
   renderPinnedCharacters,
@@ -67,6 +68,8 @@ function initRecommendPage(records) {
     const ownedTabs = document.getElementById('recommendOwnedTabs');
     const ownedPanels = document.getElementById('recommendOwnedPanels');
     const resultList = document.getElementById('recommendResultList');
+    const keyCodeCopyStatus = document.getElementById('recommendKeyCodeCopyStatus');
+    let keyCodeCopyStatusTimer;
     const pinnedList = document.getElementById('recommendPinnedList');
     const recommendSearchInput = document.getElementById('recommendSearchInput');
     const summary = document.getElementById('recommendSummary');
@@ -190,7 +193,7 @@ function initRecommendPage(records) {
       };
       container.innerHTML = `
         <ul class="recommend-material-tree">
-          ${renderMaterialTreeUtil(record, inventory, indices, getLevelLabel, getDisplayName, escapeHtml, trail, details.dataset.treeKey, getMaterialCompletion)}
+          ${renderMaterialTreeUtil(record, inventory, indices, getLevelLabel, getDisplayName, escapeHtml, trail, details.dataset.treeKey, getMaterialCompletion, t)}
         </ul>
       `;
       details.dataset.treeLoaded = 'true';
@@ -406,7 +409,7 @@ function initRecommendPage(records) {
                         </div>
                         <div class="recommend-card-heading">
                           <div class="recommend-card-top">
-                            <strong>${escapeHtml(getDisplayName(record))} ${record.key_code ? `(${escapeHtml(record.key_code)})` : ''}</strong>
+                            <strong>${escapeHtml(getDisplayName(record))} ${renderKeyCode(record.key_code, escapeHtml, t)}</strong>
                             <span class="recommend-card-completion">${(completion * 100).toFixed(0)}%</span>
                           </div>
                           ${renderRecommendationActions(record, indices, getDisplayName, escapeHtml, t, isPinned, DEFAULT_SHOW_AMOUNT !== 100)}
@@ -654,7 +657,23 @@ function initRecommendPage(records) {
       setOwnedCardCount(level, characterId, delta);
     });
 
-    resultList.addEventListener('click', (event) => {
+    resultList.addEventListener('click', async (event) => {
+      const copyButton = event.target.closest('[data-copy-key-code]');
+      if (copyButton) {
+        event.preventDefault();
+        try {
+          await navigator.clipboard.writeText(copyButton.dataset.copyKeyCode);
+          keyCodeCopyStatus.textContent = `${t('recommend.copy_success')} ${copyButton.dataset.copyKeyCode}`;
+        } catch (error) {
+          console.error('Failed to copy key code:', error);
+          keyCodeCopyStatus.textContent = t('recommend.copy_failed');
+        }
+        clearTimeout(keyCodeCopyStatusTimer);
+        keyCodeCopyStatusTimer = setTimeout(() => {
+          keyCodeCopyStatus.textContent = '';
+        }, 2500);
+        return;
+      }
       const skillButton = event.target.closest('[data-view-skills]');
       if (skillButton) {
         const record = indices.byCharacterId.get(skillButton.dataset.viewSkills);
