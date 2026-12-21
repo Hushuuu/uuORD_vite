@@ -15,13 +15,19 @@ function renderKeyCode(keyCode, escapeHtml, translate) {
   return `<button type="button" class="recommend-key-code" data-copy-key-code="${code}" title="${label}" aria-label="${label} (${code})">(${code})</button>`;
 }
 
-function renderRecommendationActions(record, indices, getDisplayName, escapeHtml, translate, isPinned, canDismiss) {
+function renderRecommendationActionButtons(record, escapeHtml, translate, isPinned, canDismiss = false) {
   const action = (data, label, icon, extra = '') => `<button type="button" class="recommend-card-action ${data === 'pinned-character' ? 'pinned-character-btn' : ''}" data-${data}="${escapeHtml(record.character_id)}" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}" ${extra}>${icon}</button>`;
-  return `<div class="recommend-card-actions">
-    ${renderUpwardCharacterAction(record, indices, getDisplayName, escapeHtml, translate)}
+  return `
     ${getSkills(record).length ? action('view-skills', translate('recommend.actions.skills'), SKILL_ICON, 'aria-haspopup="dialog"') : ''}
     ${action('pinned-character', translate(isPinned ? 'recommend.actions.unpin' : 'recommend.actions.pin'), ACTION_ICONS.pin, `aria-pressed="${Boolean(isPinned)}"`)}
     ${canDismiss ? action('dismiss-character', translate('recommend.actions.dismiss'), ACTION_ICONS.dismiss) : ''}
+  `;
+}
+
+function renderRecommendationActions(record, indices, getDisplayName, escapeHtml, translate, isPinned, canDismiss) {
+  return `<div class="recommend-card-actions">
+    ${renderUpwardCharacterAction(record, indices, getDisplayName, escapeHtml, translate)}
+    ${renderRecommendationActionButtons(record, escapeHtml, translate, isPinned, canDismiss)}
   </div>`;
 }
 
@@ -292,6 +298,7 @@ function renderOwnedCountCard(record, count, level, getDisplayName, escapeHtml) 
 export {
   renderKeyCode,
   renderRecommendationActions,
+  renderRecommendationActionButtons,
   renderRecommendationMeta,
   renderMaterialPreview,
   renderPinnedCharacters,

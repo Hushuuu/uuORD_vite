@@ -407,30 +407,48 @@ button.recommend-filter-toggle {
   padding: 4px 10px;
 }
 
-.recommend-level-tabs {
+.recommend-level-tabs,
+.recommend-simple-result-tabs {
+  display: flex;
   width: 100%;
+  flex-basis: 100%;
+  flex-wrap: nowrap;
   gap: 4px;
+  min-width: 0;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--border-color);
 }
 
-.recommend-level-tabs:empty {
+.recommend-level-tabs:empty,
+.recommend-simple-result-tabs[hidden] {
   display: none;
 }
 
-.recommend-level-tab {
-  padding: 4px 8px;
-  border: 1px solid var(--border-color);
-  border-radius: 4px;
-  background: rgba(255, 255, 255, 0.05);
+button.recommend-level-tab,
+button.recommend-simple-result-tab {
+  flex: 0 0 auto;
+  min-height: 32px;
+  padding: 5px 12px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 5px 5px 0 0;
+  background: transparent;
   color: var(--muted-color);
-  font-size: 0.875rem;
-  cursor: pointer;
+  font-size: 0.8rem;
+  box-shadow: none;
 }
 
-.recommend-level-tab.active {
-  border-color: var(--primary-color);
-  background: rgba(245, 158, 11, 0.18);
-  color: #ffd28a;
-  font-weight: 700;
+button.recommend-level-tab[aria-pressed="true"],
+button.recommend-simple-result-tab[aria-pressed="true"] {
+  border-bottom-color: var(--primary-color);
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--text-color);
+}
+
+button.recommend-level-tab:focus-visible,
+button.recommend-simple-result-tab:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: -2px;
 }
 
 .recommend-result-list {

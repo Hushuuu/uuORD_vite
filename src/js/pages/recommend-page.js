@@ -32,6 +32,7 @@ import {
   removePinnedCharacter,
 } from './recommend-storage.js';
 import { createTmoPoller } from './recommend-tmo.js';
+import { createSimpleRarityFilter, renderSimpleRanking } from './recommend-simple.js';
 import { initOwnedHistorySection } from './recommend-owned-histories.js';
 import { encodeTeamCharacterIds } from './../shared/team-codec.js';
 
@@ -112,6 +113,15 @@ function initRecommendPage(records) {
     let activeResultLevel = null;
     let recommendationSearchQuery = '';
     let renderedPinnedHtml = '';
+    let isSimpleView = false;
+    const simpleRarityFilter = createSimpleRarityFilter(
+      document.getElementById('recommendSimpleRarityOptions'),
+      document.getElementById('recommendSimpleResultTabs'),
+      targetOptions,
+      escapeHtml,
+      t,
+      scheduleRecommendationsRender
+    );
 
     function normalizeSearchText(value) {
       return String(value || '').normalize('NFKC').toLowerCase();
@@ -287,8 +297,22 @@ function initRecommendPage(records) {
     // 固定禁止推薦
     const defaultDismissedIds = ['2-12', '4-7', '4-46', '5-41', '6-10', '10-1'];
 
+    function compareRecommendationCompletion(left, right) {
+      if (right.completionRatio !== left.completionRatio) {
+        return right.completionRatio - left.completionRatio;
+      }
+
+      const shortageCompare = compareMissingTierCountsUtil(left.missingTierCounts, right.missingTierCounts, shortagePriorityLevels);
+      if (shortageCompare !== 0) {
+        return shortageCompare;
+      }
+
+      return compareRecords(left.record, right.record);
+    }
+
     function computeRecommendations() {
-      const selectedTargetLevels = [...targetState.selectedTargetLevels].sort((left, right) => left - right);
+      const targetLevels = isSimpleView ? simpleRarityFilter.getActiveLevels() : targetState.selectedTargetLevels;
+      const selectedTargetLevels = [...targetLevels].sort((left, right) => left - right);
       const inventory = createCurrentInventory();
       const selectedTargetSkillTypes = [...targetState.checkedSkillTypes];
 
@@ -307,8 +331,8 @@ function initRecommendPage(records) {
           const candidates = records
             .filter((record) => record.level === targetLevel 
             && (pinnedCharacterIds.has(record.character_id) || !defaultDismissedIds.includes(record.character_id))
-            && matchesRecommendationSearch(record)
-            && matchesTargetSkillTypes(record))
+            && (isSimpleView || matchesRecommendationSearch(record))
+            && (isSimpleView || matchesTargetSkillTypes(record)))
             .map((record) => {
               // 整張配方共用同一份庫存，素材扣完才列入缺料。
               const analyzeResult = analyzeRecipe(record.character_id, inventory);
@@ -323,7 +347,13 @@ function initRecommendPage(records) {
                 completionRatio,
                 isPinned: pinnedCharacterIds.has(record.character_id),
               };
-            })
+            });
+
+          if (isSimpleView) {
+            return { targetLevel, candidates };
+          }
+
+          const advancedCandidates = candidates
             .sort((left, right) => {
               // pinned first
               if (left.isPinned && !right.isPinned) {
@@ -332,22 +362,12 @@ function initRecommendPage(records) {
               if (!left.isPinned && right.isPinned) {
                 return 1;
               }
-              // 🌟 排序策略 1：優先推薦「完成度（Ratio）最高」的（從 1.0 降序到 0.0）
-              if (right.completionRatio !== left.completionRatio) {
-                return right.completionRatio - left.completionRatio;
-              }
-              // 🌟 排序策略 2：如果完成度一樣，再比對缺口分布（先比高難度缺口）
-              const shortageCompare = compareMissingTierCountsUtil(left.missingTierCounts, right.missingTierCounts, shortagePriorityLevels);
-              if (shortageCompare !== 0) {
-                return shortageCompare;
-              }
-
-              return compareRecords(left.record, right.record);
+              return compareRecommendationCompletion(left, right);
             })
             .filter(({ record }) => !dismissedCharacterIds.has(record.character_id))
             .slice(0, DEFAULT_SHOW_AMOUNT);
 
-          return { targetLevel, candidates };
+          return { targetLevel, candidates: advancedCandidates };
         })
         .filter((group) => group.candidates.length > 0);
 
@@ -372,6 +392,19 @@ function initRecommendPage(records) {
       resultList.querySelectorAll('details[open][data-tree-key]').forEach((el) => {
         openKeys.add(el.dataset.treeKey);
       });
+
+      if (isSimpleView) {
+        resultList.innerHTML = renderSimpleRanking(recommendations, {
+          compareCompletion: compareRecommendationCompletion,
+          indices,
+          getDisplayName,
+          getLevelLabel,
+          escapeHtml,
+          translate: t,
+        });
+        restoreOpenMaterialTrees(openKeys);
+        return;
+      }
 
       if (selectedTargetLevels.length === 0) {
         // summary.textContent = i18n.t('recommend.noTargetRaritySelected');
@@ -446,7 +479,11 @@ function initRecommendPage(records) {
         .join('');
       //scroll to top
       //resultList.scrollTo({ top: 0, behavior: 'smooth' });
-      // 恢復先前展開的狀態
+      restoreOpenMaterialTrees(openKeys);
+      renderLevelTabs(selectedTargetLevels);
+    }
+
+    function restoreOpenMaterialTrees(openKeys) {
       if (openKeys.size > 0) {
         resultList.querySelectorAll('details[data-tree-key]').forEach((el) => {
           if (openKeys.has(el.dataset.treeKey)) {
@@ -455,7 +492,6 @@ function initRecommendPage(records) {
           }
         });
       }
-      renderLevelTabs(selectedTargetLevels);
     }
 
     function renderLevelTabs(selectedTargetLevels) {
@@ -475,8 +511,8 @@ function initRecommendPage(records) {
       }
 
       recommendLevelTab.innerHTML = selectedTargetLevels
-        .map((level) => `<a class="recommend-level-tab ${level === activeResultLevel ? 'active' : ''}" data-level="${level}">
-          ${escapeHtml(getLevelLabel(level))}</a>`)
+        .map((level) => `<button type="button" class="recommend-level-tab" data-level="${level}">
+          ${escapeHtml(getLevelLabel(level))}</button>`)
         .join('');
       setActiveResultLevel(activeResultLevel);
     }
@@ -484,7 +520,9 @@ function initRecommendPage(records) {
     function setActiveResultLevel(level) {
       activeResultLevel = level;
       document.querySelectorAll('.recommend-level-tab').forEach((button) => {
-        button.classList.toggle('active', Number(button.dataset.level) === level);
+        const selected = Number(button.dataset.level) === level;
+        button.classList.toggle('active', selected);
+        button.setAttribute('aria-pressed', String(selected));
       });
       resultList.querySelectorAll('.recommend-result-group').forEach((group) => {
         group.classList.toggle('collapsed', Number(group.dataset.level) !== level);
@@ -676,6 +714,7 @@ function initRecommendPage(records) {
       }
       const skillButton = event.target.closest('[data-view-skills]');
       if (skillButton) {
+        event.preventDefault();
         const record = indices.byCharacterId.get(skillButton.dataset.viewSkills);
         if (record) openSkills(record, getDisplayName(record), i18n?.getLang() === 'en');
         return;
@@ -691,6 +730,7 @@ function initRecommendPage(records) {
       const pinButton = event.target.closest('[data-pinned-character]');
       let pinnedId = '';
       if (pinButton) {
+        event.preventDefault();
         needRender = true;
         pinnedId = String(pinButton.dataset.pinnedCharacter || '');
         if(!togglePinnedCharacterUtil(pinnedId)){
@@ -768,6 +808,21 @@ function initRecommendPage(records) {
     const workspace = document.getElementById('recommendWorkspace');
     const autoModeControls = workspace.querySelectorAll('[data-auto-only]');
     const modeLabel = document.getElementById('recommendModeLabel');
+    const viewToggle = document.getElementById('recommendViewToggle');
+
+    function setSimpleView(simple) {
+      isSimpleView = simple;
+      workspace.classList.toggle('recommend-simple', simple);
+      const labelKey = simple ? 'recommend.mode.advanced_view' : 'recommend.mode.simple_view';
+      viewToggle.dataset.i18n = labelKey;
+      viewToggle.textContent = t(labelKey);
+      if (simple) {
+        skillTypeFilter.closeOptions();
+      }
+      scheduleRecommendationsRender();
+    }
+
+    viewToggle.addEventListener('click', () => setSimpleView(!isSimpleView));
 
     function stopAutoSync() {
       if (tmoToggle.checked) {
@@ -789,6 +844,7 @@ function initRecommendPage(records) {
           element.hidden = isAuto;
         });
         modeLabel.textContent = t(`recommend.mode.${isAuto ? 'auto_label' : 'manual_title'}`);
+        setSimpleView(false);
         // 手動模式直接展開角色數量，讓使用者可以立即輸入。
         if (!isAuto) {
           ownedTabs.classList.remove('collapsed');

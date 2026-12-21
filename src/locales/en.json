@@ -870,6 +870,8 @@
         "recommended": "Recommended",
         "auto_title": "Automatically update owned characters",
         "auto_label": "Auto sync",
+        "simple_view": "Simple view",
+        "advanced_view": "Advanced view",
         "auto_desc": "Connect your game data to sync characters and counts, and update recommendations automatically.",
         "benefit_sync": "No need to enter character counts one by one",
         "benefit_live": "Follow recommendations while you play",
@@ -890,6 +892,13 @@
       "brand_subtitle": "Recommend the closest craft based on owned characters",
       "owned_title": "Owned Basic Characters",
       "result_title": "Recommendations",
+      "simple": {
+        "merged": "Combined",
+        "character": "Character",
+        "completion": "Completion",
+        "result_rarity": "Recommendation rarity",
+        "empty": "No recommendations for the selected rarities."
+      },
       "result_desc": "Shows top 10 suggestions; click x to recommend other characters",
       "search_label": "Search recommended characters",
       "search_placeholder": "Enter a name, English name, or code",

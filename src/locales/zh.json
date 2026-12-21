@@ -870,6 +870,8 @@
         "recommended": "推薦使用",
         "auto_title": "自動更新擁有角色",
         "auto_label": "自動同步",
+        "simple_view": "簡易版",
+        "advanced_view": "進階版",
         "auto_desc": "連接遊戲資料，自動同步角色與數量，推薦結果隨之更新。",
         "benefit_sync": "不用逐一輸入角色數量",
         "benefit_live": "自動同步，邊玩邊看",
@@ -890,6 +892,13 @@
       "brand_subtitle": "根據現有角色，推薦最接近的合成",
       "owned_title": "擁有基本角色",
       "result_title": "推薦結果",
+      "simple": {
+        "merged": "合併",
+        "character": "角色",
+        "completion": "完成度",
+        "result_rarity": "推薦結果稀有度",
+        "empty": "此稀有度沒有可推薦的角色。"
+      },
       "result_desc": "顯示前10個建議，點x可推薦其他角色",
       "search_label": "搜尋角色",
       "search_placeholder": "輸入角色名稱、英文名",

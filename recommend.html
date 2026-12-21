@@ -76,6 +76,7 @@
     }
   </style>
   <link rel="stylesheet" href="/src/css/recommend.css">
+  <link rel="stylesheet" href="/src/css/recommend-simple.css">
   <link rel="stylesheet" href="/src/css/clear-histories.css">
 </head>
 
@@ -146,6 +147,8 @@
               </label>
             </div>
             <div class="recommend-mode-utilities">
+              <button id="recommendViewToggle" type="button" class="secondary recommend-compact-button"
+                data-auto-only hidden data-i18n="recommend.mode.advanced_view">進階版</button>
               <button type="button" class="secondary recommend-compact-button" data-tmo-tutorial data-auto-only hidden
                 data-i18n="recommend.mode.tutorial">查看設定教學</button>
               <button id="recommendChangeModeBtn" type="button" class="secondary recommend-compact-button">
@@ -156,7 +159,7 @@
               </button>
             </div>
           </div>
-          <div class="recommend-filter-heading">
+          <div class="recommend-filter-heading" data-advanced-only>
             <h2 data-i18n="field.searchConditions">搜尋條件</h2>
             <button id="collapseFilterBtn" type="button"
               class="secondary recommend-compact-button recommend-filter-toggle"
@@ -167,7 +170,12 @@
               </svg>
             </button>
           </div>
-          <div class="controls-grid">
+          <div id="recommendSimpleRarity" class="recommend-simple-rarity" data-simple-only>
+            <span class="field-label" id="recommendSimpleRarityLabel" data-i18n="recommend.target_rarity">目標稀有度</span>
+            <div id="recommendSimpleRarityOptions" class="recommend-simple-rarity-options" role="group"
+              aria-labelledby="recommendSimpleRarityLabel"></div>
+          </div>
+          <div class="controls-grid" data-advanced-only>
             <div id="recommendRarityFilter" class="field-group" style="grid-column: span 4;">
               <div class="recommend-filter-field-heading">
                 <span class="field-label" data-i18n="recommend.target_rarity">目標稀有度</span>
@@ -177,7 +185,7 @@
               </div>
               <div id="recommendTargetLevelGrid" class="checkbox-badge-grid recommend-target-grid"></div>
             </div>
-            <div id="recommendSkillFilter" class="field-group" style="grid-column: span 4;">
+            <div id="recommendSkillFilter" class="field-group" data-advanced-only style="grid-column: span 4;">
               <div class="recommend-filter-field-heading">
                 <span class="field-label" data-i18n="recommend.target_skill_type">技能類型</span>
                 <button id="recommendResetSkillsBtn" type="button" class="secondary recommend-compact-button"
@@ -191,7 +199,7 @@
               <select id="recommendOwnedSelect" multiple class=""></select>
               <div class="helper-text"></div>
             </div>
-            <div class="field-group" style="grid-column: span 4;">
+            <div class="field-group" data-advanced-only style="grid-column: span 4;">
               <span class="field-label" data-i18n="field.actions">操作</span>
               <div class="controls-actions recommend-filter-actions">
                 <button id="recommendRefreshBtn" type="button" class="recommend-compact-button" data-manual-only
@@ -252,7 +260,7 @@
                   <button id="recommendShowLessBtn" type="button" class="secondary" style="display: none;"
                     data-i18n="action.showLess">顯示較少筆數(效能提升)</button>
                 </div>
-                <button id="recommendPinnedBtn" type="button" class="secondary recommend-compact-button"
+                <button id="recommendPinnedBtn" type="button" class="secondary recommend-compact-button" data-advanced-only
                   popovertarget="recommendPinnedPopover">
                   <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M9 3h6v6l3 4v2H6v-2l3-4zm3 12v6" />
@@ -265,13 +273,16 @@
                   <button id="recommendClearPinnedBtn" type="button" class="secondary"
                     data-i18n="action.clearPinned">清空</button>
                 </div>
-                <div class="recommend-search">
+                <div class="recommend-search" data-advanced-only>
                   <label class="field-label" for="recommendSearchInput"
                     data-i18n="recommend.search_label">搜尋推薦角色</label>
                   <input id="recommendSearchInput" class="field-input" type="search" autocomplete="off"
                     data-i18n-placeholder="recommend.search_placeholder" placeholder="輸入角色名稱、英文名或代碼">
                 </div>
-                <div id="recommendLevelTab" class="recommend-level-tabs"></div>
+                <div id="recommendLevelTab" class="recommend-level-tabs" data-advanced-only role="group"
+                  aria-label="推薦結果稀有度" data-i18n-aria-label="recommend.simple.result_rarity"></div>
+                <div id="recommendSimpleResultTabs" class="recommend-simple-result-tabs" data-simple-only hidden
+                  role="group" aria-label="推薦結果稀有度" data-i18n-aria-label="recommend.simple.result_rarity"></div>
               </div>
               <div id="recommendResultList" class="recommend-result-list"></div>
               <div id="recommendKeyCodeCopyStatus" class="recommend-key-code-status" role="status"></div>
