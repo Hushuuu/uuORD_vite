@@ -7677,9 +7677,9 @@ const ORD_DATA = [
   {
     "character_id": "7-1",
     "level": 7,
-    "name": "可亞拉(克爾拉) 革命軍",
-    "kr_name": "코알라 혁명군 - 어인공수도대리사범",
-    "en_name": "Koala",
+    "name": "可亞拉 革命軍代理教官",
+    "kr_name": "코알라 혁명군대리사범",
+    "en_name": "Koala Revolutionary Army Proxy Instructor",
     "materials": [
       {
         "material_id": "5-7"
@@ -7743,9 +7743,9 @@ const ORD_DATA = [
   {
     "character_id": "7-2",
     "level": 7,
-    "name": "奎因 三災",
-    "kr_name": "퀸 삼재해:역재",
-    "en_name": "Queen",
+    "name": "奎因 逆轉重生的改造人",
+    "kr_name": "퀸 역재의사이보그",
+    "en_name": "Queen Cyborg of Reverse Rebirth",
     "materials": [
       {
         "material_id": "5-15"
@@ -7817,9 +7817,9 @@ const ORD_DATA = [
   {
     "character_id": "7-3",
     "level": 7,
-    "name": "黑瑪利亞 蜘蛛果實",
-    "kr_name": "블랙마리아",
-    "en_name": "Black Maria",
+    "name": "黑瑪麗亞 魅惑的瑪麗亞",
+    "kr_name": "블랙마리아 환혹의마리아네트",
+    "en_name": "Black Maria The Bewitching Marianet",
     "materials": [
       {
         "material_id": "5-30"
@@ -7905,9 +7905,9 @@ const ORD_DATA = [
   {
     "character_id": "7-4",
     "level": 7,
-    "name": "巴吉斯",
-    "kr_name": "왜곡됨",
-    "en_name": "Burgess",
+    "name": "巴吉斯 怪力冠軍",
+    "kr_name": "버제스 괴력의챔피언",
+    "en_name": "Burgess Champion of immense strength",
     "materials": [
       {
         "material_id": "6-19"
@@ -7963,9 +7963,9 @@ const ORD_DATA = [
   {
     "character_id": "7-5",
     "level": 7,
-    "name": "艾斯 炎帝",
-    "kr_name": "에이스",
-    "en_name": "Ace",
+    "name": "艾斯 海賊王之子",
+    "kr_name": "에이스 해적왕의아들",
+    "en_name": "Ace Son of the Pirate King",
     "materials": [
       {
         "material_id": "5-9"
@@ -8031,8 +8031,8 @@ const ORD_DATA = [
     "character_id": "7-6",
     "level": 7,
     "name": "培羅娜 幽靈公主",
-    "kr_name": "페로나 고스트 프린세스",
-    "en_name": "Perona",
+    "kr_name": "페로나 고스트프린세스",
+    "en_name": "Perona Ghost Princess",
     "materials": [
       {
         "material_id": "5-5"
@@ -9402,9 +9402,9 @@ const ORD_DATA = [
   {
     "character_id": "10-2",
     "level": 10,
-    "name": "貝加龐克 (S-鯊魚)",
-    "kr_name": "닥터 베가펑크 (샤크) 세계 최고의 과학자",
-    "en_name": "Dr. Vegapunk (S-Shark)",
+    "name": "貝加龐克 (S-鯊魚) 世界第一科學家",
+    "kr_name": "닥터 베가펑크 (샤크) 세계최고의과학자",
+    "en_name": "Dr. Vegapunk (S-Shark) World's best scientist",
     "materials": [
       {
         "material_id": "23-2"
@@ -9588,9 +9588,9 @@ const ORD_DATA = [
   {
     "character_id": "10-3",
     "level": 10,
-    "name": "貝加龐克 (S-蛇)",
-    "kr_name": "닥터 베가펑크 (스네이크) 세계 최고의 과학자",
-    "en_name": "Dr. Vegapunk (S-Snake)",
+    "name": "貝加龐克 (S-蛇) 世界第一科學家",
+    "kr_name": "닥터 베가펑크 (스네이크) 세계최고의과학자",
+    "en_name": "Dr. Vegapunk (S-Snake) World's best scientist",
     "materials": [
       {
         "material_id": "23-1"
@@ -9774,9 +9774,9 @@ const ORD_DATA = [
   {
     "character_id": "10-4",
     "level": 10,
-    "name": "貝加龐克 (S-熊)",
-    "kr_name": "닥터 베가펑크 (베어) 세계 최고의 과학자",
-    "en_name": "Dr. Vegapunk (S-Bear)",
+    "name": "貝加龐克 (S-熊) 世界第一科學家",
+    "kr_name": "닥터 베가펑크 (베어) 세계최고의과학자",
+    "en_name": "Dr. Vegapunk (S-Bear) World's best scientist",
     "materials": [
       {
         "material_id": "23-3"
@@ -9960,9 +9960,9 @@ const ORD_DATA = [
   {
     "character_id": "10-6",
     "level": 10,
-    "name": "貝加龐克 (S-鷹)",
-    "kr_name": "닥터 베가펑크 (호크) 세계 최고의 과학자",
-    "en_name": "Dr. Vegapunk (S-Eagle)",
+    "name": "貝加龐克 (S-鷹) 世界第一科學家",
+    "kr_name": "닥터 베가펑크 (호크) 세계최고의과학자",
+    "en_name": "Dr. Vegapunk (S-Eagle) World's best scientist",
     "materials": [
       {
         "material_id": "23-4"
@@ -10146,9 +10146,9 @@ const ORD_DATA = [
   {
     "character_id": "10-7",
     "level": 10,
-    "name": "珠寶·波妮 大胃王",
-    "kr_name": "주얼리 보니",
-    "en_name": "Jewelry Bonney",
+    "name": "珠寶·波妮 扭曲的未來",
+    "kr_name": "주얼리 보니 일그러진미래",
+    "en_name": "Jewelry Bonney Distorted Future",
     "materials": [
       {
         "material_id": "6-4"
@@ -10248,9 +10248,9 @@ const ORD_DATA = [
   {
     "character_id": "10-8",
     "level": 10,
-    "name": "索隆 修羅的劍士",
-    "kr_name": "롤로노아 조로 수라의 검사",
-    "en_name": "Zoro",
+    "name": "索隆 最強劍士",
+    "kr_name": "조로 최강의검사",
+    "en_name": "Zoro The Strongest Swordsman",
     "materials": [
       {
         "material_id": "5-22"
@@ -10269,7 +10269,7 @@ const ORD_DATA = [
       }
     ],
     "key_code": "zoro tr",
-    "remark": "秋水道具可另外提升",
+    "remark": "",
     "major": "",
     "suitable_partners": [],
     "skill_types": [
@@ -10371,9 +10371,9 @@ const ORD_DATA = [
   {
     "character_id": "10-10",
     "level": 10,
-    "name": "尤斯塔斯·基德",
-    "kr_name": "키드 유스타스'캡틴",
-    "en_name": "Kid",
+    "name": "基德 新世代的異類",
+    "kr_name": "키드 유스타스'캡틴 신세대의이단아",
+    "en_name": "Kid The Maverick of the New Generation",
     "materials": [
       {
         "material_id": "5-35"
@@ -10476,9 +10476,9 @@ const ORD_DATA = [
   {
     "character_id": "10-11",
     "level": 10,
-    "name": "魯夫 蛇人",
-    "kr_name": "루피 - 기어포스 다섯번째 황제",
-    "en_name": "Luffy Snake Man",
+    "name": "魯夫 蛇人 第五位海上皇帝",
+    "kr_name": "루피 스네이크맨 다섯번째황제",
+    "en_name": "Luffy Snake Man Fifth Emperor",
     "materials": [
       {
         "material_id": "5-33"
@@ -10584,9 +10584,9 @@ const ORD_DATA = [
   {
     "character_id": "10-12",
     "level": 10,
-    "name": "羅布·路基 CP0",
-    "kr_name": "로브 루치 CP.Zero",
-    "en_name": "Rob Lucci CP0",
+    "name": "羅布·路基 追逐黑色正義的白鳥",
+    "kr_name": "로브 루치 검은정의를좇는하얀새",
+    "en_name": "Rob Lucci White bird chasing black justice",
     "materials": [
       {
         "material_id": "5-36"
@@ -10715,9 +10715,9 @@ const ORD_DATA = [
   {
     "character_id": "10-13",
     "level": 10,
-    "name": "多弗朗明哥 德雷斯羅薩的惡夢",
-    "kr_name": "도플라밍고 \"어둠의 조커\" 드레스로자의 악몽",
-    "en_name": "Doflamingo Dressrosa",
+    "name": "多弗朗明哥 黑暗小丑",
+    "kr_name": "도플라밍고 어둠의조커",
+    "en_name": "Doflamingo Dark Joker",
     "materials": [
       {
         "material_id": "8-1"
@@ -10851,8 +10851,8 @@ const ORD_DATA = [
     "character_id": "10-14",
     "level": 10,
     "name": "藤虎 憤怒之虎",
-    "kr_name": "후지토라 해군 대장 '성난 보라호랑이'",
-    "en_name": "Fujitora",
+    "kr_name": "후지토라 분노하는맹호",
+    "en_name": "Fujitora Furious Tiger",
     "materials": [
       {
         "material_id": "5-37"
@@ -10957,9 +10957,9 @@ const ORD_DATA = [
   {
     "character_id": "10-15",
     "level": 10,
-    "name": "馬歇爾·D·汀奇 黑鬍子 震震與黑暗",
-    "kr_name": "마샬 · D · 티치 지진과 어둠의 검은수염",
-    "en_name": "Blackbeard",
+    "name": "馬歇爾·D·汀奇 卑鄙的黑暗策劃者",
+    "kr_name": "마샬 · D · 티치 치밀하고비열한어둠",
+    "en_name": "Blackbeard Meticulous and despicable darkness",
     "materials": [
       {
         "material_id": "5-24"
@@ -11058,9 +11058,9 @@ const ORD_DATA = [
   {
     "character_id": "10-16",
     "level": 10,
-    "name": "魯夫 冥王的弟子",
-    "kr_name": "몽키 · D · 루피 명왕 레일리의 제자",
-    "en_name": "Luffy",
+    "name": "魯夫 將成為海賊王的男人",
+    "kr_name": "몽키 · D · 루피 해적왕이될사나이",
+    "en_name": "Luffy The Man Who Would Become the Pirate King",
     "materials": [
       {
         "material_id": "5-33"
@@ -11165,8 +11165,8 @@ const ORD_DATA = [
     "character_id": "10-17",
     "level": 10,
     "name": "巴吉魯·霍金斯 命運的魔術師",
-    "kr_name": "바질 호킨스 운명을 점치는 마술사",
-    "en_name": "Basil Hawkins Fate Magician",
+    "kr_name": "바질 호킨스 운명의마술사",
+    "en_name": "Basil Hawkins Magician of Fate",
     "materials": [
       {
         "material_id": "5-22"
@@ -11280,7 +11280,7 @@ const ORD_DATA = [
     "character_id": "10-18",
     "level": 10,
     "name": "布魯克 靈魂之王",
-    "kr_name": "브룩 소울 킹",
+    "kr_name": "브룩 소울킹",
     "en_name": "Brook Soul King",
     "materials": [
       {
@@ -11407,9 +11407,9 @@ const ORD_DATA = [
   {
     "character_id": "10-19",
     "level": 10,
-    "name": "達絲琪 上校",
-    "kr_name": "대령 타시기",
-    "en_name": "Tashigi",
+    "name": "達絲琪 海軍女上校",
+    "kr_name": "타시기 해군의홍일점",
+    "en_name": "Tashigi The Navy's only female member",
     "materials": [
       {
         "material_id": "5-11"
@@ -11495,7 +11495,7 @@ const ORD_DATA = [
       },
       {
         "id": "A0JJ",
-        "name": "Yegeom 時雨",
+        "name": "快刀時雨",
         "name_en": "Yegeom Shigure",
         "type": "",
         "description": "達斯琪使用的儀式刀，刀名意為秋雨\n\n◎基本效果：升級至超越時，攻擊力提升至 5250▲\n　▶ 基礎攻擊速度提升降至 165%▼，攻擊速度提升增加至 7%▲\n◎觸發條件：普攻及技能觸發時 25% 機率\n◎傷害：{magic|500,000 魔法傷害}\n　▶ 以技能觸發此技能時，對單體敵人追加 {magic|500,000 魔法傷害}\n◎額外效果：暈眩單體敵人 2 秒",
@@ -11503,7 +11503,7 @@ const ORD_DATA = [
       },
       {
         "id": "A0C8",
-        "name": "肉食體型・達絲琪・Lv.2",
+        "name": "六式・達絲琪・Lv.2",
         "name_en": "Six Powers · Tashigi Lv.2",
         "type": "",
         "description": "【等級 1】\n以極快速度瞬間斬穿敵人的技巧\n\n◎發動條件 : 攻擊時 17% 機率\n◎範圍 : 450\n◎傷害 : {magic|350,000 + 力量 x 2500 + 基礎攻擊傷害 600% 的魔法傷害}\n\n【等級 2】\n以極快速度瞬間斬穿敵人的技巧\n\n◎發動條件 : 攻擊時 17% 機率\n◎範圍 : 450\n◎傷害 : {magic|(400,000 + 力量 x 3500 + 基礎攻擊傷害 375% 的魔法傷害)} x 2 次",
@@ -11514,9 +11514,9 @@ const ORD_DATA = [
   {
     "character_id": "10-20",
     "level": 10,
-    "name": "薩波 革命軍參謀長",
-    "kr_name": "사보 혁명군 참모총장",
-    "en_name": "Sabo",
+    "name": "薩波 革命軍參謀總長",
+    "kr_name": "사보 혁명군참모총장",
+    "en_name": "Sabo Chief of Staff of the Revolutionary Army",
     "materials": [
       {
         "material_id": "7-4"
@@ -11635,9 +11635,9 @@ const ORD_DATA = [
   {
     "character_id": "10-21",
     "level": 10,
-    "name": "香吉士 人妖島的倖存者",
-    "kr_name": "상디 뉴카마섬의 생존자",
-    "en_name": "Sanji",
+    "name": "香吉士 自地獄歸來者",
+    "kr_name": "상디 지옥에서돌아온자",
+    "en_name": "Sanji The One Who Returned from Hell",
     "materials": [
       {
         "material_id": "5-16"
@@ -11757,9 +11757,9 @@ const ORD_DATA = [
   {
     "character_id": "10-22",
     "level": 10,
-    "name": "紅髮 香克斯 頂上戰爭",
-    "kr_name": "샹크스 마린포드 정상해전 종결자",
-    "en_name": "Shanks",
+    "name": "香克斯 頂上戰爭終結者",
+    "kr_name": "샹크스 정상해전종결자",
+    "en_name": "Shanks Normal Naval Battle Terminator",
     "materials": [
       {
         "material_id": "5-39"
@@ -11869,9 +11869,9 @@ const ORD_DATA = [
   {
     "character_id": "10-23",
     "level": 10,
-    "name": "白星公主",
-    "kr_name": "시라호시 '포세이돈' 인어공주",
-    "en_name": "Shirahoshi",
+    "name": "白星 統治海王類的小美人魚",
+    "kr_name": "시라호시 해왕류를다스리는인어공주",
+    "en_name": "Shirahoshi The Little Mermaid Who Rules the Sea Kings",
     "materials": [
       {
         "material_id": "5-7"
@@ -11965,9 +11965,9 @@ const ORD_DATA = [
   {
     "character_id": "10-24",
     "level": 10,
-    "name": "荒牧 綠牛 新大將",
-    "kr_name": "아라마키 '신' 해군대장 - 초록소",
-    "en_name": "Ryokugyu",
+    "name": "新任海軍上將綠牛",
+    "kr_name": "아라마키 신해군대장초록소",
+    "en_name": "Ryokugyu New Navy Admiral Green",
     "materials": [
       {
         "material_id": "6-15"
@@ -12069,9 +12069,9 @@ const ORD_DATA = [
   {
     "character_id": "10-25",
     "level": 10,
-    "name": "赤犬 薩卡斯基 新元帥",
-    "kr_name": "아카이누 신 해군원수",
-    "en_name": "Akainu",
+    "name": "薩卡斯基 海軍上將赤犬",
+    "kr_name": "아카이누 해군원수붉은개",
+    "en_name": "Akainu Admiral Red Dog",
     "materials": [
       {
         "material_id": "5-29"
@@ -12296,9 +12296,9 @@ const ORD_DATA = [
   {
     "character_id": "10-27",
     "level": 10,
-    "name": "騙人布 G.O.D",
-    "kr_name": "우솝 G.O.D",
-    "en_name": "Usopp G.O.D",
+    "name": "騙人布-G.O.D 海上戰士",
+    "kr_name": "우솝 바다의전사",
+    "en_name": "Usopp Warrior of the Sea",
     "materials": [
       {
         "material_id": "5-6"
@@ -12429,9 +12429,9 @@ const ORD_DATA = [
   {
     "character_id": "10-28",
     "level": 10,
-    "name": "吉貝爾(甚平) 海俠",
-    "kr_name": "징베 어인협객",
-    "en_name": "Jinbe",
+    "name": "甚平 海俠",
+    "kr_name": "징베 바다의협객",
+    "en_name": "Jinbe Swordsman of the Sea",
     "materials": [
       {
         "material_id": "5-7"
@@ -12548,9 +12548,9 @@ const ORD_DATA = [
   {
     "character_id": "10-29",
     "level": 10,
-    "name": "喬巴 船醫",
-    "kr_name": "쵸파 밀짚모자 해적단 의사",
-    "en_name": "Chopper",
+    "name": "喬巴 馴鹿醫生",
+    "kr_name": "쵸파 순록의사!",
+    "en_name": "Chopper Reindeer Doctor!",
     "materials": [
       {
         "material_id": "5-21"
@@ -12661,8 +12661,8 @@ const ORD_DATA = [
     "character_id": "10-30",
     "level": 10,
     "name": "克比 海軍的未來",
-    "kr_name": "코비",
-    "en_name": "Kobe",
+    "kr_name": "코비 해군의미래",
+    "en_name": "Koby The future of the Navy",
     "materials": [
       {
         "material_id": "5-29"
@@ -12781,9 +12781,9 @@ const ORD_DATA = [
   {
     "character_id": "10-31",
     "level": 10,
-    "name": "庫贊 青雉 前大將",
-    "kr_name": "쿠잔 전 해군대장 아오키지",
-    "en_name": "Aokiji",
+    "name": "庫贊 海軍前上將青雉",
+    "kr_name": "쿠잔 전해군대장푸른꿩",
+    "en_name": "Aokiji General of the Blue Pheasant",
     "materials": [
       {
         "material_id": "5-25"
@@ -12889,9 +12889,9 @@ const ORD_DATA = [
   {
     "character_id": "10-32",
     "level": 10,
-    "name": "波魯薩利諾 黃猿",
-    "kr_name": "키자루 해군대장 노란 원숭이",
-    "en_name": "Kizaru",
+    "name": "波魯薩利諾 海軍上將黃猿",
+    "kr_name": "키자루 해군대장노란원숭이",
+    "en_name": "Kizaru Admiral Yellow Monkey",
     "materials": [
       {
         "material_id": "5-37"
@@ -13012,9 +13012,9 @@ const ORD_DATA = [
   {
     "character_id": "10-33",
     "level": 10,
-    "name": "托拉法爾加·羅 洛基波德事件主謀",
-    "kr_name": "트라팔가 로우 로키포트 사건의 주모자",
-    "en_name": "Trafalgar Law",
+    "name": "托拉法爾加·羅 獻上百顆心臟者",
+    "kr_name": "트라팔가 로우 백개의심장을바친자",
+    "en_name": "Trafalgar Law The one who dedicated a hundred hearts",
     "materials": [
       {
         "material_id": "5-8"
@@ -13125,9 +13125,9 @@ const ORD_DATA = [
   {
     "character_id": "10-34",
     "level": 10,
-    "name": "佛朗基 無敵的鋼鐵海賊",
-    "kr_name": "프랑키 무적의 아이언 파이러츠",
-    "en_name": "Franky Invincible Iron Pirate",
+    "name": "佛朗基 無敵鋼鐵海賊",
+    "kr_name": "프랑키 무적의아이언파이러츠",
+    "en_name": "Franky Invincible Iron Pirates",
     "materials": [
       {
         "material_id": "5-3"
@@ -13246,9 +13246,9 @@ const ORD_DATA = [
   {
     "character_id": "10-35",
     "level": 10,
-    "name": "娜美 維薩利亞島",
-    "kr_name": "나미 웨더리아의 항해사",
-    "en_name": "Nami",
+    "name": "娜美-維薩利亞島 晴空萬里",
+    "kr_name": "나미 날씨는맑음",
+    "en_name": "Nami The weather is clear",
     "materials": [
       {
         "material_id": "5-19"
@@ -13343,9 +13343,9 @@ const ORD_DATA = [
   {
     "character_id": "10-36",
     "level": 10,
-    "name": "妮可·羅賓 歐哈拉的最後生還者",
-    "kr_name": "니코 로빈 오하라의 마지막 생존자",
-    "en_name": "Nico Robin Last Survivor of Ohara",
+    "name": "妮可·羅賓 惡魔之子",
+    "kr_name": "니코 로빈 악마의자식",
+    "en_name": "Nico Robin The Devil's Child",
     "materials": [
       {
         "material_id": "5-36"
@@ -13455,9 +13455,9 @@ const ORD_DATA = [
   {
     "character_id": "11-1",
     "level": 11,
-    "name": "巴雷特",
-    "kr_name": "더글라스 불릿 괴물의 후계자",
-    "en_name": "Bullet",
+    "name": "巴雷特 怪物的繼承者",
+    "kr_name": "더글라스 불릿 괴물의후계자",
+    "en_name": "Bullet The Monster's Successor",
     "materials": [
       {
         "material_id": "5-14"
@@ -13576,9 +13576,9 @@ const ORD_DATA = [
   {
     "character_id": "11-2",
     "level": 11,
-    "name": "多拉格 革命軍首領",
-    "kr_name": "몽키 · D · 드래곤 혁명군의 수장",
-    "en_name": "Dragon",
+    "name": "多拉格 帶來暴風雨的風",
+    "kr_name": "몽키 · D · 드래곤 폭풍을몰아오는바람",
+    "en_name": "Dragon The wind that brings the storm",
     "materials": [
       {
         "material_id": "5-32"
@@ -13670,9 +13670,9 @@ const ORD_DATA = [
   {
     "character_id": "11-3",
     "level": 11,
-    "name": "席爾巴斯·雷利 冥王",
-    "kr_name": "실버즈 레일리 명왕",
-    "en_name": "Silverbay Rayleigh",
+    "name": "冥王雷利",
+    "kr_name": "실버즈 레일리 명왕실버즈레일리",
+    "en_name": "Silvers Rayleigh Silvers Rayleigh, the King of Dark King",
     "materials": [
       {
         "material_id": "5-20"
@@ -13782,8 +13782,8 @@ const ORD_DATA = [
     "character_id": "11-4",
     "level": 11,
     "name": "海道 百獸凱多",
-    "kr_name": "카이도 사황 '백수의 왕",
-    "en_name": "Kaido",
+    "kr_name": "카이도 백수의제왕카이도",
+    "en_name": "Kaido King of the Beasts Kaido",
     "materials": [
       {
         "material_id": "5-5"
@@ -13940,9 +13940,9 @@ const ORD_DATA = [
   {
     "character_id": "11-5",
     "level": 11,
-    "name": "捷風 (澤法) 鐵腕",
-    "kr_name": "제트 해군 스승 \"흑완의 Z",
-    "en_name": "Zepha",
+    "name": "澤法 信念的黑腕捷風",
+    "kr_name": "제트 신념의흑완제트",
+    "en_name": "Zepha Black Jet of Belief",
     "materials": [
       {
         "material_id": "5-25"
@@ -14056,9 +14056,9 @@ const ORD_DATA = [
   {
     "character_id": "11-6",
     "level": 11,
-    "name": "金獅子 獅鬼",
-    "kr_name": "금사자 시키 천신",
-    "en_name": "Shiki",
+    "name": "獅鬼 飛空的金獅子",
+    "kr_name": "시키 천신금사자시키",
+    "en_name": "Shiki Heavenly Golden Lion",
     "materials": [
       {
         "material_id": "5-14"
@@ -14162,9 +14162,9 @@ const ORD_DATA = [
   {
     "character_id": "11-7",
     "level": 11,
-    "name": "賈班",
-    "kr_name": "스코퍼 가반 로져 해적단의 검호",
-    "en_name": "Gaban",
+    "name": "賈班 食山者",
+    "kr_name": "스코퍼 가반 산먹깨비",
+    "en_name": "Gaban Mountain snail",
     "materials": [
       {
         "material_id": "5-39"
@@ -14265,9 +14265,9 @@ const ORD_DATA = [
   {
     "character_id": "11-8",
     "level": 11,
-    "name": "羅傑",
-    "kr_name": "골 · D · 로져 해왕",
-    "en_name": "Roger",
+    "name": "羅傑 海賊王哥爾D羅傑",
+    "kr_name": "골 · D · 로져 해적왕골D로져",
+    "en_name": "Roger Pirate King Gol D. Roger",
     "materials": [
       {
         "material_id": "5-9"
@@ -14371,9 +14371,9 @@ const ORD_DATA = [
   {
     "character_id": "11-9",
     "level": 11,
-    "name": "BIG MOM",
-    "kr_name": "빅 맘 사황 강철 풍선",
-    "en_name": "BIG MOM",
+    "name": "BIG MOM 暴食的鋼鐵氣球",
+    "kr_name": "빅 맘 탐식의강철풍선",
+    "en_name": "BIG MOM Gluttony's Steel Balloon",
     "materials": [
       {
         "material_id": "5-4"
@@ -14482,9 +14482,9 @@ const ORD_DATA = [
   {
     "character_id": "11-11",
     "level": 11,
-    "name": "戰國 大佛",
-    "kr_name": "센고쿠 부처님",
-    "en_name": "Sengoku Buddha",
+    "name": "戰國 佛之戰國",
+    "kr_name": "센고쿠 부처님센고쿠",
+    "en_name": "Sengoku Buddha Sengoku",
     "materials": [
       {
         "material_id": "5-34"
@@ -14587,9 +14587,9 @@ const ORD_DATA = [
   {
     "character_id": "11-12",
     "level": 11,
-    "name": "愛德華·紐蓋特 白鬍子 最強的男人",
-    "kr_name": "에드워드 뉴게이트 한시대를 주름잡던 대해적",
-    "en_name": "Whitebeard",
+    "name": "愛德華·紐蓋特 大海賊白鬍子",
+    "kr_name": "에드워드 뉴게이트 대해적흰수염",
+    "en_name": "Whitebeard Great Pirate",
     "materials": [
       {
         "material_id": "5-31"
@@ -14693,9 +14693,9 @@ const ORD_DATA = [
   {
     "character_id": "11-13",
     "level": 11,
-    "name": "卡普 海軍英雄",
-    "kr_name": "몽키 · D · 거프 해군영웅 주먹의 거프",
-    "en_name": "Garp",
+    "name": "海軍英雄卡普",
+    "kr_name": "몽키 · D · 거프 해군영웅거프",
+    "en_name": "Garp Navy Hero Garp",
     "materials": [
       {
         "material_id": "5-32"
@@ -14799,9 +14799,9 @@ const ORD_DATA = [
   {
     "character_id": "12-1",
     "level": 12,
-    "name": "魯夫 太陽神尼卡 (蛇人基底)",
-    "kr_name": "니카 (뱀초)",
-    "en_name": "Luffy Nika (Snake Man Base)",
+    "name": "魯夫 尼卡 太陽神",
+    "kr_name": "니카 태양의신",
+    "en_name": "Luffy Nika God of the Sun",
     "materials": [
       {
         "material_id": "10-11"
@@ -14911,9 +14911,9 @@ const ORD_DATA = [
   {
     "character_id": "12-2",
     "level": 12,
-    "name": "魯夫 太陽神尼卡",
-    "kr_name": "니카 (루초)",
-    "en_name": "Luffy Nika",
+    "name": "魯夫 尼卡 太陽神",
+    "kr_name": "니카 (루초) 태양의신",
+    "en_name": "Luffy Nika God of the Sun",
     "materials": [
       {
         "material_id": "10-16"
@@ -15023,9 +15023,9 @@ const ORD_DATA = [
   {
     "character_id": "12-3",
     "level": 12,
-    "name": "卡文迪許",
-    "kr_name": "해적왕자-롬멜의 카마이타치 카벤딧슈",
-    "en_name": "Cavendish",
+    "name": "卡文迪許 海賊王子",
+    "kr_name": "카벤딧슈 해적왕자",
+    "en_name": "Cavendish Pirate Prince",
     "materials": [
       {
         "material_id": "5-8"
@@ -15147,9 +15147,9 @@ const ORD_DATA = [
   {
     "character_id": "12-4",
     "level": 12,
-    "name": "光月御田",
-    "kr_name": "참된 호걸 코즈키 오뎅",
-    "en_name": "Oden",
+    "name": "光月御田 真正的英雄",
+    "kr_name": "코즈키 오뎅 참된호걸",
+    "en_name": "Oden A true hero",
     "materials": [
       {
         "material_id": "5-1"
@@ -15251,9 +15251,9 @@ const ORD_DATA = [
   {
     "character_id": "12-5",
     "level": 12,
-    "name": "美音 (Uta) 世界歌姬",
-    "kr_name": "세계의 가희 우타",
-    "en_name": "Uta",
+    "name": "美音 世界的歌姬",
+    "kr_name": "우타 세계의가희",
+    "en_name": "Uta World's Diva",
     "materials": [
       {
         "material_id": "5-39"
@@ -15390,9 +15390,9 @@ const ORD_DATA = [
   {
     "character_id": "12-6",
     "level": 12,
-    "name": "泰佐羅 黃金果實",
-    "kr_name": "황금제 길드 테조로",
-    "en_name": "Guild Tesoro",
+    "name": "泰佐羅 最強表演者",
+    "kr_name": "길드 테조로 최고의엔터테이너",
+    "en_name": "Guild Tesoro Best entertainer",
     "materials": [
       {
         "material_id": "5-6"
@@ -15504,9 +15504,9 @@ const ORD_DATA = [
   {
     "character_id": "12-8",
     "level": 12,
-    "name": "龍馬 傳說武士",
-    "kr_name": "전설의 사무라이 류마",
-    "en_name": "Shimotsuki Ryuma",
+    "name": "龍馬 傳說的武士",
+    "kr_name": "류마 전설의사무라이",
+    "en_name": "Shimotsuki Ryuma Legendary Samurai",
     "materials": [
       {
         "material_id": "5-8"
@@ -15611,9 +15611,9 @@ const ORD_DATA = [
   {
     "character_id": "12-9",
     "level": 12,
-    "name": "薇薇 阿拉巴斯坦公主",
-    "kr_name": "알라바스타의 왕녀-ver파이러츠 네펠타리 비비",
-    "en_name": "Vivi",
+    "name": "薇薇 海賊公主",
+    "kr_name": "네펠타리 비비 파이러츠왕녀",
+    "en_name": "Vivi Pirate Princess",
     "materials": [
       {
         "material_id": "9-9"
@@ -15727,8 +15727,8 @@ const ORD_DATA = [
     "character_id": "12-10",
     "level": 12,
     "name": "巴其 千兩小丑",
-    "kr_name": "천냥광대 버기",
-    "en_name": "Buggy",
+    "kr_name": "버기 천냥광대",
+    "en_name": "Buggy Thousand-Yang Clown",
     "materials": [
       {
         "material_id": "5-19"
@@ -15844,9 +15844,9 @@ const ORD_DATA = [
   {
     "character_id": "12-11",
     "level": 12,
-    "name": "漢考克 亞馬遜百合",
-    "kr_name": "아마존릴리의 여제 보아 핸콕",
-    "en_name": "Hancock Amazon Lily",
+    "name": "漢考克 亞馬遜百合的女帝",
+    "kr_name": "보아 핸콕 아마존릴리의여제",
+    "en_name": "Hancock The Empress of Amazon Lily",
     "materials": [
       {
         "material_id": "5-13"
@@ -15962,9 +15962,9 @@ const ORD_DATA = [
   {
     "character_id": "12-12",
     "level": 12,
-    "name": "喬拉可爾·密佛格 鷹眼 大劍豪",
-    "kr_name": "세계 최강의 대검호 쥬라클 미호크",
-    "en_name": "Juracle Mihawk",
+    "name": "鷹眼密佛格",
+    "kr_name": "쥬라클 미호크 매의눈미호크",
+    "en_name": "Juracle Mihawk Hawk-Eye Mihawk",
     "materials": [
       {
         "material_id": "7-6"
@@ -16060,9 +16060,9 @@ const ORD_DATA = [
   {
     "character_id": "12-13",
     "level": 12,
-    "name": "艾斯 火拳",
-    "kr_name": "화권의 포트거스.D.에이스",
-    "en_name": "Ace",
+    "name": "火拳艾斯",
+    "kr_name": "포트거스.D.에이스 화권의에이스",
+    "en_name": "Ace Ace of the Fire Fist",
     "materials": [
       {
         "material_id": "7-5"
