@@ -2103,7 +2103,7 @@ const ORD_DATA = [
     "skills": [
       {
         "id": "A03Q",
-        "name": "斬龍引・Lv.1",
+        "name": "格殺勿論・Lv.1",
         "name_en": "Chamsuk Yongin · Lv.1",
         "type": "",
         "description": "希留無情斬殺敵人。\n\n◎基本效果：攻擊時 15% 機率對單體敵人造成 {physical|25,000 物理傷害} 並暈眩 0.9 秒\n\n兇惡劍術\n◎發動條件：攻擊時 10% 機率\n◎傷害：若目標為路線怪，承受 {explosive|目前生命 15% 爆炸傷害}",
@@ -4031,7 +4031,7 @@ const ORD_DATA = [
         "name": "十字火",
         "name_en": "crucifix",
         "type": "",
-        "description": "以十字形火焰攻擊敵人。\n\n◎發動條件 : 氧化/回復技能發動時 25% 機率\n◎基本效果 : 以敵人為中心 500 範圍\n◎傷害 : {magic|200,000 魔法傷害}",
+        "description": "以十字形火焰攻擊敵人。\n\n◎發動條件 : 神火・不知火技能發動時 25% 機率\n◎基本效果 : 以敵人為中心 500 範圍\n◎傷害 : {magic|200,000 魔法傷害}",
         "description_en": "Attacks enemies with cross-shaped flames.\n\n◎Activation Condition: 25% chance when Oxidation/Recovery skill is activated\n◎Basic Effect: 500 range centered on the enemy\n◎Damage: 200,000 {magic|Magic Damage}"
       },
       {
@@ -6700,7 +6700,7 @@ const ORD_DATA = [
       },
       {
         "id": "A0C5",
-        "name": "斬龍引・Lv.2",
+        "name": "格殺勿論・Lv.2",
         "name_en": "Chamsuk Yongin · Lv.2",
         "type": "",
         "description": "希留無情斬殺敵人。\n\n◎基本效果：攻擊時 15% 機率造成四倍暴擊 + {magic|250,000 魔法傷害} 並暈眩 0.9 秒",
@@ -8394,7 +8394,7 @@ const ORD_DATA = [
         "name": "見聞色霸氣《強化》:: 卡塔庫栗型",
         "name_en": "Observation Haki · Katakuri (Enhanced)",
         "type": "",
-        "description": "【等級 1】\n他能看見少許未來的見聞色霸氣，能有效應對先行威脅。\n\n◎基本效果：BOSS、狂暴、故事：每次攻擊 5.25 倍暴擊 + 暈眩 0.1 秒\n◎霸氣：敵人接近自身周圍 850 半徑內時 20% 機率發動\n◎範圍：500\n◎傷害：{physical|450,000 物理傷害}\n　▶ 對單一敵人造成 {physical|4.5 百萬物理傷害}\n◎額外效果：技能發動時，6 破甲\n　▶ 對 BOSS 與狂暴單位以 100% 機率發動\n　▶ 霸氣對每個實體僅發動一次，不與其他霸氣疊加。\n\n【等級 2】\n他能看見少許未來的見聞色霸氣，能有效應對先行威脅。\n\n◎基本效果：BOSS。狂暴、故事模式：每次攻擊 6.25 倍暴擊 + 暈眩 0.1 秒\n◎霸氣：敵人接近自身周圍 850 半徑內時以 100% 機率發動\n◎範圍：500\n◎傷害：{physical|450,000 物理傷害}\n　▶ 對單一敵人造成 {physical|4.5 百萬物理傷害}\n◎額外效果：技能發動時，6 破甲\n　▶ 霸氣對每個實體僅發動一次，不與其他霸氣疊加。",
+        "description": "【等級 1】\n他能看見少許未來的見聞色霸氣，能有效應對先行威脅。\n\n◎基本效果：BOSS、狂暴、故事：每次攻擊 5.25 倍暴擊 + 暈眩 0.1 秒\n◎霸氣：敵人接近自身周圍 850 半徑內時 20% 機率發動\n◎範圍：500\n◎傷害：{physical|450,000 物理傷害}\n　▶ 對單一敵人造成 {physical|4.5 百萬物理傷害}\n◎額外效果：技能發動時，6 破甲\n　▶ 對 BOSS 與狂暴單位以 100% 機率發動\n　▶ 霸氣對每個單位僅發動一次，不與其他霸氣疊加。\n\n【等級 2】\n他能看見少許未來的見聞色霸氣，能有效應對先行威脅。\n\n◎基本效果：BOSS。狂暴、故事模式：每次攻擊 6.25 倍暴擊 + 暈眩 0.1 秒\n◎霸氣：敵人接近自身周圍 850 半徑內時以 100% 機率發動\n◎範圍：500\n◎傷害：{physical|450,000 物理傷害}\n　▶ 對單一敵人造成 {physical|4.5 百萬物理傷害}\n◎額外效果：技能發動時，6 破甲\n　▶ 霸氣對每個單位僅發動一次，不與其他霸氣疊加。",
         "description_en": "【Level 1】\nEach attack against Boss, Berserk and Story enemies lands a 5.25× critical hit and stuns for 0.1 seconds. Haki has a 20% chance to trigger when an enemy comes within 850 range, or 100% against Boss and Berserk units.\n\n【Level 2】\nThe critical multiplier increases to 6.25× and Haki triggers with 100% probability against every enemy entering range.\n\nAt both levels, Haki deals 450,000 {physical|physical damage} within 500 range and 4.5 million {physical|physical damage} to one enemy. Applies 6 armor break stacks. Triggers once per enemy and does not stack with other Haki."
       },
       {
@@ -8552,7 +8552,7 @@ const ORD_DATA = [
         "name": "心網・Lv.2(Q)",
         "name_en": "Mantra · Lv.2 (Q)",
         "type": "",
-        "description": "運用見聞色霸氣，能感知極廣範圍的行動並傳送。\n\n◎基本效果 : 在 99999 範圍內傳送\n◎冷卻時間 : 10 秒\n\n落雷\n◎霸氣 : 敵人接近自身周圍 1050 半徑內時 14.25% 機率發動\n◎範圍 : 425\n◎傷害 : {magic|700,000 魔法傷害}\n　▶ 對單體敵人追加{magic|7 million 魔法傷害}（對 BOSS、狂暴與故事敵人雙倍傷害 + {magic|總生命 10% 追加魔法傷害}）\n　▶ 對 BOSS、狂暴與故事敵人 100% 機率發動\n　▶ 霸氣對每個實體僅發動一次，且不與其他霸氣疊加。",
+        "description": "運用見聞色霸氣，能感知極廣範圍的行動並傳送。\n\n◎基本效果 : 在 99999 範圍內傳送\n◎冷卻時間 : 10 秒\n\n落雷\n◎霸氣 : 敵人接近自身周圍 1050 半徑內時 14.25% 機率發動\n◎範圍 : 425\n◎傷害 : {magic|700,000 魔法傷害}\n　▶ 對單體敵人追加{magic|7 million 魔法傷害}（對 BOSS、狂暴與故事敵人雙倍傷害 + {magic|總生命 10% 追加魔法傷害}）\n　▶ 對 BOSS、狂暴與故事敵人 100% 機率發動\n　▶ 霸氣對每個單位僅發動一次，且不與其他霸氣疊加。",
         "description_en": "Teleports within 99,999 range. Cooldown is 10 seconds.\n\nLightning\nWhen an enemy enters 1,050 range, Haki has a 14.25% chance to deal 700,000 {magic|magic damage} within 425 range and 7 million additional {magic|magic damage} to one target. Against Boss, Berserk and Story enemies, the chance is 100%, the single-target bonus doubles and another 10% of maximum HP is dealt as {magic|magic damage}. Triggers once per enemy and does not stack with other Haki."
       }
     ]
@@ -12505,7 +12505,7 @@ const ORD_DATA = [
       },
       {
         "id": "A0P3",
-        "name": "我是中學生",
+        "name": "內家重手",
         "name_en": "I Am a Middle Schooler",
         "type": "",
         "description": "以重擊震撼內部。\n\n◎基本效果：超越升級時，攻擊力增加率提升至 3500▲\n　▶ 基礎攻擊速度增加降至 150%▼\n◎額外效果：敵人 破甲 每降低 1 點護甲，技能傷害增加 1%",
@@ -12532,7 +12532,7 @@ const ORD_DATA = [
         "name": "魚人空手道",
         "name_en": "Fishman Karate",
         "type": "",
-        "description": "魚人族領袖、太陽海賊團船長吉貝爾，擁有卓越的身體能力。\n\n◎基本效果：普通攻擊 315 範圍濺射\n◎發動條件與效果：普通攻擊時發動以下效果\n　▶ 攻擊時 40% 機率使單體敵人暈眩 1.5 秒\n　▶ 攻擊時 25% 機率對單體敵人造成 {physical|100 萬追加物理傷害}\n\n甚格\n◎發動條件：攻擊時 14.25% 機率\n◎範圍：450\n◎傷害：{physical|1,250,000 物理傷害}\n　▶ 每 1 點力量使真覺醒基礎傷害增加 17,500\n◎額外效果：1 層破甲（最多疊加 75 層）",
+        "description": "魚人族領袖、太陽海賊團船長吉貝爾，擁有卓越的身體能力。\n\n◎基本效果：普通攻擊 315 範圍濺射\n◎發動條件與效果：普通攻擊時發動以下效果\n　▶ 攻擊時 40% 機率使單體敵人暈眩 1.5 秒\n　▶ 攻擊時 25% 機率對單體敵人造成 {physical|100 萬追加物理傷害}\n\n震腳\n◎發動條件：攻擊時 14.25% 機率\n◎範圍：450\n◎傷害：{physical|1,250,000 物理傷害}\n　▶ 每 1 點力量使震腳基礎傷害增加 17,500\n◎額外效果：1 層破甲（最多疊加 75 層）",
         "description_en": "Jinbe, the leader of the Fishman tribe and captain of the Sun Pirates, possesses exceptional physical abilities.\n\n◎Basic Effect: Basic attack 315 range splash\n◎Activation Conditions and Effects: Activates the following effects upon basic attack\n　▶ 40% chance on attack to stun a single enemy for 1.5 seconds\n　▶ 25% chance on attack to deal 1 million additional {physical|physical damage} to a single enemy\n\nJin-gak\n◎Activation Condition: 14.25% chance on attack\n◎Range: 450\n◎Damage: 1,250,000 {physical|physical damage}\n　▶ Increases the base damage of True Awakening by 17,500 per 1 Strength\n◎Additional Effect: 1's Armor Break (Stacks up to 75)"
       },
       {
