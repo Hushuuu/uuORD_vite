@@ -38,10 +38,28 @@
             padding: clamp(1rem, 3vw, 2rem);
         }
 
+        .download-heading {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 0.75rem;
+        }
+
         .download-card h2 {
-            margin: 0 0 0.75rem;
+            margin: 0;
             color: var(--primary-color);
             font-size: 1.2rem;
+        }
+
+        .download-version {
+            padding: 0.2rem 0.55rem;
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            border-radius: 999px;
+            color: var(--primary-color);
+            font-size: 0.75rem;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
         }
 
         .download-card p {
@@ -93,7 +111,10 @@
 
         <main class="downloads-content">
             <section class="panel download-card">
-                <h2 data-i18n="downloads.map_title">遊戲地圖</h2>
+                <div class="download-heading">
+                    <h2 data-i18n="downloads.map_title">遊戲地圖</h2>
+                    <span class="download-version">v2.2334</span>
+                </div>
                 <p data-i18n="downloads.map_desc">選擇中文翻譯版或韓文原版遊戲地圖。</p>
                 <div class="download-actions">
                     <a class="download-action" href="https://mega.nz/file/VzFGzBpY#Kj-3jX2_wXY2HABD8LGt7AXtSSDaXBAl9NTK2h5w3yA"
@@ -104,7 +125,10 @@
             </section>
 
             <section class="panel download-card">
-                <h2 data-i18n="downloads.assistant_title">ORDR 助手</h2>
+                <div class="download-heading">
+                    <h2 data-i18n="downloads.assistant_title">ORDR 助手</h2>
+                    <span class="download-version">v0.9.4</span>
+                </div>
                 <p data-i18n="downloads.assistant_desc">搭配本站合成推薦功能使用，自動同步遊戲中擁有的角色。下載檔內附使用說明。</p>
                 <a class="download-action" href="https://mega.nz/file/02VUxSzA#0oNtrun5PPP4ADK-O0BcXksnQBoB9qRA7rfH1QGsjbA"
                     target="_blank" rel="noopener noreferrer" data-i18n="downloads.assistant_action">下載 ORDR 助手</a>
