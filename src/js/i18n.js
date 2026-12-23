@@ -21,11 +21,11 @@ const SKILL_TYPE_LABELS = {
 };
 
 const SKILL_TYPE_GROUPS = {
-  buffs: ['stl-1-1', 'stl-1-2', 'stl-1-3', 'stl-7-1', 'stl-7-2'],
+  buffs: ['stl-1-1', 'stl-1-2', 'stl-7-1', 'stl-7-2'],
   amplification: ['stl-1-4', 'stl-1-6', 'stl-4-1', 'stl-4-2', 'stl-4-4'],
   control: ['stl-5-1', 'stl-5-2', 'stl-5-3'],
   wave_clear: ['stl-2-3', 'stl-3-1', 'stl-2-2'],
-  damage: ['stl-8-1', 'stl-8-2', 'stl-8-3', 'stl-6-3', 'stl-6-5'],
+  damage: ['stl-8-1', 'stl-8-2', 'stl-8-3', 'stl-6-3', 'stl-6-5', 'stl-1-3'],
   other: ['stl-6-2', 'stl-6-1', 'stl-1-5', 'stl-6-4']
 };
 

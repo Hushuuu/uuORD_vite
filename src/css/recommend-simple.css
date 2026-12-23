@@ -73,7 +73,7 @@ button.recommend-simple-rarity-button:focus-visible {
 }
 
 .recommend-ranking {
-  --ranking-columns: minmax(200px, 1.2fr) minmax(112px, 0.65fr) minmax(0, 2.1fr) 54px 12px;
+  --ranking-columns: minmax(200px, 1.2fr) minmax(112px, 0.65fr) minmax(0, 2.1fr) 80px 12px;
 }
 
 .recommend-ranking-header,
@@ -107,15 +107,15 @@ button.recommend-simple-rarity-button:focus-visible {
   line-height: 1.25;
 }
 
-.recommend-ranking-row {
+.recommend-ranking-row.recommend-material-details {
   margin: 0;
   border: 0;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid #475569;
   border-radius: 0;
   background: transparent;
 }
 
-.recommend-ranking-row:last-child {
+.recommend-ranking-row.recommend-material-details:last-child {
   border-bottom: 0;
 }
 
@@ -175,6 +175,11 @@ button.recommend-simple-rarity-button:focus-visible {
 .recommend-ranking-summary .recommend-card-actions {
   justify-content: flex-end;
   gap: 4px;
+}
+
+.recommend-ranking-summary .recommend-card-actions:hover,
+.recommend-ranking-summary .recommend-card-actions:focus-within {
+  z-index: 2;
 }
 
 .recommend-ranking-summary .recommend-card-action {
@@ -288,7 +293,7 @@ button.recommend-simple-rarity-button:focus-visible {
   }
 
   .recommend-ranking-summary {
-    grid-template-columns: minmax(0, 1fr) auto 52px 12px;
+    grid-template-columns: minmax(0, 1fr) auto 80px 12px;
     grid-template-areas:
       "character progress actions chevron"
       "materials materials materials materials";

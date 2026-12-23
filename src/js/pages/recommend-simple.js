@@ -1,4 +1,4 @@
-import { renderKeyCode, renderMaterialPreview, renderRecommendationActionButtons } from './recommend-render.js';
+import { renderKeyCode, renderMaterialPreview, renderRecommendationActions } from './recommend-render.js';
 
 function createSimpleRarityFilter(container, tabsContainer, options, escapeHtml, translate, onChange) {
   const selectedLevels = new Set();
@@ -123,9 +123,7 @@ function renderSimpleRanking(recommendations, {
           <span class="recommend-ranking-materials">
             ${renderMaterialPreview(record, inventory, indices, getDisplayName, escapeHtml)}
           </span>
-          <span class="recommend-card-actions">
-            ${renderRecommendationActionButtons(record, escapeHtml, translate, isPinned)}
-          </span>
+          ${renderRecommendationActions(record, indices, getDisplayName, escapeHtml, translate, isPinned)}
           <span class="recommend-ranking-chevron" aria-hidden="true"></span>
           ${requiredCounts.size > 0 || excessCounts.size > 0 ? `
             <span class="recommend-ranking-statuses">
