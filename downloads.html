@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="no-js">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="downloads.title">資源下載｜ORDR 地圖與助手程式</title>
+    <meta name="description" data-i18n-content="downloads.description" content="下載 ORDR 遊戲地圖的中文翻譯版、韓文原版，以及本站開發的 ORDR 助手程式。">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <link rel="canonical" href="https://uuord.nijidakku.cc/downloads.html">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:type" content="website">
+    <meta property="og:title" data-i18n-content="downloads.title" content="資源下載｜ORDR 地圖與助手程式">
+    <meta property="og:description" data-i18n-content="downloads.description" content="下載 ORDR 遊戲地圖的中文翻譯版、韓文原版，以及本站開發的 ORDR 助手程式。">
+    <meta property="og:url" content="https://uuord.nijidakku.cc/downloads.html">
+    <meta name="twitter:card" content="summary">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="/src/css/styles.css">
+    <script type="module" src="/src/js/pwa-init.js"></script>
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon" href="/resource/gunko-chibi-192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/resource/gunko-chibi-32.png">
+    <script type="module" src="/src/js/app.js"></script>
+    <style>
+        .downloads-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+            gap: 16px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .download-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: clamp(1rem, 3vw, 2rem);
+        }
+
+        .download-card h2 {
+            margin: 0 0 0.75rem;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        .download-card p {
+            flex: 1;
+            margin: 0 0 1.5rem;
+            color: var(--muted-color);
+            line-height: 1.75;
+        }
+
+        .download-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .download-action {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.7rem 1rem;
+            border-radius: 8px;
+            background: var(--primary-color);
+            color: #111827;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .download-action:hover {
+            background: var(--primary-hover);
+        }
+
+        .download-action:focus-visible {
+            outline: 2px solid var(--text-color);
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+
+<body data-page="downloads">
+    <div id="app-loading" aria-hidden="true">
+        <div class="app-loading-spinner"></div>
+    </div>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <h1 class="brand-title" style="margin: 0;" data-i18n="downloads.heading">資源下載</h1>
+            </div>
+            <my-navbar></my-navbar>
+        </header>
+
+        <main class="downloads-content">
+            <section class="panel download-card">
+                <h2 data-i18n="downloads.map_title">遊戲地圖</h2>
+                <p data-i18n="downloads.map_desc">選擇中文翻譯版或韓文原版遊戲地圖。</p>
+                <div class="download-actions">
+                    <a class="download-action" href="https://mega.nz/file/VzFGzBpY#Kj-3jX2_wXY2HABD8LGt7AXtSSDaXBAl9NTK2h5w3yA"
+                        target="_blank" rel="noopener noreferrer" data-i18n="downloads.map_chinese">下載中文翻譯版</a>
+                    <a class="download-action" href="https://drive.google.com/file/d/1fOLGFfgM5sLWPpZ3fCd1MStHrhEfsr_p/view"
+                        target="_blank" rel="noopener noreferrer" data-i18n="downloads.map_korean">下載韓文原版</a>
+                </div>
+            </section>
+
+            <section class="panel download-card">
+                <h2 data-i18n="downloads.assistant_title">ORDR 助手</h2>
+                <p data-i18n="downloads.assistant_desc">搭配本站合成推薦功能使用，自動同步遊戲中擁有的角色。下載檔內附使用說明。</p>
+                <a class="download-action" href="https://mega.nz/file/02VUxSzA#0oNtrun5PPP4ADK-O0BcXksnQBoB9qRA7rfH1QGsjbA"
+                    target="_blank" rel="noopener noreferrer" data-i18n="downloads.assistant_action">下載 ORDR 助手</a>
+            </section>
+        </main>
+    </div>
+
+    <my-footer></my-footer>
+</body>
+
+</html>

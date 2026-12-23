@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-i18n="page.tips.title">資訊與技巧｜ORDR 攻略指南</title>
   <meta name="description" data-i18n-content="page.tips.description"
-    content="整理 ORDR 回合建議、物品用途、固定與隨機個人任務的條件和獎勵，以及特性點數與通關獎勵。">
+    content="整理 ORDR 回合建議、物品用途、固定與隨機個人任務的條件和獎勵、特性點數、通關獎勵及傷害與破甲機制。">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://uuord.nijidakku.cc/tips.html">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:type" content="website">
   <meta property="og:title" data-i18n-content="page.tips.title" content="資訊與技巧｜ORDR 攻略指南">
   <meta property="og:description" data-i18n-content="page.tips.description"
-    content="整理 ORDR 回合建議、物品用途、固定與隨機個人任務的條件和獎勵，以及特性點數與通關獎勵。">
+    content="整理 ORDR 回合建議、物品用途、固定與隨機個人任務的條件和獎勵、特性點數、通關獎勵及傷害與破甲機制。">
   <meta property="og:url" content="https://uuord.nijidakku.cc/tips.html">
   <meta name="twitter:card" content="summary">
   <link rel="manifest" href="/manifest.json">
@@ -25,6 +25,18 @@
   <link rel="stylesheet" href="/src/css/tips.css">
   <script type="module" src="/src/js/pwa-init.js"></script>
   <script type="module" src="/src/js/app.js"></script>
+  <script>
+      window.MathJax = {
+          options: {
+              menuOptions: {
+                  settings: {
+                      enrich: false //關閉豐富功能(含語音)
+                  }
+              }
+          }
+      };
+  </script>
+  <script id="MathJax-script" src="/js/tex-chtml-nofont.min.js"></script>
 </head>
 
 <body data-page="tips">
@@ -41,7 +53,7 @@
     <main class="tips-content">
       <div class="tips-hero">
         <h1 data-i18n="page.tips.heading">資訊與技巧</h1>
-        <p data-i18n="page.tips.intro">查找回合建議、物品用途、固定目標與隨機個人任務。</p>
+        <p data-i18n="page.tips.intro">查找回合建議、物品用途、固定目標、隨機個人任務及傷害與破甲機制。</p>
       </div>
       <div class="tips-layout">
         <nav class="tips-nav" aria-labelledby="tips-nav-title">
@@ -54,6 +66,7 @@
           <a data-i18n="page.tips.traits.title" href="#traits">特性點數取得</a>
           <a data-i18n="page.tips.rewards.nav_title" href="#rewards">累積通關獎勵</a>
           <a data-i18n="page.tips.elders.title" href="#elders">五老星介紹</a>
+          <a data-i18n="page.tips.armor.nav_title" href="#game-tips">傷害與破甲</a>
         </nav>
         <div class="tips-sections">
           <details id="rounds" class="tips-section" aria-labelledby="rounds-title" open>
@@ -908,6 +921,23 @@
                 </tr>
               </tbody>
             </table>
+          </details>
+          <details id="game-tips" class="tips-section" aria-labelledby="game-tips-title">
+            <summary class="tips-section-header">
+              <h2 id="game-tips-title" data-i18n="page.tips.armor.title">魔獸底層傷害機制與破甲極限</h2>
+            </summary>
+            <div class="tips-armor-content">
+              <p data-i18n="page.tips.armor.text1">為什麼物理傷害流的破甲很重要？這與魔獸爭霸的護甲計算公式有著最直接的關聯。</p>
+              <p data-i18n="page.tips.armor.text2">對於正數防禦力 \(A\)，傷害減免比例（Damage Reduction）計算公式為：</p>
+              <div class="tips-armor-formula">
+                \[\text{DR} = \frac{A \times 0.06}{1 + (A \times 0.06)}\]
+              </div>
+              <p data-i18n="page.tips.armor.text3">然而，當防禦力被削至負數時 \(A &lt; 0\)，傷害加成比例為：</p>
+              <div class="tips-armor-formula">
+                \[\text{Damage Bonus} = 2 - (0.94)^{-A}\]
+              </div>
+              <p data-i18n="page.tips.armor.text4">當防禦力被削到接近 \( -5 \) 時，為最佳效益點，到\(-20\) 時敵方將多承受 \(71 \%\) 傷害(再往後堆效益比較低)。比起\(+25\) 防禦力的 \(60\%\) 減傷，這個差距是非常巨大的。這就是為什麼物傷流派必須合出多個減防光環角色。</p>
+            </div>
           </details>
         </div>
       </div>

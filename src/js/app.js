@@ -25,7 +25,8 @@ const PAGE_TITLE_KEYS = {
   maintenance: 'page.maintenance.title',
   navigation: 'page.navigation.title',
   tips: 'page.tips.title',
-  about: 'about.title'
+  downloads: 'downloads.title',
+  disclaimer: 'disclaimer.title'
 };
 
 const PAGE_MODULES = {

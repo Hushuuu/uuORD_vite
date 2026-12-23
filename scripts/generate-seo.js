@@ -5,16 +5,17 @@ const origin = 'https://uuord.nijidakku.cc';
 
 // Update these dates when the page's main content or data changes.
 const lastModifiedByPage = new Map([
-  ['about.html', '2026-07-31'],
   ['clear-histories.html', '2026-11-30'],
   ['comp.html', '2026-11-30'],
   ['comp_tree.html', '2026-11-30'],
-  ['index.html', '2026-11-29'],
+  ['disclaimer.html', '2026-12-23'],
+  ['downloads.html', '2026-12-23'],
+  ['index.html', '2026-12-23'],
   ['lookup.html', '2026-11-30'],
   ['navigation.html', '2026-11-10'],
   ['patch-notes.html', '2026-11-10'],
   ['recommend.html', '2026-11-30'],
-  ['tips.html', '2026-12-09'],
+  ['tips.html', '2026-12-23'],
   ['tree.html', '2026-11-30'],
 ]);
 

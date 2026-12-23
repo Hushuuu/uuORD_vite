@@ -197,6 +197,30 @@
   line-height: 1.65;
 }
 
+.tips-armor-content {
+  padding: 0 var(--tips-gutter) var(--tips-gutter);
+  color: var(--tips-muted);
+  line-height: 1.75;
+}
+
+.tips-armor-content p {
+  margin: 0 0 16px;
+}
+
+.tips-armor-content p:last-child {
+  margin-bottom: 0;
+}
+
+.tips-armor-formula {
+  padding: 4px 12px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: var(--tips-inset);
+  color: var(--tips-accent);
+  text-align: center;
+}
+
 .tips-table {
   width: 100%;
   border-collapse: collapse;

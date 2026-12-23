@@ -87,7 +87,8 @@ class MyFooter extends HTMLElement {
         <p>${t('footer.feedback')}
             <a style="text-decoration: underline; color: inherit;" href="#" class="feedback-link">Feedback</a>
         </p>
-        <p>© 2026 ORD Fans. All rights reserved.</p>
+        <p><a style="text-decoration: underline; color: inherit;" href="disclaimer.html">${t('nav.disclaimer')}</a></p>
+        <p>© 2026 ORD Fans.</p>
     </div>
 </footer>
     `;

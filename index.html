@@ -4,14 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="seo.home.title">ORD 航海王隨機防禦工具｜合成推薦、通關參考與攻略</title>
-  <meta name="description" data-i18n-content="seo.home.description" content="ORD 海賊王（航海王）隨機防禦工具站。查詢角色合成路徑、取得合成推薦，並依難度瀏覽通關陣容，查找回合建議、支線任務與通關獎勵。">
+  <title data-i18n="seo.home.title">航海王隨機防守 (ORDR) 中文資料站｜合成推薦、通關參考與攻略</title>
+  <meta name="description" data-i18n-content="seo.home.description" content="航海王隨機防守 (ORDR) 中文資料站。查詢角色合成路徑、取得合成推薦，並依難度瀏覽通關陣容，查找回合建議、支線任務與通關獎勵。">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://uuord.nijidakku.cc/">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:type" content="website">
-  <meta property="og:title" data-i18n-content="seo.home.title" content="ORD 航海王隨機防禦工具｜合成推薦、通關參考與攻略">
-  <meta property="og:description" data-i18n-content="seo.home.description" content="ORD 海賊王（航海王）隨機防禦工具站。查詢角色合成路徑、取得合成推薦，並依難度瀏覽通關陣容，查找回合建議、支線任務與通關獎勵。">
+  <meta property="og:title" data-i18n-content="seo.home.title" content="航海王隨機防守 (ORDR) 中文資料站｜合成推薦、通關參考與攻略">
+  <meta property="og:description" data-i18n-content="seo.home.description" content="航海王隨機防守 (ORDR) 中文資料站。查詢角色合成路徑、取得合成推薦，並依難度瀏覽通關陣容，查找回合建議、支線任務與通關獎勵。">
   <meta property="og:url" content="https://uuord.nijidakku.cc/">
   <meta name="twitter:card" content="summary">
   <link rel="manifest" href="/manifest.json">
@@ -32,7 +32,7 @@
   <div class="app-shell">
     <header class="topbar">
       <div class="brand">
-        <div class="brand-title" data-i18n="brand.title">ORD 航海王隨機防禦合成表</div>
+        <div class="brand-title" data-i18n="brand.title">航海王隨機防守 (ORDR) 中文資料站</div>
         <div class="brand-subtitle" data-i18n="home.brand_subtitle">角色資料・合成規劃・通關攻略</div>
       </div>
       <my-navbar></my-navbar>
@@ -59,6 +59,9 @@
           <rect x="2" y="17" width="6" height="5" rx="1" />
           <rect x="16" y="17" width="6" height="5" rx="1" />
           <path d="M12 7v5M5 17v-5h14v5" />
+        </symbol>
+        <symbol id="home-download" viewBox="0 0 24 24">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
         </symbol>
         <symbol id="home-clock" viewBox="0 0 24 24">
           <circle cx="12" cy="12" r="9" />
@@ -170,12 +173,17 @@
             <span class="home-card-action"><span data-i18n="home.patch_notes_action">閱讀更新公告</span><span
                 aria-hidden="true">→</span></span>
           </a>
+          <a class="home-feature-card home-feature-teal" href="downloads.html">
+            <span class="home-feature-icon"><svg aria-hidden="true">
+                <use href="#home-download" />
+              </svg></span>
+            <h3 data-i18n="nav.downloads">資源下載</h3>
+            <p data-i18n="home.downloads_desc">下載中文翻譯版或韓文原版地圖，以及本站 ORDR 助手。</p>
+            <span class="home-card-action"><span data-i18n="home.downloads_action">查看下載資源</span><span
+                aria-hidden="true">→</span></span>
+          </a>
         </div>
       </section>
-      <div class="home-about">
-        <p data-i18n="home.about_desc">想更了解網站與遊戲相關資訊？</p><a href="about.html"><span
-            data-i18n="home.about_action">關於這個網站</span><span aria-hidden="true">↗</span></a>
-      </div>
     </main>
   </div>
   <my-footer></my-footer>

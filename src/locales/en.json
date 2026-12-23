@@ -22,15 +22,16 @@
       "navigation": "Navigation Guide",
       "maintenance": "Maintenance",
       "official": "Official",
-      "about": "About",
+      "downloads": "Downloads",
+      "disclaimer": "Website Disclaimer",
       "tips": "Information & Tips"
     },
     "brand": {
-      "title": "ORD One Piece Random Defense Recipe",
+      "title": "One Piece Random Defense (ORDR) Chinese Database",
       "feedback": "Feedback"
     },
     "home": {
-      "page_title": "ORD One Piece Random Defense | Character & Team Tools",
+      "page_title": "One Piece Random Defense (ORDR) Chinese Database | Character & Team Tools",
       "brand_subtitle": "Character data · Craft planning · Game guides",
       "hero_title": "Your crafting assistant. Discover what to craft next.",
       "hero_desc": "Enter the characters you own and get automatic craft recommendations based on your target rarity and skill types. Compare progress and missing materials to choose your next character.",
@@ -58,8 +59,8 @@
       "tree_action": "Explore craft trees",
       "patch_notes_desc": "Browse game patch notes and keep track of character adjustments and version changes while planning your team.",
       "patch_notes_action": "Read patch notes",
-      "about_desc": "Want to learn more about the site and the game?",
-      "about_action": "About this site"
+      "downloads_desc": "Download the Chinese-translated or original Korean map and the ORDR Assistant.",
+      "downloads_action": "View Downloads"
     },
     "page": {
       "clear_histories": {
@@ -291,10 +292,18 @@
         "title": "Data Maintenance"
       },
       "tips": {
+        "armor": {
+          "title": "Warcraft Base Damage Mechanics & Armor Reduction Thresholds",
+          "nav_title": "Damage & Armor",
+          "text1": "Why is armor reduction so crucial for physical damage builds? It is directly related to Warcraft III's armor formulas.",
+          "text2": "For positive armor value \\(A\\), the Damage Reduction (DR) formula is:",
+          "text3": "However, when armor is reduced to a negative value \\(A < 0\\), the Damage Bonus is calculated as:",
+          "text4": "The optimal efficiency point is when armor is reduced to around \\( -5 \\). At \\(-20\\), the enemy takes \\(71 \\%\\) extra damage (scaling slows down past this point). Compared to the \\(60\\%\\) damage reduction at \\(+25\\) armor, the difference is massive. This is why physical damage builds must construct multiple armor-reduction aura characters."
+        },
         "title": "Information & Tips | ORDR Guide",
         "heading": "Information & Tips",
-        "description": "ORDR round priorities, item uses, objectives and rewards for fixed and random personal missions, trait points, and clear rewards.",
-        "intro": "Find round priorities, item uses, fixed missions, and random personal quests.",
+        "description": "ORDR round priorities, item uses, objectives and rewards for fixed and random personal missions, trait points, clear rewards, and damage and armor mechanics.",
+        "intro": "Find round priorities, item uses, fixed missions, random personal quests, and damage and armor mechanics.",
         "quick_nav": "On this page",
         "story": {
           "title": "Midgame Story Progression Character Recommendations",
@@ -1052,64 +1061,38 @@
       "searchOrId": "Search name or id",
       "choosePartners": "Choose suitable partners"
     },
-    "about": {
-      "title": "About",
-      "section0_1": "Onepiece Random Defense (OPRD) is not a standalone commercial game. Instead, it was born as a <bold>custom map</bold> derived from Blizzard Entertainment's classic real-time strategy (RTS) game, <bold>Warcraft III: The Frozen Throne</bold>.",
-      "section0_title": "0. Origin",
-      "section0_2": "Since its release in 2002, Warcraft III has offered epic campaign stories and an innovative hero leveling system. However, its greatest legacy is undoubtedly the incredibly powerful, bundled <bold>\"World Editor.\"</bold> This highly open editor allows players to utilize built-in triggers, the JASS scripting language, and custom 3D models and sound effects. It completely shatters the original framework of RTS games, paving the way for entirely new genres—including Tower Defense (TD), Role-Playing Games (RPG), and Aeon of Strife (AOS) hero battle maps.",
-      "section0_3_title": "Why did Warcraft III become the cradle for this game?",
-      "section0_3": "<list><li><bold>Freely Import External Resources:</bold> Developers can directly import 3D models and sound effects of anime characters into the map.</li><li><bold>Ultimate Item and Unit Mechanics:</bold> Warcraft III's built-in inventory and synthesis logic provide the perfect execution environment for 'random draw and fusion' gameplay.</li><li><bold>Nurturing Countless Classics:</bold> Just as this editor once gave birth to the globally popular 'DotA' map—the predecessor of Dota 2 and League of Legends—its open community ecosystem has allowed highly sentimental fan works like 'Onepiece Random Defense' to sustain their legendary life for over a decade.</li></list>",
-      "section1_title": "1. Basic Game Structure",
-      "section1_lead": "The core map logic of \"Onepiece Random Defense\" is built upon the dual pressure of <bold>\"Line Defense\"</bold> and <bold>\"Story Progress.\"</bold> Unlike traditional tower defense games where you simply build towers to defend, this game requires players to invest excess military power and resources into the <bold>\"Story Area\"</bold> to destroy story island structures with extremely high HP, all while facing high-intensity waves of mobs.",
-      "section1_card1_title": "Line Defense",
-      "section1_card1_body": "Monsters constantly flood into a player's personal area. When the monster count in their area reaches a certain limit (usually $75$ or $80$ depending on the difficulty), the player will be <bold>instantly defeated</bold>. This requires the team to have sufficient \"Slow\" and \"Stun\" crowd control.",
-      "section1_card2_title": "Story Progress",
-      "section1_card2_body": "Story buildings must be destroyed before specific limit rounds. Destroying these buildings rewards all players with a large amount of <bold>Wood</bold>, <bold>Gold</bold>, and specific <bold>low-to-mid tier hero selection boxes</bold>. Players who do not progress the story will face complete resource exhaustion in the mid-game.",
-      "section1_save_title": "Save/Load Registry System",
-      "section1_save_body": "ORDR features a mature Save Code mechanism using the system registry. Each time players clear the game on high difficulties (e.g., God or Hell), the system automatically exports an encrypted file to the Warcraft directory, recording their <bold>clear counts</bold> and accumulated points. The number of clears plays a crucial role in the game:",
-      "section1_save_list": "<list><li>Unlocking special titles and limited skins.</li><li>Increasing the reward multiplier for initial random Wisps or Gold.</li></list>",
-      "section2_title": "2. Resources",
-      "section2_lead": "In Random Defense, resources can be simplified into three tiers: <bold>Wisps</bold>, <bold>Wood</bold>, and <bold>Tokens</bold>",
-      "section2_card1_title": "Wisp",
-      "section2_card1_body": "The basic production power sent by the system every round. It can be directly used to draw \"Common\" units, or serve as an essential base material when crafting top-tier heroes.",
-      "section2_card2_title": "Wood",
-      "section2_card2_body": "Used for drawing characters, crafting, or upgrading top-tier heroes. Wood is typically obtained by destroying story buildings, exchanging Wisps, or defeating bosses.",
-      "section3_title": "3. Conflicts and Community History",
-      "section3_lead": "The <bold>\"community coups,\" \"hacking incidents,\" and \"copyright wars\"</bold> that have occurred over the ten-plus years of this game's history. Here is the most representative history compiled from Namu Wiki:",
-      "section3_acc1_title": "믘핰 (Mük-Hak)'s Sudden Departure and Forum Sale",
-      "section3_acc1_p1": "In 2010, the original creator <bold>Mük-Hak</bold> successfully ported this project from StarCraft to Warcraft III, developing it all the way to <bold>version 3.1</bold> where the basic system was established. However, at this point, he suddenly lost interest in updating the map. Without notifying the community, he privately sold the Naver Official Forum (Café) directly to third-party advertisers and completely went offline.",
-      "section3_acc1_p2": "At that time, the map code still had a strong Map Protector, and the community faced the crisis of discontinued updates. MORD guild officer siroyacha- relentlessly emailed the original author for a year, finally convincing him to share the unencrypted source map. It was then handed over to the new producer <bold>hantory</bold>, and the map was reborn.",
-      "section3_acc2_title": "The Power Struggle and the \"2,000 Members Mass Kick\" Tragedy",
-      "section3_acc2_p1": "After hantory took over, severe internal conflicts broke out due to major disagreements with the alliance of the three major official guilds (KORD, MORD, TORD) regarding the update direction. For a time, chat channels were filled with personal attacks and threats of real-life fights (현피).",
-      "section3_acc2_p2": "In the chaos, MORD guild veteran kimms- attempted to split the forum after failing to demand the source code. Although he was banned by the vice-moderator, that same night, HaruK, a forum admin who supported him, used his privileges to <bold>maliciously kick out over 2,000 core players from the forum</bold> in an attempt to destroy the community. Although this incident was resolved later, the devastating struggle forced the exhausted producer to step down, ushering in a brand new era.",
-      "section3_acc3_title": "\"I'm going to clash with you today!\" - The Eyab and Evemon Dispute",
-      "section3_acc3_p1": "During the golden era, producer <bold>이얍 (Eyab)</bold> and vice-moderator <bold>Evemon</bold> grew the forum into a massive hub of over 390,000 members. However, irreconcilable conflicts arose between them regarding forum management policies: Evemon advocated for strict, militaristic moderation, while Eyab wanted a casual, harmonious community.",
-      "section3_acc3_p2": "During a management argument in March 2015, Evemon strictly demanded that all posts follow a rigid format. Eyab stepped in to stop it, and Evemon retorted in the group: <bold>\"I'm going to clash with you today.\"</bold> This was the final exchange between the legendary developer duo. Eyab revoked Evemon's administrator privileges, and they parted ways. Although they eventually reconciled via the gifting of the \"Sabo Transcendence Wing\" cosmetic, it remains a famous meme enjoyed by veteran players.",
-      "section3_acc4_title": "Rebirth (R-version) Mutiny Controversy and Copyright Storm",
-      "section3_acc4_p1": "In October 2019, community dissatisfaction peaked with the poorly received 8.9b update and Eyab's delays. The Naruto Defense team, without official authorization, reverse-engineered the map and released a modded version named <bold>Rebirth (R-version)</bold>, introducing major balance improvements and new features. This sparked a fierce debate on the official forum between advocates of progress and defenders of original orthodoxy.",
-      "section3_acc4_p2": "In the middle of this internal strife, <bold>Daewon Media</bold> officially issued a strong Intellectual Property (IP) infringement warning. Under legal pressure, Naver closed the map distribution links. The original ORD was forced to permanently stop updating at <bold>version 11.089</bold>. However, the R-version team restructured the map, rewrote vast amounts of Warcraft scripts (JASS code), and ultimately revived ORDR as an independent open-source community on Discord and DC Inside, continuing updates to this day.",
-      "section4_title": "4. Strategy & Tips",
-      "section4_sub_title": "Warcraft Base Damage Mechanics & Armor Reduction Thresholds",
-      "section4_text1": "Why is armor reduction so crucial for physical damage builds? It is directly related to Warcraft III's armor formulas.",
-      "section4_text2": "For positive armor value \\(A\\), the Damage Reduction (DR) formula is:",
-      "section4_text3": "However, when armor is reduced to a negative value \\(A < 0\\), the Damage Bonus is calculated as:",
-      "section4_text4": "The optimal efficiency point is when armor is reduced to around \\( -5 \\). At \\(-20\\), the enemy takes \\(71 \\%\\) extra damage (scaling slows down past this point). Compared to the \\(60\\%\\) damage reduction at \\(+25\\) armor, the difference is massive. This is why physical damage builds must construct multiple armor-reduction aura characters.",
-      "features_badge": "FEATURES",
-      "features_title": "Website Features",
-      "features_mobile": "<bold>Mobile-friendly layout:</bold> The interface is optimized for phones, making reading and interaction more comfortable.",
-      "features_pwa": "<bold>Limited PWA offline support:</bold> Some commonly used content remains accessible in an offline state.",
-      "features_recommend": "<bold>Convenient instant synthesis recommendations:</bold> The site offers real-time combo suggestions based on your current situation.",
-      "features_team": "<bold>Build your own team and see character synthesis clearly:</bold> You can assemble teams and compare synthesis relationships at a glance.",
+    "downloads": {
+      "title": "Downloads | ORDR Maps & Assistant",
+      "description": "Download Chinese-translated or original Korean ORDR maps and the ORDR Assistant developed by this website.",
+      "heading": "Downloads",
+      "map_title": "Game Map",
+      "map_desc": "Choose the Chinese-translated map or the original Korean map.",
+      "map_chinese": "Download Chinese Version",
+      "map_korean": "Download Korean Original",
+      "assistant_title": "ORDR Assistant",
+      "assistant_desc": "Use with our craft recommendations to automatically sync your owned characters. Instructions are included in the download.",
+      "assistant_action": "Download ORDR Assistant"
+    },
+    "disclaimer": {
+      "title": "Website Disclaimer",
+      "description": "Our purpose, data sources, intellectual property, and ORDR Assistant usage.",
+      "purpose_title": "Website Status and Purpose",
+      "purpose_body": "This is an unofficial website independently created and maintained by players to share game information and guides and promote the player community. We have no official authorization from the ORDR map development team, game publishers, or relevant IP rights holders, and have no official partnership or agency relationship with them.",
+      "sources_title": "Data Sources and Intellectual Property",
+      "sources_body": "Our information is primarily sourced from the game map, other publicly accessible websites, and player communities, then compiled, translated, or edited for players. Rights to game names, characters, images, trademarks, and other third-party materials remain with their respective rights holders. We respect the rights of the original creators and data providers.",
       "ref_title": "Reference Sites & Community",
       "ref_ord_search": "ORD Search - Random Defense Database",
       "ref_discord": "ORDR Discord Community",
       "ref_dcinside": "Korean Community DC Inside",
       "ref_tmogg": "TMO.GG Community",
-      "email_subject": "[ORD Website User Feedback]"
+      "assistant_title": "ORDR Assistant Usage",
+      "assistant_body": "The ORDR Assistant is developed by this website solely for players to use with its features. Without our consent, please refrain from using the program with other websites, services, or for other purposes, redistributing it, publishing modified versions, impersonating this website, or using it commercially.",
+      "contact_title": "Infringement Concerns and Contact",
+      "contact_body": "If you are a rights holder or have concerns regarding potential infringement, improper attribution, or inaccurate content, please contact us by email below. Include the relevant page URL, content, and details of your concern. We will respond promptly and remove content that raises infringement concerns."
     },
     "footer": {
-      "brand": "ORD One Piece Random Defense (ORDR) Helper",
-      "desc": "This website is based on publicly available information from Namu Wiki/ordsearch.net, and the content is intended for academic research, player guides, and community promotion only.",
+      "brand": "One Piece Random Defense (ORDR) Chinese Database",
+      "desc": "An unofficial fan website for game information, guides, and community promotion.",
       "feedback": "If you have any questions or find any incorrect information, please contact us."
     },
     "thirdPartyTutorial_title": "Third-party Tool Usage Tutorial",
@@ -1126,8 +1109,8 @@
     "thirdPartyTutorial_manualSteps": "Manual steps to enable permission",
     "seo": {
       "home": {
-        "title": "ORD Tools | Craft Recommendations, Clear Examples & Guides",
-        "description": "Explore craft paths and get recommendations for One Piece Random Defense. Browse clear teams by difficulty and find round advice, side quests, and clear rewards."
+        "title": "One Piece Random Defense (ORDR) Chinese Database | Craft Recommendations, Clear Examples & Guides",
+        "description": "Explore the One Piece Random Defense (ORDR) Chinese database for craft paths and recommendations. Browse clear teams by difficulty and find round advice, side quests, and clear rewards."
       },
       "lookup": {
         "title": "ORD Lookup Tool | Search & Filter Characters",
