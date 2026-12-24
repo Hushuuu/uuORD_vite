@@ -148,7 +148,7 @@ function renderSimpleRanking(recommendations, {
   };
 
   return `
-    <div class="recommend-ranking">
+    <div class="recommend-ranking" data-single-rarity="${selectedTargetLevels.length === 1}">
       <div class="recommend-ranking-header" aria-hidden="true">
         <span>${escapeHtml(translate('recommend.simple.character'))}</span>
         <span>${escapeHtml(translate('recommend.simple.completion'))} ↓</span>

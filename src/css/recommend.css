@@ -557,6 +557,13 @@ button.recommend-simple-result-tab:focus-visible {
   object-fit: cover;
 }
 
+@media (min-width: 769px) {
+  .recommend-character-portrait {
+    width: 45px;
+    height: 45px;
+  }
+}
+
 .recommend-card-heading .recommend-card-top {
   display: block;
   flex: 1;
