@@ -144,11 +144,26 @@ button.recommend-simple-rarity-button:focus-visible {
 
 .recommend-ranking-character {
   display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+}
+
+.recommend-ranking-character-text {
+  display: flex;
   align-items: baseline;
   flex-wrap: wrap;
   gap: 2px 6px;
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  .recommend-ranking-character .recommend-character-portrait {
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+  }
 }
 
 .recommend-ranking-character strong {

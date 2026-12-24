@@ -8,6 +8,104 @@ const ACTION_ICONS = {
   dismiss: actionIcon('<path d="m6 6 12 12M18 6 6 18"/>')
 };
 
+const characterPortraits = new Map([
+  ['7-1', '7-1-flat.webp'],
+  ['7-2', '7-2-flat.webp'],
+  ['7-3', '7-3-flat.webp'],
+  ['7-4', '7-4-flat.webp'],
+  ['7-5', '7-5-flat.webp'],
+  ['7-6', '7-6-flat.webp'],
+  ['9-1', '9-1-flat.webp'],
+  ['9-2', '9-2-flat.webp'],
+  ['9-3', '9-3-flat.webp'],
+  ['9-4', '9-4-flat.webp'],
+  ['9-5', '9-5-flat.webp'],
+  ['9-6', '9-6-flat.webp'],
+  ['9-7', '9-7-flat.webp'],
+  ['9-8', '9-8-flat.webp'],
+  ['9-9', '9-9-flat.webp'],
+  ['9-10', '9-10-flat.webp'],
+  ['10-2', '10-2-flat.webp'],
+  ['10-3', '10-3-flat.webp'],
+  ['10-4', '10-4-flat.webp'],
+  ['10-6', '10-6-flat.webp'],
+  ['10-7', '10-7-flat.webp'],
+  ['10-8', '10-8-flat.webp'],
+  ['10-10', '10-10-flat.webp'],
+  ['10-11', '10-11-flat.webp'],
+  ['10-12', '10-12-flat.webp'],
+  ['10-13', '10-13-flat.webp'],
+  ['10-14', '10-14-flat.webp'],
+  ['10-15', '10-15-flat.webp'],
+  ['10-16', '10-16-flat.webp'],
+  ['10-17', '10-17-flat.webp'],
+  ['10-18', '10-18-flat.webp'],
+  ['10-19', '10-19-flat.webp'],
+  ['10-20', '10-20-flat.webp'],
+  ['10-21', '10-21-flat.webp'],
+  ['10-22', '10-22-flat.webp'],
+  ['10-23', '10-23-flat.webp'],
+  ['10-24', '10-24-flat.webp'],
+  ['10-25', '10-25-flat.webp'],
+  ['10-26', '10-26-flat.webp'],
+  ['10-27', '10-27-flat.webp'],
+  ['10-28', '10-28-flat.webp'],
+  ['10-29', '10-29-flat.webp'],
+  ['10-30', '10-30-flat.webp'],
+  ['10-31', '10-31-flat.webp'],
+  ['10-32', '10-32-flat.webp'],
+  ['10-33', '10-33-flat.webp'],
+  ['10-34', '10-34-flat.webp'],
+  ['10-35', '10-35-flat.webp'],
+  ['10-36', '10-36-flat.webp'],
+  ['11-1', '11-1-flat.webp'],
+  ['11-2', '11-2-flat.webp'],
+  ['11-3', '11-3-flat.webp'],
+  ['11-4', '11-4-flat.webp'],
+  ['11-5', '11-5-flat.webp'],
+  ['11-6', '11-6-flat.webp'],
+  ['11-7', '11-7-flat.webp'],
+  ['11-8', '11-8-flat.webp'],
+  ['11-9', '11-9-flat.webp'],
+  ['11-11', '11-11-flat.webp'],
+  ['11-12', '11-12-flat.webp'],
+  ['11-13', '11-13-flat.webp'],
+  ['12-1', '12-1-flat.webp'],
+  ['12-2', '12-2-flat.webp'],
+  ['12-3', '12-3-flat.webp'],
+  ['12-4', '12-4-flat.webp'],
+  ['12-5', '12-5-flat.webp'],
+  ['12-6', '12-6-flat.webp'],
+  ['12-8', '12-8-flat.webp'],
+  ['12-9', '12-9-flat.webp'],
+  ['12-10', '12-10-flat.webp'],
+  ['12-11', '12-11-flat.webp'],
+  ['12-12', '12-12-flat.webp'],
+  ['12-13', '12-13-flat.webp'],
+  ['18-1', '18-1-flat.webp'],
+  ['18-2', '18-2-flat.webp'],
+  ['18-3', '18-3-flat.webp'],
+  ['18-4', '18-4-flat.webp'],
+  ['18-5', '18-5-flat.webp'],
+  ['18-6', '18-6-flat.webp'],
+  ['18-7', '18-7-flat.webp'],
+  ['18-8', '18-8-flat.webp'],
+  ['18-9', '18-9-flat.webp'],
+  ['18-10', '18-10-flat.webp'],
+  ['18-11', '18-11-flat.webp'],
+  ['18-12', '18-12-flat.webp'],
+  ['18-13', '18-13-flat.webp'],
+  ['18-14', '18-14-flat.webp'],
+]);
+
+function renderRecommendationPortrait(record) {
+  const portrait = characterPortraits.get(record.character_id);
+  if (!portrait) return '';
+
+  return `<img class="recommend-character-portrait" src="/resource/character-portraits/${portrait}"
+    width="32" height="32" loading="lazy" decoding="async" alt="">`;
+}
+
 function renderKeyCode(keyCode, escapeHtml, translate) {
   if (!keyCode) return '';
   const code = escapeHtml(keyCode);
@@ -296,6 +394,7 @@ function renderOwnedCountCard(record, count, level, getDisplayName, escapeHtml) 
 }
 
 export {
+  renderRecommendationPortrait,
   renderKeyCode,
   renderRecommendationActions,
   renderRecommendationActionButtons,

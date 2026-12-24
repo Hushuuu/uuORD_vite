@@ -15,6 +15,7 @@ import {
 } from './recommend-algorithm.js';
 import {
   renderMaterialPreview as renderMaterialPreviewUtil,
+  renderRecommendationPortrait,
   renderKeyCode,
   renderRecommendationActions,
   renderRecommendationMeta,
@@ -441,6 +442,7 @@ function initRecommendPage(records) {
                           <div class="card-top-progress-bar-bg" style="transform: scaleX(${completion});"></div>
                         </div>
                         <div class="recommend-card-heading">
+                          ${renderRecommendationPortrait(record)}
                           <div class="recommend-card-top">
                             <strong>${escapeHtml(getDisplayName(record))} ${renderKeyCode(record.key_code, escapeHtml, t)}</strong>
                             <span class="recommend-card-completion">${(completion * 100).toFixed(0)}%</span>

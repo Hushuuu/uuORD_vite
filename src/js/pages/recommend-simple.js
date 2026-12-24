@@ -1,4 +1,9 @@
-import { renderKeyCode, renderMaterialPreview, renderRecommendationActions } from './recommend-render.js';
+import {
+  renderKeyCode,
+  renderMaterialPreview,
+  renderRecommendationActions,
+  renderRecommendationPortrait,
+} from './recommend-render.js';
 
 function createSimpleRarityFilter(container, tabsContainer, options, escapeHtml, translate, onChange) {
   const selectedLevels = new Set();
@@ -113,8 +118,11 @@ function renderSimpleRanking(recommendations, {
         data-character-id="${characterId}" style="--ranking-completion: ${completion * 100}%">
         <summary class="recommend-ranking-summary">
           <span class="recommend-ranking-character">
-            <strong>${escapeHtml(getDisplayName(record))} ${renderKeyCode(record.key_code, escapeHtml, translate)}</strong>
-            <span class="recommend-ranking-rarity badge badge-${record.level}">${escapeHtml(getLevelLabel(record.level))}</span>
+            ${renderRecommendationPortrait(record)}
+            <span class="recommend-ranking-character-text">
+              <strong>${escapeHtml(getDisplayName(record))} ${renderKeyCode(record.key_code, escapeHtml, translate)}</strong>
+              <span class="recommend-ranking-rarity badge badge-${record.level}">${escapeHtml(getLevelLabel(record.level))}</span>
+            </span>
           </span>
           <span class="recommend-ranking-progress">
             <span class="recommend-ranking-track" aria-hidden="true"><span></span></span>

@@ -548,6 +548,15 @@ button.recommend-simple-result-tab:focus-visible {
   gap: 6px;
 }
 
+.recommend-character-portrait {
+  display: block;
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
 .recommend-card-heading .recommend-card-top {
   display: block;
   flex: 1;

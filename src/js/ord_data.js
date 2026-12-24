@@ -800,7 +800,7 @@ const ORD_DATA = [
   {
     "character_id": "3-8",
     "level": 3,
-    "name": "吉貝爾(甚平) 七武海",
+    "name": "甚平(甚平) 七武海",
     "kr_name": "징베 칠무해",
     "en_name": "Jinbe",
     "materials": [
@@ -1010,7 +1010,7 @@ const ORD_DATA = [
       }
     ],
     "key_code": "",
-    "remark": "Z賭博",
+    "remark": "",
     "major": "",
     "suitable_partners": []
   },
@@ -2251,7 +2251,7 @@ const ORD_DATA = [
   {
     "character_id": "4-16",
     "level": 4,
-    "name": "紅髮 香克斯",
+    "name": "香克斯",
     "kr_name": "샹크스 붉은머리 해적단 선장",
     "en_name": "Shanks",
     "materials": [
@@ -2600,7 +2600,7 @@ const ORD_DATA = [
   {
     "character_id": "4-26",
     "level": 4,
-    "name": "馬歇爾·D·汀奇 叛徒",
+    "name": "馬歇爾·D·汀奇",
     "kr_name": "마샬 · D · 티치 흰수염해적단의 배신자",
     "en_name": "Blackbeard",
     "materials": [
@@ -3388,7 +3388,7 @@ const ORD_DATA = [
     "en_name": "Rayleigh",
     "materials": [],
     "key_code": "",
-    "remark": "特定記錄指針/古船機率交換/故事第10間獎勵可選擇",
+    "remark": "航法-逆向思考/古船交換/故事第10間獎勵可選",
     "major": "",
     "suitable_partners": [],
     "skill_types": [],
@@ -3406,7 +3406,7 @@ const ORD_DATA = [
   {
     "character_id": "5-1",
     "level": 5,
-    "name": "光月時",
+    "name": "天月時",
     "kr_name": "아마츠키 토키 시간 여행자",
     "en_name": "Toki",
     "materials": [
@@ -3822,7 +3822,7 @@ const ORD_DATA = [
   {
     "character_id": "5-7",
     "level": 5,
-    "name": "吉貝爾(甚平) 魚人領袖",
+    "name": "甚平 魚人領袖",
     "kr_name": "징베 전 칠무해 어인족 수장",
     "en_name": "Jinbe",
     "materials": [
@@ -3890,7 +3890,7 @@ const ORD_DATA = [
         "name": "魚人領袖",
         "name_en": "Leader of the Fishmen",
         "type": "",
-        "description": "魚人族領袖、太陽海賊團船長吉貝爾的身體素質遠勝人類。\n\n◎基本效果：攻擊時 25% 機率暈眩單體敵人 0.6 秒，並造成 {physical|600,000 物理傷害}",
+        "description": "魚人族領袖、太陽海賊團船長甚平的身體素質遠勝人類。\n\n◎基本效果：攻擊時 25% 機率暈眩單體敵人 0.6 秒，並造成 {physical|600,000 物理傷害}",
         "description_en": "The physical specifications of Jinbe, the leader of the Fishman tribe and captain of the Sun Pirates, are far superior to those of a human.\n\n◎Basic Effect: 25% chance on attack to stun a single enemy for 0.6 seconds and 600,000 {physical|physical damage}"
       }
     ]
@@ -4920,7 +4920,7 @@ const ORD_DATA = [
   {
     "character_id": "5-24",
     "level": 5,
-    "name": "馬歇爾·D·汀奇 黑鬍子海賊團",
+    "name": "馬歇爾·D·汀奇 黑鬍子",
     "kr_name": "마샬 · D · 티치 검은수염 해적단 선장 \"검은수염\"",
     "en_name": "Blackbeard",
     "materials": [
@@ -5978,7 +5978,7 @@ const ORD_DATA = [
   {
     "character_id": "5-39",
     "level": 5,
-    "name": "紅髮 香克斯 四皇",
+    "name": "香克斯 四皇",
     "kr_name": "샹크스 사황 '붉은머리'",
     "en_name": "Shanks",
     "materials": [
@@ -6469,7 +6469,7 @@ const ORD_DATA = [
   {
     "character_id": "6-5",
     "level": 6,
-    "name": "白鯨號 白鬍子船",
+    "name": "白鯨號",
     "kr_name": "모비딕 호 사황 흰수염의 흰고래",
     "en_name": "Moby Dick",
     "materials": [
@@ -6711,7 +6711,7 @@ const ORD_DATA = [
   {
     "character_id": "6-9",
     "level": 6,
-    "name": "紅色勢力號 香克斯船",
+    "name": "紅色勢力號",
     "kr_name": "레드포스 호 사황 샹크스의 붉은용",
     "en_name": "Red Force",
     "materials": [
@@ -7529,7 +7529,7 @@ const ORD_DATA = [
   {
     "character_id": "6-22",
     "level": 6,
-    "name": "庫贊 青稚 隱藏",
+    "name": "庫贊 上將青稚",
     "kr_name": "쿠잔 해군 대장 푸른 꿩",
     "en_name": "Aokiji",
     "materials": [
@@ -7735,7 +7735,7 @@ const ORD_DATA = [
         "name": "魚人空手道・武賴貫 Type.可亞拉",
         "name_en": "Fishman Karate · Rogue Type. Koala",
         "type": "",
-        "description": "雖然不如吉貝爾精湛，仍能使用強大的魚人空手道奧義「武賴貫」。\n\n◎發動條件 : 135 魔力\n◎範圍 : 625\n◎傷害 : {important|600,000 固定傷害} x 6 次 + {magic|1,000,000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 1.25 秒",
+        "description": "雖然不如甚平精湛，仍能使用強大的魚人空手道奧義「武賴貫」。\n\n◎發動條件 : 135 魔力\n◎範圍 : 625\n◎傷害 : {important|600,000 固定傷害} x 6 次 + {magic|1,000,000 魔法傷害}\n◎追加效果 : 受影響區域暈眩 1.25 秒",
         "description_en": "Although it is less polished compared to Jinbe, he still uses the powerful Fishman Karate Secret Technique, Muraikan.\n\n◎Activation Condition: 135 Mana\n◎Range: 625\n◎Damage: 600,000 {important|Fixed Damage} x 6 times + 1,000,000 {magic|Magic Damage}\n◎Additional Effect: 1.25 second stun in the affected area"
       }
     ]
@@ -8115,7 +8115,7 @@ const ORD_DATA = [
   {
     "character_id": "8-1",
     "level": 8,
-    "name": "唐吉訶德 多弗朗明哥 暗黑經紀人",
+    "name": "唐吉訶德·多佛朗明哥 暗黑經紀人",
     "kr_name": "돈키호테 도플라밍고 어둠의 브로커",
     "en_name": "Donquixote Doflamingo",
     "materials": [
@@ -10713,7 +10713,7 @@ const ORD_DATA = [
   {
     "character_id": "10-13",
     "level": 10,
-    "name": "多弗朗明哥 黑暗小丑",
+    "name": "多佛朗明哥 黑暗小丑",
     "kr_name": "도플라밍고 어둠의조커",
     "en_name": "Doflamingo Dark Joker",
     "materials": [
@@ -12530,7 +12530,7 @@ const ORD_DATA = [
         "name": "魚人空手道",
         "name_en": "Fishman Karate",
         "type": "",
-        "description": "魚人族領袖、太陽海賊團船長吉貝爾，擁有卓越的身體能力。\n\n◎基本效果：普通攻擊 315 範圍濺射\n◎發動條件與效果：普通攻擊時發動以下效果\n　▶ 攻擊時 40% 機率使單體敵人暈眩 1.5 秒\n　▶ 攻擊時 25% 機率對單體敵人造成 {physical|100 萬追加物理傷害}\n\n震腳\n◎發動條件：攻擊時 14.25% 機率\n◎範圍：450\n◎傷害：{physical|1,250,000 物理傷害}\n　▶ 每 1 點力量使震腳基礎傷害增加 17,500\n◎額外效果：1 層破甲（最多疊加 75 層）",
+        "description": "魚人族領袖、太陽海賊團船長甚平，擁有卓越的身體能力。\n\n◎基本效果：普通攻擊 315 範圍濺射\n◎發動條件與效果：普通攻擊時發動以下效果\n　▶ 攻擊時 40% 機率使單體敵人暈眩 1.5 秒\n　▶ 攻擊時 25% 機率對單體敵人造成 {physical|100 萬追加物理傷害}\n\n震腳\n◎發動條件：攻擊時 14.25% 機率\n◎範圍：450\n◎傷害：{physical|1,250,000 物理傷害}\n　▶ 每 1 點力量使震腳基礎傷害增加 17,500\n◎額外效果：1 層破甲（最多疊加 75 層）",
         "description_en": "Jinbe, the leader of the Fishman tribe and captain of the Sun Pirates, possesses exceptional physical abilities.\n\n◎Basic Effect: Basic attack 315 range splash\n◎Activation Conditions and Effects: Activates the following effects upon basic attack\n　▶ 40% chance on attack to stun a single enemy for 1.5 seconds\n　▶ 25% chance on attack to deal 1 million additional {physical|physical damage} to a single enemy\n\nJin-gak\n◎Activation Condition: 14.25% chance on attack\n◎Range: 450\n◎Damage: 1,250,000 {physical|physical damage}\n　▶ Increases the base damage of True Awakening by 17,500 per 1 Strength\n◎Additional Effect: 1's Armor Break (Stacks up to 75)"
       },
       {
@@ -17701,7 +17701,7 @@ const ORD_DATA = [
   {
     "character_id": "23-2",
     "level": 23,
-    "name": "吉貝爾-熾天使",
+    "name": "甚平-熾天使",
     "kr_name": "S - 샤크",
     "en_name": "Jinbe - Seraphim",
     "materials": [
@@ -17758,7 +17758,7 @@ const ORD_DATA = [
         "name": "義氣・鯊魚",
         "name_en": "Loyalty · Shark",
         "type": "",
-        "description": "支撐吉貝爾一生的「義氣」，透過血統因子銘刻於 S-鯊魚身上。\n\n◎基本效果：每 20 秒為自身與 450 範圍內 2 個傳說以上品階單位賦予鬥志，持續 20 秒。\n◎鬥志：攻擊傷害 55% + 每秒生命回復 1.75\n　▶ 即使增益目標移出範圍仍持續，範圍內出現新單位時刷新目標。\n　▶ 無法與其他鬥志技能疊加",
+        "description": "支撐甚平一生的「義氣」，透過血統因子銘刻於 S-鯊魚身上。\n\n◎基本效果：每 20 秒為自身與 450 範圍內 2 個傳說以上品階單位賦予鬥志，持續 20 秒。\n◎鬥志：攻擊傷害 55% + 每秒生命回復 1.75\n　▶ 即使增益目標移出範圍仍持續，範圍內出現新單位時刷新目標。\n　▶ 無法與其他鬥志技能疊加",
         "description_en": "The 'loyalty' that sustained Jinbe throughout his life has been imprinted on S-Shark through the bloodline factor.\n\n◎Basic Effect: Every 20 seconds, grant yourself and 2 Legendary or higher rarity units within a 450 range Fighting Spirit for 20 seconds.\n◎Fighting Spirit: 55% Attack Damage + 1.75 Health Regeneration per second\n　▶ The buff target persists even if they move out of range, and the target is refreshed when a new unit appears within range.\n　▶ Cannot stack with other Fighting Spirit skills"
       },
       {
