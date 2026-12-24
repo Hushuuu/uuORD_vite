@@ -29,6 +29,44 @@ function createTmoPoller({
   let activeFetchController = null;
   let tmoFailedCount = 0;
   let pollSession = 0;
+  let proxyIp = '';
+
+  function bindLanSettings() {
+    const dialog = document.getElementById('lanDialog');
+    const input = document.getElementById('tmoProxyIpInput');
+    if (!dialog || !input) return;
+
+    document.querySelectorAll('[data-lan-settings]').forEach((button) => {
+      button.addEventListener('click', () => {
+        input.value = proxyIp;
+        input.setCustomValidity('');
+        dialog.showModal();
+      });
+    });
+
+    dialog.querySelector('button[type="button"]').addEventListener('click', () => dialog.close());
+    input.addEventListener('input', () => input.setCustomValidity(''));
+    dialog.querySelector('form').addEventListener('submit', (event) => {
+      const address = input.value.trim();
+      const octets = address.split('.');
+      const valid = octets.length === 4 && octets.every(
+        part => /^(0|[1-9][0-9]{0,2})$/.test(part) && Number(part) <= 255
+      );
+      if (address && !valid) {
+        event.preventDefault();
+        input.setCustomValidity(t('lanInvalid'));
+        input.reportValidity();
+        return;
+      }
+
+      if (proxyIp === address) return;
+      proxyIp = address;
+      if (tmoToggle.checked) {
+        activeFetchController?.abort();
+        tmoToggle.dispatchEvent(new Event('change'));
+      }
+    });
+  }
 
   function setStatus(key, state) {
     if (!tmoConnectStatus) return;
@@ -49,15 +87,14 @@ function createTmoPoller({
     }
 
     const session = pollSession;
-    const tmoProxyIpInput = document.getElementById('tmoProxyIpInput');
     const controller = new AbortController();
     activeFetchController = controller;
     const timeoutId = setTimeout(() => controller.abort(), TMO_CONFIG.requestTimeout);
     try {
       let tmoEndpoint = __TMO_API_ENDPOINT__;
       let targetAddressSpace = 'loopback';
-      if (tmoProxyIpInput?.value) {
-        tmoEndpoint = `https://${tmoProxyIpInput.value}:25626/datas`;
+      if (proxyIp) {
+        tmoEndpoint = `https://${proxyIp}:25626/datas`;
         targetAddressSpace = 'local';
       }
 
@@ -135,7 +172,7 @@ function createTmoPoller({
         setStatus('tmo.stop_by_failed_5_times', 'error');
       }
       if (tmoFailedCount > 0) {
-        const permissionName = tmoProxyIpInput?.value ? 'local-network' : 'loopback-network';
+        const permissionName = proxyIp ? 'local-network' : 'loopback-network';
         const hasPermission = await checkSitePermission(permissionName);
         if (session !== pollSession) return;
         if (!hasPermission && tmoConnectStatus) {
@@ -151,6 +188,7 @@ function createTmoPoller({
   // 綁定開關，停用輪詢時清除計時器與請求。
   function bind() {
     if (!tmoToggle) return;
+    bindLanSettings();
     tmoToggle.addEventListener('change', function onTmoToggleChange() {
       pollSession += 1;
       tmoFailedCount = 0;

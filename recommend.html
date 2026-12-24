@@ -116,7 +116,18 @@
                   →</button>
                 <button type="button" class="secondary" data-tmo-tutorial
                   data-i18n="recommend.mode.tutorial">查看設定教學</button>
+                <button type="button" class="secondary recommend-compact-button" data-lan-settings
+                  aria-haspopup="dialog" aria-label="設定區網 IP" data-i18n-aria-label="lanTitle">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M8 16Q12 12 16 16M12 20h.01" />
+                  </svg>
+                </button>
               </div>
+              <details class="sync-demo">
+                <summary data-i18n="syncDemo">觀看自動推薦示範</summary>
+                <img loading="lazy" src="/resource/recommend-sync.gif" width="764" height="648"
+                  alt="啟動自動同步並篩選超越後，多佛朗明哥的合成完成度從 36% 升至 77%，最後達到 100%。">
+              </details>
             </article>
             <article class="recommend-mode-card">
               <span class="recommend-mode-tag" data-i18n="recommend.mode.no_install">免安裝工具</span>
@@ -151,6 +162,12 @@
                 hidden data-i18n="recommend.mode.advanced_view">進階版</button>
               <button type="button" class="secondary recommend-compact-button" data-tmo-tutorial data-auto-only hidden
                 data-i18n="recommend.mode.tutorial">查看設定教學</button>
+              <button type="button" class="secondary recommend-compact-button" data-lan-settings data-auto-only hidden
+                aria-haspopup="dialog" aria-label="設定區網 IP" data-i18n-aria-label="lanTitle">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M8 16Q12 12 16 16M12 20h.01" />
+                </svg>
+              </button>
               <button id="recommendChangeModeBtn" type="button" class="secondary recommend-compact-button">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M3 7h17m-4-4 4 4-4 4m5 6H4m4-4-4 4 4 4" />
@@ -355,8 +372,7 @@
             href="https://mega.nz/file/02VUxSzA#0oNtrun5PPP4ADK-O0BcXksnQBoB9qRA7rfH1QGsjbA" target="_blank"
             rel="noopener noreferrer" data-i18n="thirdPartyTutorial_l2_1">下載 ORDR 助手</a>
           <span data-i18n="thirdPartyTutorial_download_note">，內有說明文件</span>
-          <span style="font-style: italic;" data-i18n="thirdPartyTutorial_l2_2">(若用區網模式才在此設定IP)</span>
-          <input type="text" id="tmoProxyIpInput" placeholder="192.168.0.X" />
+          <span style="font-style: italic;" data-i18n="thirdPartyTutorial_l2_2">區網模式請點 Wi-Fi 圖示設定 IP。</span>
         </li>
         <li data-i18n="thirdPartyTutorial_l3">打開助手程式，啟用服務。</li>
         <li data-i18n="thirdPartyTutorial_l5">啟用自動同步之開關</li>
@@ -381,6 +397,17 @@
       </div>
     </div>
   </my-modal>
+  <dialog id="lanDialog" aria-labelledby="lanTitle">
+    <form method="dialog">
+      <label id="lanTitle" for="tmoProxyIpInput" data-i18n="lanTitle">設定區網 IP</label>
+      <p class="helper-text" data-i18n="lanHint">輸入執行助手的電腦 IP，同機使用請留空。</p>
+      <input type="text" id="tmoProxyIpInput" placeholder="192.168.0.10" autofocus>
+      <div class="recommend-mode-actions">
+        <button type="button" class="secondary" data-i18n="lanCancel">取消</button>
+        <button type="submit" data-i18n="lanConfirm">確定</button>
+      </div>
+    </form>
+  </dialog>
 </body>
 
 </html>
