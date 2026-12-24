@@ -15724,7 +15724,7 @@ const ORD_DATA = [
   {
     "character_id": "12-10",
     "level": 12,
-    "name": "巴其 千兩小丑",
+    "name": "巴其 千兩道化",
     "kr_name": "버기 천냥광대",
     "en_name": "Buggy Thousand-Yang Clown",
     "materials": [

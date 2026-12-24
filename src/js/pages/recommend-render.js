@@ -96,6 +96,10 @@ const characterPortraits = new Map([
   ['18-12', '18-12-flat.webp'],
   ['18-13', '18-13-flat.webp'],
   ['18-14', '18-14-flat.webp'],
+  ['23-1', '23-1-flat.webp'],
+  ['23-2', '23-2-flat.webp'],
+  ['23-3', '23-3-flat.webp'],
+  ['23-4', '23-4-flat.webp'],
 ]);
 
 function renderRecommendationPortrait(record) {
