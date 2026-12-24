@@ -34,10 +34,10 @@
       "page_title": "One Piece Random Defense (ORDR) Chinese Database | Character & Team Tools",
       "brand_subtitle": "Character data · Craft planning · Game guides",
       "hero_title": "Your crafting assistant. Discover what to craft next.",
-      "hero_desc": "Enter the characters you own and get automatic craft recommendations based on your target rarity and skill types. Compare progress and missing materials to choose your next character.",
+      "hero_desc": "Enter your characters, filter by rarity and skill, and see what materials you still need.",
       "data_version": "Character data 2.330[R] · Verified 2.333[R] skill and recipe updates applied",
       "start_label": "QUICK START",
-      "start_title": "What would you like to do?",
+      "start_title": "Quick start",
       "start_lookup_title": "Find a character's recipe",
       "start_lookup_desc": "Search the lookup by name or material",
       "start_recommend_title": "See what you can craft next",
@@ -48,9 +48,9 @@
       "features_title": "Find the tool you need",
       "features_desc": "Look up crafting recipes, plan teams, or find gameplay tips.",
       "lookup_desc": "Search characters by rarity or keyword. Check recipes, key codes, and notes, or open a character's craft tree.",
-      "lookup_action": "Look up characters",
+      "lookup_action": "Browse characters",
       "recommend_desc": "Get automatic craft recommendations based on your owned characters. Filter by rarity or skill type, review progress and missing materials, and pin your targets.",
-      "recommend_action": "Open crafting assistant",
+      "recommend_action": "Get recommendations",
       "clear_histories_desc": "Browse clear teams by difficulty and see each run's elder, navigation node, and remaining unit count.",
       "clear_histories_action": "View clear records",
       "tips_desc": "Find round priorities, midgame character recommendations, item uses, fixed missions, random personal quests, trait points, and clear rewards.",
@@ -66,7 +66,7 @@
       "clear_histories": {
         "title": "Clear Examples | ORDR Teams",
         "heading": "Clear Examples",
-        "description": "Browse ORDR clear teams by difficulty and expand each run to see its elder, navigation node, and remaining unit count.",
+        "description": "Expand a record to see the Five Elders, navigation nodes, and remaining unit count.",
         "loading": "Loading clear datas…",
         "load_error": "Could not load clear datas. Refresh the page to try again.",
         "batch_load_error": "Could not load this batch of clear histories.",
@@ -258,10 +258,11 @@
         }
       },
       "lookup": {
-        "title": "Character Lookup",
-        "desc": "Search characters / materials. Click a name to search again, or use the action button to open the craft tree."
+        "title": "Characters",
+        "desc": "Select a character or material to search again, or open the craft tree."
       },
       "tree": {
+        "desc": "Select a character. Expand down to see materials or up to see what you can craft.",
         "title": "Craft Tree"
       },
       "comp": {
@@ -279,13 +280,14 @@
         "brand": "Team Composition Analysis",
         "analyze": {
           "title": "Team Analysis",
-          "desc": "Click a team character to view their craft tree"
+          "desc": "Select a team member to view their craft tree."
         },
         "empty": {
           "prompt": "Please select characters on the Team Builder page first."
         }
       },
       "recommend": {
+        "desc": "Choose a rarity to see suggested characters and missing materials.",
         "title": "Craft Recommendations"
       },
       "maintenance": {
@@ -825,8 +827,8 @@
     "materials": "Materials",
     "comp_tree": {
       "team_skill_effects": "Team Skill Effects",
-      "import_code": "Load Character Code",
-      "import_code_title": "Load Character Code",
+      "import_code": "Load team code",
+      "import_code_title": "Load team code",
       "import_code_desc": "Paste the code copied from the recommendation page to load the current team.",
       "import_code_submit": "Load",
       "import_code_invalid": "Invalid code, or it does not contain Level 5+ characters.",
@@ -834,7 +836,7 @@
         "title": "Team Skill Effects",
         "close": "Close"
       },
-      "team_summary": "Total Team Material Requirements"
+      "team_summary": "Team materials"
     },
     "maintenance": {
       "brand": "Data Maintenance",
@@ -910,7 +912,7 @@
       },
       "result_desc": "Shows top 10 suggestions; click x to recommend other characters",
       "search_label": "Search recommended characters",
-      "search_placeholder": "Enter a name, English name, or code",
+      "search_placeholder": "Chinese or English name or code",
       "no_search_results": "No recommended characters match this keyword.",
       "target_rarity": "Rarity",
       "target_skill_type": "Skill Type",
@@ -976,7 +978,7 @@
       "brand": "Craft Tree",
       "action": {
         "expand": "Expand",
-        "showUpward": "Show 1 Level Up"
+        "showUpward": "Expand one level up"
       },
       "field": {
         "character_name": "Character Name"

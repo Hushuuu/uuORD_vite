@@ -34,10 +34,10 @@
       "page_title": "航海王隨機防守 (ORDR) 中文資料站｜角色查詢與隊伍工具",
       "brand_subtitle": "角色資料・合成規劃・通關攻略",
       "hero_title": "合成推薦助手，自動找出下一步。",
-      "hero_desc": "可依現有角色自動推薦合成方向，顯示最接近完成的目標角色。",
+      "hero_desc": "輸入已有角色，依稀有度和技能篩選推薦，查看合成進度與缺少的材料。",
       "data_version": "角色資料 2.330[R]・已同步 2.333[R] 已核對的技能與配方",
       "start_label": "快速開始",
-      "start_title": "你現在想做什麼？",
+      "start_title": "快速開始",
       "start_lookup_title": "想查某個角色怎麼合成",
       "start_lookup_desc": "在總覽表搜尋名稱或材料",
       "start_recommend_title": "想知道手上的角色能做什麼",
@@ -48,9 +48,9 @@
       "features_title": "找到你需要的工具",
       "features_desc": "查詢角色合成、規劃隊伍與查找遊戲攻略。",
       "lookup_desc": "依稀有度與關鍵字查詢角色，快速查看合成材料、金鑰與備註，也能直接開啟合成樹。",
-      "lookup_action": "查詢角色總覽",
+      "lookup_action": "角色總覽",
       "recommend_desc": "根據現有角色自動推薦合成方向，依目標稀有度與技能類型篩選，查看完成度與缺少材料。",
-      "recommend_action": "進入合成推薦",
+      "recommend_action": "合成推薦",
       "clear_histories_desc": "依難度瀏覽通關陣容，查看每筆紀錄的五老星、航法節點與剩餘單位數。",
       "clear_histories_action": "查看通關紀錄",
       "tips_desc": "查找回合建議、中期推薦角色、物品用途、固定與隨機個人任務，以及特性點數和通關獎勵。",
@@ -66,7 +66,7 @@
       "clear_histories": {
         "title": "通關參考｜ORDR 通關陣容",
         "heading": "通關參考",
-        "description": "按難度查看 ORDR 通關陣容，展開紀錄可查看五老星、航法節點與通關剩餘單位數。",
+        "description": "展開紀錄，查看五老星、航法節點與剩餘單位數。",
         "loading": "正在載入通關紀錄…",
         "load_error": "無法載入通關紀錄，請重新整理頁面。",
         "batch_load_error": "無法載入這批通關紀錄。",
@@ -258,10 +258,11 @@
         }
       },
       "lookup": {
-        "title": "ORD 海賊王（航海王）隨機防禦合成表｜角色總覽",
-        "desc": "依關鍵字與稀有度篩選資料，查看合成方式；從查詢結果開啟合成樹，接續規劃合成方向。"
+        "title": "角色總覽",
+        "desc": "點選角色或材料名稱再次搜尋，或開啟合成樹。"
       },
       "tree": {
+        "desc": "選擇角色後，往下看所需材料，往上看能合成哪些角色。",
         "title": "角色合成樹"
       },
       "comp": {
@@ -279,13 +280,14 @@
         "brand": "隊伍組成分析",
         "analyze": {
           "title": "隊伍分析",
-          "desc": "切換已建立的隊伍或透過隊伍代碼載入陣容，點擊成員查看合成樹，接續規劃隊伍。"
+          "desc": "點選隊員查看合成樹。"
         },
         "empty": {
           "prompt": "請先在隊伍組成頁面選取角色"
         }
       },
       "recommend": {
+        "desc": "選擇稀有度，查看推薦角色與缺少的材料。",
         "title": "合成推薦"
       },
       "maintenance": {
@@ -825,8 +827,8 @@
     "materials": "材料",
     "comp_tree": {
       "team_skill_effects": "隊伍技能效果",
-      "import_code": "載入角色代碼",
-      "import_code_title": "載入角色代碼",
+      "import_code": "載入隊伍代碼",
+      "import_code_title": "載入隊伍代碼",
       "import_code_desc": "貼上從合成推薦頁複製的代碼，載入到目前隊伍。",
       "import_code_submit": "載入",
       "import_code_invalid": "代碼無效，或內容不是 Level 5 以上角色。",
@@ -834,7 +836,7 @@
         "title": "隊伍技能效果",
         "close": "關閉"
       },
-      "team_summary": "隊伍總需求材料合計"
+      "team_summary": "全隊所需材料"
     },
     "maintenance": {
       "brand": "資料維護",
@@ -910,7 +912,7 @@
       },
       "result_desc": "顯示前10個建議，點x可推薦其他角色",
       "search_label": "搜尋角色",
-      "search_placeholder": "輸入角色名稱、英文名",
+      "search_placeholder": "角色中英文名或代碼",
       "no_search_results": "查無符合關鍵字的推薦角色。",
       "target_rarity": "目標稀有度",
       "target_skill_type": "技能類型",
@@ -976,7 +978,7 @@
       "brand": "角色合成樹",
       "action": {
         "expand": "展開",
-        "showUpward": "顯示向上 1 層"
+        "showUpward": "往上展開 1 層"
       },
       "field": {
         "character_name": "角色名稱"

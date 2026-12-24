@@ -43,12 +43,12 @@
           <h1 class="panel-title" data-i18n="page.comp_tree.analyze.title">隊伍分析</h1>
           <div class="panel-header-row">
             <button id="teamImportCodeButton" type="button" class="secondary"
-              data-i18n="comp_tree.import_code">載入角色代碼</button>
+              data-i18n="comp_tree.import_code">載入隊伍代碼</button>
             <button id="teamSkillEffectsButton" type="button" class="success"
               data-i18n="comp_tree.team_skill_effects">隊伍技能效果</button>
           </div>
         </div>
-        <p class="panel-desc" data-i18n="page.comp_tree.analyze.desc">切換已建立的隊伍或透過隊伍代碼載入陣容，點擊成員查看合成樹，接續規劃隊伍。</p>
+        <p class="panel-desc" data-i18n="page.comp_tree.analyze.desc">點選隊員查看合成樹。</p>
       </div>
       <div class="panel-body">
         <div id="compTreeGroupTabs" class="comp-tree-tabs-container"
@@ -78,7 +78,7 @@
         <div id="compTreeContent" class="tree-panel-stack" style="margin-top: 18px;">
           <!-- 隊伍總材料合計 -->
           <div id="compTreeTeamSummary" class="team-tree-summary-card">
-            <h3 class="team-summary-title" data-i18n="comp_tree.team_summary">隊伍總需求材料合計</h3>
+            <h3 class="team-summary-title" data-i18n="comp_tree.team_summary">全隊所需材料</h3>
             <div id="compTreeTeamMaterials" class="team-summary-materials-grid">
               <!-- JS 動態生成 -->
             </div>
@@ -104,7 +104,7 @@
   </my-modal>
   <my-modal id="teamImportCodeDialog" size="small">
     <div class="dialog-header">
-      <h2 class="dialog-title" data-i18n="comp_tree.import_code_title">載入角色代碼</h2>
+      <h2 class="dialog-title" data-i18n="comp_tree.import_code_title">載入隊伍代碼</h2>
       <button type="button" class="dialog-close" data-action="close">&times;</button>
     </div>
     <div class="dialog-body">
