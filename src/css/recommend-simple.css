@@ -73,13 +73,7 @@ button.recommend-simple-rarity-button:focus-visible {
 }
 
 .recommend-ranking {
-  --ranking-columns: minmax(200px, 1.2fr) minmax(112px, 0.65fr) minmax(0, 2.1fr) 80px 12px;
-}
-
-@media (min-width: 769px) {
-  .recommend-ranking {
-    --ranking-columns: minmax(200px, 1.4fr) minmax(90px, 0.45fr) minmax(0, 2.1fr) 80px 12px;
-  }
+  --ranking-columns: minmax(200px, 1.5fr) 60px minmax(0, 2.1fr) 80px 12px;
 }
 
 .recommend-ranking-header,
@@ -213,34 +207,19 @@ button.recommend-simple-rarity-button:focus-visible {
   height: 15px;
 }
 
-.recommend-ranking-progress {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  min-width: 0;
-}
-
-.recommend-ranking-track {
-  flex: 1;
-  height: 5px;
-  overflow: hidden;
-  border-radius: 999px;
-  background: rgba(148, 163, 184, 0.19);
-}
-
-.recommend-ranking-track > span {
-  display: block;
-  width: var(--ranking-completion);
-  height: 100%;
-  border-radius: inherit;
-  background: var(--success-color);
+.recommend-ranking-completion-label,
+.recommend-ranking-percent {
+  text-align: end;
 }
 
 .recommend-ranking-percent {
   min-width: 4ch;
-  text-align: end;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+}
+
+.recommend-ranking-percent.is-complete {
+  color: var(--success-color);
 }
 
 .recommend-ranking-materials {
@@ -318,32 +297,16 @@ button.recommend-simple-rarity-button:focus-visible {
       "materials materials materials materials";
     gap: 3px 8px;
     padding: 5px 8px;
-    background-image: linear-gradient(
-      to right,
-      rgba(56, 239, 125, 0.08) var(--ranking-completion),
-      transparent var(--ranking-completion)
-    );
   }
 
   .recommend-ranking-character { grid-area: character; }
-  .recommend-ranking-progress { grid-area: progress; }
+  .recommend-ranking-percent { grid-area: progress; }
   .recommend-ranking-materials { grid-area: materials; }
   .recommend-ranking-summary .recommend-card-actions { grid-area: actions; }
   .recommend-ranking-chevron { grid-area: chevron; }
-  .recommend-ranking-track { display: none; }
 
   .recommend-ranking-statuses {
     grid-column: 1 / -1;
     grid-row: 3;
-  }
-
-  .recommend-ranking-summary:hover,
-  .recommend-ranking-row[open] > .recommend-ranking-summary {
-    background-color: rgba(255, 255, 255, 0.045);
-    background-image: linear-gradient(
-      to right,
-      rgba(56, 239, 125, 0.08) var(--ranking-completion),
-      transparent var(--ranking-completion)
-    );
   }
 }

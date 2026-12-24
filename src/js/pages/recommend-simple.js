@@ -111,11 +111,12 @@ function renderSimpleRanking(recommendations, {
 
   const renderRow = ({ record, completionRatio, requiredCounts, requiredText, excessCounts, excessText, isPinned }) => {
     const completion = Math.max(0, Math.min(1, Number(completionRatio) || 0));
-    const percent = Math.round(completion * 100);
+    const isComplete = completion === 1;
+    const percent = isComplete ? 100 : Math.min(99, Math.round(completion * 100));
     const characterId = escapeHtml(record.character_id);
     return `
       <details class="recommend-ranking-row recommend-material-details" data-tree-key="${characterId}"
-        data-character-id="${characterId}" style="--ranking-completion: ${completion * 100}%">
+        data-character-id="${characterId}">
         <summary class="recommend-ranking-summary">
           <span class="recommend-ranking-character">
             ${renderRecommendationPortrait(record)}
@@ -124,10 +125,8 @@ function renderSimpleRanking(recommendations, {
               <span class="recommend-ranking-rarity badge badge-${record.level}">${escapeHtml(getLevelLabel(record.level))}</span>
             </span>
           </span>
-          <span class="recommend-ranking-progress">
-            <span class="recommend-ranking-track" aria-hidden="true"><span></span></span>
-            <span class="recommend-ranking-percent" aria-label="${escapeHtml(translate('recommend.simple.completion'))} ${percent}%">${percent}%</span>
-          </span>
+          <span class="recommend-ranking-percent${isComplete ? ' is-complete' : ''}"
+            aria-label="${escapeHtml(translate('recommend.simple.completion'))} ${percent}%">${percent}%</span>
           <span class="recommend-ranking-materials">
             ${renderMaterialPreview(record, inventory, indices, getDisplayName, escapeHtml)}
           </span>
@@ -151,7 +150,7 @@ function renderSimpleRanking(recommendations, {
     <div class="recommend-ranking" data-single-rarity="${selectedTargetLevels.length === 1}">
       <div class="recommend-ranking-header" aria-hidden="true">
         <span>${escapeHtml(translate('recommend.simple.character'))}</span>
-        <span>${escapeHtml(translate('recommend.simple.completion'))} ↓</span>
+        <span class="recommend-ranking-completion-label">${escapeHtml(translate('recommend.simple.completion'))} ↓</span>
         <span>${escapeHtml(translate('materials'))}</span>
       </div>
       ${groups.filter((group) => group.candidates.length > 0).map((group) => `
