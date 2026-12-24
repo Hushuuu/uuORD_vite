@@ -996,8 +996,13 @@ function initRecommendPage(records) {
       const ownedRecords = indices.records.filter((record) => (
         record.level >= 4 && inventory.get(record.character_id) > 0
       ));
-      const historyRecords = ownedRecords.filter((record) => trackedHistoryLevels.includes(record.level));
-      const upwardRecords = ownedRecords.filter((record) => !trackedHistoryLevels.includes(record.level));
+      const showHistories = window.location.hash === '#history';
+      const historyRecords = showHistories
+        ? ownedRecords.filter((record) => trackedHistoryLevels.includes(record.level))
+        : [];
+      const upwardRecords = showHistories
+        ? ownedRecords.filter((record) => !trackedHistoryLevels.includes(record.level))
+        : ownedRecords;
       ownedUpwardList.innerHTML = ownedRecords.length === 0
         ? `<p class="empty-state">${escapeHtml(t('recommend.owned_upward.empty'))}</p>`
         : renderOwnedUpwardList(upwardRecords, indices, getLevelLabel, getDisplayName, escapeHtml, t);

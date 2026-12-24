@@ -7963,7 +7963,7 @@ const ORD_DATA = [
   {
     "character_id": "7-5",
     "level": 7,
-    "name": "艾斯 海賊王之子",
+    "name": "艾斯-炎帝 海賊王之子",
     "kr_name": "에이스 해적왕의아들",
     "en_name": "Ace Son of the Pirate King",
     "materials": [
@@ -8059,7 +8059,6 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-5-3",
       "stl-6-1",
-      "stl-6-3",
       "stl-6-4",
       "stl-8-3",
       "stl-6-5"
@@ -8176,8 +8175,7 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-1-3",
-      "stl-6-3",
+      "stl-1-2",
       "stl-4-4"
     ],
     "skills": [
@@ -8271,7 +8269,7 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-2-2",
+      "stl-2-3",
       "stl-6-2",
       "stl-8-2",
       "stl-8-3"

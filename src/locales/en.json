@@ -46,7 +46,7 @@
       "start_clear_histories_desc": "Browse clear records by difficulty",
       "features_label": "EXPLORE THE TOOLS",
       "features_title": "Find the tool you need",
-      "features_desc": "Look up crafting recipes, browse clear teams, or find gameplay tips.",
+      "features_desc": "Look up crafting recipes, plan teams, or find gameplay tips.",
       "lookup_desc": "Search characters by rarity or keyword. Check recipes, key codes, and notes, or open a character's craft tree.",
       "lookup_action": "Look up characters",
       "recommend_desc": "Get automatic craft recommendations based on your owned characters. Filter by rarity or skill type, review progress and missing materials, and pin your targets.",
@@ -953,7 +953,7 @@
       },
       "owned_upward": {
         "title": "View owned characters",
-        "hint": "Expand an owned character to view its upgrades or clear histories.",
+        "hint": "Expand an owned character to view its details.",
         "progress": "Crafting progress",
         "empty": "No owned characters at Rare or above.",
         "cancel": "Cancel",
@@ -1109,8 +1109,8 @@
     "thirdPartyTutorial_manualSteps": "Manual steps to enable permission",
     "seo": {
       "home": {
-        "title": "One Piece Random Defense (ORDR) Chinese Database | Craft Recommendations, Clear Examples & Guides",
-        "description": "Explore the One Piece Random Defense (ORDR) Chinese database for craft paths and recommendations. Browse clear teams by difficulty and find round advice, side quests, and clear rewards."
+        "title": "One Piece Random Defense (ORDR) Chinese Database | Craft Recommendations & Guides",
+        "description": "Explore the One Piece Random Defense (ORDR) Chinese database for craft paths and recommendations. Find round advice, side quests, and clear rewards."
       },
       "lookup": {
         "title": "ORD Lookup Tool | Search & Filter Characters",

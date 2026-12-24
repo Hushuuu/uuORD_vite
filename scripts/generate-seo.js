@@ -5,7 +5,6 @@ const origin = 'https://uuord.nijidakku.cc';
 
 // Update these dates when the page's main content or data changes.
 const lastModifiedByPage = new Map([
-  ['clear-histories.html', '2026-11-30'],
   ['comp.html', '2026-11-30'],
   ['comp_tree.html', '2026-11-30'],
   ['disclaimer.html', '2026-12-23'],
