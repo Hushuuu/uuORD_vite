@@ -188,6 +188,7 @@ function createRecipeAnalyzer(indices) {
           (result.missingBaseCounts.get(record.character_id) || 0) + 1
         );
       } else {
+        const scoreBefore = result.status.scoreOwned;
         materials.forEach((material) => {
           const childRecord = indices.byCharacterId.get(material.material_id);
           if (childRecord) {
@@ -199,6 +200,13 @@ function createRecipeAnalyzer(indices) {
             );
           }
         });
+        // 特殊權重角色的子素材合計可能超過角色本身，按配方比例換算。
+        if (weight === 1) {
+          const materialWeight = materials.reduce(
+            (sum, material) => sum + getRealWeight(material.material_id), 0
+          );
+          result.status.scoreOwned = scoreBefore + (result.status.scoreOwned - scoreBefore) / materialWeight;
+        }
       }
       visited.delete(record.character_id);
     }
