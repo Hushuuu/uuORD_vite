@@ -198,69 +198,184 @@ button.recommend-filter-toggle {
   overscroll-behavior: contain;
 }
 
-.recommend-selection-dialog .recommend-filter-overview-skills {
-  max-height: 20dvh;
-  margin-top: 6px;
-  overflow: auto;
-  overflow-wrap: anywhere;
-  color: var(--text-color);
-  font-size: 0.875rem;
+#recommendFilterOverviewBtn[aria-pressed="true"] {
+  background: var(--primary-color);
+  color: white;
 }
 
-.recommend-filter-overview-group {
-  min-width: 0;
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
-}
-
-.recommend-filter-overview-group > summary {
-  padding: 6px 8px;
-  border-radius: 7px;
-  font-size: 0.9rem;
-  font-weight: 700;
-  overflow-wrap: anywhere;
-  cursor: pointer;
-}
-
-.recommend-filter-overview-group > summary:focus-visible {
-  outline: 2px solid var(--primary-color);
-  outline-offset: -2px;
-}
-
-.recommend-filter-overview-list {
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid var(--border-color);
-  list-style: none;
-}
-
-.recommend-filter-overview-list li + li {
-  border-top: 1px solid var(--border-color);
-}
-
-.recommend-filter-overview-list li {
-  padding: 8px;
-}
-
-.recommend-filter-overview-list label {
+#overviewLevels:not([hidden]) {
   display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding: 4px;
+}
+
+#overviewLevels label {
+  display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-height: 28px;
-  overflow-wrap: anywhere;
+  gap: 3px;
+  font-size: .8125rem;
   cursor: pointer;
 }
 
-.recommend-filter-overview-list input {
-  flex-shrink: 0;
+#overviewLevels input {
   margin: 0;
   accent-color: var(--primary-color);
 }
 
-.recommend-filter-overview-list .recommend-card-meta {
-  margin: 0 0 4px;
-  margin-inline-start: 19px;
-  font-size: 0.8125rem;
+.recommend-result-list.overview-active {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(112px, 1fr);
+  align-items: start;
+  gap: 6px;
+  padding: 4px;
+  max-height: 76dvh;
+}
+
+@media (max-width: 760px) {
+  .recommend-result-list.overview-active {
+    grid-auto-columns: minmax(138px, 46%);
+  }
+
+  .overview-active .empty-state {
+    grid-column: span 2;
+  }
+}
+
+#recommendShowLessBtn[hidden],
+#recommendLevelTab[hidden] {
+  display: none !important;
+}
+
+#recommendFilterOverviewDialog {
+  width: min(32rem, calc(100% - 24px));
+}
+
+#recommendFilterOverviewResults {
+  gap: 9px;
+  grid-auto-rows: max-content;
+}
+
+.overview-skills {
+  min-width: 0;
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+
+#recommendFilterOverviewHint {
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+
+.overview-skills summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding-block: 3px;
+}
+
+.overview-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.overview-links button.secondary {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 4px 7px;
+  min-height: 0;
+  border-radius: 5px;
+  font-size: .8125rem;
+  line-height: 1.35;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.overview-links small {
+  flex: none;
+  font-weight: 400;
+}
+
+#recommendFilterOverviewResults h3 {
+  margin: 0 0 6px;
+  font-size: .9rem;
+}
+
+.overview-column {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.recommend-filter-overview-group {
+  min-width: 0;
+}
+
+.recommend-filter-overview-group h3 {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0 0 3px;
+  padding: 4px;
+  color: white;
+  text-shadow: 0 1px 2px #0009;
+  border-radius: 4px;
+  font-size: .8125rem;
+  text-align: center;
+}
+
+.recommend-filter-overview-list {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recommend-filter-overview-list li {
+  min-width: 0;
+}
+
+.recommend-filter-overview-list button {
+  --fill: color-mix(in srgb, var(--primary-color) 24%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+  width: 100%;
+  min-height: 0;
+  padding: 2px 5px;
+  background: linear-gradient(to right, var(--fill) var(--completion), transparent var(--completion));
+  color: inherit;
+  border: 0;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px var(--border-color);
+  font-size: .75rem;
+  line-height: 18px;
+  cursor: pointer;
+}
+
+.recommend-filter-overview-list span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.recommend-filter-overview-list strong {
+  flex: none;
+  font-size: .8125rem;
+}
+
+.recommend-filter-overview-list button:is(:hover, :focus-visible) {
+  box-shadow: inset 0 0 0 1px var(--primary-color);
+}
+
+@media (pointer: coarse) {
+  .recommend-filter-overview-list button {
+    min-height: 32px;
+  }
 }
 
 .recommend-owned-upward-list {

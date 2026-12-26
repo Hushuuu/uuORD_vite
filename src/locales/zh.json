@@ -946,11 +946,12 @@
       "no_pinned_characters": "目前沒有釘選角色。",
       "remove_pinned_character": "取消釘選「{name}」",
       "filter_overview": {
-        "title": "篩選總覽",
-        "hint": "列出完成度達40%",
-        "skills": "目前篩選的技能：{skills}",
-        "all_skills": "不限技能類型",
-        "empty": "目前沒有符合條件且合成完成度達 40% 的角色。"
+        "title": "總覽",
+        "parents": "上層可合成",
+        "children": "下層素材",
+        "none": "沒有相連的角色",
+        "empty": "目前沒有符合條件的角色。",
+        "close": "關閉"
       },
       "owned_upward": {
         "title": "查看擁有角色",

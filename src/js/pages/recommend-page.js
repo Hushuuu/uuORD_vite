@@ -1,6 +1,6 @@
 import appShared from './../shared/app-shared.js';
 import { ORDI18n } from './../i18n.js';
-import { createSkillDialog } from '../shared/skill-description.js';
+import { createSkillDialog, getSkills, renderSkills } from '../shared/skill-description.js';
 import { createSkillTypeFilter } from '../shared/skill-type-filter.js';
 import { trackedHistoryLevels } from '../shared/clear-history.js';
 import {
@@ -11,6 +11,7 @@ import {
   formatRequiredBaseMaterialsFromCounts as formatRequiredBaseMaterialsFromCountsUtil,
   formatExcessMaterialsFromCounts as formatExcessMaterialsFromCountsUtil,
   createRecipeAnalyzer,
+  formatSkillLabelsWithValues,
   compareMissingTierCounts as compareMissingTierCountsUtil,
 } from './recommend-algorithm.js';
 import {
@@ -114,6 +115,10 @@ function initRecommendPage(records) {
     let activeResultLevel = null;
     let recommendationSearchQuery = '';
     let renderedPinnedHtml = '';
+    const overviewButton = document.getElementById('recommendFilterOverviewBtn');
+    const overviewLevels = document.getElementById('overviewLevels');
+    const hiddenLevels = new Set();
+    let overviewActive = false;
     let isSimpleView = false;
     const simpleRarityFilter = createSimpleRarityFilter(
       document.getElementById('recommendSimpleRarityOptions'),
@@ -560,6 +565,15 @@ function initRecommendPage(records) {
         pinnedList.innerHTML = pinnedHtml;
         renderedPinnedHtml = pinnedHtml;
       }
+      const showOverview = overviewActive && !isSimpleView;
+      document.getElementById('recommendLevelTab').hidden = showOverview;
+      overviewLevels.hidden = !showOverview;
+      resultList.classList.toggle('overview-active', showOverview);
+      document.getElementById('recommendShowLessBtn').hidden = showOverview;
+      if (showOverview) {
+        renderOverview();
+        return;
+      }
       renderRecommendationResults(computeRecommendations());
     }
 
@@ -926,63 +940,103 @@ function initRecommendPage(records) {
     }
 
     const filterOverviewDialog = document.getElementById('recommendFilterOverviewDialog');
-    const filterOverviewSkills = document.getElementById('recommendFilterOverviewSkills');
     const filterOverviewResults = document.getElementById('recommendFilterOverviewResults');
-    const applyFilterOverviewButton = document.getElementById('recommendApplyFilterOverviewBtn');
+    const overviewHint = document.getElementById('recommendFilterOverviewHint');
+    const overviewTitle = document.getElementById('recommendFilterOverviewTitle');
 
-    document.getElementById('recommendFilterOverviewBtn').addEventListener('click', () => {
+    overviewButton.addEventListener('click', () => {
+      overviewActive = !overviewActive;
+      overviewButton.setAttribute('aria-pressed', String(overviewActive));
+      renderRecommendations();
+      resultList.scrollTop = 0;
+    });
+
+    overviewLevels.innerHTML = targetOptions.map(({ value, label }) => `
+      <label><input type="checkbox" value="${value}" checked>${escapeHtml(label)}</label>
+    `).join('');
+
+    overviewLevels.addEventListener('change', (event) => {
+      const input = event.target;
+      const level = Number(input.value);
+      if (input.checked) hiddenLevels.delete(level);
+      else hiddenLevels.add(level);
+      const lastVisible = hiddenLevels.size === targetOptions.length - 1;
+      overviewLevels.querySelectorAll('input').forEach((option) => {
+        option.disabled = lastVisible && option.checked;
+      });
+      renderOverview();
+    });
+
+    function renderOverview() {
       const inventory = createCurrentInventory();
       const availableTargetLevels = new Set(targetOptions.map((option) => option.value));
       const candidates = records
-        .filter((record) => availableTargetLevels.has(record.level) && matchesTargetSkillTypes(record))
+        .filter((record) => availableTargetLevels.has(record.level) && !hiddenLevels.has(record.level)
+          && matchesTargetSkillTypes(record) && matchesRecommendationSearch(record))
         .map((record) => {
           const { status } = analyzeRecipe(record.character_id, inventory);
           return { record, completionRatio: getCompletionRatio(status) };
         })
-        .filter(({ completionRatio }) => completionRatio >= 0.4)
         .sort((left, right) => (
           left.record.level - right.record.level
           || right.completionRatio - left.completionRatio
           || compareRecords(left.record, right.record)
         ));
 
-      const skillLabels = [...targetState.checkedSkillTypes].map(getSkillTypeLabel);
-      filterOverviewSkills.textContent = t('recommend.filter_overview.skills', {
-        skills: skillLabels.length ? skillLabels.join(' / ') : t('recommend.filter_overview.all_skills'),
-      });
-      filterOverviewSkills.scrollTop = 0;
-      filterOverviewResults.innerHTML = renderFilterOverviewList(
+      resultList.innerHTML = renderFilterOverviewList(
         candidates,
         getLevelLabel,
         getDisplayName,
-        getSkillTypeLabel,
         escapeHtml,
         t
       );
+    }
+
+    function showRelations(record) {
+      const parents = indices.parentMap.get(record.character_id) || [];
+      const children = (record.materials || []).map((item) => indices.byCharacterId.get(item.material_id));
+      const renderLinks = (key, items) => {
+        const unique = new Set(items.filter(Boolean));
+        if (!unique.size) return '';
+        const buttons = [...unique].map((item) => {
+          return `<button type="button" class="secondary" data-overview-id="${escapeHtml(item.character_id)}">
+            <span>${escapeHtml(getDisplayName(item))}</span>
+            <small>${escapeHtml(getLevelLabel(item.level))}</small>
+          </button>`;
+        });
+        return `<section><h3>${escapeHtml(t(key))}</h3><div class="overview-links">${buttons.join('')}</div></section>`;
+      };
+      overviewTitle.textContent = getDisplayName(record);
+      const skillTypes = formatSkillLabelsWithValues(record.skill_types, record.skill_values, getSkillTypeLabel);
+      overviewHint.textContent = skillTypes.join(' / ');
+      overviewHint.hidden = skillTypes.length === 0;
+      const relations = renderLinks('recommend.filter_overview.parents', parents)
+        + renderLinks('recommend.filter_overview.children', children)
+        || `<p>${escapeHtml(t('recommend.filter_overview.none'))}</p>`;
+      filterOverviewResults.innerHTML = `
+        <div class="overview-skills">
+          <details>
+            <summary>${escapeHtml(t('recommend.actions.skills'))}</summary>
+            ${renderSkills(getSkills(record), i18n?.getLang() === 'en')}
+          </details>
+        </div>
+        ${relations}
+      `;
       filterOverviewResults.scrollTop = 0;
-      applyFilterOverviewButton.disabled = true;
-      filterOverviewDialog.showModal();
-    });
+      if (!filterOverviewDialog.open) filterOverviewDialog.showModal();
+      overviewTitle.focus({ preventScroll: true });
+    }
 
-    filterOverviewResults.addEventListener('change', () => {
-      applyFilterOverviewButton.disabled = !filterOverviewResults.querySelector('input:checked');
-    });
+    function navigateOverview(event) {
+      const button = event.target.closest('[data-overview-id]');
+      if (!button) return;
+      const record = indices.byCharacterId.get(button.dataset.overviewId);
+      if (record) showRelations(record);
+    }
 
-    filterOverviewDialog.querySelector('form').addEventListener('submit', (event) => {
-      if (event.submitter !== applyFilterOverviewButton) {
-        return;
-      }
-
-      const selectedIds = new FormData(event.currentTarget).getAll('overviewTarget');
-      const selectedRecords = selectedIds.map((id) => indices.byCharacterId.get(id));
-      if (selectedRecords.length === 0) {
-        event.preventDefault();
-        return;
-      }
-
-      targetState.selectedTargetLevels.clear();
-      pinAndShowRecommendations(selectedRecords);
-    });
+    overviewTitle.tabIndex = -1;
+    resultList.addEventListener('click', navigateOverview);
+    filterOverviewResults.addEventListener('click', navigateOverview);
 
     const ownedUpwardDialog = document.getElementById('recommendOwnedUpwardDialog');
     const ownedUpwardList = document.getElementById('recommendOwnedUpwardList');

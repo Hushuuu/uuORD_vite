@@ -202,39 +202,49 @@ function renderSelectionProgress(progressLabel, percent) {
   `;
 }
 
-function renderFilterOverviewList(candidates, getLevelLabel, getDisplayName, getSkillTypeLabel, escapeHtml, translate) {
+function renderFilterOverviewList(candidates, getLevelLabel, getDisplayName, escapeHtml, translate) {
   if (candidates.length === 0) {
     return `<p class="empty-state">${escapeHtml(translate('recommend.filter_overview.empty'))}</p>`;
   }
 
-  const progressLabel = escapeHtml(translate('recommend.owned_upward.progress'));
   const rowsByLevel = new Map();
   candidates.forEach(({ record, completionRatio }) => {
     const { level } = record;
     const rows = rowsByLevel.get(level) || [];
-    const percent = Math.min(100, Math.round(completionRatio * 100));
+    const complete = completionRatio >= 1;
+    const percent = complete ? 100 : Math.min(99, Math.round(completionRatio * 100));
+    const name = escapeHtml(getDisplayName(record));
     rows.push(`
       <li>
-        <label>
-          <input type="checkbox" name="overviewTarget" value="${escapeHtml(record.character_id)}">
-          <span>
-            ${escapeHtml(getDisplayName(record))}
-            <span class="recommend-owned-upward-rarity">${escapeHtml(getLevelLabel(level))}</span>
-          </span>
-        </label>
-        ${renderRecommendationMeta(record, getSkillTypeLabel, escapeHtml)}
-        ${renderSelectionProgress(progressLabel, percent)}
+        <button type="button" data-overview-id="${escapeHtml(record.character_id)}" aria-haspopup="dialog"
+          title="${name} · ${percent}%" style="--completion: ${percent}%">
+          <span>${name}</span>
+          ${complete ? '<strong>✓</strong>' : ''}
+        </button>
       </li>
     `);
     rowsByLevel.set(level, rows);
   });
 
-  return [...rowsByLevel].map(([level, rows]) => `
-    <details class="recommend-filter-overview-group" open>
-      <summary>${escapeHtml(getLevelLabel(level))}</summary>
-      <ul class="recommend-filter-overview-list">${rows.join('')}</ul>
-    </details>
-  `).join('');
+  // 同欄的稀有度仍各自排序，隱藏其中一組時保留其餘分組。
+  const sharedColumns = [[7, 8, 9], [11, 12], [16, 18, 23]];
+  const columns = new Map();
+  rowsByLevel.forEach((rows, level) => {
+    const group = sharedColumns.find((levels) => levels.includes(level));
+    const column = group ? group[0] : level;
+    const sections = columns.get(column) || [];
+    sections.push(`
+      <section class="recommend-filter-overview-group">
+        <h3 class="badge-${level}">${escapeHtml(getLevelLabel(level))} · ${rows.length}</h3>
+        <ul class="recommend-filter-overview-list">${rows.join('')}</ul>
+      </section>
+    `);
+    columns.set(column, sections);
+  });
+
+  return [...columns.values()].map((sections) =>
+    `<div class="overview-column">${sections.join('')}</div>`
+  ).join('');
 }
 
 function renderOwnedUpwardList(ownedRecords, indices, getLevelLabel, getDisplayName, escapeHtml, translate) {

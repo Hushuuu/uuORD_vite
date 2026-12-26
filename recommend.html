@@ -241,13 +241,6 @@
                   </svg>
                   <span data-i18n="recommend.action.view_owned">擁有角色</span>
                 </button>
-                <button id="recommendFilterOverviewBtn" type="button" class="secondary recommend-compact-button"
-                  aria-haspopup="dialog" aria-controls="recommendFilterOverviewDialog">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M4 5h16l-6 7v5l-4 2v-7z" />
-                  </svg>
-                  <span data-i18n="recommend.filter_overview.title">篩選總覽</span>
-                </button>
               </div>
             </div>
           </div>
@@ -273,6 +266,9 @@
               <div class="panel-header recommend-results-toolbar">
                 <div class="recommend-results-title">
                   <h2 class="panel-title" data-i18n="recommend.result_title">推薦結果</h2>
+                  <button id="recommendFilterOverviewBtn" type="button" class="secondary recommend-compact-button"
+                    data-advanced-only aria-pressed="false" aria-controls="recommendResultList"
+                    data-i18n="recommend.filter_overview.title">總覽</button>
                   <button id="recommendShowLessBtn" type="button" class="secondary" style="display: none;"
                     data-i18n="action.showLess">顯示較少筆數(效能提升)</button>
                 </div>
@@ -295,6 +291,8 @@
                   <input id="recommendSearchInput" class="field-input" type="search" autocomplete="off"
                     data-i18n-placeholder="recommend.search_placeholder" placeholder="角色中英文名或代碼">
                 </div>
+                <div id="overviewLevels" role="group" hidden
+                  aria-label="總覽顯示稀有度" data-i18n-aria-label="recommend.simple.result_rarity"></div>
                 <div id="recommendLevelTab" class="recommend-level-tabs" data-advanced-only role="group"
                   aria-label="推薦結果稀有度" data-i18n-aria-label="recommend.simple.result_rarity"></div>
                 <div id="recommendSimpleResultTabs" class="recommend-simple-result-tabs" data-simple-only hidden
@@ -311,19 +309,16 @@
   <my-footer></my-footer>
   <dialog id="recommendFilterOverviewDialog" class="recommend-selection-dialog"
     aria-labelledby="recommendFilterOverviewTitle"
-    aria-describedby="recommendFilterOverviewHint recommendFilterOverviewSkills">
+    aria-describedby="recommendFilterOverviewHint">
     <form method="dialog">
       <header>
-        <h2 id="recommendFilterOverviewTitle" class="dialog-title" data-i18n="recommend.filter_overview.title">篩選總覽</h2>
-        <p id="recommendFilterOverviewHint" data-i18n="recommend.filter_overview.hint">列出完成度達40%</p>
-        <p id="recommendFilterOverviewSkills" class="recommend-filter-overview-skills"></p>
+        <h2 id="recommendFilterOverviewTitle" class="dialog-title"></h2>
+        <p id="recommendFilterOverviewHint" hidden></p>
       </header>
       <div id="recommendFilterOverviewResults" class="recommend-selection-content"></div>
       <footer class="recommend-selection-actions">
         <button type="submit" value="cancel" class="secondary" autofocus
-          data-i18n="recommend.owned_upward.cancel">取消</button>
-        <button id="recommendApplyFilterOverviewBtn" type="submit" value="apply" disabled
-          data-i18n="recommend.owned_upward.apply">套用並釘選</button>
+          data-i18n="recommend.filter_overview.close">關閉</button>
       </footer>
     </form>
   </dialog>
