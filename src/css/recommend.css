@@ -263,6 +263,14 @@ button.recommend-filter-toggle {
   overflow-wrap: anywhere;
 }
 
+#recommendFilterOverviewTitle {
+  display: inline;
+}
+
+#overviewCopyStatus {
+  font-size: .75rem;
+}
+
 #recommendFilterOverviewHint {
   font-size: .875rem;
   overflow-wrap: anywhere;

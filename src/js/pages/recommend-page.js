@@ -72,7 +72,6 @@ function initRecommendPage(records) {
     const ownedPanels = document.getElementById('recommendOwnedPanels');
     const resultList = document.getElementById('recommendResultList');
     const keyCodeCopyStatus = document.getElementById('recommendKeyCodeCopyStatus');
-    let keyCodeCopyStatusTimer;
     const pinnedList = document.getElementById('recommendPinnedList');
     const recommendSearchInput = document.getElementById('recommendSearchInput');
     const summary = document.getElementById('recommendSummary');
@@ -118,6 +117,14 @@ function initRecommendPage(records) {
     const overviewButton = document.getElementById('recommendFilterOverviewBtn');
     const overviewLevels = document.getElementById('overviewLevels');
     const hiddenLevels = new Set();
+    const overviewExcludedIds = new Set([
+      '3-14', // 阿布薩羅姆
+      '4-7', // 古船
+      '4-46', // 雷利
+      '6-10', // 海賊船
+      '10-1', // 大熊（超越素材）
+      '5-41', // 雷歐
+    ]);
     let overviewActive = false;
     let isSimpleView = false;
     const simpleRarityFilter = createSimpleRarityFilter(
@@ -711,23 +718,29 @@ function initRecommendPage(records) {
       setOwnedCardCount(level, characterId, delta);
     });
 
-    resultList.addEventListener('click', async (event) => {
-      const copyButton = event.target.closest('[data-copy-key-code]');
-      if (copyButton) {
+    function createCopyHandler(status) {
+      let timer;
+      return async (event) => {
+        const button = event.target.closest('[data-copy-key-code]');
+        if (!button) return;
         event.preventDefault();
+        const code = button.dataset.copyKeyCode;
         try {
-          await navigator.clipboard.writeText(copyButton.dataset.copyKeyCode);
-          keyCodeCopyStatus.textContent = `${t('recommend.copy_success')} ${copyButton.dataset.copyKeyCode}`;
+          await navigator.clipboard.writeText(code);
+          status.textContent = `${t('recommend.copy_success')} ${code}`;
         } catch (error) {
           console.error('Failed to copy key code:', error);
-          keyCodeCopyStatus.textContent = t('recommend.copy_failed');
+          status.textContent = t('recommend.copy_failed');
         }
-        clearTimeout(keyCodeCopyStatusTimer);
-        keyCodeCopyStatusTimer = setTimeout(() => {
-          keyCodeCopyStatus.textContent = '';
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          status.textContent = '';
         }, 2500);
-        return;
-      }
+      };
+    }
+
+    resultList.addEventListener('click', createCopyHandler(keyCodeCopyStatus));
+    resultList.addEventListener('click', (event) => {
       const skillButton = event.target.closest('[data-view-skills]');
       if (skillButton) {
         event.preventDefault();
@@ -941,6 +954,9 @@ function initRecommendPage(records) {
 
     const filterOverviewDialog = document.getElementById('recommendFilterOverviewDialog');
     const filterOverviewResults = document.getElementById('recommendFilterOverviewResults');
+    const overviewKeyCode = document.getElementById('overviewKeyCode');
+    const overviewCopyStatus = document.getElementById('overviewCopyStatus');
+    overviewKeyCode.addEventListener('click', createCopyHandler(overviewCopyStatus));
     const overviewHint = document.getElementById('recommendFilterOverviewHint');
     const overviewTitle = document.getElementById('recommendFilterOverviewTitle');
 
@@ -971,7 +987,8 @@ function initRecommendPage(records) {
       const inventory = createCurrentInventory();
       const availableTargetLevels = new Set(targetOptions.map((option) => option.value));
       const candidates = records
-        .filter((record) => availableTargetLevels.has(record.level) && !hiddenLevels.has(record.level)
+        .filter((record) => !overviewExcludedIds.has(record.character_id)
+          && availableTargetLevels.has(record.level) && !hiddenLevels.has(record.level)
           && matchesTargetSkillTypes(record) && matchesRecommendationSearch(record))
         .map((record) => {
           const { status } = analyzeRecipe(record.character_id, inventory);
@@ -1007,6 +1024,8 @@ function initRecommendPage(records) {
         return `<section><h3>${escapeHtml(t(key))}</h3><div class="overview-links">${buttons.join('')}</div></section>`;
       };
       overviewTitle.textContent = getDisplayName(record);
+      overviewKeyCode.innerHTML = renderKeyCode(record.key_code, escapeHtml, t);
+      overviewCopyStatus.textContent = '';
       const skillTypes = formatSkillLabelsWithValues(record.skill_types, record.skill_values, getSkillTypeLabel);
       overviewHint.textContent = skillTypes.join(' / ');
       overviewHint.hidden = skillTypes.length === 0;

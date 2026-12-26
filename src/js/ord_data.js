@@ -2760,7 +2760,7 @@ const ORD_DATA = [
   {
     "character_id": "4-30",
     "level": 4,
-    "name": "鷹眼 喬拉可爾·密佛格 七武海",
+    "name": "喬拉可爾·密佛格",
     "kr_name": "쥬라클 미호크 칠무해",
     "en_name": "Juracle Mihawk",
     "materials": [
@@ -3280,9 +3280,9 @@ const ORD_DATA = [
   {
     "character_id": "4-44",
     "level": 4,
-    "name": "CP9 卡古",
+    "name": "卡古 CP9",
     "kr_name": "카쿠 CP9 소소열매 람각 주단",
-    "en_name": "CP9 Kaku",
+    "en_name": "Kaku CP9",
     "materials": [
       {
         "material_id": "3-31"
@@ -6409,7 +6409,7 @@ const ORD_DATA = [
   {
     "character_id": "6-4",
     "level": 6,
-    "name": "絲媞希(斯圖西) CP0",
+    "name": "絲媞希 CP0",
     "kr_name": "스튜시 Cp.0.환락가의 여왕",
     "en_name": "Stussy",
     "materials": [
@@ -6854,7 +6854,7 @@ const ORD_DATA = [
   {
     "character_id": "6-12",
     "level": 6,
-    "name": "方舟箴言 神·艾涅爾",
+    "name": "方舟箴言",
     "kr_name": "갓 에넬 방주 맥심",
     "en_name": "Bangju Maxim",
     "materials": [
@@ -7201,7 +7201,7 @@ const ORD_DATA = [
   {
     "character_id": "6-17",
     "level": 6,
-    "name": "喬拉可爾·密佛格  鷹眼 克拉伊卡納島",
+    "name": "密佛格 克拉伊卡納島",
     "kr_name": "쥬라클 미호크 매의 눈",
     "en_name": "Juracule Mihawk",
     "materials": [
@@ -9400,7 +9400,7 @@ const ORD_DATA = [
   {
     "character_id": "10-2",
     "level": 10,
-    "name": "貝加龐克 (S-鯊魚) 世界第一科學家",
+    "name": "貝加龐克 (S-鯊) 世界第一科學家",
     "kr_name": "닥터 베가펑크 (샤크) 세계최고의과학자",
     "en_name": "Dr. Vegapunk (S-Shark) World's best scientist",
     "materials": [
