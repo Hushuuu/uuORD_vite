@@ -946,7 +946,7 @@
       "no_pinned_characters": "No characters are pinned.",
       "remove_pinned_character": "Unpin {name}",
       "filter_overview": {
-        "title": "Overview",
+        "title": "Overview Mode",
         "parents": "Crafts into",
         "children": "Direct materials",
         "none": "No linked characters",
