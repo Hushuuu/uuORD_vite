@@ -3487,7 +3487,10 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-1",
       "stl-5-2",
-      "stl-6-3"
+      "stl-6-3",
+      "stl-8-2",
+      "stl-1-5",
+      "stl-6-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -3554,7 +3557,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-3-1",
       "stl-5-2",
-      "stl-6-2"
+      "stl-6-2",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -3698,7 +3702,8 @@ const ORD_DATA = [
       "stl-6-4",
       "stl-8-2",
       "stl-8-3",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-5-3": {
@@ -3765,7 +3770,6 @@ const ORD_DATA = [
     "skill_types": [
       "stl-4-2",
       "stl-5-1",
-      "stl-6-1",
       "stl-6-3",
       "stl-8-1",
       "stl-6-5"
@@ -3843,8 +3847,10 @@ const ORD_DATA = [
     "skill_types": [
       "stl-5-1",
       "stl-7-1",
-      "stl-8-1",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2",
+      "stl-4-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-5-1": {
@@ -3922,7 +3928,8 @@ const ORD_DATA = [
       "stl-2-3",
       "stl-5-3",
       "stl-6-2",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-2": {
@@ -4009,7 +4016,7 @@ const ORD_DATA = [
     "skill_types": [
       "stl-4-2",
       "stl-5-1",
-      "stl-8-1"
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -4079,7 +4086,8 @@ const ORD_DATA = [
       "stl-7-1",
       "stl-7-2",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -4225,7 +4233,9 @@ const ORD_DATA = [
       "stl-2-2",
       "stl-8-2",
       "stl-8-3",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-5-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -4284,7 +4294,9 @@ const ORD_DATA = [
     "skill_types": [
       "stl-4-4",
       "stl-5-2",
-      "stl-6-1"
+      "stl-6-1",
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -4330,8 +4342,9 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-3",
       "stl-6-1",
-      "stl-8-1",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -4493,7 +4506,8 @@ const ORD_DATA = [
       "stl-1-1",
       "stl-1-2",
       "stl-4-2",
-      "stl-8-1"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -4564,7 +4578,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-4",
       "stl-5-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-4": {
@@ -4635,7 +4650,8 @@ const ORD_DATA = [
       "stl-4-4",
       "stl-5-1",
       "stl-5-2",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -4798,7 +4814,9 @@ const ORD_DATA = [
       "stl-6-3",
       "stl-6-4",
       "stl-8-2",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-2-2",
+      "stl-8-1"
     ],
     "skill_values": {
       "stl-5-1": {
@@ -4870,7 +4888,8 @@ const ORD_DATA = [
       "stl-1-5",
       "stl-5-3",
       "stl-6-1",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -4943,7 +4962,8 @@ const ORD_DATA = [
       "stl-1-4",
       "stl-2-3",
       "stl-8-2",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -5071,7 +5091,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-4-2",
       "stl-6-1",
-      "stl-8-1"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -5132,7 +5153,7 @@ const ORD_DATA = [
       "stl-1-5",
       "stl-4-2",
       "stl-6-2",
-      "stl-8-1"
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-2": {
@@ -5216,8 +5237,9 @@ const ORD_DATA = [
       "stl-4-4",
       "stl-5-1",
       "stl-5-3",
-      "stl-8-1",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-4": {
@@ -5291,7 +5313,9 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-1",
       "stl-8-1",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-6-3",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -5376,7 +5400,8 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-8-2",
       "stl-8-3",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -5436,7 +5461,6 @@ const ORD_DATA = [
       "stl-1-5",
       "stl-2-2",
       "stl-4-2",
-      "stl-5-1",
       "stl-5-2",
       "stl-5-3",
       "stl-6-3",
@@ -5528,7 +5552,8 @@ const ORD_DATA = [
       "stl-1-1",
       "stl-1-2",
       "stl-4-2",
-      "stl-5-2"
+      "stl-5-2",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -5602,10 +5627,10 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-3",
       "stl-5-1",
-      "stl-6-1",
       "stl-6-3",
       "stl-8-2",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-1"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -5753,7 +5778,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-3",
       "stl-8-2",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -5892,7 +5918,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-4-1",
       "stl-5-2",
-      "stl-5-3"
+      "stl-5-3",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-5-2": {
@@ -5948,7 +5975,9 @@ const ORD_DATA = [
       "stl-1-2",
       "stl-1-5",
       "stl-5-2",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2",
+      "stl-6-3"
     ],
     "skill_values": {
       "stl-5-2": {
@@ -6001,7 +6030,8 @@ const ORD_DATA = [
       "stl-2-2",
       "stl-5-1",
       "stl-5-2",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-4": {
@@ -6103,6 +6133,12 @@ const ORD_DATA = [
     "remark": "",
     "major": "",
     "suitable_partners": [],
+    "skill_types": [
+      "stl-5-3",
+      "stl-5-2",
+      "stl-6-1",
+      "stl-1-5"
+    ],
     "skills": [
       {
         "id": "A0II",
@@ -6144,7 +6180,12 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-8-3"
+      "stl-8-3",
+      "stl-2-2",
+      "stl-3-1",
+      "stl-5-1",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -6199,6 +6240,7 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-6-1",
       "stl-8-2",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -6335,7 +6377,9 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-8-2",
       "stl-6-5",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-6-1",
+      "stl-1-6"
     ],
     "skill_values": {
       "stl-1-4": {
@@ -6493,7 +6537,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-5-3",
       "stl-6-1",
-      "stl-7-2"
+      "stl-7-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-5-3": {
@@ -6557,7 +6602,8 @@ const ORD_DATA = [
       "stl-1-1",
       "stl-4-2",
       "stl-5-2",
-      "stl-7-2"
+      "stl-7-2",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -6619,7 +6665,9 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-1-2",
-      "stl-6-1"
+      "stl-6-1",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -6735,7 +6783,9 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-6-1",
       "stl-6-3",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -6822,7 +6872,9 @@ const ORD_DATA = [
       "stl-3-1",
       "stl-5-1",
       "stl-5-2",
-      "stl-6-1"
+      "stl-6-1",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -6880,7 +6932,8 @@ const ORD_DATA = [
       "stl-4-1",
       "stl-5-2",
       "stl-5-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-5-3": {
@@ -6946,7 +6999,8 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-6-1",
       "stl-6-3",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -7011,7 +7065,8 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-4-2",
-      "stl-5-2"
+      "stl-5-2",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -7066,7 +7121,8 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-3",
       "stl-8-1",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -7147,7 +7203,9 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-2",
       "stl-8-1",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -7222,6 +7280,7 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-5",
       "stl-4-2",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -7623,7 +7682,8 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-1",
       "stl-6-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -7701,7 +7761,9 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-6-3",
       "stl-7-1",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-7-1": {
@@ -7769,7 +7831,10 @@ const ORD_DATA = [
       "stl-6-3",
       "stl-7-1",
       "stl-7-2",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-1-5",
+      "stl-8-1",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -7836,14 +7901,16 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-1-3",
       "stl-3-1",
       "stl-2-2",
       "stl-4-2",
       "stl-5-1",
       "stl-5-2",
       "stl-5-3",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-1-5",
+      "stl-8-1",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -7931,7 +7998,8 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-6-1",
       "stl-8-3",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -7984,7 +8052,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-1",
       "stl-4-2",
-      "stl-5-3"
+      "stl-5-3",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -7992,11 +8061,11 @@ const ORD_DATA = [
         "remark": ""
       },
       "stl-1-1": {
-        "value": 20,
+        "value": 25,
         "remark": ""
       },
       "stl-5-3": {
-        "value": 20,
+        "value": 25,
         "remark": ""
       }
     },
@@ -8061,7 +8130,8 @@ const ORD_DATA = [
       "stl-6-1",
       "stl-6-4",
       "stl-8-3",
-      "stl-6-5"
+      "stl-6-5",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-5-3": {
@@ -8176,7 +8246,9 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-1-2",
-      "stl-4-4"
+      "stl-4-4",
+      "stl-1-5",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -8214,7 +8286,10 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-4-2",
-      "stl-5-3"
+      "stl-5-3",
+      "stl-1-5",
+      "stl-8-1",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -8346,7 +8421,9 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-6-3",
       "stl-7-2",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-4-4",
+      "stl-6-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -8456,7 +8533,8 @@ const ORD_DATA = [
       "stl-6-2",
       "stl-6-3",
       "stl-7-1",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-6-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -8582,7 +8660,9 @@ const ORD_DATA = [
       "stl-4-4",
       "stl-5-1",
       "stl-5-2",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-1",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-3-1": {
@@ -8799,8 +8879,8 @@ const ORD_DATA = [
       "stl-1-3",
       "stl-5-1",
       "stl-6-2",
-      "stl-6-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -8893,7 +8973,9 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-4-4",
       "stl-5-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-6-1",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -8983,7 +9065,6 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-2-2",
-      "stl-3-1",
       "stl-5-1",
       "stl-6-2",
       "stl-6-3",
@@ -9106,7 +9187,7 @@ const ORD_DATA = [
         "remark": ""
       },
       "stl-5-3": {
-        "value": 50,
+        "value": 60,
         "remark": ""
       },
       "stl-6-3": {
@@ -9195,7 +9276,8 @@ const ORD_DATA = [
       "stl-4-4",
       "stl-5-2",
       "stl-5-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -9290,7 +9372,10 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-7-2",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-6-1",
+      "stl-7-1",
+      "stl-8-1"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -9432,7 +9517,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-3",
       "stl-8-1",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -9618,7 +9704,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-3",
       "stl-8-1",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -9804,7 +9891,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-3",
       "stl-8-1",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -9990,7 +10078,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-3",
       "stl-8-1",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -10172,7 +10261,9 @@ const ORD_DATA = [
       "stl-2-2",
       "stl-2-3",
       "stl-5-2",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-4-2",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -10275,7 +10366,8 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-2",
       "stl-5-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -10400,7 +10492,8 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-2",
       "stl-5-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-5-1": {
@@ -10504,7 +10597,8 @@ const ORD_DATA = [
       "stl-6-1",
       "stl-6-3",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -10746,7 +10840,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-1",
       "stl-8-1",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-3": {
@@ -10877,7 +10972,8 @@ const ORD_DATA = [
       "stl-4-4",
       "stl-5-2",
       "stl-5-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -10982,7 +11078,8 @@ const ORD_DATA = [
       "stl-2-3",
       "stl-5-1",
       "stl-5-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-6-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -11084,7 +11181,10 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-2",
       "stl-5-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-6-3",
+      "stl-1-3",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-5": {
@@ -11108,7 +11208,7 @@ const ORD_DATA = [
         "remark": ""
       },
       "stl-5-3": {
-        "value": 1.5,
+        "value": 33,
         "remark": ""
       },
       "stl-8-1": {
@@ -11190,8 +11290,8 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-1",
       "stl-5-2",
-      "stl-5-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -11430,11 +11530,10 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-1-3",
-      "stl-4-2",
       "stl-4-4",
       "stl-5-1",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-2-2"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -11531,7 +11630,6 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-1-2",
       "stl-1-5",
       "stl-2-2",
       "stl-4-2",
@@ -11784,8 +11882,8 @@ const ORD_DATA = [
       "stl-1-3",
       "stl-2-2",
       "stl-5-2",
-      "stl-5-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-4": {
@@ -12093,7 +12191,8 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-3",
       "stl-6-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -12203,7 +12302,6 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-1",
       "stl-5-2",
-      "stl-5-3",
       "stl-8-1"
     ],
     "skill_values": {
@@ -12325,7 +12423,9 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-2",
       "stl-6-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-5-1",
+      "stl-6-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -12809,7 +12909,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-1",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-6": {
@@ -12920,7 +13021,8 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-6-2",
       "stl-6-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -13041,7 +13143,9 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-2",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-1-5",
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -13150,7 +13254,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-2-2",
       "stl-7-1",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -13269,9 +13374,9 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-2-2",
       "stl-5-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -13367,11 +13472,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-1-1",
-      "stl-2-3",
       "stl-4-2",
       "stl-5-1",
       "stl-5-2",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5",
+      "stl-2-2"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -13480,7 +13586,8 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-5-3",
       "stl-6-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -13598,7 +13705,10 @@ const ORD_DATA = [
       "stl-6-3",
       "stl-6-4",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-1-6",
+      "stl-2-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-2": {
@@ -13693,7 +13803,9 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-2",
       "stl-6-4",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-3",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-2": {
@@ -13803,8 +13915,9 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-5-3",
       "stl-6-1",
-      "stl-7-2",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5",
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -13964,7 +14077,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-2",
       "stl-6-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-2-2"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -14073,12 +14187,13 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-4-2",
       "stl-4-4",
       "stl-5-1",
       "stl-5-2",
       "stl-6-1",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-4",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -14181,11 +14296,10 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-3",
       "stl-2-2",
-      "stl-4-4",
       "stl-5-1",
-      "stl-6-2",
       "stl-6-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-4-2"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -14286,8 +14400,8 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-1",
       "stl-5-3",
-      "stl-6-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -14390,11 +14504,11 @@ const ORD_DATA = [
     "skill_types": [
       "stl-2-2",
       "stl-5-1",
-      "stl-5-2",
       "stl-5-3",
       "stl-6-1",
       "stl-6-4",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -14606,10 +14720,10 @@ const ORD_DATA = [
     "skill_types": [
       "stl-2-2",
       "stl-4-2",
-      "stl-5-1",
       "stl-5-2",
       "stl-5-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -14714,8 +14828,8 @@ const ORD_DATA = [
       "stl-2-2",
       "stl-5-1",
       "stl-5-2",
-      "stl-6-3",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-2-3": {
@@ -14827,7 +14941,8 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-2",
       "stl-6-1",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-2": {
@@ -14939,7 +15054,8 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-2",
       "stl-6-1",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-2": {
@@ -15043,15 +15159,13 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-1-3",
       "stl-2-3",
       "stl-4-2",
       "stl-4-4",
       "stl-5-1",
       "stl-5-2",
-      "stl-6-3",
-      "stl-6-4",
-      "stl-8-1"
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-1-3": {
@@ -15168,10 +15282,12 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-1-1",
-      "stl-1-3",
       "stl-5-1",
       "stl-5-2",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-4",
+      "stl-1-5",
+      "stl-8-1"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -15285,12 +15401,13 @@ const ORD_DATA = [
       "stl-2-2",
       "stl-2-3",
       "stl-4-1",
-      "stl-4-4",
       "stl-5-2",
       "stl-5-3",
       "stl-6-3",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-1-6",
+      "stl-3-1"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -15411,10 +15528,8 @@ const ORD_DATA = [
       "stl-1-3",
       "stl-2-2",
       "stl-3-1",
-      "stl-5-1",
       "stl-5-2",
       "stl-6-3",
-      "stl-6-4",
       "stl-8-2",
       "stl-8-3"
     ],
@@ -15521,13 +15636,12 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-2-3",
       "stl-2-2",
-      "stl-4-2",
       "stl-5-1",
       "stl-6-3",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-3-1"
     ],
     "skill_values": {
       "stl-2-3": {
@@ -15640,7 +15754,6 @@ const ORD_DATA = [
       "stl-1-3",
       "stl-2-2",
       "stl-5-1",
-      "stl-6-2",
       "stl-6-3",
       "stl-8-2"
     ],
@@ -15874,7 +15987,7 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-5-3",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-1"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -15988,7 +16101,10 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-3",
       "stl-8-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-1-6",
+      "stl-2-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-5-1": {
@@ -16171,7 +16287,8 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-5-2",
-      "stl-6-2"
+      "stl-6-2",
+      "stl-8-1"
     ],
     "skills": [
       {
@@ -16213,7 +16330,7 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-5-2",
-      "stl-6-1"
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -16272,7 +16389,10 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-1-4",
-      "stl-5-1"
+      "stl-5-1",
+      "stl-4-2",
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -16308,7 +16428,8 @@ const ORD_DATA = [
       "stl-1-1",
       "stl-6-3",
       "stl-7-1",
-      "stl-7-2"
+      "stl-7-2",
+      "stl-5-1"
     ],
     "skills": [
       {
@@ -16341,7 +16462,8 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-2-3"
+      "stl-2-3",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -16408,6 +16530,10 @@ const ORD_DATA = [
     "remark": "永遠の7日之都",
     "major": "",
     "suitable_partners": [],
+    "skill_types": [
+      "stl-8-2",
+      "stl-1-5"
+    ],
     "skills": [
       {
         "id": "A0Y8",
@@ -16469,7 +16595,7 @@ const ORD_DATA = [
     ],
     "skill_values": {
       "stl-4-2": {
-        "value": 20,
+        "value": 15,
         "remark": ""
       }
     },
@@ -16503,6 +16629,10 @@ const ORD_DATA = [
     "remark": "崩壞系列",
     "major": "",
     "suitable_partners": [],
+    "skill_types": [
+      "stl-8-2",
+      "stl-1-5"
+    ],
     "skills": [
       {
         "id": "A0YA",
@@ -16526,7 +16656,9 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-2-2"
+      "stl-2-2",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -16559,7 +16691,10 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-1-4"
+      "stl-1-4",
+      "stl-6-1",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -16593,7 +16728,8 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-1-2",
-      "stl-5-3"
+      "stl-5-3",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -16646,7 +16782,8 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-6-2",
       "stl-6-4",
-      "stl-8-3"
+      "stl-5-3",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -16716,7 +16853,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-2-2",
       "stl-5-2",
-      "stl-5-3"
+      "stl-5-3",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -16791,7 +16929,9 @@ const ORD_DATA = [
     "skill_types": [
       "stl-4-2",
       "stl-5-3",
-      "stl-6-1"
+      "stl-6-1",
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -16873,7 +17013,8 @@ const ORD_DATA = [
       "stl-5-3",
       "stl-6-1",
       "stl-7-1",
-      "stl-7-2"
+      "stl-7-2",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -16948,7 +17089,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-2-2",
       "stl-5-3",
-      "stl-6-2"
+      "stl-6-2",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -17023,7 +17165,8 @@ const ORD_DATA = [
     "skill_types": [
       "stl-2-2",
       "stl-4-2",
-      "stl-5-1"
+      "stl-5-1",
+      "stl-8-1"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -17095,7 +17238,8 @@ const ORD_DATA = [
       "stl-2-2",
       "stl-5-2",
       "stl-6-2",
-      "stl-6-3"
+      "stl-4-1",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -17164,11 +17308,13 @@ const ORD_DATA = [
       "stl-3-1",
       "stl-4-2",
       "stl-4-4",
-      "stl-5-1"
+      "stl-5-1",
+      "stl-5-2",
+      "stl-8-1"
     ],
     "skill_values": {
       "stl-4-2": {
-        "value": 15,
+        "value": 25,
         "remark": ""
       }
     },
@@ -17243,10 +17389,10 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-1-3",
       "stl-2-2",
       "stl-6-1",
-      "stl-7-1"
+      "stl-7-1",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -17313,7 +17459,10 @@ const ORD_DATA = [
     "skill_types": [
       "stl-2-2",
       "stl-5-2",
-      "stl-5-3"
+      "stl-5-3",
+      "stl-4-2",
+      "stl-1-5",
+      "stl-8-1"
     ],
     "skills": [
       {
@@ -17383,12 +17532,12 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-4-2",
       "stl-4-4",
-      "stl-5-1",
       "stl-5-2",
       "stl-5-3",
-      "stl-6-1"
+      "stl-6-1",
+      "stl-8-1",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -17463,7 +17612,8 @@ const ORD_DATA = [
       "stl-2-3",
       "stl-2-2",
       "stl-5-1",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -17528,7 +17678,9 @@ const ORD_DATA = [
     "major": "",
     "suitable_partners": [],
     "skill_types": [
-      "stl-5-3"
+      "stl-5-3",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skills": [
       {
@@ -17595,7 +17747,14 @@ const ORD_DATA = [
     "remark": "刃牙",
     "major": "",
     "suitable_partners": [],
-    "skill_types": [],
+    "skill_types": [
+      "stl-5-3",
+      "stl-4-2",
+      "stl-5-1",
+      "stl-4-4",
+      "stl-8-1",
+      "stl-1-5"
+    ],
     "skill_values": {},
     "skills": [
       {
@@ -17661,7 +17820,10 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-6",
       "stl-2-2",
-      "stl-8-3"
+      "stl-8-3",
+      "stl-5-1",
+      "stl-6-1",
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -17720,7 +17882,11 @@ const ORD_DATA = [
       "stl-1-1",
       "stl-4-2",
       "stl-4-4",
-      "stl-7-2"
+      "stl-7-2",
+      "stl-5-1",
+      "stl-6-1",
+      "stl-1-5",
+      "stl-8-1"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -17796,7 +17962,11 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-6-2",
       "stl-6-3",
-      "stl-8-2"
+      "stl-8-2",
+      "stl-1-3",
+      "stl-5-1",
+      "stl-6-1",
+      "stl-5-3"
     ],
     "skills": [
       {
@@ -17871,7 +18041,11 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-4-4",
       "stl-5-1",
-      "stl-6-3"
+      "stl-6-3",
+      "stl-1-3",
+      "stl-6-1",
+      "stl-8-2",
+      "stl-1-5"
     ],
     "skill_values": {
       "stl-4-2": {
