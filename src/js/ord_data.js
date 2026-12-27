@@ -4234,8 +4234,7 @@ const ORD_DATA = [
       "stl-8-2",
       "stl-8-3",
       "stl-6-5",
-      "stl-5-1",
-      "stl-1-5"
+      "stl-5-1"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -4506,8 +4505,7 @@ const ORD_DATA = [
       "stl-1-1",
       "stl-1-2",
       "stl-4-2",
-      "stl-8-2",
-      "stl-1-5"
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-1": {
@@ -4578,8 +4576,7 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-4",
       "stl-5-3",
-      "stl-8-2",
-      "stl-1-5"
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-1-4": {
@@ -6666,8 +6663,7 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-2",
       "stl-6-1",
-      "stl-8-2",
-      "stl-1-5"
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -6873,8 +6869,7 @@ const ORD_DATA = [
       "stl-5-1",
       "stl-5-2",
       "stl-6-1",
-      "stl-8-2",
-      "stl-1-5"
+      "stl-8-2"
     ],
     "skills": [
       {
@@ -7121,8 +7116,7 @@ const ORD_DATA = [
       "stl-4-2",
       "stl-5-3",
       "stl-8-1",
-      "stl-6-5",
-      "stl-1-5"
+      "stl-6-5"
     ],
     "skill_values": {
       "stl-4-2": {
@@ -8247,7 +8241,6 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-2",
       "stl-4-4",
-      "stl-1-5",
       "stl-8-2"
     ],
     "skills": [
@@ -8416,7 +8409,6 @@ const ORD_DATA = [
     "suitable_partners": [],
     "skill_types": [
       "stl-1-3",
-      "stl-1-5",
       "stl-4-2",
       "stl-5-1",
       "stl-6-3",
@@ -8427,10 +8419,6 @@ const ORD_DATA = [
     ],
     "skill_values": {
       "stl-1-3": {
-        "value": null,
-        "remark": ""
-      },
-      "stl-1-5": {
         "value": null,
         "remark": ""
       },
@@ -12670,7 +12658,6 @@ const ORD_DATA = [
     "skill_types": [
       "stl-1-1",
       "stl-1-2",
-      "stl-1-5",
       "stl-4-2",
       "stl-8-1"
     ],
@@ -12680,10 +12667,6 @@ const ORD_DATA = [
         "remark": ""
       },
       "stl-1-2": {
-        "value": null,
-        "remark": ""
-      },
-      "stl-1-5": {
         "value": null,
         "remark": ""
       },
@@ -13254,8 +13237,7 @@ const ORD_DATA = [
     "skill_types": [
       "stl-2-2",
       "stl-7-1",
-      "stl-8-2",
-      "stl-1-5"
+      "stl-8-2"
     ],
     "skill_values": {
       "stl-2-2": {
@@ -14192,8 +14174,7 @@ const ORD_DATA = [
       "stl-5-2",
       "stl-6-1",
       "stl-8-2",
-      "stl-1-4",
-      "stl-1-5"
+      "stl-1-4"
     ],
     "skill_values": {
       "stl-4-2": {
