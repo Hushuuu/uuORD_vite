@@ -1,4 +1,6 @@
 import { ORDI18n } from './../i18n.js';
+import { setupAnnouncements } from './announcements.js';
+import '../../css/announcements.css';
 
 class MyNavbar extends HTMLElement {
   constructor() {
@@ -296,8 +298,17 @@ my-navbar :focus-visible { outline: 2px solid #ffd28a; outline-offset: 3px; }
             <span>🌐</span>${currentLang === 'zh' ? t('lang.en') : t('lang.zh')}
         </a>
     </nav>
+    <button type="button" class="notice-trigger" aria-haspopup="dialog">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9h5l12-5v15L8 14H3zM8 9v5m-3 0 2 6h4l-2-6"/>
+      </svg>
+      <span></span>
+    </button>
+    <dialog class="notice-panel" aria-labelledby="notice-heading"></dialog>
 </div>
     `;
+    setupAnnouncements(this, currentLang);
   }
 }
 
