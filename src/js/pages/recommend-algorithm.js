@@ -154,20 +154,6 @@ function createRecipeAnalyzer(indices, excludedLevels = new Set()) {
       excessCounts: new Map(),
     };
     const visited = new Set();
-    const requiredMaterialIds = new Set();
-
-    function collectMaterialIds(record, trail = new Set()) {
-      if (!record || trail.has(record.character_id)) return;
-      trail.add(record.character_id);
-
-      (record.materials || []).forEach((material) => {
-        requiredMaterialIds.add(material.material_id);
-        collectMaterialIds(indices.byCharacterId.get(material.material_id), trail);
-      });
-
-      trail.delete(record.character_id);
-    }
-
     function traverse(record, isFirstCall = false) {
       if (!record || visited.has(record.character_id)) return;
       visited.add(record.character_id);
@@ -219,10 +205,8 @@ function createRecipeAnalyzer(indices, excludedLevels = new Set()) {
       visited.delete(record.character_id);
     }
 
-    collectMaterialIds(rootRecord);
     traverse(rootRecord, true);
-    requiredMaterialIds.forEach((materialId) => {
-      const excessCount = inv.get(materialId) || 0;
+    inv.forEach((excessCount, materialId) => {
       const materialRecord = indices.byCharacterId.get(materialId);
       if (excessCount <= 0 || materialRecord?.level !== 1) {
         return;
