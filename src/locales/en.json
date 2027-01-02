@@ -1073,6 +1073,7 @@
       "map_korean": "Download Korean Original",
       "assistant_title": "ORDR Assistant",
       "assistant_desc": "Use with our craft recommendations to automatically sync your owned characters. Instructions are included in the download.",
+      "assistant_release_note": "Release notes: Improved stability",
       "assistant_action": "Download ORDR Assistant"
     },
     "disclaimer": {

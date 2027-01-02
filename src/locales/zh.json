@@ -1072,6 +1072,7 @@
       "map_korean": "下載韓文原版",
       "assistant_title": "ORDR 助手",
       "assistant_desc": "搭配本站合成推薦功能使用，自動同步遊戲中擁有的角色。下載檔內附使用說明。",
+      "assistant_release_note": "版本說明：改善穩定性",
       "assistant_action": "下載 ORDR 助手"
     },
     "disclaimer": {

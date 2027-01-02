@@ -63,7 +63,19 @@ function getCompletionRatio({ scoreOwned, scoreTotal }) {
 function initRecommendPage(records) {
     const indices = createIndices(records);
     const openSkills = createSkillDialog();
-    const analyzeRecipe = createRecipeAnalyzer(indices);
+    let analyzeRecipe = createRecipeAnalyzer(indices);
+    const exclusions = document.querySelectorAll('#completionOptions button[value]');
+    exclusions.forEach((input) => {
+      input.addEventListener('click', () => {
+        input.setAttribute('aria-pressed', String(input.getAttribute('aria-pressed') !== 'true'));
+        const levels = new Set(Array.from(exclusions)
+          .filter((option) => option.getAttribute('aria-pressed') === 'true')
+          .map((option) => Number(option.value)));
+        analyzeRecipe = createRecipeAnalyzer(indices, levels);
+        materialCompletionCache.clear();
+        renderRecommendations();
+      });
+    });
     const materialCompletionCache = new Map();
     const targetLevelGrid = document.getElementById('recommendTargetLevelGrid');
     const targetSkillGrid = document.getElementById('recommendTargetSkillGrid');

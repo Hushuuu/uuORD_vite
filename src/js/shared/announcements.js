@@ -1,6 +1,18 @@
 // 新公告使用唯一 id，日期採 YYYY-MM-DD。
 const notices = [
   {
+    id: 'recommend-completion-exclusions',
+    date: '2027-01-02',
+    zh: {
+      category: '推薦功能',
+      title: '新增不計常見/不凡功能。'
+    },
+    en: {
+      category: 'Recipe recommendations',
+      title: 'Added options to exclude Common and Uncommon materials.'
+    }
+  },
+  {
     id: 'map-2.334-zh',
     date: '2026-12-31',
     zh: {

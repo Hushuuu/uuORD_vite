@@ -78,6 +78,16 @@
   <link rel="stylesheet" href="/src/css/recommend.css">
   <link rel="stylesheet" href="/src/css/recommend-simple.css">
   <link rel="stylesheet" href="/src/css/clear-histories.css">
+  <style>
+    .recommend-results-toolbar, #completionOptions { flex-wrap: wrap; }
+    #completionOptions { display: flex; align-items: center; gap: 6px; }
+    #completionOptions button[aria-pressed="true"] {
+      background: #176652;
+      color: white;
+      border-color: #176652;
+    }
+    #completionOptions button[aria-pressed="true"]::before { content: "✓ "; }
+  </style>
 </head>
 
 <body data-page="recommend">
@@ -272,13 +282,17 @@
                   <button id="recommendShowLessBtn" type="button" class="secondary" style="display: none;"
                     data-i18n="action.showLess">顯示較少筆數(效能提升)</button>
                 </div>
-                <button id="recommendPinnedBtn" type="button" class="secondary recommend-compact-button"
-                  data-advanced-only popovertarget="recommendPinnedPopover">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M9 3h6v6l3 4v2H6v-2l3-4zm3 12v6" />
-                  </svg>
-                  <span data-i18n="recommend.action.pins">釘選</span>
-                </button>
+                <div id="completionOptions" role="group" aria-label="完成度計算">
+                  <button type="button" class="secondary recommend-compact-button" value="1" aria-pressed="false">不計常見</button>
+                  <button type="button" class="secondary recommend-compact-button" value="2" aria-pressed="false">不計不凡</button>
+                  <button id="recommendPinnedBtn" type="button" class="secondary recommend-compact-button"
+                    data-advanced-only popovertarget="recommendPinnedPopover">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 3h6v6l3 4v2H6v-2l3-4zm3 12v6" />
+                    </svg>
+                    <span data-i18n="recommend.action.pins">釘選</span>
+                  </button>
+                </div>
                 <div id="recommendPinnedPopover" class="recommend-pins-popover" popover="auto" role="group"
                   aria-labelledby="recommendPinnedBtn">
                   <div id="recommendPinnedList" aria-live="polite"></div>

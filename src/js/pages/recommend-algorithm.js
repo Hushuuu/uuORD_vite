@@ -97,13 +97,18 @@ function formatExcessMaterialsFromCounts(counts, indices, getPrimaryRecord, getD
 }
 
 // 建立合成分析器，並重用已快取的材料權重。
-function createRecipeAnalyzer(indices) {
+function createRecipeAnalyzer(indices, excludedLevels = new Set()) {
   const realWeightCache = new Map();
 
   function getRealWeight(characterId) {
     if (realWeightCache.has(characterId)) return realWeightCache.get(characterId);
     const record = indices.byCharacterId.get(characterId);
     if (!record) return 1;
+
+    const level = Number(record.level);
+    if (excludedLevels.has(level)) return 0;
+    // 不凡仍計分時，排除常見後保留不凡本身的權重。
+    if (level === 2 && excludedLevels.has(1)) return 1;
 
     const materials = record.materials || [];
     if (record.level <= 1 
@@ -123,6 +128,8 @@ function createRecipeAnalyzer(indices) {
       (total, material) => total + getRealWeight(material.material_id),
       0
     );
+    // 子素材全部排除時，以角色本身作為一個計分單位。
+    if (!totalWeight) return 1;
     realWeightCache.set(characterId, totalWeight);
     return totalWeight;
   }
@@ -201,11 +208,12 @@ function createRecipeAnalyzer(indices) {
           }
         });
         // 特殊權重角色的子素材合計可能超過角色本身，按配方比例換算。
-        if (weight === 1) {
+        if (weight <= 1) {
           const materialWeight = materials.reduce(
             (sum, material) => sum + getRealWeight(material.material_id), 0
           );
-          result.status.scoreOwned = scoreBefore + (result.status.scoreOwned - scoreBefore) / materialWeight;
+          const earned = result.status.scoreOwned - scoreBefore;
+          result.status.scoreOwned = scoreBefore + (materialWeight ? weight * earned / materialWeight : 0);
         }
       }
       visited.delete(record.character_id);
